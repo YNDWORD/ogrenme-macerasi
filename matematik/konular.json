@@ -1,0 +1,64 @@
+
+{
+  "title": "5. Sınıf Matematik Macerası",
+  "description": "Konularını seç, soruları çöz ve matematik ustası ol!",
+  "totalTarget": 600,
+  "topics": [
+    {
+      "id": "dogal-sayilar",
+      "title": "Doğal Sayılar ve İşlemler",
+      "icon": "🔢",
+      "color": "#5B8DEF",
+      "file": "dogal-sayilar.json",
+      "target": 100
+    },
+    {
+      "id": "kesirler-ondalik-yuzde",
+      "title": "Kesirler, Ondalık Gösterimler ve Yüzdeler",
+      "icon": "🍕",
+      "color": "#F59E42",
+      "file": "kesirler-ondalik-yuzde.json",
+      "target": 100
+    },
+    {
+      "id": "cebirsel-dusunme",
+      "title": "Cebirsel Düşünme",
+      "icon": "🧩",
+      "color": "#9B72CF",
+      "file": "cebirsel-dusunme.json",
+      "target": 100
+    },
+    {
+      "id": "geometrik-sekiller-acilar",
+      "title": "Geometrik Şekiller ve Açılar",
+      "icon": "📐",
+      "color": "#24A99A",
+      "file": "geometrik-sekiller-acilar.json",
+      "target": 125
+    },
+    {
+      "id": "cevre-alan",
+      "title": "Çevre ve Alan",
+      "icon": "📏",
+      "color": "#E87979",
+      "file": "cevre-alan.json",
+      "target": 75
+    },
+    {
+      "id": "istatistik-grafikler",
+      "title": "İstatistik ve Grafikler",
+      "icon": "📊",
+      "color": "#D69B32",
+      "file": "istatistik-grafikler.json",
+      "target": 60
+    },
+    {
+      "id": "olasilik",
+      "title": "Olasılık",
+      "icon": "🎲",
+      "color": "#4E9DCE",
+      "file": "olasilik.json",
+      "target": 40
+    }
+  ]
+}
