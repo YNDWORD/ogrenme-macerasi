@@ -2,26 +2,305 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Matematik | Öğrenme Maceraları</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematik Macerası</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#fff7ed;color:#30334a}
-header{background:linear-gradient(135deg,#ffad42,#ed762b);color:white;text-align:center;padding:42px 15px;border-radius:0 0 30px 30px}
-header .icon{font-size:55px}h1{margin:8px;font-size:34px}header p{margin:8px}
-main{max-width:850px;margin:25px auto;padding:0 16px}.back{display:inline-block;background:white;padding:12px 18px;border-radius:12px;color:#b85c1c;text-decoration:none;font-weight:bold}
-h2{text-align:center;margin:30px 0 8px}.sub{text-align:center;color:#777}
-.card{background:white;padding:22px;border-radius:18px;margin:17px 0;box-shadow:0 5px 15px #0000000c;border-left:6px solid #f39a37}
-.card h3{margin:0 0 8px}.soon{display:inline-block;background:#fff0dc;color:#a85b1d;padding:7px 12px;border-radius:20px;font-size:13px}
-footer{text-align:center;color:#888;padding:25px}
-</style></head>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f4ff;color:#29314a}
+header{background:linear-gradient(135deg,#4935a8,#2475c9);color:white;text-align:center;padding:35px 15px 42px;border-radius:0 0 30px 30px}
+header h1{font-size:clamp(27px,5vw,40px);margin:8px}
+header p{margin:8px}
+main{max-width:1000px;margin:25px auto;padding:0 15px}
+.back{display:inline-block;background:white;padding:12px 17px;border-radius:12px;text-decoration:none;color:#4935a8;font-weight:bold}
+h2{text-align:center;margin:25px 0 8px}
+.subtitle{text-align:center;color:#737b91;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.topic{border:0;border-radius:20px;padding:22px 12px;min-height:155px;cursor:pointer;color:white;text-align:center;box-shadow:0 6px 14px #0002;transition:.2s}
+.topic:hover{transform:translateY(-4px);filter:brightness(1.04)}
+.topic .emoji{font-size:38px}
+.topic h3{font-size:17px;margin:8px 0}
+.topic p{margin:4px;font-size:13px}
+.orange{background:linear-gradient(135deg,#ffad42,#ed762b)}
+.blue{background:linear-gradient(135deg,#39a9e8,#2460b9)}
+.purple{background:linear-gradient(135deg,#9875e8,#6345bd)}
+.green{background:linear-gradient(135deg,#42bd85,#168568)}
+.pink{background:linear-gradient(135deg,#ef7fa5,#c83e82)}
+.gold{background:linear-gradient(135deg,#e9b94d,#b47b22)}
+.teal{background:linear-gradient(135deg,#35b9b3,#188783)}
+.panel{background:white;border-radius:20px;padding:22px;margin-top:22px;box-shadow:0 5px 18px #0000000c}
+.hidden{display:none!important}
+.stats{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:15px 0}
+.stat{background:#f0efff;padding:10px 15px;border-radius:12px;font-weight:bold;font-size:14px}
+.level{display:inline-block;padding:7px 12px;border-radius:20px;font-size:13px;font-weight:bold}
+.medium{background:#dff5e8;color:#167447}
+.mediumhard{background:#fff0d5;color:#9b6410}
+.hard{background:#ffe1e3;color:#b52e3c}
+.question{font-size:20px;line-height:1.5;font-weight:bold;margin:20px 0}
+.visual{background:#f5f7fc;border-radius:16px;padding:15px;margin:15px 0;text-align:center}
+.visual svg{width:100%;max-width:430px;height:auto}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.answer{padding:15px;border:2px solid #e1e4ef;background:white;border-radius:13px;text-align:left;font-size:16px;cursor:pointer;color:#29314a}
+.answer:hover{border-color:#7664d1;background:#f7f5ff}
+.answer:disabled{cursor:default}
+.correct{background:#dff7e8!important;border-color:#2aaf69!important}
+.wrong{background:#ffe4e6!important;border-color:#df5965!important}
+.feedback{padding:15px;border-radius:13px;margin-top:16px;line-height:1.5}
+.good{background:#e1f7e9;color:#17683b}
+.bad{background:#fff0dc;color:#855016}
+.btn{border:0;border-radius:12px;padding:13px 20px;background:#4935a8;color:white;font-size:15px;font-weight:bold;cursor:pointer;margin-top:15px}
+.btn:hover{filter:brightness(1.1)}
+.btn.secondary{background:#e9e8f8;color:#4935a8}
+.progress{height:10px;background:#e9eaf2;border-radius:20px;overflow:hidden;margin:12px 0}
+.progress div{height:100%;background:#36b77c;width:0%;transition:.3s}
+footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
+@media(max-width:750px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.topic{min-height:120px}.answers{grid-template-columns:1fr}.question{font-size:18px}}
+</style>
+</head>
 <body>
-<header><div class="icon">🔢</div><h1>Matematik Dünyası</h1><p>Hesapla, düşün, keşfet!</p></header>
+
+<header>
+<h1>🚀 Matematik Macerası</h1>
+<p>Düşün • Çöz • Başar!</p>
+<p>5. Sınıf Matematik Dünyasına Hoş Geldin</p>
+</header>
+
 <main>
-<a class="back" href="index.html">← Ana Sayfaya Dön</a>
-<h2>🎯 Matematik Maceraları</h2><p class="sub">5. sınıf matematik etkinlikleri</p>
-<div class="card"><h3>➕ Doğal Sayılar ve İşlemler</h3><p>Sayıların dünyasında işlem yapmaya hazırlan!</p><span class="soon">Yeni oyun yakında!</span></div>
-<div class="card"><h3>📐 Geometri ve Açılar</h3><p>Şekilleri tanı, açıları keşfet!</p><span class="soon">Yeni oyun yakında!</span></div>
-<div class="card"><h3>🍕 Kesirler</h3><p>Bütünleri parçalara ayır ve kesirleri öğren!</p><span class="soon">Yeni oyun yakında!</span></div>
-<div class="card"><h3>📊 Veri ve Grafikler</h3><p>Tabloları ve grafikleri yorumla!</p><span class="soon">Yeni oyun yakında!</span></div>
-</main><footer>Öğrenme Maceraları • Matematik</footer>
-</body></html>
+<a class="back" href="index.html">← Ana Sayfa</a>
+
+<section id="home">
+<h2>🎯 Bir Konu Seç!</h2>
+<p class="subtitle">Bütün konular açık. İstediğin maceradan başlayabilirsin.</p>
+<div class="grid" id="topics"></div>
+<div class="panel">
+<h3>🏆 Başarı Durumun</h3>
+<div class="stats">
+<div class="stat">⭐ Puan: <span id="totalScore">0</span></div>
+<div class="stat">✅ Doğru: <span id="totalCorrect">0</span></div>
+<div class="stat">📚 Çözülen: <span id="totalDone">0</span></div>
+</div>
+</div>
+</section>
+
+<section id="game" class="hidden">
+<button class="btn secondary" onclick="goHome()">← Konulara Dön</button>
+<div class="panel">
+<h2 id="topicTitle"></h2>
+<div class="stats">
+<div class="stat">⭐ Puan: <span id="score">0</span></div>
+<div class="stat">Soru: <span id="number">1</span>/<span id="count">0</span></div>
+<div id="level" class="level medium">Orta</div>
+</div>
+<div class="progress"><div id="bar"></div></div>
+<div id="question" class="question"></div>
+<div id="visual" class="visual hidden"></div>
+<div id="answers" class="answers"></div>
+<div id="feedback" class="hidden"></div>
+<button id="next" class="btn hidden" onclick="nextQuestion()">Sonraki Soru →</button>
+</div>
+</section>
+
+<section id="result" class="hidden">
+<div class="panel" style="text-align:center">
+<div style="font-size:55px">🏆</div>
+<h2>Konu Tamamlandı!</h2>
+<h3 id="resultTitle"></h3>
+<p id="resultText"></p>
+<button class="btn" onclick="restartTopic()">Tekrar Oyna</button>
+<button class="btn secondary" onclick="goHome()">Konulara Dön</button>
+</div>
+</section>
+</main>
+<footer>Öğrenme Maceraları • Matematik</footer>
+
+<script>
+// YENİ KONU EKLEMEK İÇİN topics dizisine yeni konu tanımlanabilir.
+// Sorular kolaydan zora değil, ORTADAN ZORA doğru sıralanır.
+// Yeni soruları ilgili konunun questions listesine ekleyin.
+
+const angleSVG = `
+<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
+<line x1="55" y1="145" x2="275" y2="145" stroke="#258bd5" stroke-width="5" stroke-linecap="round"/>
+<line x1="55" y1="145" x2="165" y2="35" stroke="#258bd5" stroke-width="5" stroke-linecap="round"/>
+<path d="M95 145 A40 40 0 0 0 83 117" fill="none" stroke="#ed9a28" stroke-width="4"/>
+<circle cx="55" cy="145" r="5" fill="#ed9a28"/>
+<text x="38" y="165" font-size="14" fill="#29314a">A</text>
+<text x="280" y="150" font-size="14" fill="#29314a">B</text>
+<text x="165" y="28" font-size="14" fill="#29314a">C</text>
+</svg>`;
+
+const triangleSVG = `
+<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
+<polygon points="160,22 48,160 272,160" fill="#dceeff" stroke="#258bd5" stroke-width="4"/>
+<text x="155" y="17" font-size="16" fill="#29314a">A</text>
+<text x="30" y="177" font-size="16" fill="#29314a">B</text>
+<text x="278" y="177" font-size="16" fill="#29314a">C</text>
+<text x="78" y="91" font-size="14" fill="#29314a">5 cm</text>
+<text x="204" y="91" font-size="14" fill="#29314a">5 cm</text>
+</svg>`;
+
+const rectangleSVG = `
+<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+<rect x="65" y="35" width="190" height="105" rx="2" fill="#e2f5ff" stroke="#258bd5" stroke-width="4"/>
+<text x="145" y="25" font-size="15" fill="#29314a">8 cm</text>
+<text x="260" y="92" font-size="15" fill="#29314a">5 cm</text>
+</svg>`;
+
+const barSVG = `
+<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+<line x1="40" y1="160" x2="290" y2="160" stroke="#29314a" stroke-width="2"/>
+<line x1="40" y1="25" x2="40" y2="160" stroke="#29314a" stroke-width="2"/>
+<rect x="70" y="85" width="38" height="75" fill="#39a9e8"/>
+<rect x="135" y="45" width="38" height="115" fill="#42bd85"/>
+<rect x="200" y="65" width="38" height="95" fill="#ef7fa5"/>
+<text x="78" y="178" font-size="13">A</text><text x="143" y="178" font-size="13">B</text><text x="208" y="178" font-size="13">C</text>
+<text x="78" y="77" font-size="13">15</text><text x="143" y="37" font-size="13">23</text><text x="208" y="57" font-size="13">19</text>
+</svg>`;
+
+const topics = [
+{
+ id:"natural",name:"Doğal Sayılar ve İşlemler",emoji:"🔢",color:"orange",
+ questions:[
+ {q:"Bir okulda 24 sınıf vardır. Her sınıfta 28 öğrenci olduğuna göre toplam öğrenci sayısı kaçtır?",a:["652","672","682","692"],c:1,d:"24 × 28 = 672. Çarpma işlemini yaparak buluruz.",l:1},
+ {q:"Bir sayı 8'e bölündüğünde bölüm 125, kalan 6 oluyor. Bu sayı kaçtır?",a:["1000","1006","1016","1026"],c:1,d:"Bölünen = Bölen × Bölüm + Kalan. 8 × 125 + 6 = 1006.",l:2},
+ {q:"Bir mağaza 36 kutunun her birine 24 kalem koyuyor. Kalemlerin 175 tanesi satılırsa kaç kalem kalır?",a:["679","689","699","709"],c:1,d:"36 × 24 = 864. 864 − 175 = 689.",l:3}
+ ]
+},
+{
+ id:"fractions",name:"Kesirler, Ondalık ve Yüzdeler",emoji:"🍕",color:"green",
+ questions:[
+ {q:"Bir pizzanın 8 eş parçasından 3'ü yeniyor. Geriye pizzanın hangi kesri kalır?",a:["3/8","5/8","6/8","1/8"],c:1,d:"8 parçanın 3'ü yenirse 5 parça kalır: 5/8.",l:1},
+ {q:"0,75 sayısının kesir gösterimi aşağıdakilerden hangisidir?",a:["1/4","2/5","3/4","4/5"],c:2,d:"0,75 = 75/100 = 3/4.",l:2},
+ {q:"200 sayısının %25'i kaçtır?",a:["25","40","50","75"],c:2,d:"200 ÷ 4 = 50. Çünkü %25, dörtte birdir.",l:3}
+ ]
+},
+{
+ id:"algebra",name:"İşlemlerle Cebirsel Düşünme",emoji:"🧩",color:"purple",
+ questions:[
+ {q:"Bir eşitlikte 18 + 12 = 20 + □ olduğuna göre boş kutuya ne gelmelidir?",a:["8","10","12","14"],c:1,d:"18 + 12 = 30. 20 + 10 = 30.",l:1},
+ {q:"Bir örüntü 4, 9, 14, 19, ... şeklinde ilerliyor. 8. terim kaçtır?",a:["34","39","44","49"],c:1,d:"Her adımda 5 eklenir. 8. terim 4 + 7 × 5 = 39.",l:2},
+ {q:"Bir işlem makinesi sayıyı önce 3 ile çarpıyor, sonra 7 ekliyor. Sonuç 40 ise başlangıç sayısı kaçtır?",a:["9","10","11","12"],c:1,d:"40 − 7 = 33. 33 ÷ 3 = 11. Doğru cevap C seçeneği.",l:3}
+ ]
+},
+{
+ id:"geometry",name:"Geometrik Şekiller ve Açılar",emoji:"📐",color:"blue",
+ questions:[
+ {q:"Aşağıdaki üçgende eşit uzunlukta iki kenar gösterilmiştir. Bu üçgen hangi çeşittir?",v:triangleSVG,a:["Eşkenar üçgen","İkizkenar üçgen","Çeşitkenar üçgen","Dik üçgen"],c:1,d:"İki kenarı eşit olan üçgene ikizkenar üçgen denir.",l:1},
+ {q:"Aşağıdaki şekilde A köşesinde oluşan açı yaklaşık hangi açı çeşididir?",v:angleSVG,a:["Dar açı","Dik açı","Geniş açı","Doğru açı"],c:0,d:"Açının ölçüsü 90 dereceden küçüktür. Bu nedenle dar açıdır.",l:2},
+ {q:"Bir dikdörtgenin uzun kenarı 8 cm, kısa kenarı 5 cm'dir. Çevresi kaç santimetredir?",v:rectangleSVG,a:["13","26","40","45"],c:1,d:"Dikdörtgenin çevresi 8 + 5 + 8 + 5 = 26 cm'dir.",l:3}
+ ]
+},
+{
+ id:"area",name:"Çevre ve Alan",emoji:"📏",color:"pink",
+ questions:[
+ {q:"Bir kenarı 6 cm olan karenin çevresi kaç santimetredir?",a:["12","18","24","36"],c:2,d:"Karenin dört eşit kenarı vardır: 4 × 6 = 24 cm.",l:1},
+ {q:"Uzun kenarı 9 cm, kısa kenarı 4 cm olan dikdörtgenin alanı kaç cm²'dir?",v:rectangleSVG,a:["13","26","36","40"],c:2,d:"Dikdörtgenin alanı uzun kenar × kısa kenardır. 9 × 4 = 36 cm².",l:2},
+ {q:"Çevresi 32 cm olan bir karenin bir kenarı kaç cm'dir?",a:["6","7","8","9"],c:2,d:"Karenin bir kenarı 32 ÷ 4 = 8 cm'dir.",l:3}
+ ]
+},
+{
+ id:"statistics",name:"İstatistik ve Grafikler",emoji:"📊",color:"gold",
+ questions:[
+ {q:"Bir sınıfta 12 kız ve 15 erkek öğrenci vardır. Sınıf mevcudu kaçtır?",a:["25","26","27","28"],c:2,d:"12 + 15 = 27 öğrenci.",l:1},
+ {q:"Grafikte B kategorisinin değeri 23, A kategorisinin değeri 15'tir. B, A'dan kaç fazladır?",v:barSVG,a:["6","7","8","9"],c:2,d:"23 − 15 = 8.",l:2},
+ {q:"Bir ankette 40 öğrencinin 10'u bisikleti seçmiştir. Öğrencilerin kaçta kaçı bisikleti seçmiştir?",a:["1/2","1/3","1/4","1/5"],c:2,d:"10/40 sadeleştirilirse 1/4 olur.",l:3}
+ ]
+},
+{
+ id:"probability",name:"Olasılık",emoji:"🎲",color:"teal",
+ questions:[
+ {q:"Bir torbada yalnızca kırmızı toplar vardır. Rastgele çekilen topun kırmızı olma olasılığı nasıldır?",a:["İmkânsız","Az olasılıklı","Kesin","Eşit olasılıklı"],c:2,d:"Torbada yalnızca kırmızı toplar bulunduğu için kırmızı gelmesi kesindir.",l:1},
+ {q:"Bir zar atıldığında 7 gelme olasılığı nasıldır?",a:["Kesin","İmkânsız","Çok olası","Eşit olasılıklı"],c:1,d:"Standart bir zarın yüzlerinde 1 ile 6 arasında sayılar bulunur. 7 gelmesi imkânsızdır.",l:2},
+ {q:"Bir torbada 8 mavi, 2 sarı top vardır. Rastgele çekilen topun mavi olma olasılığı için hangisi doğrudur?",a:["Sarıdan daha azdır","Sarıyla eşittir","Mavi gelmesi daha olasıdır","Mavi gelmesi imkânsızdır"],c:2,d:"8 mavi ve 2 sarı top vardır. Mavi gelme olasılığı daha yüksektir.",l:3}
+ ]
+}
+];
+
+let currentTopic=null,currentIndex=0,score=0,correct=0,done=0;
+let order=[];
+let saved=JSON.parse(localStorage.getItem("matematikMacerasi")||'{"score":0,"correct":0,"done":0}');
+
+function save(){
+ localStorage.setItem("matematikMacerasi",JSON.stringify(saved));
+ document.getElementById("totalScore").textContent=saved.score;
+ document.getElementById("totalCorrect").textContent=saved.correct;
+ document.getElementById("totalDone").textContent=saved.done;
+}
+function renderTopics(){
+ document.getElementById("topics").innerHTML=topics.map(t=>`
+ <button class="topic ${t.color}" onclick="startTopic('${t.id}')">
+ <div class="emoji">${t.emoji}</div><h3>${t.name}</h3>
+ <p>${t.questions.length} örnek soru • Orta → Zor</p>
+ </button>`).join("");
+ save();
+}
+function startTopic(id){
+ currentTopic=topics.find(t=>t.id===id);
+ currentIndex=0;score=0;correct=0;
+ // Soru sırası zorluk seviyesine göre: orta, orta-zor, zor.
+ order=currentTopic.questions.map((q,i)=>i).sort((a,b)=>currentTopic.questions[a].l-currentTopic.questions[b].l);
+ document.getElementById("home").classList.add("hidden");
+ document.getElementById("result").classList.add("hidden");
+ document.getElementById("game").classList.remove("hidden");
+ document.getElementById("topicTitle").textContent=currentTopic.emoji+" "+currentTopic.name;
+ document.getElementById("count").textContent=order.length;
+ showQuestion();
+}
+function showQuestion(){
+ let q=currentTopic.questions[order[currentIndex]];
+ document.getElementById("number").textContent=currentIndex+1;
+ document.getElementById("score").textContent=score;
+ document.getElementById("bar").style.width=(currentIndex/order.length*100)+"%";
+ let level=document.getElementById("level");
+ level.className="level "+(q.l===1?"medium":q.l===2?"mediumhard":"hard");
+ level.textContent=q.l===1?"Orta":q.l===2?"Orta-Zor":"Zor";
+ document.getElementById("question").textContent=q.q;
+ let visual=document.getElementById("visual");
+ if(q.v){visual.innerHTML=q.v;visual.classList.remove("hidden")}
+ else{visual.innerHTML="";visual.classList.add("hidden")}
+ document.getElementById("answers").innerHTML=q.a.map((a,i)=>`
+ <button class="answer" onclick="choose(${i})">${String.fromCharCode(65+i)}) ${a}</button>`).join("");
+ document.getElementById("feedback").className="hidden";
+ document.getElementById("next").classList.add("hidden");
+}
+function choose(index){
+ let q=currentTopic.questions[order[currentIndex]];
+ let buttons=[...document.querySelectorAll(".answer")];
+ buttons.forEach((b,i)=>{b.disabled=true;if(i===q.c)b.classList.add("correct");if(i===index&&index!==q.c)b.classList.add("wrong")});
+ let fb=document.getElementById("feedback");
+ if(index===q.c){
+ score+=10;correct++;saved.score+=10;saved.correct++;
+ fb.className="feedback good";
+ fb.innerHTML="🎉 Harika! Doğru cevap!<br>"+q.d;
+ }else{
+ fb.className="feedback bad";
+ fb.innerHTML="💡 Doğru cevap: "+q.a[q.c]+"<br>"+q.d;
+ }
+ saved.done++;save();
+ document.getElementById("score").textContent=score;
+ document.getElementById("next").classList.remove("hidden");
+ document.getElementById("next").textContent=currentIndex===order.length-1?"Sonuçları Gör 🏆":"Sonraki Soru →";
+}
+function nextQuestion(){
+ currentIndex++;
+ if(currentIndex>=order.length){finish();return}
+ showQuestion();
+}
+function finish(){
+ document.getElementById("game").classList.add("hidden");
+ document.getElementById("result").classList.remove("hidden");
+ document.getElementById("resultTitle").textContent=currentTopic.name;
+ document.getElementById("resultText").textContent=
+ order.length+" soruda "+correct+" doğru cevap verdin. "+score+" puan kazandın!";
+}
+function restartTopic(){startTopic(currentTopic.id)}
+function goHome(){
+ document.getElementById("game").classList.add("hidden");
+ document.getElementById("result").classList.add("hidden");
+ document.getElementById("home").classList.remove("hidden");
+}
+renderTopics();
+</script>
+</body>
+</html>
