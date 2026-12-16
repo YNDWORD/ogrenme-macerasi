@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#37206b">
+<title>Öğrenme Maceraları | Ana Sayfa</title>
+<style>
+:root{--ink:#202044;--muted:#62627f;--purple:#5636a6;--pink:#ff6b9a;--yellow:#ffd45c;--blue:#54c5e8;--green:#63d6b0}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f5ff;overflow-x:hidden}
+.hero{position:relative;overflow:hidden;padding:42px 18px 66px;color:white;text-align:center;background:linear-gradient(125deg,#39216e 0%,#6544b5 48%,#238bb2 100%)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#ffffff12}.hero:before{width:300px;height:300px;left:-90px;top:-150px}.hero:after{width:380px;height:380px;right:-130px;bottom:-260px}
+.wrap{width:min(100% - 32px,1050px);margin:auto;position:relative}.brand{display:inline-flex;align-items:center;gap:9px;padding:9px 15px;border:1px solid #ffffff45;border-radius:999px;background:#ffffff18;font-weight:700;font-size:13px;letter-spacing:.5px}
+h1{font-size:clamp(36px,7vw,62px);line-height:1.04;margin:20px 0 13px;text-shadow:0 3px 12px #24134b55}.hero p{font-size:clamp(16px,2.4vw,20px);line-height:1.55;color:#f1edff;max-width:700px;margin:0 auto}.hero-art{font-size:clamp(34px,6vw,58px);margin-top:22px;letter-spacing:8px}
+main{padding:34px 0 56px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:19px}.section-head h2{font-size:clamp(23px,4vw,30px);margin:0 0 6px}.section-head p{margin:0;color:var(--muted);line-height:1.5}.spark{font-size:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:18px}.card{position:relative;display:flex;flex-direction:column;min-height:245px;padding:22px;border-radius:24px;text-decoration:none;color:inherit;background:white;border:2px solid transparent;box-shadow:0 9px 25px #34216b12;transition:transform .2s,box-shadow .2s,border-color .2s;overflow:hidden}.card:after{content:"";position:absolute;width:115px;height:115px;border-radius:50%;right:-42px;top:-43px;background:var(--wash)}.card:hover{transform:translateY(-6px);box-shadow:0 16px 32px #34216b20;border-color:var(--accent)}.icon{width:68px;height:68px;display:grid;place-items:center;border-radius:21px;background:var(--wash);font-size:38px;margin-bottom:17px;z-index:1}.card h3{font-size:22px;margin:0 0 9px}.card p{color:var(--muted);line-height:1.5;margin:0 0 20px}.go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--accent)}.go b{font-size:20px}.social{--accent:#2679bd;--wash:#e1f3ff}.turkce{--accent:#d34b7b;--wash:#ffe5ef}.math{--accent:#b07814;--wash:#fff1c9}.science{--accent:#218c6d;--wash:#dcf8ed}
+.banner{margin-top:26px;padding:20px 22px;border-radius:20px;background:linear-gradient(100deg,#fff1c9,#ffe3ee);display:flex;gap:14px;align-items:center;color:#59436a}.banner .bulb{font-size:34px}.banner strong{display:block;margin-bottom:4px}.banner p{margin:0;line-height:1.45;font-size:14px}footer{text-align:center;padding:0 16px 28px;color:#77758e;font-size:13px}
+@media(max-width:520px){.hero{padding-top:32px}.card{min-height:220px}.banner{align-items:flex-start}}
+</style></head>
+<body>
+<header class="hero"><div class="wrap"><div class="brand">🎒 ÖĞREN • KEŞFET • BAŞAR</div><h1>Öğrenme<br>Maceraları</h1><p>Hazır mısın? Her ders yeni bir dünya, her oyun yeni bir keşif! Dersini seç ve macerana başla.</p><div class="hero-art" aria-hidden="true">🧭 🌈 ⭐ 🚀</div></div></header>
+<main class="wrap"><div class="section-head"><div><h2>Hangi dünyayı keşfedeceksin?</h2><p>Önce dersini seç. Sonra o dersteki oyunlardan birine katıl.</p></div><div class="spark" aria-hidden="true">✨</div></div>
+<section class="grid" aria-label="Dersler">
+<a class="card social" href="sosyal-bilgiler.html"><div class="icon">🌍</div><h3>Sosyal Bilgiler</h3><p>Türkiye'yi, haritaları, tarihî yerleri ve dünyamızı keşfet.</p><span class="go">Oyunları keşfet <b>→</b></span></a>
+<a class="card turkce" href="turkce.html"><div class="icon">📚</div><h3>Türkçe</h3><p>Deyimler, atasözleri, kelimeler ve okuma maceraları.</p><span class="go">Oyunları keşfet <b>→</b></span></a>
+<a class="card math" href="matematik.html"><div class="icon">🔢</div><h3>Matematik</h3><p>Sayılar, problemler ve zekâ görevleriyle becerilerini geliştir.</p><span class="go">Oyunları keşfet <b>→</b></span></a>
+<a class="card science" href="fen-bilimleri.html"><div class="icon">🔬</div><h3>Fen Bilimleri</h3><p>Bilimin sırlarını çöz, deneylerle ve sorularla keşfe çık.</p><span class="go">Oyunları keşfet <b>→</b></span></a>
+</section>
+<div class="banner"><div class="bulb">💡</div><div><strong>Bu macera birlikte büyüyecek!</strong><p>Yeni oyunlar eklendikçe ilgili dersin sayfasında görünecek. Sık sık uğra, yeni görevleri kaçırma!</p></div></div>
+</main><footer>Öğrenme Maceraları · Merak et, dene, öğren! 🌟</footer></body></html>
