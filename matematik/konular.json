@@ -1,8 +1,5 @@
 
 {
-  "title": "5. Sınıf Matematik Macerası",
-  "description": "Konularını seç, soruları çöz ve matematik ustası ol!",
-  "totalTarget": 600,
   "topics": [
     {
       "id": "dogal-sayilar",
