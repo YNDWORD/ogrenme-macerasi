@@ -1,0 +1,1270 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarih Dedektifleri | Öğrenme Macerası</title>
+
+<style>
+:root {
+  --blue: #3978e8;
+  --purple: #8255d9;
+  --orange: #ef9140;
+  --green: #25a77a;
+  --dark: #26344a;
+  --muted: #6b7890;
+  --bg: #f3f6fc;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.page {
+  width: min(1050px, 94%);
+  margin: auto;
+  padding: 22px 0 45px;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 35px 25px;
+  border-radius: 26px;
+  color: white;
+  text-align: center;
+  background: linear-gradient(125deg, #2456b9, #6553c9 58%, #9b58c9);
+  box-shadow: 0 12px 30px #394f9125;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border: 2px solid #ffffff25;
+  border-radius: 50%;
+}
+
+.hero::before {
+  width: 190px;
+  height: 190px;
+  top: -100px;
+  left: -45px;
+}
+
+.hero::after {
+  width: 230px;
+  height: 230px;
+  right: -95px;
+  bottom: -145px;
+}
+
+.hero-icon {
+  font-size: 55px;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(28px, 5vw, 43px);
+  letter-spacing: .3px;
+}
+
+.hero p {
+  margin: 12px 0 0;
+  font-size: 16px;
+  opacity: .94;
+}
+
+.home-section {
+  margin-top: 28px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  margin: 0 0 7px;
+  font-size: 25px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.chapter-card {
+  position: relative;
+  overflow: hidden;
+  background: white;
+  border-radius: 20px;
+  padding: 22px;
+  border: 1px solid #e8edf6;
+  box-shadow: 0 5px 17px #253c6410;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.chapter-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px #253c641c;
+}
+
+.chapter-card::after {
+  content: "";
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  right: -40px;
+  top: -45px;
+  border-radius: 50%;
+  background: var(--card-color);
+  opacity: .09;
+}
+
+.chapter-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.chapter-icon {
+  width: 57px;
+  height: 57px;
+  flex: 0 0 57px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+  background: var(--card-light);
+  font-size: 29px;
+}
+
+.chapter-card h3 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.chapter-card p {
+  margin: 13px 0 17px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.chapter-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.open-tag {
+  color: #16845e;
+  font-weight: 700;
+}
+
+.start-button {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 15px;
+  color: white;
+  font-weight: 700;
+  background: var(--card-color);
+  transition: filter .2s, transform .2s;
+}
+
+.start-button:hover {
+  filter: brightness(.94);
+  transform: translateY(-1px);
+}
+
+.info-strip {
+  margin-top: 22px;
+  padding: 16px;
+  background: white;
+  border-radius: 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* OYUN EKRANI */
+
+#gameScreen,
+#resultScreen {
+  display: none;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0 15px;
+}
+
+.back-button {
+  border: 0;
+  border-radius: 11px;
+  padding: 10px 15px;
+  background: white;
+  color: var(--dark);
+  font-weight: 700;
+  box-shadow: 0 3px 12px #26344a10;
+}
+
+.game-chapter-name {
+  font-size: 18px;
+  font-weight: 800;
+  text-align: right;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.stat {
+  background: white;
+  border-radius: 14px;
+  padding: 13px 8px;
+  text-align: center;
+  box-shadow: 0 3px 12px #26344a0c;
+}
+
+.stat strong {
+  display: block;
+  font-size: 21px;
+  color: var(--blue);
+}
+
+.stat span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.progress-area {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 16px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.progress-track {
+  height: 10px;
+  background: #e9eef7;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #3978e8, #28b68a);
+  transition: width .3s;
+}
+
+.question-card {
+  background: white;
+  border-radius: 21px;
+  padding: 23px;
+  box-shadow: 0 5px 20px #26344a10;
+}
+
+.question-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.pill {
+  display: inline-block;
+  border-radius: 30px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #edf3ff;
+  color: #386bc1;
+}
+
+.level-pill {
+  background: #fff1df;
+  color: #a9661b;
+}
+
+#questionText {
+  font-size: 21px;
+  line-height: 1.55;
+  margin: 0 0 18px;
+}
+
+.visual-box {
+  display: none;
+  margin: 12px 0 20px;
+  padding: 18px 12px;
+  border-radius: 15px;
+  background: #f2f6ff;
+  text-align: center;
+}
+
+.visual-title {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.timeline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.timeline-item {
+  min-width: 90px;
+  padding: 11px 10px;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #dce6f8;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.timeline-arrow {
+  font-size: 20px;
+  color: #6787c7;
+}
+
+.answers {
+  display: grid;
+  gap: 11px;
+}
+
+.answer-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 14px;
+  border: 2px solid #e8edf5;
+  background: #fbfcff;
+  border-radius: 13px;
+  color: var(--dark);
+  font-size: 15px;
+  line-height: 1.4;
+  transition: .15s;
+}
+
+.answer-button:hover:not(:disabled) {
+  border-color: #8aaceb;
+  background: #f2f6ff;
+}
+
+.answer-letter {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #eaf0fb;
+  color: #426ab3;
+  font-weight: 800;
+}
+
+.answer-button.correct {
+  border-color: #25a77a;
+  background: #eafaf3;
+}
+
+.answer-button.correct .answer-letter {
+  background: #25a77a;
+  color: white;
+}
+
+.answer-button.wrong {
+  border-color: #e45d65;
+  background: #fff0f0;
+}
+
+.answer-button.wrong .answer-letter {
+  background: #e45d65;
+  color: white;
+}
+
+.answer-button:disabled {
+  cursor: default;
+}
+
+.feedback {
+  display: none;
+  margin-top: 17px;
+  padding: 15px;
+  border-radius: 13px;
+  line-height: 1.55;
+  font-size: 14px;
+}
+
+.feedback.good {
+  display: block;
+  background: #eafaf3;
+  color: #176d4e;
+}
+
+.feedback.bad {
+  display: block;
+  background: #fff1ed;
+  color: #9d493a;
+}
+
+.feedback strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.next-button {
+  display: none;
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px;
+  border: 0;
+  border-radius: 13px;
+  color: white;
+  background: linear-gradient(100deg, #3978e8, #6957cb);
+  font-weight: 800;
+  font-size: 16px;
+}
+
+/* SONUÇ EKRANI */
+
+.result-card {
+  margin-top: 25px;
+  background: white;
+  border-radius: 23px;
+  padding: 30px 22px;
+  text-align: center;
+  box-shadow: 0 6px 22px #26344a12;
+}
+
+.result-icon {
+  font-size: 65px;
+}
+
+.result-card h2 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.result-card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.result-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 23px 0;
+}
+
+.result-stat {
+  padding: 15px 7px;
+  background: #f3f6fc;
+  border-radius: 13px;
+}
+
+.result-stat strong {
+  display: block;
+  font-size: 23px;
+  color: var(--blue);
+}
+
+.result-stat span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.result-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.result-buttons button {
+  border: 0;
+  border-radius: 12px;
+  padding: 13px 20px;
+  font-weight: 800;
+}
+
+.replay-button {
+  color: white;
+  background: var(--blue);
+}
+
+.home-button {
+  color: var(--dark);
+  background: #edf1f8;
+}
+
+.message {
+  display: none;
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 13px;
+  background: #fff1ed;
+  color: #9d493a;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  color: #8994a8;
+  font-size: 12px;
+  padding-top: 25px;
+}
+
+@media (max-width: 650px) {
+  .page {
+    width: 93%;
+    padding-top: 12px;
+  }
+
+  .hero {
+    padding: 27px 15px;
+    border-radius: 20px;
+  }
+
+  .chapter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chapter-card {
+    padding: 18px;
+  }
+
+  .question-card {
+    padding: 17px;
+  }
+
+  #questionText {
+    font-size: 18px;
+  }
+
+  .stats {
+    gap: 7px;
+  }
+
+  .stat strong {
+    font-size: 18px;
+  }
+
+  .game-chapter-name {
+    font-size: 15px;
+  }
+
+  .result-card {
+    padding: 24px 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="hero-icon">🕵️‍♂️📜</div>
+    <h1>Tarih Dedektifleri</h1>
+    <p>Geçmişin izlerini sür, gizemleri çöz, tarihin ustası ol!</p>
+  </header>
+
+  <!-- BÖLÜM SEÇİM EKRANI -->
+  <main id="homeScreen" class="home-section">
+
+    <div class="section-heading">
+      <h2>🔎 Macerana Başla!</h2>
+      <p>İstediğin bölümü seç ve tarih yolculuğuna çık.</p>
+    </div>
+
+    <div class="chapter-grid">
+
+      <article class="chapter-card"
+        style="--card-color:#3978e8;--card-light:#eaf1ff">
+        <div class="chapter-top">
+          <div class="chapter-icon">⏳</div>
+          <h3>Zamanın İzinde</h3>
+        </div>
+        <p>MÖ, MS, yüzyıllar ve tarihî olayların zaman içindeki sırasını keşfet.</p>
+        <div class="chapter-meta">
+          <span>📚 Tarih ve zaman</span>
+          <span class="open-tag">● Açık</span>
+        </div>
+        <button class="start-button" onclick="startChapter(0)"
+          style="--card-color:#3978e8">Bölüme Başla →</button>
+      </article>
+
+      <article class="chapter-card"
+        style="--card-color:#25a77a;--card-light:#e6f8f0">
+        <div class="chapter-top">
+          <div class="chapter-icon">🏺</div>
+          <h3>İlk Yaşamın Sırları</h3>
+        </div>
+        <p>Anadolu'daki ilk yerleşimleri, insanların yaşamını ve arkeolojik buluntuları öğren.</p>
+        <div class="chapter-meta">
+          <span>📚 İlk yerleşimler</span>
+          <span class="open-tag">● Açık</span>
+        </div>
+        <button class="start-button" onclick="startChapter(1)"
+          style="--card-color:#25a77a">Bölüme Başla →</button>
+      </article>
+
+      <article class="chapter-card"
+        style="--card-color:#ef9140;--card-light:#fff1e3">
+        <div class="chapter-top">
+          <div class="chapter-icon">🏛️</div>
+          <h3>Medeniyetlerin Şifreleri</h3>
+        </div>
+        <p>Mezopotamya ve Anadolu uygarlıklarının bilim, hukuk, kültür ve ekonomi alanındaki izlerini takip et.</p>
+        <div class="chapter-meta">
+          <span>📚 İlk uygarlıklar</span>
+          <span class="open-tag">● Açık</span>
+        </div>
+        <button class="start-button" onclick="startChapter(2)"
+          style="--card-color:#ef9140">Bölüme Başla →</button>
+      </article>
+
+      <article class="chapter-card"
+        style="--card-color:#8255d9;--card-light:#f1eaff">
+        <div class="chapter-top">
+          <div class="chapter-icon">🏆</div>
+          <h3>Mirasın Koruyucuları</h3>
+        </div>
+        <p>Kültürel mirasımızı, geleneklerimizi ve geçmişten geleceğe aktarılan değerleri keşfet.</p>
+        <div class="chapter-meta">
+          <span>📚 Ortak miras</span>
+          <span class="open-tag">● Açık</span>
+        </div>
+        <button class="start-button" onclick="startChapter(3)"
+          style="--card-color:#8255d9">Bölüme Başla →</button>
+      </article>
+
+    </div>
+
+    <div class="info-strip">
+      ⭐ Her bölümde farklı sorularla kendini dene.<br>
+      🧠 Soruları çöz, açıklamaları oku ve bilgilerini geliştir!
+    </div>
+
+  </main>
+
+  <!-- OYUN EKRANI -->
+  <section id="gameScreen">
+
+    <div class="game-header">
+      <button class="back-button" onclick="goHome()">← Bölümlere Dön</button>
+      <div class="game-chapter-name" id="gameChapterName"></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <strong id="scoreValue">0</strong>
+        <span>⭐ Puan</span>
+      </div>
+      <div class="stat">
+        <strong id="correctValue">0</strong>
+        <span>✅ Doğru</span>
+      </div>
+      <div class="stat">
+        <strong id="streakValue">0</strong>
+        <span>🔥 Seri</span>
+      </div>
+    </div>
+
+    <div class="progress-area">
+      <div class="progress-label">
+        <span>İlerleme</span>
+        <span id="progressText">1 / 50</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <div class="question-card">
+
+      <div class="question-labels">
+        <span class="pill" id="topicLabel">Konu</span>
+        <span class="pill level-pill" id="levelLabel">Orta</span>
+      </div>
+
+      <h2 id="questionText">Soru yükleniyor...</h2>
+
+      <div class="visual-box" id="visualBox"></div>
+
+      <div class="answers" id="answers"></div>
+
+      <div class="feedback" id="feedback"></div>
+
+      <button class="next-button" id="nextButton" onclick="nextQuestion()">
+        Sonraki Soru →
+      </button>
+
+    </div>
+
+    <div class="message" id="gameMessage"></div>
+
+  </section>
+
+  <!-- SONUÇ EKRANI -->
+  <section id="resultScreen">
+    <div class="result-card">
+      <div class="result-icon" id="resultIcon">🏆</div>
+      <h2 id="resultTitle">Tebrikler!</h2>
+      <p id="resultDescription">Bölümü tamamladın.</p>
+
+      <div class="result-stats">
+        <div class="result-stat">
+          <strong id="resultCorrect">0</strong>
+          <span>Doğru cevap</span>
+        </div>
+        <div class="result-stat">
+          <strong id="resultWrong">0</strong>
+          <span>Yanlış cevap</span>
+        </div>
+        <div class="result-stat">
+          <strong id="resultPercent">0%</strong>
+          <span>Başarı</span>
+        </div>
+      </div>
+
+      <p id="resultScore"></p>
+
+      <div class="result-buttons">
+        <button class="replay-button" onclick="replayChapter()">🔄 Yeniden Oyna</button>
+        <button class="home-button" onclick="goHome()">🏠 Bölümlere Dön</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Öğrenme Macerası · Tarih Dedektifleri
+  </footer>
+
+</div>
+
+<script>
+"use strict";
+
+/* JSON DOSYALARININ YOLLARI */
+
+const chapterFiles = [
+  {
+    name: "Zamanın İzinde",
+    file: "sosyal/zamanin-izinde.json"
+  },
+  {
+    name: "İlk Yaşamın Sırları",
+    file: "sosyal/ilk-yasamin-sirlari.json"
+  },
+  {
+    name: "Medeniyetlerin Şifreleri",
+    file: "sosyal/medeniyetlerin-sifreleri.json"
+  },
+  {
+    name: "Mirasın Koruyucuları",
+    file: "sosyal/mirasin-koruyuculari.json"
+  }
+];
+
+/* OYUN DEĞİŞKENLERİ */
+
+let currentChapterIndex = 0;
+let currentChapter = null;
+let questionList = [];
+let currentQuestionIndex = 0;
+
+let score = 0;
+let correctCount = 0;
+let wrongCount = 0;
+let streak = 0;
+let answered = false;
+
+/* YARDIMCI FONKSİYONLAR */
+
+function shuffleArray(array) {
+  const result = [...array];
+
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+
+  return result;
+}
+
+function getLevelOrder(level) {
+  const normalized = String(level || "").toLocaleLowerCase("tr-TR");
+
+  if (normalized.includes("orta-üst") || normalized.includes("orta üst")) {
+    return 2;
+  }
+
+  if (normalized.includes("zor")) {
+    return 3;
+  }
+
+  return 1;
+}
+
+/* SORULARI ORTADAN ZORA DİZ, HER SEVİYEYİ KENDİ İÇİNDE KARIŞTIR */
+
+function prepareQuestions(questions) {
+  const levels = {
+    1: [],
+    2: [],
+    3: []
+  };
+
+  questions.forEach(question => {
+    const order = getLevelOrder(question.level);
+    levels[order].push(question);
+  });
+
+  return [
+    ...shuffleArray(levels[1]),
+    ...shuffleArray(levels[2]),
+    ...shuffleArray(levels[3])
+  ];
+}
+
+/* JSON DOSYASINI YÜKLE */
+
+async function loadChapter(index) {
+  const fileInfo = chapterFiles[index];
+
+  const response = await fetch(fileInfo.file, {
+    cache: "no-store"
+  });
+
+  if (!response.ok) {
+    throw new Error(
+      fileInfo.file + " dosyası bulunamadı. HTTP: " + response.status
+    );
+  }
+
+  const data = await response.json();
+
+  // JSON dosyası doğrudan nesne veya tek elemanlı dizi olabilir.
+  const chapter = Array.isArray(data) ? data[0] : data;
+
+  if (!chapter || !Array.isArray(chapter.questions)) {
+    throw new Error("JSON dosyasının soru yapısı hatalı.");
+  }
+
+  if (chapter.questions.length === 0) {
+    throw new Error("Bu bölümde henüz soru bulunmuyor.");
+  }
+
+  validateQuestions(chapter.questions);
+
+  return chapter;
+}
+
+/* SORU VERİLERİNİ KONTROL ET */
+
+function validateQuestions(questions) {
+  questions.forEach((question, index) => {
+    if (!question.q || !Array.isArray(question.options)) {
+      throw new Error((index + 1) + ". sorunun metni veya şıkları eksik.");
+    }
+
+    if (question.options.length !== 4) {
+      throw new Error((index + 1) + ". soruda dört şık bulunmalıdır.");
+    }
+
+    const answer = Number(question.answer);
+
+    if (!Number.isInteger(answer) || answer < 0 || answer > 3) {
+      throw new Error((index + 1) + ". sorunun doğru cevap numarası hatalı.");
+    }
+  });
+}
+
+/* BÖLÜMÜ BAŞLAT */
+
+async function startChapter(index) {
+  currentChapterIndex = index;
+
+  const message = document.getElementById("gameMessage");
+  message.style.display = "none";
+
+  document.getElementById("homeScreen").style.display = "none";
+  document.getElementById("resultScreen").style.display = "none";
+  document.getElementById("gameScreen").style.display = "block";
+
+  document.getElementById("gameChapterName").textContent =
+    chapterFiles[index].name;
+
+  document.getElementById("questionText").textContent =
+    "Sorular hazırlanıyor...";
+
+  document.getElementById("answers").innerHTML = "";
+  document.getElementById("visualBox").style.display = "none";
+
+  try {
+    currentChapter = await loadChapter(index);
+
+    questionList = prepareQuestions(currentChapter.questions);
+
+    resetGame();
+    renderQuestion();
+
+  } catch (error) {
+    document.getElementById("gameScreen").style.display = "none";
+    document.getElementById("homeScreen").style.display = "block";
+
+    message.textContent =
+      "Bölüm yüklenemedi: " + error.message +
+      " JSON dosyasının adını, konumunu ve içeriğini kontrol et.";
+
+    message.style.display = "block";
+    document.querySelector(".info-strip").after(message);
+  }
+}
+
+/* OYUNU SIFIRLA */
+
+function resetGame() {
+  currentQuestionIndex = 0;
+  score = 0;
+  correctCount = 0;
+  wrongCount = 0;
+  streak = 0;
+  answered = false;
+
+  updateStats();
+}
+
+/* İSTATİSTİKLERİ GÜNCELLE */
+
+function updateStats() {
+  document.getElementById("scoreValue").textContent = score;
+  document.getElementById("correctValue").textContent = correctCount;
+  document.getElementById("streakValue").textContent = streak;
+}
+
+/* SORUYU EKRANA GETİR */
+
+function renderQuestion() {
+  answered = false;
+
+  const question = questionList[currentQuestionIndex];
+
+  if (!question) {
+    finishChapter();
+    return;
+  }
+
+  const total = questionList.length;
+  const number = currentQuestionIndex + 1;
+
+  document.getElementById("progressText").textContent =
+    number + " / " + total;
+
+  document.getElementById("progressFill").style.width =
+    (currentQuestionIndex / total * 100) + "%";
+
+  document.getElementById("topicLabel").textContent =
+    question.topic || "Tarih";
+
+  document.getElementById("levelLabel").textContent =
+    question.level || "Orta";
+
+  document.getElementById("questionText").textContent =
+    number + ". " + question.q;
+
+  renderVisual(question);
+
+  const answersContainer = document.getElementById("answers");
+  answersContainer.innerHTML = "";
+
+  const correctAnswer = Number(question.answer);
+
+  // Şıklarla doğru cevap bilgisi birlikte taşınır.
+  const options = question.options.map((option, index) => ({
+    text: option,
+    correct: index === correctAnswer
+  }));
+
+  const shuffledOptions = shuffleArray(options);
+
+  shuffledOptions.forEach((option, index) => {
+    const button = document.createElement("button");
+    button.className = "answer-button";
+
+    const letter = document.createElement("span");
+    letter.className = "answer-letter";
+    letter.textContent = String.fromCharCode(65 + index);
+
+    const text = document.createElement("span");
+    text.textContent = option.text;
+
+    button.appendChild(letter);
+    button.appendChild(text);
+
+    button.addEventListener("click", () => {
+      checkAnswer(index, option.correct);
+    });
+
+    answersContainer.appendChild(button);
+  });
+
+  const feedback = document.getElementById("feedback");
+  feedback.className = "feedback";
+  feedback.style.display = "none";
+  feedback.textContent = "";
+
+  document.getElementById("nextButton").style.display = "none";
+
+  updateStats();
+}
+
+/* GÖRSEL ALANI */
+
+function renderVisual(question) {
+  const box = document.getElementById("visualBox");
+  box.innerHTML = "";
+  box.style.display = "none";
+
+  if (question.visual === "timeline") {
+    box.style.display = "block";
+
+    const title = document.createElement("div");
+    title.className = "visual-title";
+    title.textContent = "⏳ Zaman çizelgesini incele";
+    box.appendChild(title);
+
+    const timeline = document.createElement("div");
+    timeline.className = "timeline";
+
+    const items = ["Geçmiş", "Olay", "Günümüz"];
+
+    items.forEach((item, index) => {
+      const element = document.createElement("div");
+      element.className = "timeline-item";
+      element.textContent = item;
+      timeline.appendChild(element);
+
+      if (index < items.length - 1) {
+        const arrow = document.createElement("span");
+        arrow.className = "timeline-arrow";
+        arrow.textContent = "➜";
+        timeline.appendChild(arrow);
+      }
+    });
+
+    box.appendChild(timeline);
+  }
+}
+
+/* CEVABI KONTROL ET */
+
+function checkAnswer(selectedIndex, isCorrect) {
+  if (answered) return;
+
+  answered = true;
+
+  const buttons = document.querySelectorAll(".answer-button");
+
+  buttons.forEach((button, index) => {
+    button.disabled = true;
+
+    if (index === selectedIndex && isCorrect) {
+      button.classList.add("correct");
+    }
+
+    if (index === selectedIndex && !isCorrect) {
+      button.classList.add("wrong");
+    }
+  });
+
+  const question = questionList[currentQuestionIndex];
+  const feedback = document.getElementById("feedback");
+
+  if (isCorrect) {
+    correctCount++;
+    score += 10;
+    streak++;
+
+    feedback.className = "feedback good";
+
+    const title = document.createElement("strong");
+    title.textContent = "🎉 Harika! Doğru cevap!";
+
+    feedback.appendChild(title);
+
+  } else {
+    wrongCount++;
+    streak = 0;
+
+    // Doğru şıkkı işaretle.
+    buttons.forEach((button, index) => {
+      const text = button.querySelector("span:last-child").textContent;
+      if (text === question.options[question.answer]) {
+        button.classList.add("correct");
+      }
+    });
+
+    feedback.className = "feedback bad";
+
+    const title = document.createElement("strong");
+    title.textContent = "💡 Bu kez olmadı! Doğru cevabı incele.";
+
+    feedback.appendChild(title);
+  }
+
+  const explanation = document.createElement("div");
+  explanation.textContent = question.explanation ||
+    "Bu sorunun açıklaması henüz eklenmemiş.";
+
+  feedback.appendChild(explanation);
+
+  feedback.style.display = "block";
+
+  updateStats();
+
+  const nextButton = document.getElementById("nextButton");
+  nextButton.style.display = "block";
+
+  nextButton.textContent =
+    currentQuestionIndex === questionList.length - 1
+      ? "Sonuçları Gör 🏆"
+      : "Sonraki Soru →";
+}
+
+/* SONRAKİ SORU */
+
+function nextQuestion() {
+  if (!answered) return;
+
+  currentQuestionIndex++;
+
+  if (currentQuestionIndex >= questionList.length) {
+    finishChapter();
+    return;
+  }
+
+  renderQuestion();
+}
+
+/* BÖLÜMÜ BİTİR */
+
+function finishChapter() {
+  document.getElementById("gameScreen").style.display = "none";
+  document.getElementById("resultScreen").style.display = "block";
+
+  const total = questionList.length;
+  const percent = Math.round((correctCount / total) * 100);
+
+  document.getElementById("resultCorrect").textContent = correctCount;
+  document.getElementById("resultWrong").textContent = wrongCount;
+  document.getElementById("resultPercent").textContent = percent + "%";
+
+  document.getElementById("resultScore").textContent =
+    "⭐ Toplam puanın: " + score;
+
+  let icon = "🌱";
+  let title = "Güzel bir başlangıç!";
+  let description = "Biraz daha çalışarak daha da başarılı olabilirsin.";
+
+  if (percent >= 90) {
+    icon = "🏆";
+    title = "Muhteşem Dedektif!";
+    description = "Tarih bilgini harika kullandın. Tebrikler!";
+  } else if (percent >= 75) {
+    icon = "🌟";
+    title = "Çok Başarılı!";
+    description = "Tarih gizemlerinin çoğunu çözdün. Harikasın!";
+  } else if (percent >= 50) {
+    icon = "👏";
+    title = "İyi İş Çıkardın!";
+    description = "Yanlış cevaplarının açıklamalarını inceleyerek kendini geliştirebilirsin.";
+  }
+
+  document.getElementById("resultIcon").textContent = icon;
+  document.getElementById("resultTitle").textContent = title;
+  document.getElementById("resultDescription").textContent = description;
+}
+
+/* AYNI BÖLÜMÜ YENİDEN OYNA */
+
+function replayChapter() {
+  if (!currentChapter) return;
+
+  questionList = prepareQuestions(currentChapter.questions);
+
+  document.getElementById("resultScreen").style.display = "none";
+  document.getElementById("gameScreen").style.display = "block";
+
+  resetGame();
+  renderQuestion();
+}
+
+/* ANA EKRANA DÖN */
+
+function goHome() {
+  document.getElementById("gameScreen").style.display = "none";
+  document.getElementById("resultScreen").style.display = "none";
+  document.getElementById("homeScreen").style.display = "block";
+}
+
+</script>
+</body>
+</html>
