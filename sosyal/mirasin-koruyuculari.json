@@ -1,1 +1,430 @@
-
+{
+  "name": "Mirasın Koruyucuları",
+  "color": "purple",
+  "questions": [
+    {
+      "topic": "Kültürel Miras",
+      "level": "Orta",
+      "q": "Kültürel miras ne anlama gelir?",
+      "options": ["Yalnızca günümüzde üretilen eşyalar", "Geçmişten günümüze aktarılan maddi ve manevi değerler", "Sadece doğal güzellikler", "Yalnızca modern teknolojik araçlar"],
+      "answer": 1,
+      "explanation": "Kültürel miras, geçmişten günümüze ulaşan ve gelecek kuşaklara aktarılması gereken maddi ve manevi değerlerdir."
+    },
+    {
+      "topic": "Somut Kültürel Miras",
+      "level": "Orta",
+      "q": "Aşağıdakilerden hangisi somut kültürel mirasa örnektir?",
+      "options": ["Halk türküleri", "Geleneksel oyunlar", "Tarihî bir cami", "Masal anlatıcılığı"],
+      "answer": 2,
+      "explanation": "Tarihî yapılar, anıtlar ve arkeolojik kalıntılar somut kültürel miras örnekleridir."
+    },
+    {
+      "topic": "Somut Olmayan Kültürel Miras",
+      "level": "Orta",
+      "q": "Aşağıdakilerden hangisi somut olmayan kültürel mirasa örnektir?",
+      "options": ["Karagöz ve Hacivat geleneği", "Tarihî köprü", "Eski bir kale", "Arkeolojik kazı alanı"],
+      "answer": 0,
+      "explanation": "Karagöz ve Hacivat, kuşaktan kuşağa aktarılan geleneksel bir gölge oyunu olduğu için somut olmayan kültürel mirastır."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Orta",
+      "q": "Tarihî eserleri korumamızın en önemli nedenlerinden biri hangisidir?",
+      "options": ["Onları günlük eşya olarak kullanmak", "Üzerlerine yazı yazmak", "Eski oldukları için yok etmek", "Geçmişimizi ve tarihî bilgilerimizi gelecek kuşaklara aktarmak"],
+      "answer": 3,
+      "explanation": "Tarihî eserler geçmiş yaşam hakkında bilgi verir. Korunmaları kültürel devamlılık açısından önemlidir."
+    },
+    {
+      "topic": "UNESCO",
+      "level": "Orta",
+      "q": "UNESCO'nun kültürel miras alanındaki temel amaçlarından biri nedir?",
+      "options": ["Tarihî eserlerin ticaretini yapmak", "Kültürel ve doğal mirasın korunmasını desteklemek", "Bütün tarihî eserleri tek bir ülkeye taşımak", "Geleneksel kültürleri ortadan kaldırmak"],
+      "answer": 1,
+      "explanation": "UNESCO, kültürel ve doğal mirasın tanınmasını, korunmasını ve gelecek kuşaklara aktarılmasını destekler."
+    },
+    {
+      "topic": "Gelenek ve Görenekler",
+      "level": "Orta",
+      "q": "Bayramlarda büyükleri ziyaret etmek aşağıdakilerden hangisine örnektir?",
+      "options": ["Gelenek ve görenek", "Sanayi faaliyeti", "Teknolojik gelişme", "Arkeolojik kazı"],
+      "answer": 0,
+      "explanation": "Bayram ziyaretleri, toplumumuzda kuşaktan kuşağa aktarılan gelenekler arasındadır."
+    },
+    {
+      "topic": "Geleneksel Sanatlar",
+      "level": "Orta",
+      "q": "Ebru sanatı hangi kültürel miras alanına örnektir?",
+      "options": ["Modern ulaşım", "Tarım teknolojisi", "Geleneksel el sanatları", "Madencilik"],
+      "answer": 2,
+      "explanation": "Ebru, su üzerinde oluşturulan desenlerin kâğıda aktarılmasıyla yapılan geleneksel bir sanattır."
+    },
+    {
+      "topic": "Geleneksel Gösteriler",
+      "level": "Orta",
+      "q": "Karagöz ve Hacivat gösterileri hangi sanat türüyle ilişkilidir?",
+      "options": ["Opera", "Bale", "Modern sinema", "Gölge oyunu"],
+      "answer": 3,
+      "explanation": "Karagöz ve Hacivat, tasvirlerin ışık yardımıyla perdeye yansıtıldığı geleneksel Türk gölge oyunudur."
+    },
+    {
+      "topic": "Tarihî Eserler",
+      "level": "Orta",
+      "q": "Bir tarihî eserin duvarına isim yazmak neden yanlıştır?",
+      "options": ["Eserin korunmasına katkı sağladığı için", "Eserin zarar görmesine ve değerinin azalmasına yol açabileceği için", "Tarihî bilgileri artırdığı için", "Restorasyonu kolaylaştırdığı için"],
+      "answer": 1,
+      "explanation": "Tarihî eserlerin üzerine yazı yazmak veya kazımak esere zarar verir."
+    },
+    {
+      "topic": "Müzeler",
+      "level": "Orta",
+      "q": "Müzelerin temel görevlerinden biri hangisidir?",
+      "options": ["Tarihî eserleri korumak ve ziyaretçilere tanıtmak", "Eserleri gelişigüzel değiştirmek", "Tarihî belgeleri yok etmek", "Eski yapıları yıkmak"],
+      "answer": 0,
+      "explanation": "Müzeler, kültürel ve tarihî eserleri korur, araştırır ve toplumun bilgisine sunar."
+    },
+    {
+      "topic": "Somut Kültürel Miras",
+      "level": "Orta",
+      "q": "Aşağıdakilerden hangisi tarihî yapı örneğidir?",
+      "options": ["Halk türküsü", "Düğün geleneği", "Tarihî han", "Masal"],
+      "answer": 2,
+      "explanation": "Hanlar, kervansaraylar, köprüler ve kaleler somut kültürel miras örnekleridir."
+    },
+    {
+      "topic": "Somut Olmayan Kültürel Miras",
+      "level": "Orta",
+      "q": "Halk oyunlarının kültürel miras sayılmasının temel nedeni nedir?",
+      "options": ["Yalnızca spor yarışması olmaları", "Modern makinelerle üretilmeleri", "Sadece yazılı belgelerde bulunmaları", "Toplumların geleneklerini ve yaşam biçimlerini yansıtmaları"],
+      "answer": 3,
+      "explanation": "Halk oyunları, toplumların müzik, kıyafet, hareket ve geleneklerini yansıtır."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Orta",
+      "q": "Tarihî bir yapıda restorasyon yapılmasının amacı nedir?",
+      "options": ["Yapıyı koruyarak özgün özelliklerini mümkün olduğunca yaşatmak", "Yapının tarihî görünümünü tamamen değiştirmek", "Yapıyı ticari bir ürüne dönüştürmek", "Yapının bütün eski parçalarını atmak"],
+      "answer": 0,
+      "explanation": "Restorasyon, tarihî yapının korunması ve uygun yöntemlerle onarılması çalışmasıdır."
+    },
+    {
+      "topic": "Gelenek ve Görenekler",
+      "level": "Orta",
+      "q": "Düğünlerde yöresel kıyafetler giyilmesi ve halk oyunlarının oynanması neyi gösterir?",
+      "options": ["Bütün yörelerin aynı kültüre sahip olduğunu", "Kültürel değerlerin günlük yaşamda sürdürüldüğünü", "Geleneklerin tamamen unutulduğunu", "Tarihî eserlerin korunmadığını"],
+      "answer": 1,
+      "explanation": "Yöresel kıyafetler ve oyunlar, kültürel değerlerin toplumsal yaşamda devam ettiğini gösterir."
+    },
+    {
+      "topic": "Kültürel Miras",
+      "level": "Orta",
+      "q": "Bir toplumun yemek tariflerini, türküleri ve masallarını gelecek kuşaklara aktarması neden önemlidir?",
+      "options": ["Bütün kültürleri birbirine benzetmek için", "Tarihî yapıları yenilemek için", "Kültürel belleği ve gelenekleri yaşatmak için", "Eski eşyaları kullanımdan kaldırmak için"],
+      "answer": 2,
+      "explanation": "Sözlü ve uygulamalı geleneklerin aktarılması, toplumun kültürel kimliğinin devam etmesine yardımcı olur."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Orta-Üst",
+      "q": "Bir tarihî eserin çevresine çöp atılması hangi soruna yol açabilir?",
+      "options": ["Eserin daha iyi tanınmasına", "Eserin değerinin artmasına", "Turizmin her zaman gelişmesine", "Eserin ve çevresinin zarar görmesine"],
+      "answer": 3,
+      "explanation": "Çevre kirliliği tarihî alanların görünümünü bozar ve eserlerin korunmasını zorlaştırabilir."
+    },
+    {
+      "topic": "Somut ve Somut Olmayan Miras",
+      "level": "Orta-Üst",
+      "q": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "options": ["Tarihî kale - Somut olmayan miras", "Halk türküsü - Somut olmayan miras", "Geleneksel yemek tarifi - Somut miras", "Tarihî köprü - Somut olmayan miras"],
+      "answer": 1,
+      "explanation": "Halk türküleri, sözlü ve müzikal gelenekler yoluyla aktarılan somut olmayan kültürel miras unsurlarıdır."
+    },
+    {
+      "topic": "UNESCO",
+      "level": "Orta-Üst",
+      "q": "Bir kültürel varlığın UNESCO Dünya Mirası Listesi'ne alınması ne anlama gelir?",
+      "options": ["Uluslararası düzeyde tanınan önemli bir miras olarak kabul edilmesini", "Eserin başka bir ülkeye taşınmasını", "Eserin artık korunmasına gerek kalmamasını", "Eserin yalnızca turistlere açık olmasını"],
+      "answer": 0,
+      "explanation": "Listeye alınmak, mirasın uluslararası öneminin tanınmasına ve korunmasına yönelik farkındalığın artmasına katkı sağlar."
+    },
+    {
+      "topic": "Geleneksel Sanatlar",
+      "level": "Orta-Üst",
+      "q": "Çinicilik hangi alanda değerlendirilen geleneksel bir kültürel değerdir?",
+      "options": ["Modern ulaşım", "Elektronik sanayi", "Geleneksel el sanatları", "Madencilik"],
+      "answer": 2,
+      "explanation": "Çinicilik, desen ve motiflerle süslenen seramik ürünlerin üretildiği geleneksel bir el sanatıdır."
+    },
+    {
+      "topic": "Somut Olmayan Kültürel Miras",
+      "level": "Orta-Üst",
+      "q": "Meddahlık geleneğinde sanatçı hangi yöntemi kullanarak dinleyicilere hikâyeler aktarır?",
+      "options": ["Yalnızca resim çizerek", "Makine kullanarak", "Sessiz film göstererek", "Anlatım, taklit ve canlandırma yaparak"],
+      "answer": 3,
+      "explanation": "Meddah, tek başına çeşitli karakterleri canlandırarak hikâyeler anlatan geleneksel bir halk sanatçısıdır."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Orta-Üst",
+      "q": "Tarihî eserlerin korunmasında yerel halkın katılımı neden önemlidir?",
+      "options": ["Koruma sorumluluğunu yalnızca halka bırakmak için", "Bölgeyi tanıyan insanların koruma çalışmalarına destek vermesi için", "Tarihî alanları ziyarete tamamen kapatmak için", "Eserleri kişisel mülkiyete geçirmek için"],
+      "answer": 1,
+      "explanation": "Yerel halk, yaşadığı çevredeki kültürel değerlerin korunmasına ve tanıtılmasına önemli katkılar sağlayabilir."
+    },
+    {
+      "topic": "Gelenek ve Görenekler",
+      "level": "Orta-Üst",
+      "q": "Bayramlarda çocuklara şeker ve harçlık verilmesi hangi kültürel özelliğin örneğidir?",
+      "options": ["Toplumsal dayanışma ve gelenek", "Sanayi üretimi", "Arkeolojik araştırma", "Modern ulaşım"],
+      "answer": 0,
+      "explanation": "Bayramlarda çocukları sevindirmek, paylaşma ve dayanışma gibi değerleri yaşatan geleneklerimizdendir."
+    },
+    {
+      "topic": "Müzeler",
+      "level": "Orta-Üst",
+      "q": "Bir müzede sergilenen tarihî eşyanın yanında açıklama yazısı bulunmasının amacı nedir?",
+      "options": ["Eşyanın değerini gizlemek", "Ziyaretçilerin esere dokunmasını sağlamak", "Eserin geçmişi ve kullanım amacı hakkında bilgi vermek", "Eserin tarihini değiştirmek"],
+      "answer": 2,
+      "explanation": "Bilgilendirme yazıları, ziyaretçilerin eserin hangi döneme ait olduğunu ve ne amaçla kullanıldığını anlamasına yardımcı olur."
+    },
+    {
+      "topic": "Somut Olmayan Kültürel Miras",
+      "level": "Orta-Üst",
+      "q": "Âşıklık geleneğinin yaşatılmasında aşağıdakilerden hangisi etkilidir?",
+      "options": ["Geleneksel müzik ve şiirlerin yasaklanması", "Sözlü anlatım ve müzik geleneğinin kuşaktan kuşağa aktarılması", "Bütün türkülerin unutulması", "Yalnızca yazılı belgelerin saklanması"],
+      "answer": 1,
+      "explanation": "Âşıklık geleneği, şiir, saz ve sözlü anlatım yoluyla kuşaktan kuşağa aktarılır."
+    },
+    {
+      "topic": "Tarihî Eserler",
+      "level": "Orta-Üst",
+      "q": "Bir tarihî eserin izinsiz olarak başka bir yere taşınması neden sakıncalıdır?",
+      "options": ["Eserin bulunduğu tarihî çevre ve bağlamdan kopmasına yol açabileceği için", "Eserin mutlaka daha iyi korunmasını sağladığı için", "Eserin tarihî değerini her zaman artırdığı için", "Eserin geçmişi hakkında daha fazla belge oluşturduğu için"],
+      "answer": 0,
+      "explanation": "Tarihî eserlerin bulunduğu yer ve çevre, tarihî anlamlarının bir parçası olabilir."
+    },
+    {
+      "topic": "UNESCO",
+      "level": "Orta-Üst",
+      "q": "UNESCO'nun Somut Olmayan Kültürel Miras listelerinde geleneklerin yer alması neden önemlidir?",
+      "options": ["Geleneklerin yalnızca müzelerde sergilenmesini sağlamak", "Bütün gelenekleri aynı hâle getirmek", "Geleneklerin yaşatılmasına ve tanınmasına katkı sağlamak", "Geleneklerin değişmesini tamamen yasaklamak"],
+      "answer": 2,
+      "explanation": "Bu çalışmalar, yaşayan geleneklerin tanınmasına, belgelenmesine ve gelecek kuşaklara aktarılmasına destek olur."
+    },
+    {
+      "topic": "Geleneksel Yemekler",
+      "level": "Orta-Üst",
+      "q": "Yöresel yemeklerin kültürel miras sayılmasının nedeni hangisidir?",
+      "options": ["Her bölgede aynı şekilde yapılmaları", "Yalnızca restoranlarda satılmaları", "Modern makinelerle üretilmeleri", "Toplumların tarihini, yaşam biçimini ve geleneklerini yansıtmaları"],
+      "answer": 3,
+      "explanation": "Yöresel yemekler, kullanılan malzemeler ve hazırlanış biçimleriyle toplumların kültürel özelliklerini yansıtır."
+    },
+    {
+      "topic": "Tarihî Eserlerin Korunması",
+      "level": "Orta-Üst",
+      "q": "Tarihî bir yapıda onarım yapılırken uzmanların çalışması neden gereklidir?",
+      "options": ["Yapının özgün özelliklerine uygun ve doğru yöntemlerin seçilmesi için", "Yapının daha hızlı yıkılması için", "Eski malzemelerin tamamının atılması için", "Yapının görünüşünün rastgele değiştirilmesi için"],
+      "answer": 0,
+      "explanation": "Uzmanlar, tarihî yapının özelliklerini inceleyerek uygun koruma ve onarım yöntemlerini belirler."
+    },
+    {
+      "topic": "Kültürel Miras",
+      "level": "Orta-Üst",
+      "q": "Bir köyde yaşlıların çocuklara yöresel masallar anlatması hangi kültürel aktarım yoludur?",
+      "options": ["Sanayi üretimi", "Arkeolojik kazı", "Sözlü kültür aktarımı", "Yazılı hukuk"],
+      "answer": 2,
+      "explanation": "Masalların anlatılarak aktarılması, sözlü kültürün kuşaktan kuşağa devam etmesini sağlar."
+    },
+    {
+      "topic": "Somut Kültürel Miras",
+      "level": "Orta-Üst",
+      "q": "Bir tarihî köprünün korunması yalnızca köprünün kendisi için değil, çevresi için de neden önemlidir?",
+      "options": ["Çevredeki bütün yapıların yeni yapılmasını sağladığı için", "Köprünün tarihî çevresiyle birlikte anlam taşıması nedeniyle", "Tarihî çevrenin tamamen değiştirilmesini sağladığı için", "Bölgedeki doğal kaynakları ortadan kaldırdığı için"],
+      "answer": 1,
+      "explanation": "Tarihî yapılar, bulundukları çevre ve diğer kültürel varlıklarla birlikte değerlendirilmelidir."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Orta-Üst",
+      "q": "Bir okulun öğrencileri tarihî bir alanı temizleyip çevreye bilgilendirme levhaları yerleştiriyor. Bu etkinlik hangi davranışa örnektir?",
+      "options": ["Kültürel mirasın korunmasına katkı sağlamak", "Tarihî alanı ticarete açmak", "Eski eserleri değiştirmek", "Kültürel değerleri unutmak"],
+      "answer": 0,
+      "explanation": "Temizlik ve bilgilendirme çalışmaları, tarihî alanların korunması ve tanıtılması için yararlıdır."
+    },
+    {
+      "topic": "Geleneksel Gösteriler",
+      "level": "Orta-Üst",
+      "q": "Meddah, Karagöz ve Hacivat gibi geleneksel gösterilerin ortak yönü hangisidir?",
+      "options": ["Modern sinema teknolojisiyle yapılmaları", "Yalnızca yazılı belgelerden oluşmaları", "Geleneksel sahne ve anlatım kültürünü yaşatmaları", "Sadece spor etkinliği olmaları"],
+      "answer": 2,
+      "explanation": "Bu geleneksel gösteriler, toplumun sözlü anlatım ve sahne sanatları kültürünü yansıtır."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Orta-Üst",
+      "q": "Bir tarihî eserin korunması için çevresine yapılaşma sınırları getirilmesi neyi amaçlar?",
+      "options": ["Eserin ziyaret edilmesini tamamen engellemeyi", "Tarihî çevrenin bozulmasını önlemeyi", "Eserin başka ülkeye taşınmasını", "Eserin yalnızca özel kişilere ait olmasını"],
+      "answer": 1,
+      "explanation": "Kontrollü yapılaşma, tarihî eserlerin çevresindeki görünümün ve kültürel bütünlüğün korunmasına yardımcı olur."
+    },
+    {
+      "topic": "Kültürel Miras",
+      "level": "Orta-Üst",
+      "q": "Bir toplumun farklı yörelerinde farklı halk oyunlarının bulunması neyin göstergesidir?",
+      "options": ["Kültürel çeşitliliğin", "Bütün geleneklerin aynı olduğunun", "Kültürel mirasın bulunmadığının", "Toplumların birbirinden tamamen kopuk olduğunun"],
+      "answer": 0,
+      "explanation": "Farklı yörelerdeki oyunlar, toplumun kültürel zenginliğini ve çeşitliliğini yansıtır."
+    },
+    {
+      "topic": "Kültürel Miras",
+      "level": "Zor",
+      "q": "Bir öğrenci tarihî bir kaleyi ve Karagöz oyununu karşılaştırıyor. Bu iki kültürel miras unsuru arasındaki temel fark nedir?",
+      "options": ["İkisi de yalnızca yazılı belgelerden oluşur", "İkisi de doğal mirastır", "Kale somut, Karagöz geleneği somut olmayan kültürel mirastır", "Kale somut olmayan, Karagöz somut kültürel mirastır"],
+      "answer": 2,
+      "explanation": "Kale fiziksel bir tarihî yapıdır; Karagöz ise kuşaktan kuşağa aktarılan yaşayan bir gösteri geleneğidir."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Zor",
+      "q": "Bir tarihî yapının onarımı sırasında yapının özgün taşları yerine tamamen farklı modern malzemeler kullanılması hangi riski doğurabilir?",
+      "options": ["Yapının tarihî özelliklerinin ve özgünlüğünün zarar görmesi", "Yapının geçmişinin daha doğru anlaşılması", "Yapının kültürel değerinin kendiliğinden artması", "Yapının bütün tarihî belgelerinin çoğalması"],
+      "answer": 0,
+      "explanation": "Koruma çalışmalarında yapının özgün malzemesi ve mimari özellikleri mümkün olduğunca dikkate alınmalıdır."
+    },
+    {
+      "topic": "UNESCO",
+      "level": "Zor",
+      "q": "Bir kültürel miras unsurunun UNESCO listesine alınması, korunma sorumluluğunu nasıl etkiler?",
+      "options": ["Koruma sorumluluğunu yalnızca UNESCO'ya bırakır", "Yerel halkın katkısını gereksiz kılar", "Mirasın artık değiştirilebileceği anlamına gelir", "Tanınırlığı artırır ancak koruma sorumluluğu ilgili ülke ve toplumlarla paylaşılır"],
+      "answer": 3,
+      "explanation": "UNESCO uluslararası iş birliğini destekler. Mirasın korunmasında ilgili devletlerin, kurumların ve toplumların sorumluluğu devam eder."
+    },
+    {
+      "topic": "Somut Olmayan Kültürel Miras",
+      "level": "Zor",
+      "q": "Bir gelenek artık uygulanmıyor ancak eski fotoğraflarda ve belgelerde bulunuyor. Bu geleneğin yaşatılması için en etkili yaklaşım hangisidir?",
+      "options": ["Gelenekle ilgili bütün belgeleri yok etmek", "Geleneği bilen kişilerden öğrenip uygun biçimde yeniden yaşatmak", "Gelenek hakkında konuşmayı yasaklamak", "Geleneği yalnızca ticari bir ürüne dönüştürmek"],
+      "answer": 1,
+      "explanation": "Gelenekleri bilen kişilerden öğrenmek, belgelemek ve yeni kuşaklara aktarmak kültürel devamlılığı destekler."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Zor",
+      "q": "Bir tarihî alan çok fazla ziyaretçi aldığı için zarar görmeye başlamıştır. Bu durumda en uygun çözüm hangisidir?",
+      "options": ["Alanı tamamen bakımsız bırakmak", "Bütün ziyaretçilerin eserlere dokunmasına izin vermek", "Ziyaretçi sayısını ve kullanım biçimini koruma kurallarına göre düzenlemek", "Tarihî yapıları kaldırıp yerine yenilerini yapmak"],
+      "answer": 2,
+      "explanation": "Sürdürülebilir ziyaretçi yönetimi, hem insanların kültürel mirası tanımasını hem de alanın korunmasını sağlar."
+    },
+    {
+      "topic": "Gelenek ve Görenekler",
+      "level": "Zor",
+      "q": "Bir yörede düğün geleneklerinin zamanla değişmesi, o kültürün tamamen ortadan kalktığını gösterir mi?",
+      "options": ["Evet, gelenekler hiçbir zaman değişemez", "Evet, bütün kültürel değerler aynı kalmalıdır", "Hayır, gelenekler yalnızca müzelerde yaşar", "Hayır, kültür temel özelliklerini korurken zaman içinde değişebilir"],
+      "answer": 3,
+      "explanation": "Kültür yaşayan bir yapıdır. Gelenekler toplumun koşullarına göre değişebilir ve yeni biçimler kazanabilir."
+    },
+    {
+      "topic": "Somut ve Somut Olmayan Miras",
+      "level": "Zor",
+      "q": "Bir tarihî konakta geleneksel yemeklerin hazırlanması ve eski müziklerin çalınması hangi açıdan önemlidir?",
+      "options": ["Somut ve somut olmayan kültürel mirasın birlikte yaşatılmasına örnek oluşturması", "Tarihî yapının modern bir fabrikaya dönüşmesi", "Bütün geleneklerin aynılaştırılması", "Kültürel mirasın yalnızca ticari değer taşıması"],
+      "answer": 0,
+      "explanation": "Tarihî konak somut miras, yemek ve müzik gelenekleri ise somut olmayan miras unsurlarıdır. Birlikte yaşatılabilirler."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Zor",
+      "q": "Bir belediye tarihî bir çarşıyı yenilerken esnafın görüşlerini alıyor ve geleneksel mimariyi koruyor. Bu yaklaşımın temel amacı nedir?",
+      "options": ["Çarşıdaki bütün eski iş yerlerini kapatmak", "Yalnızca turistlerin ihtiyaçlarını karşılamak", "Tarihî çevreyi ve yaşayan kültürel değerleri birlikte korumak", "Bütün dükkânları aynı biçimde değiştirmek"],
+      "answer": 2,
+      "explanation": "Tarihî alanların korunmasında yapıların yanı sıra o alanın günlük yaşamı ve yerel kültürü de dikkate alınmalıdır."
+    },
+    {
+      "topic": "Kültürel Miras",
+      "level": "Zor",
+      "q": "Bir toplumun türkülerinin farklı kuşaklar tarafından farklı biçimlerde seslendirilmesi hangi durumu gösterir?",
+      "options": ["Kültürel mirasın tamamen kaybolduğunu", "Kültürel mirasın aktarılırken yeni yorumlar kazanabildiğini", "Türkülerin artık kültürel değer taşımadığını", "Geçmişle günümüz arasında hiçbir bağ kalmadığını"],
+      "answer": 1,
+      "explanation": "Yaşayan kültürel miras, aktarım sırasında değişebilir ve yeni yorumlarla yaşamaya devam edebilir."
+    },
+    {
+      "topic": "Müzeler",
+      "level": "Zor",
+      "q": "Bir müze, eserlerin yalnızca sergilenmesi yerine ziyaretçilere atölyeler ve eğitim etkinlikleri de düzenliyor. Bu yaklaşımın katkısı nedir?",
+      "options": ["Eserlerin korunmasını gereksiz hâle getirmek", "Müzeyi yalnızca eğlence alanına dönüştürmek", "Ziyaretçilerin tarihî eserlerle ilgisini azaltmak", "Kültürel mirasın öğrenilmesini ve anlaşılmasını kolaylaştırmak"],
+      "answer": 3,
+      "explanation": "Eğitim etkinlikleri, ziyaretçilerin eserleri ve geçmişteki yaşamı daha iyi anlamalarına yardımcı olur."
+    },
+    {
+      "topic": "Somut Olmayan Kültürel Miras",
+      "level": "Zor",
+      "q": "Bir köyde geleneksel dokumacılığı bilen son ustalar mesleği gençlere öğretmeye başlıyor. Bu çalışma hangi soruna çözüm olabilir?",
+      "options": ["Geleneksel bilginin ve el becerisinin unutulmasına", "Tarihî yapıların yıkılmasına", "Doğal kaynakların tamamen tükenmesine", "Müzelerdeki eserlerin yer değiştirmesine"],
+      "answer": 0,
+      "explanation": "Usta-çırak ilişkisi, geleneksel el sanatlarının ve uygulamalı bilgilerin yeni kuşaklara aktarılmasını sağlar."
+    },
+    {
+      "topic": "UNESCO",
+      "level": "Zor",
+      "q": "UNESCO'nun kültürel miras çalışmaları farklı ülkeler arasında hangi anlayışı geliştirmeyi amaçlar?",
+      "options": ["Kültürlerin birbirleriyle yarışmasını", "Ortak mirasın korunması için uluslararası iş birliğini", "Bütün kültürlerin tek bir kültüre dönüşmesini", "Tarihî eserlerin ülkeler arasında paylaşılmasını zorunlu kılmayı"],
+      "answer": 1,
+      "explanation": "Kültürel mirasın korunması, ülkeler arasında iş birliği ve karşılıklı anlayış geliştirilmesini destekler."
+    },
+    {
+      "topic": "Tarihî Eserler",
+      "level": "Zor",
+      "q": "Bir tarihî yapının çevresindeki eski sokak dokusunun da korunması neden önemlidir?",
+      "options": ["Yalnızca araç trafiğini artırmak için", "Yeni yapıların daha yüksek yapılmasını sağlamak için", "Yapının tarihî ve kültürel bütünlüğünü korumak için", "Eski yapıların tamamını aynı görünüşe dönüştürmek için"],
+      "answer": 2,
+      "explanation": "Tarihî yapılar, çevreleriyle birlikte bir anlam taşır. Sokak dokusunun korunması tarihî bütünlüğün sürmesine katkı sağlar."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Zor",
+      "q": "Bir tarihî eserin korunması için önce fotoğraflanması, ölçülmesi ve belgelenmesi neden yararlıdır?",
+      "options": ["Eserin özgün durumunu kayıt altına almak ve değişimleri izlemek için", "Eserin daha hızlı yıkılmasını sağlamak için", "Eserin başka bir döneme ait olduğunu göstermek için", "Eserin ziyaret edilmesini tamamen engellemek için"],
+      "answer": 0,
+      "explanation": "Belgeleme, eserin mevcut durumunu kayıt altına alır ve gelecekteki koruma çalışmalarına temel oluşturur."
+    },
+    {
+      "topic": "Kültürel Miras",
+      "level": "Zor",
+      "q": "Bir öğrenci ailesinden öğrendiği yöresel bir masalı sınıf arkadaşlarıyla paylaşıyor. Bu davranışın kültürel miras açısından önemi nedir?",
+      "options": ["Masalın yalnızca bir kişiye ait olmasını sağlamak", "Masalın tarihî değerini ortadan kaldırmak", "Sözlü kültürün aktarılmasına katkı sağlamak", "Masalın yazılı belge olmasını zorunlu kılmak"],
+      "answer": 2,
+      "explanation": "Masalın başkalarına anlatılması, sözlü kültürün yeni kuşaklara ulaşmasına yardımcı olur."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Zor",
+      "q": "Bir tarihî alanın turizme açılmasıyla ekonomik kazanç elde edilirken eserlerin zarar görmemesi için ne yapılmalıdır?",
+      "options": ["Koruma kuralları kaldırılmalıdır", "Ziyaretçiler eserleri istedikleri gibi kullanmalıdır", "Tarihî yapıların çevresi tamamen değiştirilmelidir", "Turizm faaliyetleri koruma ilkelerine uygun biçimde planlanmalıdır"],
+      "answer": 3,
+      "explanation": "Turizm, kültürel mirasın tanıtılmasına ve ekonomik katkı sağlamasına yardımcı olabilir. Ancak koruma kurallarına uygun yürütülmelidir."
+    },
+    {
+      "topic": "Geleneksel Sanatlar",
+      "level": "Zor",
+      "q": "Bir çini ustasının desenlerini ve üretim tekniklerini öğrencilerine öğretmesi hangi kültürel aktarım biçimine örnektir?",
+      "options": ["Usta-çırak yoluyla geleneksel bilginin aktarılmasına", "Yalnızca yazılı tarih araştırmasına", "Modern sanayi üretimine", "Doğal mirasın korunmasına"],
+      "answer": 0,
+      "explanation": "Usta-çırak ilişkisi, geleneksel sanatların uygulamalı olarak öğrenilmesini ve sürdürülmesini sağlar."
+    },
+    {
+      "topic": "Kültürel Mirasın Korunması",
+      "level": "Zor",
+      "q": "Bir kültürel miras unsurunun gelecek kuşaklara aktarılması için aşağıdakilerden hangisi en kapsamlı yaklaşımdır?",
+      "options": ["Yalnızca fotoğrafını çekmek", "Hem korumak hem öğretmek hem de yaşatmak", "Sadece turistlere tanıtmak", "Yalnızca eski belgeleri saklamak"],
+      "answer": 1,
+      "explanation": "Kültürel mirasın devamı için korunması, belgelenmesi, öğretilmesi ve toplum yaşamında yaşatılması önemlidir."
+    },
+    {
+      "topic": "Somut ve Somut Olmayan Miras",
+      "level": "Zor",
+      "q": "Bir tarihî kervansarayda geleneksel müzik etkinliği düzenleniyor. Bu etkinlik hangi açıdan kültürel mirasın yaşatılmasına katkı sağlar?",
+      "options": ["Tarihî yapının kullanımını tamamen sona erdirir", "Somut olmayan mirasın tarihî bir mekânda tanıtılmasını sağlar", "Kervansarayın tarihî değerini ortadan kaldırır", "Müzik geleneğini yalnızca yazılı belgeye dönüştürür"],
+      "answer": 1,
+      "explanation": "Tarihî mekânlarda yapılan uygun kültürel etkinlikler, somut ve somut olmayan mirasın birlikte tanıtılmasına katkı sağlayabilir."
+    }
+  ]
+}
