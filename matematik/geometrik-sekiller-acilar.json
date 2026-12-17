@@ -1,1 +1,1676 @@
-
+{
+  "questions": [
+    {
+      "id": "gsa001",
+      "q": "Şekildeki AB gösterimi hangi geometrik kavramı anlatır?",
+      "a": [
+        "Doğru",
+        "Doğru parçası",
+        "Işın",
+        "Açı"
+      ],
+      "c": 1,
+      "d": "İki ucu belirli olan düz parçaya doğru parçası denir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"55\" y1=\"75\" x2=\"265\" y2=\"75\" stroke=\"#263238\" stroke-width=\"4\"/><circle cx=\"55\" cy=\"75\" r=\"5\" fill=\"#263238\"/><circle cx=\"265\" cy=\"75\" r=\"5\" fill=\"#263238\"/><text x=\"55\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">K</text><text x=\"265\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">L</text></svg>"
+    },
+    {
+      "id": "gsa002",
+      "q": "Şekilde A noktasından başlayıp B yönünde uzayan gösterim hangisidir?",
+      "a": [
+        "Doğru",
+        "Işın",
+        "Doğru parçası",
+        "Çokgen"
+      ],
+      "c": 1,
+      "d": "Işının bir başlangıç noktası vardır ve tek yönde sonsuza uzar.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"45\" y1=\"75\" x2=\"285\" y2=\"75\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M275 68 L288 75 L275 82\" fill=\"none\" stroke=\"#263238\" stroke-width=\"3\"/><circle cx=\"45\" cy=\"75\" r=\"5\" fill=\"#263238\"/><text x=\"45\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">A</text><text x=\"165\" y=\"58\" font-size=\"16\" text-anchor=\"middle\">B</text></svg>"
+    },
+    {
+      "id": "gsa003",
+      "q": "Şekilde iki ucundan da uzadığı kabul edilen çizgi hangisidir?",
+      "a": [
+        "Doğru",
+        "Işın",
+        "Doğru parçası",
+        "Kenar"
+      ],
+      "c": 0,
+      "d": "Doğru iki yönde de sonsuza kadar uzar.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"35\" y1=\"75\" x2=\"285\" y2=\"75\" stroke=\"#263238\" stroke-width=\"3\"/><circle cx=\"35\" cy=\"75\" r=\"4\" fill=\"#263238\"/><circle cx=\"285\" cy=\"75\" r=\"4\" fill=\"#263238\"/><text x=\"35\" y=\"58\" font-size=\"16\" text-anchor=\"middle\">A</text><text x=\"285\" y=\"58\" font-size=\"16\" text-anchor=\"middle\">B</text></svg>"
+    },
+    {
+      "id": "gsa004",
+      "q": "Bir doğru parçasının kaç ucu vardır?",
+      "a": [
+        "Bir",
+        "İki",
+        "Üç",
+        "Hiç"
+      ],
+      "c": 1,
+      "d": "Doğru parçasının iki uç noktası bulunur.",
+      "l": 1
+    },
+    {
+      "id": "gsa005",
+      "q": "Bir ışının kaç başlangıç noktası vardır?",
+      "a": [
+        "Sıfır",
+        "Bir",
+        "İki",
+        "Üç"
+      ],
+      "c": 1,
+      "d": "Işın tek bir başlangıç noktasından çıkar.",
+      "l": 1
+    },
+    {
+      "id": "gsa006",
+      "q": "Aşağıdakilerden hangisi bir nokta adı olarak kullanılabilir?",
+      "a": [
+        "AB",
+        "K",
+        "KL doğrusu",
+        "45°"
+      ],
+      "c": 1,
+      "d": "Noktalar genellikle büyük harfle adlandırılır.",
+      "l": 1
+    },
+    {
+      "id": "gsa007",
+      "q": "Birbirini kesen iki doğrunun ortak noktası ne olarak adlandırılır?",
+      "a": [
+        "Kenar",
+        "Kesişim noktası",
+        "Köşe açısı",
+        "Yüzey"
+      ],
+      "c": 1,
+      "d": "İki doğrunun ortak olduğu nokta kesişim noktasıdır.",
+      "l": 1
+    },
+    {
+      "id": "gsa008",
+      "q": "Birbirine hiç değmeyen ve aynı düzlemde bulunan doğrular nasıl adlandırılır?",
+      "a": [
+        "Dik doğrular",
+        "Kesişen doğrular",
+        "Paralel doğrular",
+        "Eğik doğrular"
+      ],
+      "c": 2,
+      "d": "Aynı düzlemde kesişmeyen doğrular paraleldir.",
+      "l": 2
+    },
+    {
+      "id": "gsa009",
+      "q": "Birbirini 90° ile kesen doğrular için hangi ifade kullanılır?",
+      "a": [
+        "Paralel",
+        "Dik",
+        "Çakışık",
+        "Eğri"
+      ],
+      "c": 1,
+      "d": "90 derecelik açı oluşturan doğrular birbirine diktir.",
+      "l": 2
+    },
+    {
+      "id": "gsa010",
+      "q": "Bir doğru parçasının uzunluğu ölçülürken hangi araç kullanılabilir?",
+      "a": [
+        "İletki",
+        "Cetvel",
+        "Pergel yalnız başına",
+        "Gönye yalnız başına"
+      ],
+      "c": 1,
+      "d": "Doğru parçalarının uzunluğu cetvelle ölçülebilir.",
+      "l": 1
+    },
+    {
+      "id": "gsa011",
+      "q": "Aşağıdakilerden hangisinin uzunluğu ölçülebilir?",
+      "a": [
+        "Doğru",
+        "Işın",
+        "Doğru parçası",
+        "Hiçbiri"
+      ],
+      "c": 2,
+      "d": "Doğru parçasının iki ucu olduğu için uzunluğu ölçülebilir.",
+      "l": 1
+    },
+    {
+      "id": "gsa012",
+      "q": "Bir noktadan kaç farklı doğru geçebilir?",
+      "a": [
+        "Yalnız bir",
+        "İki",
+        "Sonlu sayıda",
+        "Sonsuz sayıda"
+      ],
+      "c": 3,
+      "d": "Tek bir noktadan farklı yönlerde sonsuz sayıda doğru çizilebilir.",
+      "l": 3
+    },
+    {
+      "id": "gsa013",
+      "q": "İki farklı noktadan kaç farklı doğru geçer?",
+      "a": [
+        "Bir",
+        "İki",
+        "Üç",
+        "Sonsuz"
+      ],
+      "c": 0,
+      "d": "İki farklı noktadan yalnızca bir doğru geçer.",
+      "l": 2
+    },
+    {
+      "id": "gsa014",
+      "q": "Aynı doğru üzerinde bulunan noktalara ne denir?",
+      "a": [
+        "Paralel noktalar",
+        "Doğrusal noktalar",
+        "Dik noktalar",
+        "Köşeli noktalar"
+      ],
+      "c": 1,
+      "d": "Aynı doğru üzerinde bulunan noktalar doğrusal noktalardır.",
+      "l": 2
+    },
+    {
+      "id": "gsa015",
+      "q": "Bir doğru parçasının orta noktası için hangisi doğrudur?",
+      "a": [
+        "Bir uca daha yakındır",
+        "İki uca eşit uzaklıktadır",
+        "Doğruyu uzatır",
+        "Açı oluşturur"
+      ],
+      "c": 1,
+      "d": "Orta nokta, doğru parçasının iki ucuna eşit uzaklıktadır.",
+      "l": 2
+    },
+    {
+      "id": "gsa016",
+      "q": "K ve L noktaları arasındaki uzaklık 8 cm ise KL doğru parçasının uzunluğu kaç cm'dir?",
+      "a": [
+        "4",
+        "8",
+        "16",
+        "80"
+      ],
+      "c": 1,
+      "d": "Doğru parçasının uzunluğu iki nokta arasındaki uzaklıktır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"55\" y1=\"75\" x2=\"265\" y2=\"75\" stroke=\"#263238\" stroke-width=\"4\"/><circle cx=\"55\" cy=\"75\" r=\"5\" fill=\"#263238\"/><circle cx=\"265\" cy=\"75\" r=\"5\" fill=\"#263238\"/><text x=\"55\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">K</text><text x=\"265\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">L</text></svg>"
+    },
+    {
+      "id": "gsa017",
+      "q": "Bir doğru parçası 12 cm uzunluğundadır. Orta noktası parçayı kaçar santimetrelik iki parçaya ayırır?",
+      "a": [
+        "3",
+        "6",
+        "8",
+        "12"
+      ],
+      "c": 1,
+      "d": "12'nin yarısı 6'dır.",
+      "l": 2
+    },
+    {
+      "id": "gsa018",
+      "q": "Bir çizginin iki ucu da belirli ve uzunluğu 5 cm ise bu çizgi hangisidir?",
+      "a": [
+        "Doğru",
+        "Işın",
+        "Doğru parçası",
+        "Paralel doğru"
+      ],
+      "c": 2,
+      "d": "İki ucu belirli ve ölçülebilen çizgi doğru parçasıdır.",
+      "l": 1
+    },
+    {
+      "id": "gsa019",
+      "q": "Aynı noktadan çıkan iki ışının oluşturduğu geometrik şekil hangisidir?",
+      "a": [
+        "Üçgen",
+        "Açı",
+        "Dörtgen",
+        "Doğru parçası"
+      ],
+      "c": 1,
+      "d": "Açı, ortak başlangıç noktalı iki ışından oluşur.",
+      "l": 1
+    },
+    {
+      "id": "gsa020",
+      "q": "Açıyı oluşturan ışınların ortak başlangıç noktasına ne denir?",
+      "a": [
+        "Kenar",
+        "Köşe",
+        "Merkez",
+        "Orta nokta"
+      ],
+      "c": 1,
+      "d": "Açının iki ışınının ortak başlangıç noktası köşedir.",
+      "l": 1
+    },
+    {
+      "id": "gsa021",
+      "q": "Dar açı kaç dereceden küçüktür?",
+      "a": [
+        "45°",
+        "90°",
+        "180°",
+        "360°"
+      ],
+      "c": 1,
+      "d": "Dar açı 0° ile 90° arasındadır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"90\" y1=\"115\" x2=\"265\" y2=\"115\" stroke=\"#263238\" stroke-width=\"3\"/><line x1=\"90\" y1=\"115\" x2=\"205\" y2=\"25\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M130 115 A40 40 0 0 0 122 90\" fill=\"none\" stroke=\"#e67e22\" stroke-width=\"3\"/><text x=\"105\" y=\"105\" font-size=\"16\">?</text></svg>"
+    },
+    {
+      "id": "gsa022",
+      "q": "Dik açı kaç derecedir?",
+      "a": [
+        "45°",
+        "90°",
+        "120°",
+        "180°"
+      ],
+      "c": 1,
+      "d": "Dik açının ölçüsü 90 derecedir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"70\" y1=\"115\" x2=\"270\" y2=\"115\" stroke=\"#263238\" stroke-width=\"3\"/><line x1=\"70\" y1=\"115\" x2=\"70\" y2=\"20\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M70 95 H90 V115\" fill=\"none\" stroke=\"#e67e22\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa023",
+      "q": "Geniş açı hangi aralıktadır?",
+      "a": [
+        "0° ile 90° arasında",
+        "Tam 90°",
+        "90° ile 180° arasında",
+        "Tam 180°"
+      ],
+      "c": 2,
+      "d": "Geniş açı 90°'den büyük, 180°'den küçüktür.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"65\" y1=\"110\" x2=\"275\" y2=\"110\" stroke=\"#263238\" stroke-width=\"3\"/><line x1=\"65\" y1=\"110\" x2=\"185\" y2=\"20\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M105 110 A40 40 0 0 0 97 86\" fill=\"none\" stroke=\"#e67e22\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa024",
+      "q": "Doğru açı kaç derecedir?",
+      "a": [
+        "90°",
+        "120°",
+        "180°",
+        "360°"
+      ],
+      "c": 2,
+      "d": "Doğru açı 180 derecedir.",
+      "l": 1
+    },
+    {
+      "id": "gsa025",
+      "q": "Tam açı kaç derecedir?",
+      "a": [
+        "90°",
+        "180°",
+        "270°",
+        "360°"
+      ],
+      "c": 3,
+      "d": "Bir tam dönüş 360 derecedir.",
+      "l": 1
+    },
+    {
+      "id": "gsa026",
+      "q": "Ölçüsü 35° olan açı hangi türdedir?",
+      "a": [
+        "Dar",
+        "Dik",
+        "Geniş",
+        "Doğru"
+      ],
+      "c": 0,
+      "d": "35°, 90°'den küçük olduğu için dar açıdır.",
+      "l": 1
+    },
+    {
+      "id": "gsa027",
+      "q": "Ölçüsü 115° olan açı hangi türdedir?",
+      "a": [
+        "Dar",
+        "Dik",
+        "Geniş",
+        "Doğru"
+      ],
+      "c": 2,
+      "d": "115°, 90° ile 180° arasında olduğundan geniş açıdır.",
+      "l": 1
+    },
+    {
+      "id": "gsa028",
+      "q": "Ölçüsü 90° olan açı hangi türdedir?",
+      "a": [
+        "Dar",
+        "Dik",
+        "Geniş",
+        "Doğru"
+      ],
+      "c": 1,
+      "d": "90 derecelik açı dik açıdır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"70\" y1=\"115\" x2=\"270\" y2=\"115\" stroke=\"#263238\" stroke-width=\"3\"/><line x1=\"70\" y1=\"115\" x2=\"70\" y2=\"20\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M70 95 H90 V115\" fill=\"none\" stroke=\"#e67e22\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa029",
+      "q": "Ölçüsü 180° olan açı hangi türdedir?",
+      "a": [
+        "Dar",
+        "Dik",
+        "Geniş",
+        "Doğru"
+      ],
+      "c": 3,
+      "d": "180 derecelik açı doğru açıdır.",
+      "l": 1
+    },
+    {
+      "id": "gsa030",
+      "q": "Ölçüsü 72° olan bir açı ile 18° olan açı birlikte kaç derece eder?",
+      "a": [
+        "80°",
+        "90°",
+        "100°",
+        "110°"
+      ],
+      "c": 1,
+      "d": "72 + 18 = 90 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa031",
+      "q": "Bir dik açıdan 25° çıkarılırsa kaç derece kalır?",
+      "a": [
+        "55°",
+        "65°",
+        "75°",
+        "85°"
+      ],
+      "c": 1,
+      "d": "90 - 25 = 65 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa032",
+      "q": "Bir doğru açı 4 eş parçaya bölünürse her bir açı kaç derece olur?",
+      "a": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "c": 1,
+      "d": "180 ÷ 4 = 45 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa033",
+      "q": "Bir tam açı 3 eş parçaya ayrılırsa her bir parçanın ölçüsü kaç derecedir?",
+      "a": [
+        "90°",
+        "100°",
+        "120°",
+        "180°"
+      ],
+      "c": 2,
+      "d": "360 ÷ 3 = 120 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa034",
+      "q": "Bir açının ölçüsü 48°'dir. Bu açıya 42° eklenirse hangi açı elde edilir?",
+      "a": [
+        "Dar",
+        "Dik",
+        "Geniş",
+        "Doğru"
+      ],
+      "c": 1,
+      "d": "48 + 42 = 90° olduğundan dik açı oluşur.",
+      "l": 2
+    },
+    {
+      "id": "gsa035",
+      "q": "Bir açının ölçüsü 130°'dir. 30° küçültülürse yeni açı kaç derece olur?",
+      "a": [
+        "90°",
+        "100°",
+        "110°",
+        "160°"
+      ],
+      "c": 1,
+      "d": "130 - 30 = 100 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa036",
+      "q": "Bir açının ölçüsü 65°'dir. Bu açı 15° artırılırsa türü ne olur?",
+      "a": [
+        "Dar",
+        "Dik",
+        "Geniş",
+        "Doğru"
+      ],
+      "c": 0,
+      "d": "65 + 15 = 80°; 90°'den küçük olduğu için dar açıdır.",
+      "l": 2
+    },
+    {
+      "id": "gsa037",
+      "q": "Şekildeki açı yaklaşık hangi türdedir?",
+      "a": [
+        "Dar açı",
+        "Dik açı",
+        "Geniş açı",
+        "Doğru açı"
+      ],
+      "c": 0,
+      "d": "Şekildeki iki ışın arasındaki açıklık 90°'den küçüktür.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"90\" y1=\"115\" x2=\"265\" y2=\"115\" stroke=\"#263238\" stroke-width=\"3\"/><line x1=\"90\" y1=\"115\" x2=\"205\" y2=\"25\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M130 115 A40 40 0 0 0 122 90\" fill=\"none\" stroke=\"#e67e22\" stroke-width=\"3\"/><text x=\"105\" y=\"105\" font-size=\"16\">?</text></svg>"
+    },
+    {
+      "id": "gsa038",
+      "q": "Şekildeki açı hangi türdedir?",
+      "a": [
+        "Dar açı",
+        "Dik açı",
+        "Geniş açı",
+        "Tam açı"
+      ],
+      "c": 1,
+      "d": "Köşede kare işareti dik açıyı gösterir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"70\" y1=\"115\" x2=\"270\" y2=\"115\" stroke=\"#263238\" stroke-width=\"3\"/><line x1=\"70\" y1=\"115\" x2=\"70\" y2=\"20\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M70 95 H90 V115\" fill=\"none\" stroke=\"#e67e22\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa039",
+      "q": "Şekildeki açı hangi türdedir?",
+      "a": [
+        "Dar açı",
+        "Dik açı",
+        "Geniş açı",
+        "Doğru açı"
+      ],
+      "c": 2,
+      "d": "Şekildeki açı 90°'den büyük, 180°'den küçüktür.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"65\" y1=\"110\" x2=\"275\" y2=\"110\" stroke=\"#263238\" stroke-width=\"3\"/><line x1=\"65\" y1=\"110\" x2=\"185\" y2=\"20\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M105 110 A40 40 0 0 0 97 86\" fill=\"none\" stroke=\"#e67e22\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa040",
+      "q": "Bir açıölçer (iletki) hangi amaçla kullanılır?",
+      "a": [
+        "Uzunluk ölçmek",
+        "Açı ölçmek",
+        "Alan ölçmek",
+        "Kütle ölçmek"
+      ],
+      "c": 1,
+      "d": "Açıölçer açıların derece cinsinden ölçüsünü bulur.",
+      "l": 1
+    },
+    {
+      "id": "gsa041",
+      "q": "Bir açının ölçüsü 25° ise aynı açıdan 3 tane yan yana, aralarında boşluk kalmadan yerleştirilirse toplam kaç derece olur?",
+      "a": [
+        "50°",
+        "65°",
+        "75°",
+        "100°"
+      ],
+      "c": 2,
+      "d": "25 × 3 = 75 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa042",
+      "q": "Bir açının ölçüsü 150°'dir. Bu açı doğru açıdan kaç derece küçüktür?",
+      "a": [
+        "20°",
+        "30°",
+        "40°",
+        "50°"
+      ],
+      "c": 1,
+      "d": "180 - 150 = 30 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa043",
+      "q": "Bir saat 3.00'ü gösterirken akrep ve yelkovan arasındaki küçük açı kaç derecedir?",
+      "a": [
+        "45°",
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "c": 2,
+      "d": "Saatin her iki rakamı arası 30°; 3 aralık 90° eder.",
+      "l": 2
+    },
+    {
+      "id": "gsa044",
+      "q": "Saat 6.00'da akrep ve yelkovan arasındaki açı kaç derecedir?",
+      "a": [
+        "90°",
+        "120°",
+        "180°",
+        "360°"
+      ],
+      "c": 2,
+      "d": "6 saat aralığı × 30° = 180°.",
+      "l": 2
+    },
+    {
+      "id": "gsa045",
+      "q": "Bir dik açının yarısı kaç derecedir?",
+      "a": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "c": 1,
+      "d": "90 ÷ 2 = 45 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa046",
+      "q": "Bir üçgenin kaç kenarı vardır?",
+      "a": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "c": 1,
+      "d": "Üçgenin üç kenarı ve üç köşesi vardır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa047",
+      "q": "Bir üçgenin iç açılarının toplamı kaç derecedir?",
+      "a": [
+        "90°",
+        "180°",
+        "270°",
+        "360°"
+      ],
+      "c": 1,
+      "d": "Her üçgenin iç açılarının toplamı 180 derecedir.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa048",
+      "q": "Üç kenarının uzunluğu eşit olan üçgen hangisidir?",
+      "a": [
+        "Çeşitkenar",
+        "İkizkenar",
+        "Eşkenar",
+        "Dik üçgen"
+      ],
+      "c": 2,
+      "d": "Eşkenar üçgenin üç kenarı da eşit uzunluktadır.",
+      "l": 1
+    },
+    {
+      "id": "gsa049",
+      "q": "İki kenarının uzunluğu eşit olan üçgen hangisidir?",
+      "a": [
+        "Eşkenar",
+        "İkizkenar",
+        "Çeşitkenar",
+        "Geniş açılı"
+      ],
+      "c": 1,
+      "d": "İkizkenar üçgende iki kenar eşittir.",
+      "l": 1
+    },
+    {
+      "id": "gsa050",
+      "q": "Bütün kenar uzunlukları farklı olan üçgen hangisidir?",
+      "a": [
+        "Eşkenar",
+        "İkizkenar",
+        "Çeşitkenar",
+        "Dik üçgen"
+      ],
+      "c": 2,
+      "d": "Çeşitkenar üçgende tüm kenarlar farklı uzunluktadır.",
+      "l": 1
+    },
+    {
+      "id": "gsa051",
+      "q": "Bir üçgende bir açı 90° ise bu üçgen nasıl adlandırılır?",
+      "a": [
+        "Dar açılı",
+        "Dik açılı",
+        "Geniş açılı",
+        "Eşkenar"
+      ],
+      "c": 1,
+      "d": "Bir açısı 90° olan üçgen dik açılı üçgendir.",
+      "l": 1
+    },
+    {
+      "id": "gsa052",
+      "q": "Bir üçgende bir açı 110° ise üçgen hangi türdedir?",
+      "a": [
+        "Dar açılı",
+        "Dik açılı",
+        "Geniş açılı",
+        "Eşkenar"
+      ],
+      "c": 2,
+      "d": "110° geniş açı olduğundan üçgen geniş açılıdır.",
+      "l": 2
+    },
+    {
+      "id": "gsa053",
+      "q": "Bir üçgenin iki açısı 60° ve 70° ise üçüncü açısı kaç derecedir?",
+      "a": [
+        "40°",
+        "50°",
+        "60°",
+        "70°"
+      ],
+      "c": 1,
+      "d": "180 - (60 + 70) = 50 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa054",
+      "q": "Bir üçgenin açıları 90° ve 35° ise üçüncü açı kaç derecedir?",
+      "a": [
+        "45°",
+        "55°",
+        "65°",
+        "75°"
+      ],
+      "c": 1,
+      "d": "180 - 90 - 35 = 55 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa055",
+      "q": "Bir eşkenar üçgenin her bir iç açısı kaç derecedir?",
+      "a": [
+        "45°",
+        "60°",
+        "90°",
+        "120°"
+      ],
+      "c": 1,
+      "d": "Eşkenar üçgende üç açı eşittir: 180 ÷ 3 = 60°.",
+      "l": 2
+    },
+    {
+      "id": "gsa056",
+      "q": "Kenarları 5 cm, 5 cm ve 8 cm olan üçgen hangi çeşittir?",
+      "a": [
+        "Eşkenar",
+        "İkizkenar",
+        "Çeşitkenar",
+        "Üçgen değildir"
+      ],
+      "c": 1,
+      "d": "İki kenarı 5 cm olduğu için ikizkenardır.",
+      "l": 2
+    },
+    {
+      "id": "gsa057",
+      "q": "Kenarları 4 cm, 6 cm ve 7 cm olan üçgen kenarlarına göre nasıl sınıflandırılır?",
+      "a": [
+        "Eşkenar",
+        "İkizkenar",
+        "Çeşitkenar",
+        "Dik üçgen"
+      ],
+      "c": 2,
+      "d": "Üç kenarın uzunluğu da farklıdır.",
+      "l": 2
+    },
+    {
+      "id": "gsa058",
+      "q": "Aşağıdaki kenar uzunluklarından hangisi bir üçgen oluşturamaz?",
+      "a": [
+        "3, 4, 5 cm",
+        "4, 4, 6 cm",
+        "2, 3, 6 cm",
+        "5, 5, 5 cm"
+      ],
+      "c": 2,
+      "d": "Üçgende iki kısa kenarın toplamı üçüncü kenardan büyük olmalıdır. 2+3, 6'dan küçüktür.",
+      "l": 3
+    },
+    {
+      "id": "gsa059",
+      "q": "Kenarları 6 cm, 8 cm ve 10 cm olan üçgenin çevresi kaç cm'dir?",
+      "a": [
+        "18",
+        "22",
+        "24",
+        "26"
+      ],
+      "c": 2,
+      "d": "Çevre = 6 + 8 + 10 = 24 cm.",
+      "l": 2
+    },
+    {
+      "id": "gsa060",
+      "q": "Bir üçgenin çevresi 21 cm'dir. İki kenarı 6 cm ve 7 cm ise üçüncü kenarı kaç cm'dir?",
+      "a": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "c": 2,
+      "d": "21 - 6 - 7 = 8 cm.",
+      "l": 2
+    },
+    {
+      "id": "gsa061",
+      "q": "Bir üçgende iki açının ölçüsü 45° ve 45° ise üçüncü açı kaç derecedir?",
+      "a": [
+        "45°",
+        "60°",
+        "90°",
+        "100°"
+      ],
+      "c": 2,
+      "d": "180 - 45 - 45 = 90 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa062",
+      "q": "Bir üçgenin bir açısı 100°, diğer iki açısı eşitse bu açılardan her biri kaç derecedir?",
+      "a": [
+        "30°",
+        "40°",
+        "50°",
+        "80°"
+      ],
+      "c": 1,
+      "d": "180 - 100 = 80; 80 ÷ 2 = 40 derecedir.",
+      "l": 3
+    },
+    {
+      "id": "gsa063",
+      "q": "Şekildeki üçgenin kaç köşesi vardır?",
+      "a": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "c": 1,
+      "d": "Üçgenin üç köşesi vardır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa064",
+      "q": "Bir üçgenin bir kenarı 9 cm, diğer iki kenarı 5'er cm ise çevresi kaç cm'dir?",
+      "a": [
+        "14",
+        "18",
+        "19",
+        "20"
+      ],
+      "c": 2,
+      "d": "9 + 5 + 5 = 19 cm.",
+      "l": 2
+    },
+    {
+      "id": "gsa065",
+      "q": "Bir eşkenar üçgenin çevresi 27 cm ise bir kenarı kaç cm'dir?",
+      "a": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "c": 2,
+      "d": "27 ÷ 3 = 9 cm.",
+      "l": 2
+    },
+    {
+      "id": "gsa066",
+      "q": "Bir ikizkenar üçgenin eşit kenarları 7'şer cm, tabanı 10 cm'dir. Çevresi kaç cm'dir?",
+      "a": [
+        "17",
+        "21",
+        "24",
+        "27"
+      ],
+      "c": 2,
+      "d": "7 + 7 + 10 = 24 cm.",
+      "l": 2
+    },
+    {
+      "id": "gsa067",
+      "q": "Bir üçgenin açıları 30°, 60° ve 90° ise bu üçgen açılarına göre hangisidir?",
+      "a": [
+        "Dar açılı",
+        "Dik açılı",
+        "Geniş açılı",
+        "Eşkenar"
+      ],
+      "c": 1,
+      "d": "Bir açısı 90° olduğu için dik açılı üçgendir.",
+      "l": 2
+    },
+    {
+      "id": "gsa068",
+      "q": "Bir üçgende iki açı 35° ve 80° ise üçüncü açı kaç derecedir?",
+      "a": [
+        "55°",
+        "60°",
+        "65°",
+        "75°"
+      ],
+      "c": 2,
+      "d": "180 - 35 - 80 = 65 derecedir.",
+      "l": 2
+    },
+    {
+      "id": "gsa069",
+      "q": "Bir üçgenin iç açıları 2 eşit açı ve 40°'lik bir açıdan oluşuyor. Eşit açılardan biri kaç derecedir?",
+      "a": [
+        "60°",
+        "70°",
+        "80°",
+        "90°"
+      ],
+      "c": 1,
+      "d": "180 - 40 = 140; 140 ÷ 2 = 70 derecedir.",
+      "l": 3
+    },
+    {
+      "id": "gsa070",
+      "q": "Bir üçgende en uzun kenarın karşısında hangi açı bulunur?",
+      "a": [
+        "En küçük açı",
+        "En büyük açı",
+        "Her zaman dik açı",
+        "Her zaman 60°"
+      ],
+      "c": 1,
+      "d": "Üçgende en uzun kenarın karşısındaki açı en büyük açıdır.",
+      "l": 3
+    },
+    {
+      "id": "gsa071",
+      "q": "Bir dörtgenin kaç kenarı vardır?",
+      "a": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "c": 1,
+      "d": "Dörtgenin dört kenarı ve dört köşesi vardır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa072",
+      "q": "Bir beşgenin kaç köşesi vardır?",
+      "a": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "c": 1,
+      "d": "Beşgenin beş kenarı ve beş köşesi vardır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,18 265,95 225,135 95,135 55,95\" fill=\"#f3e8ff\" stroke=\"#7e22ce\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa073",
+      "q": "Bir altıgenin kaç kenarı vardır?",
+      "a": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "c": 1,
+      "d": "Altıgenin altı kenarı vardır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"95,25 225,25 275,75 225,125 95,125 45,75\" fill=\"#cffafe\" stroke=\"#0e7490\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa074",
+      "q": "Bir çokgenin kenarları nasıl olmalıdır?",
+      "a": [
+        "Eğri çizgilerden oluşmalı",
+        "Doğru parçalarından oluşmalı",
+        "Yalnız iki kenarı olmalı",
+        "Açısı bulunmamalı"
+      ],
+      "c": 1,
+      "d": "Çokgenler doğru parçalarının uç uca birleşmesiyle oluşur.",
+      "l": 2
+    },
+    {
+      "id": "gsa075",
+      "q": "Aşağıdakilerden hangisi çokgen değildir?",
+      "a": [
+        "Üçgen",
+        "Kare",
+        "Çember",
+        "Beşgen"
+      ],
+      "c": 2,
+      "d": "Çember eğri çizgiden oluşur; çokgen değildir.",
+      "l": 1
+    },
+    {
+      "id": "gsa076",
+      "q": "Bir çokgende kenar sayısı ile köşe sayısı arasındaki ilişki nasıldır?",
+      "a": [
+        "Kenar sayısı daima fazladır",
+        "Köşe sayısı daima fazladır",
+        "Kenar ve köşe sayısı eşittir",
+        "İlişki yoktur"
+      ],
+      "c": 2,
+      "d": "Her çokgende kenar sayısı köşe sayısına eşittir.",
+      "l": 2
+    },
+    {
+      "id": "gsa077",
+      "q": "Şekildeki çokgenin adı nedir?",
+      "a": [
+        "Üçgen",
+        "Dörtgen",
+        "Beşgen",
+        "Altıgen"
+      ],
+      "c": 2,
+      "d": "Şeklin beş kenarı olduğu için beşgendir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,18 265,95 225,135 95,135 55,95\" fill=\"#f3e8ff\" stroke=\"#7e22ce\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa078",
+      "q": "Şekildeki çokgenin adı nedir?",
+      "a": [
+        "Beşgen",
+        "Altıgen",
+        "Yedigen",
+        "Sekizgen"
+      ],
+      "c": 1,
+      "d": "Şeklin altı kenarı vardır; altıgendir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"95,25 225,25 275,75 225,125 95,125 45,75\" fill=\"#cffafe\" stroke=\"#0e7490\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa079",
+      "q": "Karenin kaç kenarı birbirine eşittir?",
+      "a": [
+        "Yalnız 2",
+        "Yalnız 3",
+        "4'ü de",
+        "Hiçbiri"
+      ],
+      "c": 2,
+      "d": "Karenin dört kenarının tamamı eşit uzunluktadır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa080",
+      "q": "Karenin iç açılarının her biri kaç derecedir?",
+      "a": [
+        "45°",
+        "60°",
+        "90°",
+        "120°"
+      ],
+      "c": 2,
+      "d": "Karenin dört açısı da dik açıdır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa081",
+      "q": "Dikdörtgende karşılıklı kenarlar için hangisi doğrudur?",
+      "a": [
+        "Hepsi farklıdır",
+        "Karşılıklı kenarlar eşittir",
+        "Yalnız bir kenar eşittir",
+        "Dört kenar eşittir"
+      ],
+      "c": 1,
+      "d": "Dikdörtgende karşılıklı kenarlar eşit uzunluktadır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa082",
+      "q": "Dikdörtgenin kaç dik açısı vardır?",
+      "a": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "c": 3,
+      "d": "Dikdörtgenin dört açısı da 90 derecedir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa083",
+      "q": "Kare ile dikdörtgenin ortak özelliği hangisidir?",
+      "a": [
+        "Dört kenarının eşit olması",
+        "Dört dik açısının olması",
+        "Yalnız iki kenarının olması",
+        "Hiçbir kenarının paralel olmaması"
+      ],
+      "c": 1,
+      "d": "Her ikisinin de dört dik açısı vardır.",
+      "l": 2
+    },
+    {
+      "id": "gsa084",
+      "q": "Bir karenin bir kenarı 6 cm ise çevresi kaç cm'dir?",
+      "a": [
+        "12",
+        "18",
+        "24",
+        "36"
+      ],
+      "c": 2,
+      "d": "Karenin çevresi 4 × kenar uzunluğudur: 4 × 6 = 24 cm.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa085",
+      "q": "Bir dikdörtgenin uzun kenarı 9 cm, kısa kenarı 4 cm ise çevresi kaç cm'dir?",
+      "a": [
+        "13",
+        "18",
+        "26",
+        "36"
+      ],
+      "c": 2,
+      "d": "Çevre = 9 + 4 + 9 + 4 = 26 cm.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa086",
+      "q": "Çevresi 32 cm olan karenin bir kenarı kaç cm'dir?",
+      "a": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "c": 2,
+      "d": "32 ÷ 4 = 8 cm.",
+      "l": 2
+    },
+    {
+      "id": "gsa087",
+      "q": "Bir dikdörtgenin çevresi 30 cm'dir. Uzun kenarı 9 cm ise kısa kenarı kaç cm'dir?",
+      "a": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "c": 1,
+      "d": "İki uzun kenar 18 cm eder; kalan 12 cm iki kısa kenara bölünür: 6 cm.",
+      "l": 3
+    },
+    {
+      "id": "gsa088",
+      "q": "Bir dörtgenin iç açılarının toplamı kaç derecedir?",
+      "a": [
+        "180°",
+        "270°",
+        "360°",
+        "540°"
+      ],
+      "c": 2,
+      "d": "Dörtgenin iç açılarının toplamı 360 derecedir.",
+      "l": 3
+    },
+    {
+      "id": "gsa089",
+      "q": "Bir dörtgenin üç açısı 90°, 90° ve 100° ise dördüncü açısı kaç derecedir?",
+      "a": [
+        "70°",
+        "80°",
+        "90°",
+        "100°"
+      ],
+      "c": 1,
+      "d": "360 - 90 - 90 - 100 = 80 derecedir.",
+      "l": 3
+    },
+    {
+      "id": "gsa090",
+      "q": "Bir düzgün beşgenin bütün kenarları ve açıları için hangisi doğrudur?",
+      "a": [
+        "Yalnız kenarları eşittir",
+        "Yalnız açıları eşittir",
+        "Kenarları ve açıları eşittir",
+        "Hiçbiri eşit değildir"
+      ],
+      "c": 2,
+      "d": "Düzgün çokgende tüm kenarlar ve tüm iç açılar eşittir.",
+      "l": 3
+    },
+    {
+      "id": "gsa091",
+      "q": "Bir altıgenin kaç köşegeni vardır?",
+      "a": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "c": 2,
+      "d": "Altıgende bir köşeden 3 köşegen çizilebilir; toplam köşegen sayısı 9'dur.",
+      "l": 3
+    },
+    {
+      "id": "gsa092",
+      "q": "Bir beşgenin kenar sayısı, bir üçgenin kenar sayısından kaç fazladır?",
+      "a": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "c": 1,
+      "d": "5 - 3 = 2 kenar fazladır.",
+      "l": 2
+    },
+    {
+      "id": "gsa093",
+      "q": "Bir çokgenin 8 kenarı varsa adı nedir?",
+      "a": [
+        "Altıgen",
+        "Yedigen",
+        "Sekizgen",
+        "Dokuzgen"
+      ],
+      "c": 2,
+      "d": "Sekiz kenarlı çokgen sekizgendir.",
+      "l": 1
+    },
+    {
+      "id": "gsa094",
+      "q": "Bir kare ile bir dikdörtgenin farklı olan özelliği hangisidir?",
+      "a": [
+        "Dört köşeleri vardır",
+        "Dört dik açıları vardır",
+        "Karenin tüm kenarları eşittir",
+        "Karşılıklı kenarları paraleldir"
+      ],
+      "c": 2,
+      "d": "Karede dört kenar eşit; dikdörtgende yalnız karşılıklı kenarlar eşittir.",
+      "l": 2
+    },
+    {
+      "id": "gsa095",
+      "q": "Bir dikdörtgenin kısa kenarı 5 cm, uzun kenarı kısa kenarın 2 katıdır. Çevresi kaç cm'dir?",
+      "a": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "c": 2,
+      "d": "Uzun kenar 10 cm; çevre 5+10+5+10=30 cm.",
+      "l": 3
+    },
+    {
+      "id": "gsa096",
+      "q": "Bir şeklin iki yarısı katlandığında üst üste geliyorsa bu şekil hangi özelliğe sahiptir?",
+      "a": [
+        "Dönme",
+        "Öteleme",
+        "Yansıma simetrisi",
+        "Ölçek"
+      ],
+      "c": 2,
+      "d": "Katlandığında iki yarısı çakışan şekil simetriktir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polygon points=\"160,25 85,60 100,120 160,105\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><polygon points=\"160,25 235,60 220,120 160,105\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa097",
+      "q": "Şekilde kırmızı kesikli çizgi neyi gösterir?",
+      "a": [
+        "Köşegeni",
+        "Simetri doğrusunu",
+        "Çevreyi",
+        "Açıortayı"
+      ],
+      "c": 1,
+      "d": "Kırmızı kesikli çizgi şeklin simetri doğrusudur.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polygon points=\"160,25 85,60 100,120 160,105\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><polygon points=\"160,25 235,60 220,120 160,105\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa098",
+      "q": "Bir karenin kaç simetri doğrusu vardır?",
+      "a": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "c": 2,
+      "d": "Karenin 4 simetri doğrusu vardır.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa099",
+      "q": "Bir dikdörtgenin (kare olmayan) kaç simetri doğrusu vardır?",
+      "a": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "c": 1,
+      "d": "Kare olmayan dikdörtgenin yatay ve dikey orta doğruları olmak üzere 2 simetri doğrusu vardır.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa100",
+      "q": "Eşkenar üçgenin kaç simetri doğrusu vardır?",
+      "a": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "c": 2,
+      "d": "Eşkenar üçgenin her köşesinden karşı kenarın orta noktasına çizilen 3 simetri doğrusu vardır.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa101",
+      "q": "Bir dairenin merkezinden geçen her doğru onun simetri doğrusu mudur?",
+      "a": [
+        "Evet",
+        "Hayır",
+        "Yalnız yatay doğru",
+        "Yalnız dikey doğru"
+      ],
+      "c": 0,
+      "d": "Dairenin merkezinden geçen her doğru daireyi iki eş parçaya ayırır.",
+      "l": 2
+    },
+    {
+      "id": "gsa102",
+      "q": "Aşağıdaki harflerden hangisi büyük yazıldığında dikey simetriye sahiptir?",
+      "a": [
+        "A",
+        "F",
+        "L",
+        "P"
+      ],
+      "c": 0,
+      "d": "Standart büyük A harfi dikey eksene göre simetriktir.",
+      "l": 2
+    },
+    {
+      "id": "gsa103",
+      "q": "Aşağıdaki şekillerden hangisinin en az bir simetri doğrusu vardır?",
+      "a": [
+        "Düzensiz, farklı kollu şekil",
+        "Kare",
+        "Rastgele kırık çizgi",
+        "Asimetrik leke"
+      ],
+      "c": 1,
+      "d": "Karenin dört simetri doğrusu vardır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa104",
+      "q": "Bir şeklin simetri doğrusu, şekli kaç eş parçaya ayırır?",
+      "a": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "c": 1,
+      "d": "Simetri doğrusu şekli birbirinin ayna görüntüsü olan iki eş parçaya ayırır.",
+      "l": 1
+    },
+    {
+      "id": "gsa105",
+      "q": "Bir eşkenar üçgenin simetri doğrularının sayısı kaçtır?",
+      "a": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "c": 2,
+      "d": "Eşkenar üçgende üç simetri doğrusu bulunur.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa106",
+      "q": "Bir karede köşegenler birbirini nasıl keser?",
+      "a": [
+        "Dik keser ve ortalar",
+        "Paralel keser",
+        "Hiç kesişmez",
+        "Yalnız bir köşede birleşir"
+      ],
+      "c": 0,
+      "d": "Karenin köşegenleri birbirini dik keser ve orta noktalarında kesişir.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa107",
+      "q": "Bir dikdörtgende köşegenlerin uzunlukları için hangisi doğrudur?",
+      "a": [
+        "Her zaman farklıdır",
+        "Eşittir",
+        "Birisi sıfırdır",
+        "Paraleldir"
+      ],
+      "c": 1,
+      "d": "Dikdörtgenin köşegenleri eşit uzunluktadır.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa108",
+      "q": "Bir şekil kendi etrafında yarım tur döndürüldüğünde ilk hâliyle çakışıyorsa hangi dönüşü yapmıştır?",
+      "a": [
+        "90°",
+        "180°",
+        "270°",
+        "45°"
+      ],
+      "c": 1,
+      "d": "Yarım tur 180 derecelik dönmedir.",
+      "l": 3
+    },
+    {
+      "id": "gsa109",
+      "q": "Bir kare 90° döndürülürse görünüşü nasıl değişir?",
+      "a": [
+        "Kare olmaktan çıkar",
+        "Yine aynı kare görünümündedir",
+        "Üçgen olur",
+        "Dikdörtgen olmaz"
+      ],
+      "c": 1,
+      "d": "Karenin 90° döndürülmesi şeklini değiştirmez.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa110",
+      "q": "Bir şeklin bir doğruya göre yansıması alındığında hangi özellik korunur?",
+      "a": [
+        "Şeklin büyüklüğü ve biçimi",
+        "Yönü mutlaka aynı kalır",
+        "Kenar uzunlukları değişir",
+        "Açıları değişir"
+      ],
+      "c": 0,
+      "d": "Yansıma şeklin büyüklüğünü ve biçimini korur; görüntü ayna görüntüsüdür.",
+      "l": 3
+    },
+    {
+      "id": "gsa111",
+      "q": "Bir parkın kare biçimindeki oyun alanının bir kenarı 12 m'dir. Alanın çevresi kaç metredir?",
+      "a": [
+        "24",
+        "36",
+        "48",
+        "144"
+      ],
+      "c": 2,
+      "d": "Kare çevresi 4 × 12 = 48 metredir.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa112",
+      "q": "Bir dikdörtgen bahçenin kenarları 15 m ve 8 m'dir. Bahçenin çevresi kaç metredir?",
+      "a": [
+        "23",
+        "38",
+        "46",
+        "120"
+      ],
+      "c": 2,
+      "d": "Çevre = 15 + 8 + 15 + 8 = 46 metredir.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa113",
+      "q": "Bir üçgenin iki açısı 72° ve 38°'dir. Üçüncü açı kaç derecedir?",
+      "a": [
+        "60°",
+        "70°",
+        "80°",
+        "90°"
+      ],
+      "c": 1,
+      "d": "180 - 72 - 38 = 70 derecedir.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa114",
+      "q": "Bir dörtgenin açıları 80°, 100°, 90° ve x° ise x kaçtır?",
+      "a": [
+        "80°",
+        "90°",
+        "100°",
+        "110°"
+      ],
+      "c": 1,
+      "d": "Dörtgenin iç açıları toplamı 360°; x=360-270=90°.",
+      "l": 3
+    },
+    {
+      "id": "gsa115",
+      "q": "Bir doğru açı üzerinde yan yana bulunan iki açıdan biri 65° ise diğeri kaç derecedir?",
+      "a": [
+        "105°",
+        "115°",
+        "125°",
+        "135°"
+      ],
+      "c": 1,
+      "d": "Doğru açı 180° olduğundan 180 - 65 = 115°.",
+      "l": 3
+    },
+    {
+      "id": "gsa116",
+      "q": "Bir dikdörtgenin çevresi 40 cm, kısa kenarı 8 cm'dir. Uzun kenarı kaç cm'dir?",
+      "a": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "c": 1,
+      "d": "40 - 16 = 24; 24 ÷ 2 = 12 cm.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa117",
+      "q": "Bir eşkenar üçgenin bir kenarı 11 cm'dir. Çevresi kaç cm'dir?",
+      "a": [
+        "22",
+        "30",
+        "33",
+        "44"
+      ],
+      "c": 2,
+      "d": "11 × 3 = 33 cm.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa118",
+      "q": "Bir çokgenin 6 köşesi ve 6 kenarı varsa bu çokgenin adı nedir?",
+      "a": [
+        "Beşgen",
+        "Altıgen",
+        "Yedigen",
+        "Sekizgen"
+      ],
+      "c": 1,
+      "d": "Altı kenarlı çokgen altıgendir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"95,25 225,25 275,75 225,125 95,125 45,75\" fill=\"#cffafe\" stroke=\"#0e7490\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa119",
+      "q": "Bir üçgenin açıları 50°, 60° ve 70° ise bu üçgen açılarına göre nasıl sınıflandırılır?",
+      "a": [
+        "Dar açılı",
+        "Dik açılı",
+        "Geniş açılı",
+        "Doğru açılı"
+      ],
+      "c": 0,
+      "d": "Üç açının tamamı 90°'den küçük olduğundan dar açılı üçgendir.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa120",
+      "q": "Bir dikdörtgenin uzun kenarı 14 cm, kısa kenarı 6 cm'dir. Uzun kenar 2 cm kısaltılır, kısa kenar 2 cm uzatılırsa yeni çevre kaç cm olur?",
+      "a": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "c": 2,
+      "d": "Yeni kenarlar 12 ve 8 cm; çevre 2×(12+8)=40 cm.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa121",
+      "q": "Bir karenin çevresi 36 cm'dir. Bir kenarının uzunluğu kaç cm'dir?",
+      "a": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "c": 2,
+      "d": "36 ÷ 4 = 9 cm.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"95\" y=\"25\" width=\"130\" height=\"100\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa122",
+      "q": "Bir üçgenin kenarları 7 cm, 9 cm ve 12 cm'dir. En uzun kenarın karşısındaki açı, diğer iki açıya göre nasıldır?",
+      "a": [
+        "En küçüktür",
+        "En büyüktür",
+        "90° olmak zorundadır",
+        "60° olmak zorundadır"
+      ],
+      "c": 1,
+      "d": "Üçgende en uzun kenarın karşısındaki açı en büyük açıdır.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,20 55,125 265,125\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"160\" y=\"15\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"45\" y=\"140\" font-size=\"15\">B</text><text x=\"270\" y=\"140\" font-size=\"15\">C</text></svg>"
+    },
+    {
+      "id": "gsa123",
+      "q": "Bir dörtgenin bir açısı 90°, diğer üç açısı da 90° ise bu dörtgen hangi şekildir?",
+      "a": [
+        "Her zaman kare",
+        "Dikdörtgen olabilir",
+        "Üçgen",
+        "Beşgen"
+      ],
+      "c": 1,
+      "d": "Dört açısı dik olan dörtgen dikdörtgendir; kenarları eşitse kare olur.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"80\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa124",
+      "q": "Bir şeklin 5 kenarı vardır. Her kenarının uzunluğu 4 cm ise çevresi kaç cm'dir?",
+      "a": [
+        "9",
+        "16",
+        "20",
+        "25"
+      ],
+      "c": 2,
+      "d": "Beş kenarın toplamı 5 × 4 = 20 cm'dir.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"320\" height=\"150\"><polygon points=\"160,18 265,95 225,135 95,135 55,95\" fill=\"#f3e8ff\" stroke=\"#7e22ce\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "gsa125",
+      "q": "Bir açı 40°'dir. Bu açının 2 katı, hangi açı türüdür?",
+      "a": [
+        "Dar",
+        "Dik",
+        "Geniş",
+        "Doğru"
+      ],
+      "c": 0,
+      "d": "40 × 2 = 80°; 90°'den küçük olduğu için dar açıdır.",
+      "l": 3
+    }
+  ]
+}
