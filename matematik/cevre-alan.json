@@ -1,1 +1,618 @@
 
+{
+  "questions": [
+    {
+      "id": "ca001",
+      "q": "Bir çokgenin çevresi nasıl bulunur?",
+      "a": ["Kenar uzunlukları toplanır", "Kenar uzunlukları çarpılır", "En uzun kenar ikiyle çarpılır", "Kenar sayısı ile alan çarpılır"],
+      "c": 0,
+      "d": "Çevre, şeklin bütün kenar uzunluklarının toplamıdır.",
+      "l": 1
+    },
+    {
+      "id": "ca002",
+      "q": "Bir kenarı 6 cm olan karenin çevresi kaç santimetredir?",
+      "a": ["12", "18", "24", "36"],
+      "c": 2,
+      "d": "Karenin dört kenarı eşittir. 4 × 6 = 24 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca003",
+      "q": "Kısa kenarı 4 cm, uzun kenarı 9 cm olan dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["13", "18", "26", "36"],
+      "c": 2,
+      "d": "Dikdörtgenin çevresi 2 × (4 + 9) = 26 cm'dir.",
+      "l": 1
+    },
+    {
+      "id": "ca004",
+      "q": "Bir kenarı 5 cm olan karenin alanı kaç santimetrekaredir?",
+      "a": ["10", "20", "25", "30"],
+      "c": 2,
+      "d": "Karenin alanı kenar × kenardır. 5 × 5 = 25 cm².",
+      "l": 1
+    },
+    {
+      "id": "ca005",
+      "q": "Kenarları 7 cm ve 3 cm olan dikdörtgenin alanı kaç cm²'dir?",
+      "a": ["10", "20", "21", "28"],
+      "c": 2,
+      "d": "Dikdörtgenin alanı kısa kenar × uzun kenardır. 7 × 3 = 21 cm².",
+      "l": 1
+    },
+    {
+      "id": "ca006",
+      "q": "Çevresi 32 cm olan karenin bir kenarı kaç cm'dir?",
+      "a": ["4", "6", "8", "16"],
+      "c": 2,
+      "d": "32 ÷ 4 = 8 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca007",
+      "q": "Alanı 36 cm² olan karenin bir kenarı kaç cm'dir?",
+      "a": ["6", "9", "12", "18"],
+      "c": 0,
+      "d": "6 × 6 = 36 olduğundan bir kenar 6 cm'dir.",
+      "l": 1
+    },
+    {
+      "id": "ca008",
+      "q": "Bir dikdörtgenin kenarları 8 cm ve 5 cm'dir. Çevresi kaç cm'dir?",
+      "a": ["13", "26", "40", "80"],
+      "c": 1,
+      "d": "2 × (8 + 5) = 26 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca009",
+      "q": "Uzunluğu 10 m, genişliği 6 m olan bahçenin çevresi kaç metredir?",
+      "a": ["16", "32", "60", "100"],
+      "c": 1,
+      "d": "2 × (10 + 6) = 32 metredir.",
+      "l": 1
+    },
+    {
+      "id": "ca010",
+      "q": "7 dm uzunluğunda ve 4 dm genişliğindeki dikdörtgenin alanı kaç dm²'dir?",
+      "a": ["11", "22", "28", "44"],
+      "c": 2,
+      "d": "7 × 4 = 28 dm².",
+      "l": 1
+    },
+    {
+      "id": "ca011",
+      "q": "Aşağıdaki dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["18", "24", "30", "36"],
+      "c": 2,
+      "d": "Çevre = 2 × (8 + 7) = 30 cm.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><rect x=\"65\" y=\"28\" width=\"190\" height=\"105\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1e3a8a\">7 cm</text><text x=\"160\" y=\"153\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1e3a8a\">8 cm</text></svg>"
+    },
+    {
+      "id": "ca012",
+      "q": "Görseldeki karenin alanı kaç cm²'dir?",
+      "a": ["16", "20", "25", "30"],
+      "c": 2,
+      "d": "Karenin alanı 5 × 5 = 25 cm².",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 190\"><rect x=\"70\" y=\"25\" width=\"120\" height=\"120\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"3\"/><text x=\"130\" y=\"17\" text-anchor=\"middle\" font-size=\"13\" fill=\"#14532d\">5 cm</text><text x=\"130\" y=\"165\" text-anchor=\"middle\" font-size=\"13\" fill=\"#14532d\">5 cm</text></svg>"
+    },
+    {
+      "id": "ca013",
+      "q": "Görseldeki dikdörtgen kaç birimkareden oluşmaktadır?",
+      "a": ["12", "15", "18", "20"],
+      "c": 1,
+      "d": "5 sütun ve 3 satır vardır. 5 × 3 = 15 birimkare.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 145\"><rect x=\"40\" y=\"12\" width=\"150\" height=\"90\" fill=\"#fef3c7\" stroke=\"#64748b\" stroke-width=\"1\"/><path d=\"M70 12V102 M100 12V102 M130 12V102 M160 12V102 M40 42H190 M40 72H190\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"115\" y=\"125\" text-anchor=\"middle\" font-size=\"12\">Birim kareler</text></svg>"
+    },
+    {
+      "id": "ca014",
+      "q": "Kısa kenarı 6 cm, uzun kenarı 11 cm olan dikdörtgenin alanı kaç cm²'dir?",
+      "a": ["17", "34", "66", "72"],
+      "c": 2,
+      "d": "6 × 11 = 66 cm².",
+      "l": 1
+    },
+    {
+      "id": "ca015",
+      "q": "Bir karenin çevresi 48 cm ise alanı kaç cm²'dir?",
+      "a": ["12", "48", "144", "196"],
+      "c": 2,
+      "d": "Bir kenarı 48 ÷ 4 = 12 cm'dir. Alanı 12 × 12 = 144 cm².",
+      "l": 1
+    },
+    {
+      "id": "ca016",
+      "q": "Alanı 40 cm² olan dikdörtgenin bir kenarı 5 cm ise diğer kenarı kaç cm'dir?",
+      "a": ["5", "8", "10", "20"],
+      "c": 1,
+      "d": "40 ÷ 5 = 8 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca017",
+      "q": "Çevresi 30 cm olan dikdörtgenin bir kenarı 9 cm ise diğer kenarı kaç cm'dir?",
+      "a": ["3", "6", "12", "21"],
+      "c": 1,
+      "d": "İki farklı kenarın toplamı 30 ÷ 2 = 15 cm'dir. 15 − 9 = 6 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca018",
+      "q": "Bir şeklin alanını ölçmek için hangisi kullanılır?",
+      "a": ["Santimetre", "Metrekare", "Litre", "Kilogram"],
+      "c": 1,
+      "d": "Alan, cm² ve m² gibi kare birimlerle ölçülür.",
+      "l": 1
+    },
+    {
+      "id": "ca019",
+      "q": "Bir şeklin çevresini ölçmek için hangisi uygundur?",
+      "a": ["cm", "cm²", "m²", "Litre"],
+      "c": 0,
+      "d": "Çevre uzunluk ölçüsüdür. Santimetre veya metre ile ifade edilir.",
+      "l": 1
+    },
+    {
+      "id": "ca020",
+      "q": "Aynı çevre uzunluğuna sahip iki şekil için hangisi doğrudur?",
+      "a": ["Alanları kesinlikle eşittir", "Alanları farklı olabilir", "İkisi de kare olmalıdır", "Alanları sıfırdır"],
+      "c": 1,
+      "d": "Çevreleri eşit olan şekillerin alanları farklı olabilir.",
+      "l": 1
+    },
+    {
+      "id": "ca021",
+      "q": "Kenarları 4 cm, 4 cm, 6 cm ve 6 cm olan dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["10", "16", "20", "24"],
+      "c": 2,
+      "d": "4 + 4 + 6 + 6 = 20 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca022",
+      "q": "Kareli zeminde 4 sütun ve 4 satır kare boyanmıştır. Boyanan alan kaç birimkaredir?",
+      "a": ["8", "12", "16", "20"],
+      "c": 2,
+      "d": "4 × 4 = 16 birimkare.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 180\"><rect x=\"30\" y=\"15\" width=\"112\" height=\"112\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"2\"/><path d=\"M58 15V127 M86 15V127 M114 15V127 M30 43H142 M30 71H142 M30 99H142\" stroke=\"#15803d\" stroke-width=\"1.3\"/><text x=\"86\" y=\"151\" text-anchor=\"middle\" font-size=\"12\">4 × 4 kare</text></svg>"
+    },
+    {
+      "id": "ca023",
+      "q": "Alanı 54 cm², kısa kenarı 6 cm olan dikdörtgenin uzun kenarı kaç cm'dir?",
+      "a": ["7", "8", "9", "10"],
+      "c": 2,
+      "d": "54 ÷ 6 = 9 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca024",
+      "q": "Bir karenin kenarı 9 cm'den 2 cm daha uzundur. Çevresi kaç cm'dir?",
+      "a": ["36", "40", "44", "48"],
+      "c": 2,
+      "d": "Kenar 11 cm'dir. 4 × 11 = 44 cm.",
+      "l": 1
+    },
+    {
+      "id": "ca025",
+      "q": "Uzun kenarı 12 cm, kısa kenarı bunun yarısı olan dikdörtgenin alanı kaç cm²'dir?",
+      "a": ["24", "36", "72", "144"],
+      "c": 2,
+      "d": "Kısa kenar 6 cm'dir. 12 × 6 = 72 cm².",
+      "l": 1
+    },
+    {
+      "id": "ca026",
+      "q": "Çevresi 36 cm olan dikdörtgenin uzun kenarı 11 cm ise kısa kenarı kaç cm'dir?",
+      "a": ["5", "7", "9", "11"],
+      "c": 1,
+      "d": "36 ÷ 2 = 18. 18 − 11 = 7 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca027",
+      "q": "Alanı 72 cm² olan dikdörtgenin bir kenarı 8 cm ise diğer kenarı kaç cm'dir?",
+      "a": ["8", "9", "10", "12"],
+      "c": 1,
+      "d": "72 ÷ 8 = 9 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca028",
+      "q": "Bir kenarı 7 cm olan kare ile bir kenarı 6 cm olan karenin çevreleri arasındaki fark kaç cm'dir?",
+      "a": ["2", "4", "6", "8"],
+      "c": 1,
+      "d": "Çevreler 28 cm ve 24 cm'dir. Fark 4 cm'dir.",
+      "l": 2
+    },
+    {
+      "id": "ca029",
+      "q": "Çevresi 50 cm olan dikdörtgenin uzun kenarı 15 cm ise alanı kaç cm²'dir?",
+      "a": ["100", "125", "150", "175"],
+      "c": 2,
+      "d": "Kısa kenar 25 − 15 = 10 cm'dir. Alan 15 × 10 = 150 cm².",
+      "l": 2
+    },
+    {
+      "id": "ca030",
+      "q": "Bir kenarı 8 m olan kare parkın etrafına iki sıra tel çekilecektir. Kaç metre tel gerekir?",
+      "a": ["32", "48", "64", "128"],
+      "c": 2,
+      "d": "Bir sıra 32 metredir. İki sıra için 32 × 2 = 64 metre gerekir.",
+      "l": 2
+    },
+    {
+      "id": "ca031",
+      "q": "Uzunluğu 14 cm, genişliği 9 cm olan dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["23", "36", "46", "126"],
+      "c": 2,
+      "d": "2 × (14 + 9) = 46 cm.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><rect x=\"55\" y=\"25\" width=\"210\" height=\"110\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"160\" y=\"17\" text-anchor=\"middle\" font-size=\"14\">9 cm</text><text x=\"160\" y=\"155\" text-anchor=\"middle\" font-size=\"14\">14 cm</text></svg>"
+    },
+    {
+      "id": "ca032",
+      "q": "Görseldeki kareli dikdörtgenin alanı kaç birimkaredir?",
+      "a": ["18", "20", "24", "28"],
+      "c": 2,
+      "d": "6 sütun ve 4 satır vardır. 6 × 4 = 24 birimkare.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 160\"><rect x=\"35\" y=\"12\" width=\"168\" height=\"112\" fill=\"#fef3c7\" stroke=\"#64748b\"/><path d=\"M63 12V124 M91 12V124 M119 12V124 M147 12V124 M175 12V124 M35 40H203 M35 68H203 M35 96H203\" stroke=\"#64748b\" stroke-width=\"1.4\"/></svg>"
+    },
+    {
+      "id": "ca033",
+      "q": "3 metre 25 santimetre kaç santimetredir?",
+      "a": ["325", "3025", "35", "250"],
+      "c": 0,
+      "d": "3 metre 300 cm'dir. 300 + 25 = 325 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca034",
+      "q": "250 cm kaç metre kaç santimetredir?",
+      "a": ["2 m 5 cm", "2 m 50 cm", "25 m", "250 m"],
+      "c": 1,
+      "d": "200 cm = 2 m, geriye 50 cm kalır.",
+      "l": 2
+    },
+    {
+      "id": "ca035",
+      "q": "Çevresi 40 cm olan dikdörtgenin kısa kenarı 8 cm ise uzun kenarı kaç cm'dir?",
+      "a": ["10", "12", "14", "16"],
+      "c": 1,
+      "d": "40 ÷ 2 = 20. 20 − 8 = 12 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca036",
+      "q": "Alanı 64 cm² olan dikdörtgenin kenarları aşağıdakilerden hangisi olabilir?",
+      "a": ["4 cm ve 12 cm", "6 cm ve 10 cm", "8 cm ve 8 cm", "5 cm ve 13 cm"],
+      "c": 2,
+      "d": "8 × 8 = 64 cm². Diğer seçeneklerin çarpımları 64 değildir.",
+      "l": 2
+    },
+    {
+      "id": "ca037",
+      "q": "Kısa kenarı 5 cm, uzun kenarı bunun 3 katı olan dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["20", "30", "40", "60"],
+      "c": 2,
+      "d": "Uzun kenar 15 cm'dir. 2 × (5 + 15) = 40 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca038",
+      "q": "Bir karenin çevresi 20 cm'dir. Kenarı 2 cm artırılırsa yeni çevresi kaç cm olur?",
+      "a": ["22", "24", "26", "28"],
+      "c": 3,
+      "d": "İlk kenar 5 cm'dir. Yeni kenar 7 cm olur. 4 × 7 = 28 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca039",
+      "q": "Bir dikdörtgenin uzun kenarları 2 cm uzatılırsa çevresi kaç cm artar?",
+      "a": ["2", "4", "6", "8"],
+      "c": 1,
+      "d": "Karşılıklı iki uzun kenar da 2 cm uzar. Toplam artış 4 cm'dir.",
+      "l": 2
+    },
+    {
+      "id": "ca040",
+      "q": "Bir dikdörtgenin iki kısa kenarı da 3 cm kısaltılırsa çevresi kaç cm azalır?",
+      "a": ["3", "6", "9", "12"],
+      "c": 1,
+      "d": "İki kısa kenarın her biri 3 cm azalır. Toplam azalma 6 cm'dir.",
+      "l": 2
+    },
+    {
+      "id": "ca041",
+      "q": "Bir dikdörtgenin kenarları 9 cm ve 4 cm'dir. Alanının sayısal değeri çevresinin sayısal değerinden kaç fazladır?",
+      "a": ["8", "10", "12", "14"],
+      "c": 1,
+      "d": "Alan 36, çevre 26'dır. Sayısal fark 10'dur.",
+      "l": 2
+    },
+    {
+      "id": "ca042",
+      "q": "Kenarları 6 cm ve 10 cm olan dikdörtgenin tüm kenarları 2 katına çıkarılırsa yeni çevresi kaç cm olur?",
+      "a": ["48", "56", "64", "72"],
+      "c": 2,
+      "d": "Yeni kenarlar 12 cm ve 20 cm olur. 2 × (12 + 20) = 64 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca043",
+      "q": "5 sütun ve 2 satır birim kareden oluşan dikdörtgenin çevresi kaç birimdir?",
+      "a": ["10", "12", "14", "20"],
+      "c": 2,
+      "d": "Kenarlar 5 ve 2 birimdir. 2 × (5 + 2) = 14 birim.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 130\"><rect x=\"40\" y=\"12\" width=\"140\" height=\"56\" fill=\"#fef3c7\" stroke=\"#64748b\"/><path d=\"M68 12V68 M96 12V68 M124 12V68 M152 12V68 M40 40H180\" stroke=\"#64748b\" stroke-width=\"1.4\"/></svg>"
+    },
+    {
+      "id": "ca044",
+      "q": "Bir kenarı 12 cm olan karenin çevresi kaç milimetredir?",
+      "a": ["48", "120", "480", "1200"],
+      "c": 2,
+      "d": "Çevre 48 cm'dir. 48 cm = 480 mm.",
+      "l": 2
+    },
+    {
+      "id": "ca045",
+      "q": "Alanı 96 cm², uzun kenarı 12 cm olan dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["32", "40", "48", "56"],
+      "c": 1,
+      "d": "Kısa kenar 96 ÷ 12 = 8 cm'dir. Çevre 2 × (12 + 8) = 40 cm.",
+      "l": 2
+    },
+    {
+      "id": "ca046",
+      "q": "Bir kenarı 10 cm olan kare ile 6 cm ve 14 cm kenarlı dikdörtgenin çevreleri arasındaki fark kaç cm'dir?",
+      "a": ["0", "2", "4", "8"],
+      "c": 0,
+      "d": "Karenin çevresi 40 cm'dir. Dikdörtgenin çevresi de 40 cm'dir.",
+      "l": 2
+    },
+    {
+      "id": "ca047",
+      "q": "Alanı 48 cm² olan dikdörtgenin çevresi en küçük olacak şekilde seçilen doğal sayı kenarları hangisidir?",
+      "a": ["1 ve 48", "2 ve 24", "4 ve 12", "6 ve 8"],
+      "c": 3,
+      "d": "48'in çarpan çiftleri içinde birbirine en yakın olan 6 ve 8'dir. Bu çiftin çevresi en küçüktür.",
+      "l": 2
+    },
+    {
+      "id": "ca048",
+      "q": "Çevresi 54 m olan dikdörtgen bahçenin uzun kenarı 16 m ise alanı kaç m²'dir?",
+      "a": ["160", "176", "180", "192"],
+      "c": 1,
+      "d": "Kısa kenar 54 ÷ 2 − 16 = 11 m'dir. Alan 16 × 11 = 176 m².",
+      "l": 3
+    },
+    {
+      "id": "ca049",
+      "q": "Bir kare biçimindeki oyun alanının çevresi 72 m'dir. Alanı kaç m²'dir?",
+      "a": ["18", "144", "324", "576"],
+      "c": 2,
+      "d": "Bir kenar 72 ÷ 4 = 18 m'dir. Alan 18 × 18 = 324 m².",
+      "l": 3
+    },
+    {
+      "id": "ca050",
+      "q": "Alanı 120 cm² olan dikdörtgenin kısa kenarı 8 cm ise çevresi kaç cm'dir?",
+      "a": ["42", "46", "52", "56"],
+      "c": 1,
+      "d": "Uzun kenar 120 ÷ 8 = 15 cm'dir. Çevre 2 × (8 + 15) = 46 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca051",
+      "q": "Çevresi 64 cm olan dikdörtgenin uzun kenarı kısa kenarının 3 katıdır. Alanı kaç cm²'dir?",
+      "a": ["48", "96", "192", "256"],
+      "c": 2,
+      "d": "Kısa kenar 8 cm, uzun kenar 24 cm'dir. Alan 8 × 24 = 192 cm².",
+      "l": 3
+    },
+    {
+      "id": "ca052",
+      "q": "Bir kare ile kenarları 5 cm ve 11 cm olan dikdörtgenin çevreleri eşittir. Karenin alanı kaç cm²'dir?",
+      "a": ["49", "64", "81", "100"],
+      "c": 1,
+      "d": "Dikdörtgenin çevresi 32 cm'dir. Karenin bir kenarı 8 cm, alanı 64 cm²'dir.",
+      "l": 3
+    },
+    {
+      "id": "ca053",
+      "q": "Uzun kenarı 15 cm, kısa kenarı 7 cm olan dikdörtgenin kısa kenarı 3 cm artırılırsa alanı kaç cm² artar?",
+      "a": ["30", "35", "45", "60"],
+      "c": 2,
+      "d": "Alan artışı 15 × 3 = 45 cm²'dir.",
+      "l": 3
+    },
+    {
+      "id": "ca054",
+      "q": "7 sütun ve 3 satır birim kareden oluşan dikdörtgenin çevresi kaç birimdir?",
+      "a": ["18", "20", "21", "24"],
+      "c": 1,
+      "d": "Kenarlar 7 ve 3 birimdir. Çevre 2 × (7 + 3) = 20 birimdir.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 150\"><rect x=\"30\" y=\"12\" width=\"196\" height=\"84\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><path d=\"M58 12V96 M86 12V96 M114 12V96 M142 12V96 M170 12V96 M198 12V96 M30 40H226 M30 68H226\" stroke=\"#64748b\" stroke-width=\"1.3\"/></svg>"
+    },
+    {
+      "id": "ca055",
+      "q": "Alanı 84 cm², çevresi 38 cm olan dikdörtgenin kenarları hangisidir?",
+      "a": ["5 ve 17", "6 ve 14", "7 ve 12", "4 ve 21"],
+      "c": 2,
+      "d": "7 × 12 = 84 cm² ve 2 × (7 + 12) = 38 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca056",
+      "q": "Alanı 30 birimkare olan dikdörtgenin bir kenarı 5 birim ise çevresi kaç birimdir?",
+      "a": ["16", "20", "22", "25"],
+      "c": 2,
+      "d": "Diğer kenar 30 ÷ 5 = 6 birimdir. Çevre 2 × (5 + 6) = 22 birimdir.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 190\"><rect x=\"35\" y=\"15\" width=\"140\" height=\"84\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><path d=\"M63 15V99 M91 15V99 M119 15V99 M147 15V99 M35 43H175 M35 71H175\" stroke=\"#b45309\" stroke-width=\"1.2\"/><text x=\"105\" y=\"125\" text-anchor=\"middle\" font-size=\"12\">5 birim × 6 birim</text></svg>"
+    },
+    {
+      "id": "ca057",
+      "q": "Bir kenarı 12 cm olan kareden, bir kenarı 4 cm olan küçük kare çıkarılıyor. Kalan alan kaç cm²'dir?",
+      "a": ["112", "120", "128", "136"],
+      "c": 2,
+      "d": "Büyük karenin alanı 144 cm², küçük karenin alanı 16 cm²'dir. 144 − 16 = 128 cm².",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 190\"><rect x=\"35\" y=\"15\" width=\"150\" height=\"150\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"35\" y=\"15\" width=\"50\" height=\"50\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"2\"/><text x=\"110\" y=\"183\" text-anchor=\"middle\" font-size=\"12\">Küçük kare çıkarılıyor</text></svg>"
+    },
+    {
+      "id": "ca058",
+      "q": "Kenarları 8 cm ve 13 cm olan dikdörtgenin her iki kenarı 2 cm artırılırsa alanı kaç cm² artar?",
+      "a": ["42", "46", "50", "54"],
+      "c": 1,
+      "d": "Yeni alan 10 × 15 = 150 cm², eski alan 8 × 13 = 104 cm²'dir. Artış 46 cm² olur.",
+      "l": 3
+    },
+    {
+      "id": "ca059",
+      "q": "Alanı 64 cm² olan dikdörtgenin bir kenarı 4 cm ise çevresi kaç cm'dir?",
+      "a": ["24", "32", "40", "48"],
+      "c": 2,
+      "d": "Diğer kenar 64 ÷ 4 = 16 cm'dir. Çevre 2 × (4 + 16) = 40 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca060",
+      "q": "Çevresi 70 cm olan dikdörtgenin uzun kenarı 20 cm ise alanı kaç cm²'dir?",
+      "a": ["250", "280", "300", "350"],
+      "c": 2,
+      "d": "Kısa kenar 35 − 20 = 15 cm'dir. Alan 20 × 15 = 300 cm².",
+      "l": 3
+    },
+    {
+      "id": "ca061",
+      "q": "Bir kenarı 6 cm olan karenin kenarları 3 katına çıkarılırsa alanı kaç katına çıkar?",
+      "a": ["3", "6", "9", "12"],
+      "c": 2,
+      "d": "Kenar 3 katına çıkarsa alan 3 × 3 = 9 katına çıkar.",
+      "l": 3
+    },
+    {
+      "id": "ca062",
+      "q": "Kısa kenarı 6 cm, uzun kenarı 10 cm olan dikdörtgenin iki kenarı da 2 katına çıkarılırsa yeni alan kaç cm² olur?",
+      "a": ["120", "180", "240", "480"],
+      "c": 2,
+      "d": "Yeni kenarlar 12 cm ve 20 cm'dir. Alan 12 × 20 = 240 cm².",
+      "l": 3
+    },
+    {
+      "id": "ca063",
+      "q": "Çevresi 48 cm, alanı 128 cm² olan dikdörtgenin kenarları hangisidir?",
+      "a": ["4 cm ve 20 cm", "6 cm ve 18 cm", "8 cm ve 16 cm", "10 cm ve 14 cm"],
+      "c": 2,
+      "d": "8 × 16 = 128 cm² ve 2 × (8 + 16) = 48 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca064",
+      "q": "6 × 6 birim karelik bir kareden 2 × 2 birim karelik bölüm çıkarılıyor. Kalan alan kaç birimkaredir?",
+      "a": ["28", "30", "32", "34"],
+      "c": 2,
+      "d": "Büyük alan 36, çıkarılan alan 4 birimkaredir. 36 − 4 = 32 birimkare.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 230\"><rect x=\"25\" y=\"15\" width=\"168\" height=\"168\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"2\"/><path d=\"M53 15V183 M81 15V183 M109 15V183 M137 15V183 M165 15V183 M25 43H193 M25 71H193 M25 99H193 M25 127H193 M25 155H193\" stroke=\"#64748b\" stroke-width=\"1\"/><rect x=\"25\" y=\"15\" width=\"56\" height=\"56\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"2\"/><text x=\"109\" y=\"210\" text-anchor=\"middle\" font-size=\"12\">Kırmızı bölüm çıkarılır</text></svg>"
+    },
+    {
+      "id": "ca065",
+      "q": "Alanı 180 cm², uzun kenarı 15 cm olan dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["48", "54", "60", "66"],
+      "c": 1,
+      "d": "Kısa kenar 180 ÷ 15 = 12 cm'dir. Çevre 2 × (15 + 12) = 54 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca066",
+      "q": "Çevresi 80 cm olan dikdörtgenin uzun kenarı 24 cm ise alanı kaç cm²'dir?",
+      "a": ["320", "352", "384", "400"],
+      "c": 2,
+      "d": "Kısa kenar 40 − 24 = 16 cm'dir. Alan 24 × 16 = 384 cm².",
+      "l": 3
+    },
+    {
+      "id": "ca067",
+      "q": "Bir kenarı 11 cm olan karenin çevresi kaç cm'dir?",
+      "a": ["22", "33", "44", "121"],
+      "c": 2,
+      "d": "4 × 11 = 44 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca068",
+      "q": "Alanı 200 cm² olan dikdörtgenin çevresi en küçük olacak şekilde seçilen doğal sayı kenarları hangisidir?",
+      "a": ["2 ve 100", "4 ve 50", "8 ve 25", "10 ve 20"],
+      "c": 3,
+      "d": "200'ün çarpan çiftleri içinde birbirine en yakın olan 10 ve 20'dir. Çevreleri en küçüktür.",
+      "l": 3
+    },
+    {
+      "id": "ca069",
+      "q": "Alanı 144 cm², çevresi 50 cm olan dikdörtgenin kenarları hangisidir?",
+      "a": ["6 ve 24", "8 ve 18", "9 ve 16", "10 ve 14"],
+      "c": 2,
+      "d": "9 × 16 = 144 ve 2 × (9 + 16) = 50 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca070",
+      "q": "Bir kenarı 8 cm olan karenin alanı ile çevresinin sayısal değerlerinin toplamı kaçtır?",
+      "a": ["64", "80", "96", "128"],
+      "c": 2,
+      "d": "Alan 64, çevre 32'dir. 64 + 32 = 96.",
+      "l": 3
+    },
+    {
+      "id": "ca071",
+      "q": "Uzun kenarı 21 cm, kısa kenarı 9 cm olan dikdörtgenin çevresinin yarısı kaç cm'dir?",
+      "a": ["21", "30", "42", "60"],
+      "c": 1,
+      "d": "Çevrenin yarısı iki farklı kenarın toplamıdır: 21 + 9 = 30 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca072",
+      "q": "Kareli zeminde 10 sütun ve 3 satır birim kareden oluşan dikdörtgenin alanı kaç birimkaredir?",
+      "a": ["13", "26", "30", "36"],
+      "c": 2,
+      "d": "10 × 3 = 30 birimkare.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 145\"><rect x=\"20\" y=\"12\" width=\"280\" height=\"84\" fill=\"#fef3c7\" stroke=\"#b45309\"/><path d=\"M48 12V96 M76 12V96 M104 12V96 M132 12V96 M160 12V96 M188 12V96 M216 12V96 M244 12V96 M272 12V96 M20 40H300 M20 68H300\" stroke=\"#b45309\" stroke-width=\"1.2\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"12\">10 sütun, 3 satır</text></svg>"
+    },
+    {
+      "id": "ca073",
+      "q": "Çevresi 52 cm olan dikdörtgenin uzun kenarı 17 cm ise alanı kaç cm²'dir?",
+      "a": ["136", "144", "153", "170"],
+      "c": 2,
+      "d": "Kısa kenar 26 − 17 = 9 cm'dir. Alan 17 × 9 = 153 cm².",
+      "l": 3
+    },
+    {
+      "id": "ca074",
+      "q": "Alanı 108 cm² ve kısa kenarı 9 cm olan dikdörtgenin çevresi kaç cm'dir?",
+      "a": ["42", "48", "54", "60"],
+      "c": 0,
+      "d": "Uzun kenar 108 ÷ 9 = 12 cm'dir. Çevre 2 × (9 + 12) = 42 cm.",
+      "l": 3
+    },
+    {
+      "id": "ca075",
+      "q": "Kenarları 12 cm ve 5 cm olan dikdörtgenin çevresi değişmeden uzun kenarı 2 cm artırılırsa kısa kenar kaç cm olmalıdır?",
+      "a": ["2", "3", "4", "5"],
+      "c": 1,
+      "d": "İlk çevre 34 cm'dir. Yeni uzun kenar 14 cm olursa kısa kenar 17 − 14 = 3 cm olmalıdır.",
+      "l": 3
+    }
+  ]
+}
+
