@@ -1,1 +1,811 @@
 
+
+{
+  "questions": [
+    {
+      "id": "ol001",
+      "q": "Standart bir zar atıldığında 7 gelmesi nasıl bir olaydır?",
+      "a": ["İmkânsız olay", "Kesin olay", "Olası olay", "Eş olasılıklı olay"],
+      "c": 0,
+      "d": "Standart zarın yüzlerinde 1, 2, 3, 4, 5 ve 6 bulunur. 7 gelemez.",
+      "l": 1
+    },
+    {
+      "id": "ol002",
+      "q": "Bir madeni para havaya atıldığında hangi sonuçlardan biri mutlaka gelir?",
+      "a": ["Yalnızca yazı", "Yazı veya tura", "Yazı veya 1", "Yalnızca tura"],
+      "c": 1,
+      "d": "Madeni paranın iki yüzü vardır. Atıldığında yazı veya tura gelir.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 90\"><circle cx=\"65\" cy=\"45\" r=\"32\" fill=\"#F6C453\" stroke=\"#9A6B12\" stroke-width=\"4\"/><text x=\"65\" y=\"53\" text-anchor=\"middle\" font-size=\"22\">Y</text><circle cx=\"155\" cy=\"45\" r=\"32\" fill=\"#D9E2F2\" stroke=\"#64748b\" stroke-width=\"4\"/><text x=\"155\" y=\"53\" text-anchor=\"middle\" font-size=\"22\">T</text></svg>"
+    },
+    {
+      "id": "ol003",
+      "q": "Bir haftada 8 gün olması nasıl bir olaydır?",
+      "a": ["Kesin olay", "Olası olay", "İmkânsız olay", "Eş olasılıklı olay"],
+      "c": 2,
+      "d": "Bir hafta 7 gündür. 8 gün olması mümkün değildir.",
+      "l": 1
+    },
+    {
+      "id": "ol004",
+      "q": "Bir torbada yalnızca kırmızı bilyeler varsa kırmızı bilye çekmek nasıl bir olaydır?",
+      "a": ["İmkânsız", "Olası", "Belirsiz", "Kesin"],
+      "c": 3,
+      "d": "Torbada yalnızca kırmızı bilyeler bulunduğu için çekilen bilye kesinlikle kırmızı olur.",
+      "l": 1
+    },
+    {
+      "id": "ol005",
+      "q": "Bir zar atıldığında çift sayı gelmesi nasıl bir olaydır?",
+      "a": ["Olası olay", "İmkânsız olay", "Kesin olay", "Gerçekleşemez olay"],
+      "c": 0,
+      "d": "Zarda 2, 4 ve 6 çift sayıdır. Bu sonuçlardan biri gelebilir ancak kesin değildir.",
+      "l": 1
+    },
+    {
+      "id": "ol006",
+      "q": "Bir kutuda 4 mavi ve 4 sarı top vardır. Hangi renk daha olasıdır?",
+      "a": ["Mavi", "Sarı", "İkisi eş olasılıklıdır", "Hiçbiri"],
+      "c": 2,
+      "d": "Mavi ve sarı top sayıları eşit olduğundan seçilme olasılıkları da eşittir.",
+      "l": 1
+    },
+    {
+      "id": "ol007",
+      "q": "Bir zar atıldığında 0 gelmesi nasıl bir olaydır?",
+      "a": ["Kesin", "Olası", "İmkânsız", "Çok olası"],
+      "c": 2,
+      "d": "Standart zarın üzerinde 0 sayısı bulunmaz.",
+      "l": 1
+    },
+    {
+      "id": "ol008",
+      "q": "Bir torbada 3 yeşil, 1 mor top vardır. Hangi renk daha olasıdır?",
+      "a": ["Mor", "Yeşil", "İkisi eşit", "İkisi de imkânsız"],
+      "c": 1,
+      "d": "Yeşil top sayısı 3, mor top sayısı 1 olduğu için yeşil daha olasıdır.",
+      "l": 1
+    },
+    {
+      "id": "ol009",
+      "q": "Bir zar atıldığında 1, 2, 3, 4, 5 veya 6 gelmesi nasıl bir olaydır?",
+      "a": ["İmkânsız", "Olası ama kesin değil", "Belirsiz", "Kesin"],
+      "c": 3,
+      "d": "Standart zarın her yüzünde bu sayılardan biri bulunur.",
+      "l": 1
+    },
+    {
+      "id": "ol010",
+      "q": "Bir ayın 32 gün sürmesi nasıl bir olaydır?",
+      "a": ["Kesin", "Olası", "İmkânsız", "Eş olasılıklı"],
+      "c": 2,
+      "d": "Aylar en fazla 31 gün sürer.",
+      "l": 1
+    },
+    {
+      "id": "ol011",
+      "q": "Bir torbada 2 kırmızı ve 2 mavi top vardır. Hangi renk daha olasıdır?",
+      "a": ["Kırmızı", "Mavi", "İkisi eş olasılıklıdır", "İkisi de kesin"],
+      "c": 2,
+      "d": "Her iki renkten de ikişer top bulunduğu için olasılıklar eşittir.",
+      "l": 1
+    },
+    {
+      "id": "ol012",
+      "q": "Bir kutuda 5 sarı ve 1 kırmızı kalem vardır. Rastgele seçilen kalemin hangi renk olması daha olasıdır?",
+      "a": ["Kırmızı", "Sarı", "İkisi eşit", "Hiçbiri"],
+      "c": 1,
+      "d": "Sarı kalem sayısı daha fazla olduğu için sarı seçilmesi daha olasıdır.",
+      "l": 1
+    },
+    {
+      "id": "ol013",
+      "q": "Bir torbada hiç beyaz bilye yoksa beyaz bilye çekmek nasıl bir olaydır?",
+      "a": ["Kesin", "Olası", "Eş olasılıklı", "İmkânsız"],
+      "c": 3,
+      "d": "Torbada beyaz bilye bulunmadığı için beyaz bilye çekilemez.",
+      "l": 1
+    },
+    {
+      "id": "ol014",
+      "q": "Bir zar atıldığında 5'ten büyük sayı gelmesi için hangi sonuç gerekir?",
+      "a": ["4", "5", "6", "3"],
+      "c": 2,
+      "d": "Zardaki 5'ten büyük tek sayı 6'dır.",
+      "l": 1
+    },
+    {
+      "id": "ol015",
+      "q": "Bir torbada 1 yeşil ve 7 turuncu top vardır. Hangi renk daha olasıdır?",
+      "a": ["Turuncu", "Yeşil", "İkisi eşit", "İkisi de imkânsız"],
+      "c": 0,
+      "d": "Torbada 7 turuncu, yalnızca 1 yeşil top vardır.",
+      "l": 1
+    },
+    {
+      "id": "ol016",
+      "q": "Bir zarın üst yüzünde 1 ile 6 arasındaki sayılardan birinin bulunması nasıl bir olaydır?",
+      "a": ["İmkânsız", "Olası", "Kesin", "Belirsiz"],
+      "c": 2,
+      "d": "Standart zarın bütün yüzlerinde 1 ile 6 arasındaki sayılar bulunur.",
+      "l": 1
+    },
+    {
+      "id": "ol017",
+      "q": "Bir kutuda 3 kırmızı, 3 mavi ve 3 sarı top vardır. Hangi rengin seçilmesi daha olasıdır?",
+      "a": ["Kırmızı", "Mavi", "Sarı", "Üçü eş olasılıklıdır"],
+      "c": 3,
+      "d": "Üç renkten de eşit sayıda top vardır.",
+      "l": 1
+    },
+    {
+      "id": "ol018",
+      "q": "Bir zar atıldığında 1'den küçük doğal sayı gelmesi nasıl bir olaydır?",
+      "a": ["Kesin", "İmkânsız", "Olası", "Eş olasılıklı"],
+      "c": 1,
+      "d": "Standart zarın yüzlerinde 1'den küçük doğal sayı bulunmaz.",
+      "l": 1
+    },
+    {
+      "id": "ol019",
+      "q": "Bir çarkın bütün dilimleri mavi renkteyse çevrildiğinde mavi gelmesi nasıl bir olaydır?",
+      "a": ["İmkânsız", "Olası", "Kesin", "Belirsiz"],
+      "c": 2,
+      "d": "Çarkın bütün dilimleri mavi olduğundan sonuç kesinlikle mavidir.",
+      "l": 1
+    },
+    {
+      "id": "ol020",
+      "q": "Bir zar atıldığında tek sayı gelmesi nasıl bir olaydır?",
+      "a": ["Olası", "Kesin", "İmkânsız", "Gerçekleşemez"],
+      "c": 0,
+      "d": "1, 3 ve 5 tek sayıdır. Tek sayı gelebilir ancak kesin değildir.",
+      "l": 1
+    },
+    {
+      "id": "ol021",
+      "q": "Standart bir zar atıldığında kaç farklı sonuç elde edilebilir?",
+      "a": ["4", "5", "6", "7"],
+      "c": 2,
+      "d": "Zarın altı yüzü ve her yüzünde farklı bir sayı vardır.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 90\"><rect x=\"82\" y=\"8\" width=\"56\" height=\"56\" rx=\"9\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"3\"/><g fill=\"#334155\"><circle cx=\"98\" cy=\"24\" r=\"4\"/><circle cx=\"126\" cy=\"24\" r=\"4\"/><circle cx=\"112\" cy=\"36\" r=\"4\"/><circle cx=\"98\" cy=\"50\" r=\"4\"/><circle cx=\"126\" cy=\"50\" r=\"4\"/></g><text x=\"110\" y=\"83\" text-anchor=\"middle\" font-size=\"12\">Örnek zar</text></svg>"
+    },
+    {
+      "id": "ol022",
+      "q": "Bir madeni para iki kez atılıyor. Olası sonuç sayısı kaçtır?",
+      "a": ["2", "3", "4", "6"],
+      "c": 2,
+      "d": "Sonuçlar yazı-yazı, yazı-tura, tura-yazı ve tura-turadır. Toplam 4 sonuç vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol023",
+      "q": "Bir zar atıldığında 3'ten küçük sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["1", "2", "3", "4"],
+      "c": 1,
+      "d": "3'ten küçük zar sonuçları 1 ve 2'dir.",
+      "l": 2
+    },
+    {
+      "id": "ol024",
+      "q": "Bir zar atıldığında asal sayı gelmesi için hangi sonuçlar uygundur?",
+      "a": ["1, 2 ve 3", "2, 3 ve 5", "2, 4 ve 6", "1, 3 ve 5"],
+      "c": 1,
+      "d": "1 ile 6 arasındaki asal sayılar 2, 3 ve 5'tir.",
+      "l": 2
+    },
+    {
+      "id": "ol025",
+      "q": "Bir zar atıldığında 1 veya 6 gelmesi için kaç uygun sonuç vardır?",
+      "a": ["1", "2", "3", "4"],
+      "c": 1,
+      "d": "Uygun sonuçlar 1 ve 6 olduğundan iki sonuç vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol026",
+      "q": "Bir çark dört eş parçaya ayrılmıştır. Her parçada farklı bir renk vardır. Kaç farklı renk gelebilir?",
+      "a": ["2", "3", "4", "5"],
+      "c": 2,
+      "d": "Dört eş parçanın her biri farklı renkte olduğundan dört farklı sonuç vardır.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 120\"><circle cx=\"110\" cy=\"60\" r=\"48\" fill=\"#f87171\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M110 60 L110 12 A48 48 0 0 1 158 60 Z\" fill=\"#60a5fa\"/><path d=\"M110 60 L158 60 A48 48 0 0 1 110 108 Z\" fill=\"#facc15\"/><path d=\"M110 60 L110 108 A48 48 0 0 1 62 60 Z\" fill=\"#4ade80\"/><path d=\"M110 60 L62 60 A48 48 0 0 1 110 12 Z\" fill=\"#f87171\"/></svg>"
+    },
+    {
+      "id": "ol027",
+      "q": "Bir zar atıldığında çift sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["2", "3", "4", "5"],
+      "c": 1,
+      "d": "Çift sayılar 2, 4 ve 6 olduğundan üç uygun sonuç vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol028",
+      "q": "Bir zar atıldığında 6'dan küçük sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["3", "4", "5", "6"],
+      "c": 2,
+      "d": "1, 2, 3, 4 ve 5 sayıları 6'dan küçüktür.",
+      "l": 2
+    },
+    {
+      "id": "ol029",
+      "q": "Bir zar atıldığında 2'nin katı olan sonuçlar hangileridir?",
+      "a": ["1, 3 ve 5", "2, 4 ve 6", "2, 3 ve 4", "1, 2 ve 6"],
+      "c": 1,
+      "d": "2'nin katı olan zar sonuçları 2, 4 ve 6'dır.",
+      "l": 2
+    },
+    {
+      "id": "ol030",
+      "q": "Bir zar atıldığında 3'ün katı olan sonuçlar hangileridir?",
+      "a": ["1 ve 3", "2 ve 6", "3 ve 6", "3 ve 5"],
+      "c": 2,
+      "d": "1 ile 6 arasında 3'ün katları 3 ve 6'dır.",
+      "l": 2
+    },
+    {
+      "id": "ol031",
+      "q": "Bir zar atıldığında 4 veya daha büyük sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["2", "3", "4", "5"],
+      "c": 1,
+      "d": "4, 5 ve 6 olmak üzere üç uygun sonuç vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol032",
+      "q": "Bir zar atıldığında 1 ile 6 arasında (1 ve 6 dâhil) kaç sonuç vardır?",
+      "a": ["4", "5", "6", "7"],
+      "c": 2,
+      "d": "1, 2, 3, 4, 5 ve 6 olmak üzere altı sonuç vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol033",
+      "q": "Bir zar atıldığında 1, 3 veya 5 gelmesi hangi sonuç grubudur?",
+      "a": ["Çift sayılar", "Tek sayılar", "Asal olmayan sayılar", "6'nın katları"],
+      "c": 1,
+      "d": "1, 3 ve 5 tek sayılardır.",
+      "l": 2
+    },
+    {
+      "id": "ol034",
+      "q": "Bir zar atıldığında 2 ile 5 arasında (2 ve 5 hariç) sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["1", "2", "3", "4"],
+      "c": 1,
+      "d": "2 ile 5 arasında 3 ve 4 sayıları bulunur.",
+      "l": 2
+    },
+    {
+      "id": "ol035",
+      "q": "Bir kutuda 6 kırmızı, 2 mavi bilye vardır. Hangi renk daha olasıdır?",
+      "a": ["Kırmızı", "Mavi", "İkisi eşit", "Hiçbiri"],
+      "c": 0,
+      "d": "Kırmızı bilye sayısı mavi bilye sayısından fazladır.",
+      "l": 2
+    },
+    {
+      "id": "ol036",
+      "q": "Bir kutuda 3 yeşil, 3 sarı ve 3 mor boncuk vardır. Hangi renk daha olasıdır?",
+      "a": ["Yeşil", "Sarı", "Mor", "Hepsi eş olasılıklıdır"],
+      "c": 3,
+      "d": "Her renkten eşit sayıda boncuk vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol037",
+      "q": "Bir torbada 2 siyah, 5 beyaz ve 1 turuncu top vardır. En az olası renk hangisidir?",
+      "a": ["Beyaz", "Siyah", "Turuncu", "Beyaz ve siyah"],
+      "c": 2,
+      "d": "Turuncu top sayısı 1 ile en azdır.",
+      "l": 2
+    },
+    {
+      "id": "ol038",
+      "q": "Bir sepette 5 elma, 5 armut ve 2 portakal vardır. En az olası meyve hangisidir?",
+      "a": ["Elma", "Armut", "Portakal", "Hepsi eşit"],
+      "c": 2,
+      "d": "Portakal sayısı 2, elma ve armut sayısı 5'tir.",
+      "l": 2
+    },
+    {
+      "id": "ol039",
+      "q": "Bir kutuda 1 kırmızı, 1 mavi ve 1 yeşil top vardır. Hangi rengin seçilme olasılığı daha fazladır?",
+      "a": ["Kırmızı", "Mavi", "Yeşil", "Hepsi eşit"],
+      "c": 3,
+      "d": "Üç renkten de birer top bulunduğu için olasılıklar eşittir.",
+      "l": 2
+    },
+    {
+      "id": "ol040",
+      "q": "Bir torbada 8 beyaz, 3 siyah top vardır. Hangi renk daha az olasıdır?",
+      "a": ["Beyaz", "Siyah", "İkisi eşit", "İkisi de kesin"],
+      "c": 1,
+      "d": "Siyah top sayısı beyaz top sayısından azdır.",
+      "l": 2
+    },
+    {
+      "id": "ol041",
+      "q": "Bir kutuda 2 sarı, 2 yeşil ve 2 mavi top vardır. Sarı olmayan kaç farklı renk vardır?",
+      "a": ["1", "2", "3", "4"],
+      "c": 1,
+      "d": "Sarı olmayan renkler yeşil ve mavidir.",
+      "l": 2
+    },
+    {
+      "id": "ol042",
+      "q": "Bir torbada 9 mavi, 1 kırmızı top vardır. Hangi renk daha olasıdır?",
+      "a": ["Mavi", "Kırmızı", "İkisi eşit", "İkisi de imkânsız"],
+      "c": 0,
+      "d": "Mavi top sayısı 9, kırmızı top sayısı 1'dir.",
+      "l": 2
+    },
+    {
+      "id": "ol043",
+      "q": "Bir kutuda 3 siyah, 6 beyaz ve 6 kırmızı düğme vardır. En olası renkler hangileridir?",
+      "a": ["Siyah", "Yalnızca beyaz", "Beyaz ve kırmızı", "Yalnızca kırmızı"],
+      "c": 2,
+      "d": "Beyaz ve kırmızı düğme sayıları eşit ve en fazladır.",
+      "l": 2
+    },
+    {
+      "id": "ol044",
+      "q": "Bir torbada 4 mavi, 4 sarı ve 1 kırmızı bilye vardır. Mavi ve sarı çekme olasılıkları nasıldır?",
+      "a": ["Mavi daha fazla", "Sarı daha fazla", "Eşittir", "Kırmızı ile eşittir"],
+      "c": 2,
+      "d": "Mavi ve sarı bilye sayıları dörderdir.",
+      "l": 2
+    },
+    {
+      "id": "ol045",
+      "q": "Bir kutuda 2 kırmızı, 5 yeşil ve 5 mavi kalem vardır. En az olası renk hangisidir?",
+      "a": ["Kırmızı", "Yeşil", "Mavi", "Yeşil ve mavi"],
+      "c": 0,
+      "d": "Kırmızı kalem sayısı 2 ile en azdır.",
+      "l": 2
+    },
+    {
+      "id": "ol046",
+      "q": "Bir kutuda 6 mor ve 6 turuncu top vardır. Hangi rengin seçilme olasılığı daha fazladır?",
+      "a": ["Mor", "Turuncu", "İkisi eşit", "Hiçbiri"],
+      "c": 2,
+      "d": "İki renkten de altışar top vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol047",
+      "q": "Bir kutuda 1 yeşil, 4 sarı ve 7 kırmızı top vardır. En olası renk hangisidir?",
+      "a": ["Yeşil", "Sarı", "Kırmızı", "Hepsi eşit"],
+      "c": 2,
+      "d": "Kırmızı top sayısı 7 ile en fazladır.",
+      "l": 2
+    },
+    {
+      "id": "ol048",
+      "q": "Bir torbada 5 mavi, 5 kırmızı ve 5 beyaz bilye vardır. Beyaz çekilme olasılığı nasıldır?",
+      "a": ["Maviden fazla", "Kırmızıdan az", "Diğerleriyle eşit", "Kesin"],
+      "c": 2,
+      "d": "Üç renkten de beşer bilye vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol049",
+      "q": "Bir kutuda 8 sarı, 2 mavi ve 2 yeşil top vardır. Mavi ve yeşil çekilme olasılıkları nasıldır?",
+      "a": ["Mavi daha fazla", "Yeşil daha fazla", "Eşittir", "Sarı ile eşittir"],
+      "c": 2,
+      "d": "Mavi ve yeşil topların sayısı ikişerdir.",
+      "l": 2
+    },
+    {
+      "id": "ol050",
+      "q": "Bir sepette 4 armut, 9 elma ve 6 muz vardır. Armut seçilmesi hangi meyveden daha az olasıdır?",
+      "a": ["Yalnız elmadan", "Elma ve muzdan", "Yalnız muzdan", "Hiçbirinden"],
+      "c": 1,
+      "d": "Armut sayısı 4; elma 9, muz 6'dır.",
+      "l": 2
+    },
+    {
+      "id": "ol051",
+      "q": "Bir torbada 3 kırmızı, 2 mavi ve 5 sarı top vardır. Toplam kaç top vardır?",
+      "a": ["8", "9", "10", "11"],
+      "c": 2,
+      "d": "3 + 2 + 5 = 10 top vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol052",
+      "q": "Bir kutuda 4 yeşil ve 6 mor boncuk vardır. Mor olmayan boncuk sayısı kaçtır?",
+      "a": ["4", "6", "8", "10"],
+      "c": 0,
+      "d": "Mor olmayan boncuklar yeşildir. Kutuda 4 yeşil boncuk vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol053",
+      "q": "Bir torbada 2 beyaz, 3 siyah ve 4 kırmızı bilye vardır. Siyah veya kırmızı bilye sayısı kaçtır?",
+      "a": ["5", "6", "7", "9"],
+      "c": 2,
+      "d": "3 siyah + 4 kırmızı = 7 bilye.",
+      "l": 2
+    },
+    {
+      "id": "ol054",
+      "q": "Bir kutuda 5 sarı, 5 mavi ve 5 kırmızı kalem vardır. Sarı olmayan kalem sayısı kaçtır?",
+      "a": ["5", "8", "10", "15"],
+      "c": 2,
+      "d": "Sarı olmayanlar mavi ve kırmızıdır: 5 + 5 = 10.",
+      "l": 2
+    },
+    {
+      "id": "ol055",
+      "q": "Bir torbada 12 top vardır. 7'si mavi, kalanı kırmızıdır. Kırmızı top sayısı kaçtır?",
+      "a": ["4", "5", "6", "7"],
+      "c": 1,
+      "d": "12 - 7 = 5 kırmızı top vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol056",
+      "q": "Bir kutuda 15 kart vardır. 6'sı yıldız, 4'ü kalp, kalanı daire şeklindedir. Daire kart sayısı kaçtır?",
+      "a": ["4", "5", "6", "7"],
+      "c": 1,
+      "d": "15 - 6 - 4 = 5 daire kartı vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol057",
+      "q": "Bir torbada 4 kırmızı, 3 mavi ve 2 yeşil bilye vardır. Mavi olmayan bilye sayısı kaçtır?",
+      "a": ["5", "6", "7", "9"],
+      "c": 1,
+      "d": "Kırmızı ve yeşil bilyeler mavi değildir: 4 + 2 = 6.",
+      "l": 2
+    },
+    {
+      "id": "ol058",
+      "q": "Bir kutuda 20 top vardır. 8'i sarı, 5'i mavi, kalanı yeşildir. Yeşil top sayısı kaçtır?",
+      "a": ["6", "7", "8", "9"],
+      "c": 1,
+      "d": "20 - 8 - 5 = 7 yeşil top vardır.",
+      "l": 2
+    },
+    {
+      "id": "ol059",
+      "q": "Bir torbada 3 turuncu, 3 mor ve 3 beyaz top vardır. Turuncu olmayan top sayısı kaçtır?",
+      "a": ["3", "5", "6", "9"],
+      "c": 2,
+      "d": "Mor ve beyaz topların toplamı 3 + 3 = 6'dır.",
+      "l": 2
+    },
+    {
+      "id": "ol060",
+      "q": "Bir kutuda 18 bilye vardır. 6'sı kırmızı, 6'sı mavi ise kalan bilye sayısı kaçtır?",
+      "a": ["4", "5", "6", "12"],
+      "c": 2,
+      "d": "18 - 6 - 6 = 6 bilye kalır.",
+      "l": 2
+    },
+    {
+      "id": "ol061",
+      "q": "Bir zar atıldığında 3'ten büyük sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["2", "3", "4", "5"],
+      "c": 1,
+      "d": "4, 5 ve 6 sayıları 3'ten büyüktür.",
+      "l": 3
+    },
+    {
+      "id": "ol062",
+      "q": "Bir zar atıldığında 2'nin katı olmayan sonuçların sayısı kaçtır?",
+      "a": ["2", "3", "4", "5"],
+      "c": 1,
+      "d": "2'nin katı olmayan sayılar 1, 3 ve 5'tir.",
+      "l": 3
+    },
+    {
+      "id": "ol063",
+      "q": "Bir zar atıldığında 1'den büyük ve 5'ten küçük sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["2", "3", "4", "5"],
+      "c": 1,
+      "d": "2, 3 ve 4 sayıları koşulu sağlar.",
+      "l": 3
+    },
+    {
+      "id": "ol064",
+      "q": "Bir zar atıldığında 4'ün katı olmayan sonuç sayısı kaçtır?",
+      "a": ["3", "4", "5", "6"],
+      "c": 2,
+      "d": "Yalnızca 4, 4'ün katıdır. Diğer beş sonuç uygun değildir.",
+      "l": 3
+    },
+    {
+      "id": "ol065",
+      "q": "Bir zar atıldığında 5'e eşit veya 5'ten büyük sayı gelmesi için kaç uygun sonuç vardır?",
+      "a": ["1", "2", "3", "4"],
+      "c": 1,
+      "d": "5 ve 6 olmak üzere iki sonuç vardır.",
+      "l": 3
+    },
+    {
+      "id": "ol066",
+      "q": "Bir zar atıldığında 3 veya 6 gelmesi için kaç uygun sonuç vardır?",
+      "a": ["1", "2", "3", "4"],
+      "c": 1,
+      "d": "Uygun sonuçlar 3 ve 6'dır.",
+      "l": 3
+    },
+    {
+      "id": "ol067",
+      "q": "Bir zar atıldığında 1 veya 2 gelme olasılığı ile 5 veya 6 gelme olasılığı nasıldır?",
+      "a": ["İlk durum daha fazladır", "İkinci durum daha fazladır", "Eşittir", "İkisi de imkânsızdır"],
+      "c": 2,
+      "d": "Her iki durumda da ikişer uygun sonuç vardır.",
+      "l": 3
+    },
+    {
+      "id": "ol068",
+      "q": "Bir torbada 5 kırmızı, 5 mavi ve 2 sarı top vardır. Kırmızı veya mavi top sayısı kaçtır?",
+      "a": ["5", "8", "10", "12"],
+      "c": 2,
+      "d": "5 kırmızı + 5 mavi = 10 top.",
+      "l": 3
+    },
+    {
+      "id": "ol069",
+      "q": "Bir kutuda 24 kart vardır. 8'i yıldız, 7'si daire, kalanı üçgendir. Üçgen kart sayısı kaçtır?",
+      "a": ["7", "8", "9", "10"],
+      "c": 2,
+      "d": "24 - 8 - 7 = 9 üçgen kart vardır.",
+      "l": 3
+    },
+    {
+      "id": "ol070",
+      "q": "Bir torbada 4 kırmızı ve 6 mavi top vardır. Bir kırmızı top çekilip geri konulmazsa torbada kaç top kalır?",
+      "a": ["8", "9", "10", "11"],
+      "c": 1,
+      "d": "Başlangıçta 4 + 6 = 10 top vardır. Bir top çekilince 9 top kalır.",
+      "l": 3
+    },
+    {
+      "id": "ol071",
+      "q": "Bir para 20 kez atılmış ve 12 kez yazı gelmiştir. Tura kaç kez gelmiştir?",
+      "a": ["6", "8", "10", "12"],
+      "c": 1,
+      "d": "20 atışın 12'si yazıysa 20 - 12 = 8'i turadır.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 90\"><rect x=\"20\" y=\"15\" width=\"180\" height=\"55\" rx=\"8\" fill=\"#e2e8f0\"/><rect x=\"20\" y=\"15\" width=\"108\" height=\"55\" rx=\"8\" fill=\"#60a5fa\"/><text x=\"74\" y=\"48\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\">12 yazı</text><text x=\"164\" y=\"48\" text-anchor=\"middle\" font-size=\"15\">?</text></svg>"
+    },
+    {
+      "id": "ol072",
+      "q": "Bir zar 30 kez atılmış, 6 sayısı 4 kez gelmiştir. 6 dışında kaç atış yapılmıştır?",
+      "a": ["24", "25", "26", "28"],
+      "c": 2,
+      "d": "30 - 4 = 26 kez 6 dışında bir sayı gelmiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol073",
+      "q": "Bir çark 40 kez çevrilmiş ve mavi renk 10 kez gelmiştir. Mavi dışındaki sonuç sayısı kaçtır?",
+      "a": ["20", "25", "30", "35"],
+      "c": 2,
+      "d": "40 - 10 = 30 kez mavi dışında bir renk gelmiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol074",
+      "q": "Bir zar 25 kez atılmıştır. Tek sayı 13 kez geldiyse çift sayı kaç kez gelmiştir?",
+      "a": ["10", "11", "12", "13"],
+      "c": 2,
+      "d": "25 - 13 = 12 kez çift sayı gelmiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol075",
+      "q": "Bir torbadan geri koymadan kırmızı top çekiliyor. Torbadaki kırmızı top sayısı nasıl değişir?",
+      "a": ["1 artar", "Değişmez", "1 azalır", "Sıfır olur"],
+      "c": 2,
+      "d": "Çekilen kırmızı top geri konulmadığı için kırmızı top sayısı bir azalır.",
+      "l": 3
+    },
+    {
+      "id": "ol076",
+      "q": "Bir kutuda 3 kırmızı ve 3 mavi top vardır. Bir kırmızı top çekilip geri konulmazsa hangi renk daha fazla kalır?",
+      "a": ["Kırmızı", "Mavi", "İkisi eşit", "Top kalmaz"],
+      "c": 1,
+      "d": "Kırmızı 2, mavi 3 top kalır. Mavi daha fazladır.",
+      "l": 3
+    },
+    {
+      "id": "ol077",
+      "q": "Bir zar 10 kez atılıyor ve her seferinde 6 geliyor. Sonraki atışta 6 gelmesi kesin midir?",
+      "a": ["Evet, kesinlikle 6 gelir", "Hayır, kesin değildir", "Bir daha 6 gelemez", "Zar atılamaz"],
+      "c": 1,
+      "d": "Her zar atışı yeni bir denemedir. Önceki sonuçlar sonraki sonucu kesinleştirmez.",
+      "l": 3
+    },
+    {
+      "id": "ol078",
+      "q": "Bir madeni para art arda 5 kez yazı gelmiştir. Altıncı atışta tura gelmesi için hangisi doğrudur?",
+      "a": ["Kesinlikle tura gelir", "Kesinlikle yazı gelir", "Tura gelebilir ama kesin değildir", "Para artık atılamaz"],
+      "c": 2,
+      "d": "Para atıldığında yine yazı veya tura gelebilir. Önceki atışlar sonucu garanti etmez.",
+      "l": 3
+    },
+    {
+      "id": "ol079",
+      "q": "Bir çarkta 5 eş dilimin 4'ü yeşil, 1'i sarıdır. Hangi renk daha olasıdır?",
+      "a": ["Yeşil", "Sarı", "İkisi eşit", "İkisi de imkânsız"],
+      "c": 0,
+      "d": "Yeşil dilim sayısı 4, sarı dilim sayısı 1'dir.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 120\"><circle cx=\"110\" cy=\"60\" r=\"48\" fill=\"#4ade80\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M110 60 L110 12 A48 48 0 0 1 110 108 Z\" fill=\"#facc15\"/><path d=\"M110 60 L110 12 A48 48 0 0 1 158 60 Z\" fill=\"#4ade80\"/><path d=\"M110 60 L158 60 A48 48 0 0 1 110 108 Z\" fill=\"#4ade80\"/><path d=\"M110 60 L110 108 A48 48 0 0 1 62 60 Z\" fill=\"#4ade80\"/><path d=\"M110 60 L62 60 A48 48 0 0 1 110 12 Z\" fill=\"#4ade80\"/></svg>"
+    },
+    {
+      "id": "ol080",
+      "q": "Bir torbada 2 kırmızı, 8 mavi top vardır. Hangi renk daha az olasıdır?",
+      "a": ["Mavi", "Kırmızı", "İkisi eşit", "İkisi de kesin"],
+      "c": 1,
+      "d": "Kırmızı top sayısı 2, mavi top sayısı 8'dir.",
+      "l": 3
+    },
+    {
+      "id": "ol081",
+      "q": "Bir deneyde 50 denemenin 18'inde bir olay gerçekleşmiştir. Olayın gerçekleşmediği deneme sayısı kaçtır?",
+      "a": ["28", "30", "32", "38"],
+      "c": 2,
+      "d": "50 - 18 = 32 denemede olay gerçekleşmemiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol082",
+      "q": "Bir zar 60 kez atılmıştır. 1 sayısı 9 kez, 2 sayısı 11 kez gelmiştir. Diğer sayıların toplam gelme sayısı kaçtır?",
+      "a": ["38", "39", "40", "41"],
+      "c": 2,
+      "d": "60 - 9 - 11 = 40 kez 1 ve 2 dışında sayı gelmiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol083",
+      "q": "Bir torbada 4 sarı ve 4 mavi top vardır. Bir top çekilip geri konulursa her çekilişten önce torbada kaç top bulunur?",
+      "a": ["6", "7", "8", "9"],
+      "c": 2,
+      "d": "Top geri konulduğundan torbada her zaman 4 + 4 = 8 top bulunur.",
+      "l": 3
+    },
+    {
+      "id": "ol084",
+      "q": "Bir kutuda 3 beyaz ve 7 siyah taş vardır. Hangi rengin seçilmesi daha olasıdır?",
+      "a": ["Beyaz", "Siyah", "İkisi eşit", "İkisi de imkânsız"],
+      "c": 1,
+      "d": "Siyah taş sayısı 7, beyaz taş sayısı 3'tür.",
+      "l": 3
+    },
+    {
+      "id": "ol085",
+      "q": "Bir zar atıldığında 1 gelmesi ile 6 gelmesi olasılıkları nasıldır?",
+      "a": ["1 gelmesi daha olasıdır", "6 gelmesi daha olasıdır", "Eşittir", "İkisi de imkânsızdır"],
+      "c": 2,
+      "d": "Standart zarın her yüzünün gelme olasılığı aynıdır.",
+      "l": 3
+    },
+    {
+      "id": "ol086",
+      "q": "Bir torbada 3 kırmızı ve 9 mavi bilye vardır. Torbaya 3 kırmızı bilye daha eklenirse hangi renk daha fazla olur?",
+      "a": ["Kırmızı", "Mavi", "İkisi eşit", "Hiçbiri"],
+      "c": 1,
+      "d": "Kırmızı 3 + 3 = 6, mavi 9 olur. Mavi bilye sayısı daha fazladır.",
+      "l": 3
+    },
+    {
+      "id": "ol087",
+      "q": "Bir kutuda 2 yeşil ve 6 turuncu top vardır. 4 turuncu top çıkarılırsa yeşil ve turuncu top sayıları nasıl olur?",
+      "a": ["Yeşil daha fazla olur", "Turuncu daha fazla olur", "Eşit olur", "İkisi de sıfır olur"],
+      "c": 2,
+      "d": "Turuncu 6 - 4 = 2 olur. Yeşil de 2 olduğundan sayılar eşitlenir.",
+      "l": 3
+    },
+    {
+      "id": "ol088",
+      "q": "Bir zar 24 kez atılmıştır. 3 veya 4 sayısı toplam 9 kez gelmiştir. Diğer sonuçların gelme sayısı kaçtır?",
+      "a": ["13", "14", "15", "16"],
+      "c": 2,
+      "d": "24 - 9 = 15 kez 3 ve 4 dışındaki sonuçlar gelmiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol089",
+      "q": "Bir çarkta 3 eş kırmızı, 2 eş mavi dilim vardır. Hangi rengin gelmesi daha olasıdır?",
+      "a": ["Kırmızı", "Mavi", "İkisi eşit", "İkisi de kesin"],
+      "c": 0,
+      "d": "Kırmızı dilim sayısı 3, mavi dilim sayısı 2'dir.",
+      "l": 3
+    },
+    {
+      "id": "ol090",
+      "q": "Bir torbada 5 sarı ve 5 mavi top vardır. Torbaya 2 sarı top eklenirse hangi renk daha olası olur?",
+      "a": ["Mavi", "Sarı", "İkisi eşit kalır", "İkisi de imkânsız olur"],
+      "c": 1,
+      "d": "Sarı top sayısı 7, mavi top sayısı 5 olur. Sarı daha olasıdır.",
+      "l": 3
+    },
+    {
+      "id": "ol091",
+      "q": "Bir kutuda 10 kırmızı, 10 mavi ve 5 yeşil top vardır. En az olası renk hangisidir?",
+      "a": ["Kırmızı", "Mavi", "Yeşil", "Kırmızı ve mavi"],
+      "c": 2,
+      "d": "Yeşil top sayısı 5 ile en azdır.",
+      "l": 3
+    },
+    {
+      "id": "ol092",
+      "q": "Bir zar 36 kez atılmıştır. 1, 2 ve 3 sayıları toplam 18 kez gelmiştir. 4, 5 ve 6 sayıları toplam kaç kez gelmiştir?",
+      "a": ["16", "18", "20", "24"],
+      "c": 1,
+      "d": "Toplam 36 atışın 18'i ilk üç sayıysa kalan 18 atışta 4, 5 veya 6 gelmiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol093",
+      "q": "Bir kutuda 12 kart vardır. 5'i yıldız, 4'ü kalp, kalanı dairedir. Daire kart sayısı kaçtır?",
+      "a": ["2", "3", "4", "5"],
+      "c": 1,
+      "d": "12 - 5 - 4 = 3 daire kart vardır.",
+      "l": 3
+    },
+    {
+      "id": "ol094",
+      "q": "Bir torbada 4 kırmızı, 4 mavi ve 4 sarı top vardır. Bir kırmızı top çekilip geri konulmazsa hangi renkler eşit sayıda kalır?",
+      "a": ["Kırmızı ve mavi", "Mavi ve sarı", "Kırmızı ve sarı", "Üçü de eşit"],
+      "c": 1,
+      "d": "Kırmızı 3, mavi 4, sarı 4 top kalır. Mavi ve sarı eşit kalır.",
+      "l": 3
+    },
+    {
+      "id": "ol095",
+      "q": "Bir deney 40 kez yapılmış ve bir olay 15 kez gerçekleşmiştir. Olayın gerçekleşmediği deneme sayısı kaçtır?",
+      "a": ["20", "25", "30", "35"],
+      "c": 1,
+      "d": "40 - 15 = 25 denemede olay gerçekleşmemiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol096",
+      "q": "Bir çarkın 8 eş diliminden 3'ü kırmızı, 3'ü mavi ve 2'si sarıdır. Hangi renkler eş olasılıklıdır?",
+      "a": ["Kırmızı ve sarı", "Mavi ve sarı", "Kırmızı ve mavi", "Üçü de eşit"],
+      "c": 2,
+      "d": "Kırmızı ve mavi dilim sayıları üçer tanedir.",
+      "l": 3
+    },
+    {
+      "id": "ol097",
+      "q": "Bir kutuda 6 yeşil ve 6 turuncu top vardır. 2 yeşil top eklenirse hangi renk daha olası olur?",
+      "a": ["Turuncu", "Yeşil", "İkisi eşit", "İkisi de imkânsız"],
+      "c": 1,
+      "d": "Yeşil top sayısı 8, turuncu top sayısı 6 olur.",
+      "l": 3
+    },
+    {
+      "id": "ol098",
+      "q": "Bir zar 50 kez atılmıştır. 20 kez çift sayı gelmiştir. Tek sayı kaç kez gelmiştir?",
+      "a": ["20", "25", "30", "35"],
+      "c": 2,
+      "d": "50 - 20 = 30 kez tek sayı gelmiştir.",
+      "l": 3
+    },
+    {
+      "id": "ol099",
+      "q": "Bir torbada 5 kırmızı, 5 mavi ve 5 yeşil bilye vardır. 2 mavi bilye çıkarılırsa en az hangi renkten bilye kalır?",
+      "a": ["Kırmızı", "Mavi", "Yeşil", "Üçü eşit"],
+      "c": 1,
+      "d": "Kırmızı 5, mavi 3, yeşil 5 bilye kalır. Mavi en azdır.",
+      "l": 3
+    },
+    {
+      "id": "ol100",
+      "q": "Bir torbada 6 kırmızı ve 6 mavi top vardır. Torbaya 3 kırmızı top eklenip 2 mavi top çıkarılırsa hangi renk daha fazla olur?",
+      "a": ["Mavi", "Kırmızı", "İkisi eşit", "Hiçbiri"],
+      "c": 1,
+      "d": "Kırmızı 9, mavi 4 top olur. Kırmızı daha fazladır.",
+      "l": 3
+    }
+  ]
+}
