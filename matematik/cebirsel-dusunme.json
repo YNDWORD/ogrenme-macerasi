@@ -1,1 +1,805 @@
 
+{
+  "questions": [
+    {
+      "id": "cds001",
+      "q": "3, 6, 9, 12, ... sayı örüntüsünde sıradaki sayı kaçtır?",
+      "a": ["18", "16", "15", "14"],
+      "c": 2,
+      "d": "Sayılar üçer artıyor. 12 + 3 = 15.",
+      "l": 1
+    },
+    {
+      "id": "cds002",
+      "q": "5, 10, 15, 20, ... örüntüsünün 7. terimi kaçtır?",
+      "a": ["35", "30", "40", "45"],
+      "c": 0,
+      "d": "Her adımda 5 eklenir. 7. terim 35'tir.",
+      "l": 1
+    },
+    {
+      "id": "cds003",
+      "q": "2, 4, 8, 16, ... örüntüsünde sıradaki sayı kaçtır?",
+      "a": ["24", "30", "36", "32"],
+      "c": 3,
+      "d": "Her sayı 2 ile çarpılıyor. 16 × 2 = 32.",
+      "l": 1
+    },
+    {
+      "id": "cds004",
+      "q": "20, 18, 16, 14, ... örüntüsünde sıradaki sayı kaçtır?",
+      "a": ["10", "12", "11", "8"],
+      "c": 1,
+      "d": "Sayılar ikişer azalıyor. 14 - 2 = 12.",
+      "l": 1
+    },
+    {
+      "id": "cds005",
+      "q": "1, 4, 7, 10, ... örüntüsünün 8. terimi kaçtır?",
+      "a": ["19", "22", "24", "25"],
+      "c": 1,
+      "d": "İlk terim 1'dir ve her adımda 3 eklenir. 8. terim 22 olur.",
+      "l": 1
+    },
+    {
+      "id": "cds006",
+      "q": "4, 8, 12, 16, ... örüntüsünde 10. terim kaçtır?",
+      "a": ["36", "38", "40", "44"],
+      "c": 2,
+      "d": "Her terim 4'ün katıdır. 10 × 4 = 40.",
+      "l": 1
+    },
+    {
+      "id": "cds007",
+      "q": "30, 25, 20, 15, ... örüntüsünde sıradaki sayı kaçtır?",
+      "a": ["5", "12", "8", "10"],
+      "c": 3,
+      "d": "Sayılar beşer azalıyor. 15 - 5 = 10.",
+      "l": 1
+    },
+    {
+      "id": "cds008",
+      "q": "7, 14, 21, 28, ... örüntüsünün 9. terimi kaçtır?",
+      "a": ["63", "56", "70", "49"],
+      "c": 0,
+      "d": "Örüntü 7'şer artar. 9 × 7 = 63.",
+      "l": 1
+    },
+    {
+      "id": "cds009",
+      "q": "2, 5, 8, 11, ... örüntüsünde 6. terim kaçtır?",
+      "a": ["17", "20", "14", "16"],
+      "c": 0,
+      "d": "Her adımda 3 eklenir. Terimler 2, 5, 8, 11, 14, 17 şeklindedir.",
+      "l": 1
+    },
+    {
+      "id": "cds010",
+      "q": "100, 90, 80, 70, ... örüntüsünde sıradaki sayı kaçtır?",
+      "a": ["50", "65", "55", "60"],
+      "c": 3,
+      "d": "Sayılar onar azalır. 70 - 10 = 60.",
+      "l": 1
+    },
+    {
+      "id": "cds011",
+      "q": "Bir örüntü 6'dan başlıyor ve her adımda 4 artıyor. 5. terim kaçtır?",
+      "a": ["22", "26", "24", "20"],
+      "c": 0,
+      "d": "6, 10, 14, 18, 22 şeklinde ilerler. 5. terim 22'dir.",
+      "l": 1
+    },
+    {
+      "id": "cds012",
+      "q": "3, 6, 12, 24, ... örüntüsünde 6. terim kaçtır?",
+      "a": ["72", "96", "48", "120"],
+      "c": 1,
+      "d": "Her terim ikiyle çarpılır: 3, 6, 12, 24, 48, 96.",
+      "l": 1
+    },
+    {
+      "id": "cds013",
+      "q": "50, 45, 40, 35, ... örüntüsünün 8. terimi kaçtır?",
+      "a": ["10", "20", "15", "25"],
+      "c": 2,
+      "d": "Beşer azalan örüntüde 8. terim 15'tir.",
+      "l": 1
+    },
+    {
+      "id": "cds014",
+      "q": "1, 3, 5, 7, ... örüntüsünün 12. terimi kaçtır?",
+      "a": ["23", "25", "21", "24"],
+      "c": 0,
+      "d": "Tek sayılar örüntüsüdür. 12. tek sayı 23'tür.",
+      "l": 1
+    },
+    {
+      "id": "cds015",
+      "q": "8, 16, 24, 32, ... örüntüsünde 7. terim kaçtır?",
+      "a": ["48", "56", "64", "52"],
+      "c": 1,
+      "d": "Sekizer artar. 7. terim 8 × 7 = 56'dır.",
+      "l": 1
+    },
+    {
+      "id": "cds016",
+      "q": "Bir sayı örüntüsünde ilk sayı 9, artış miktarı 6'dır. 4. terim kaçtır?",
+      "a": ["21", "24", "27", "30"],
+      "c": 2,
+      "d": "9, 15, 21, 27 şeklinde ilerler.",
+      "l": 1
+    },
+    {
+      "id": "cds017",
+      "q": "64, 32, 16, 8, ... örüntüsünde sıradaki sayı kaçtır?",
+      "a": ["2", "6", "5", "4"],
+      "c": 3,
+      "d": "Her sayı ikiye bölünür. 8 ÷ 2 = 4.",
+      "l": 1
+    },
+    {
+      "id": "cds018",
+      "q": "11, 22, 33, 44, ... örüntüsünün 8. terimi kaçtır?",
+      "a": ["77", "88", "99", "66"],
+      "c": 1,
+      "d": "Örüntü 11'er artar. 8 × 11 = 88.",
+      "l": 1
+    },
+    {
+      "id": "cds019",
+      "q": "2, 6, 10, 14, ... örüntüsünün 9. terimi kaçtır?",
+      "a": ["30", "32", "34", "36"],
+      "c": 2,
+      "d": "Dörder artan örüntüde 9. terim 2 + 8 × 4 = 34'tür.",
+      "l": 1
+    },
+    {
+      "id": "cds020",
+      "q": "5, 9, 13, 17, ... örüntüsünde sıradaki sayı kaçtır?",
+      "a": ["21", "20", "22", "23"],
+      "c": 0,
+      "d": "Her adımda 4 eklenir. 17 + 4 = 21.",
+      "l": 1
+    },
+    {
+      "id": "cds021",
+      "q": "Bir sayının 5 fazlası 17 ise bu sayı kaçtır?",
+      "a": ["10", "12", "13", "22"],
+      "c": 1,
+      "d": "17 - 5 = 12.",
+      "l": 1
+    },
+    {
+      "id": "cds022",
+      "q": "Bir sayının 3 katı 24 ise bu sayı kaçtır?",
+      "a": ["6", "7", "9", "8"],
+      "c": 3,
+      "d": "24 ÷ 3 = 8.",
+      "l": 1
+    },
+    {
+      "id": "cds023",
+      "q": "Bir sayının 7 eksiği 15 ise sayı kaçtır?",
+      "a": ["22", "8", "21", "23"],
+      "c": 0,
+      "d": "15 + 7 = 22.",
+      "l": 1
+    },
+    {
+      "id": "cds024",
+      "q": "Bir sayının 4 katının 2 fazlası 18 ise sayı kaçtır?",
+      "a": ["5", "3", "4", "6"],
+      "c": 2,
+      "d": "18 - 2 = 16 ve 16 ÷ 4 = 4.",
+      "l": 1
+    },
+    {
+      "id": "cds025",
+      "q": "Bir sayının yarısı 13 ise bu sayı kaçtır?",
+      "a": ["24", "26", "28", "30"],
+      "c": 1,
+      "d": "13 × 2 = 26.",
+      "l": 1
+    },
+    {
+      "id": "cds026",
+      "q": "Bir sayının 6 katı 54 ise sayı kaçtır?",
+      "a": ["8", "7", "10", "9"],
+      "c": 3,
+      "d": "54 ÷ 6 = 9.",
+      "l": 1
+    },
+    {
+      "id": "cds027",
+      "q": "Bir sayının 12 fazlası 35 ise sayı kaçtır?",
+      "a": ["23", "24", "22", "47"],
+      "c": 0,
+      "d": "35 - 12 = 23.",
+      "l": 1
+    },
+    {
+      "id": "cds028",
+      "q": "Bir sayının 5 katının 10 eksiği 40 ise sayı kaçtır?",
+      "a": ["8", "9", "10", "12"],
+      "c": 2,
+      "d": "40 + 10 = 50. 50 ÷ 5 = 10.",
+      "l": 1
+    },
+    {
+      "id": "cds029",
+      "q": "Bir sayının 3 katı ile 4'ün toplamı 25 ise sayı kaçtır?",
+      "a": ["6", "7", "8", "9"],
+      "c": 1,
+      "d": "25 - 4 = 21. 21 ÷ 3 = 7.",
+      "l": 1
+    },
+    {
+      "id": "cds030",
+      "q": "Bir sayının 2 katının 7 fazlası 31 ise sayı kaçtır?",
+      "a": ["10", "11", "13", "12"],
+      "c": 3,
+      "d": "31 - 7 = 24. 24 ÷ 2 = 12.",
+      "l": 1
+    },
+    {
+      "id": "cds031",
+      "q": "□ + 18 = 45 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["27", "28", "26", "63"],
+      "c": 0,
+      "d": "45 - 18 = 27.",
+      "l": 1
+    },
+    {
+      "id": "cds032",
+      "q": "□ - 16 = 29 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["43", "45", "46", "47"],
+      "c": 1,
+      "d": "29 + 16 = 45.",
+      "l": 1
+    },
+    {
+      "id": "cds033",
+      "q": "7 × □ = 56 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["6", "7", "9", "8"],
+      "c": 3,
+      "d": "56 ÷ 7 = 8.",
+      "l": 1
+    },
+    {
+      "id": "cds034",
+      "q": "□ ÷ 6 = 9 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["48", "54", "56", "63"],
+      "c": 1,
+      "d": "9 × 6 = 54.",
+      "l": 1
+    },
+    {
+      "id": "cds035",
+      "q": "36 + □ = 82 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["44", "48", "46", "56"],
+      "c": 2,
+      "d": "82 - 36 = 46.",
+      "l": 1
+    },
+    {
+      "id": "cds036",
+      "q": "90 - □ = 38 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["52", "48", "58", "62"],
+      "c": 0,
+      "d": "90 - 38 = 52.",
+      "l": 1
+    },
+    {
+      "id": "cds037",
+      "q": "□ × 8 = 72 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["7", "8", "10", "9"],
+      "c": 3,
+      "d": "72 ÷ 8 = 9.",
+      "l": 1
+    },
+    {
+      "id": "cds038",
+      "q": "96 ÷ □ = 12 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["6", "8", "9", "12"],
+      "c": 1,
+      "d": "96 ÷ 12 = 8.",
+      "l": 1
+    },
+    {
+      "id": "cds039",
+      "q": "25 + 3 × □ = 46 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["6", "8", "7", "9"],
+      "c": 2,
+      "d": "46 - 25 = 21. 21 ÷ 3 = 7.",
+      "l": 1
+    },
+    {
+      "id": "cds040",
+      "q": "5 × □ - 10 = 40 işleminde kutuya hangi sayı gelmelidir?",
+      "a": ["10", "8", "9", "12"],
+      "c": 0,
+      "d": "40 + 10 = 50. 50 ÷ 5 = 10.",
+      "l": 1
+    },
+    {
+      "id": "cds041",
+      "q": "Bir sayının 4 katı ile 6'nın toplamı 38'dir. Sayı kaçtır?",
+      "a": ["7", "8", "9", "10"],
+      "c": 1,
+      "d": "38 - 6 = 32. 32 ÷ 4 = 8.",
+      "l": 2
+    },
+    {
+      "id": "cds042",
+      "q": "Bir sayının 3 katından 8 çıkarılınca 28 kalıyor. Sayı kaçtır?",
+      "a": ["10", "11", "12", "14"],
+      "c": 2,
+      "d": "28 + 8 = 36. 36 ÷ 3 = 12.",
+      "l": 2
+    },
+    {
+      "id": "cds043",
+      "q": "Bir sayının 2 katı ile 15'in toplamı 51'dir. Sayı kaçtır?",
+      "a": ["16", "17", "18", "19"],
+      "c": 2,
+      "d": "51 - 15 = 36. 36 ÷ 2 = 18.",
+      "l": 2
+    },
+    {
+      "id": "cds044",
+      "q": "Bir sayının 5 katından 7 çıkarılırsa 48 elde ediliyor. Sayı kaçtır?",
+      "a": ["9", "10", "11", "12"],
+      "c": 2,
+      "d": "48 + 7 = 55. 55 ÷ 5 = 11.",
+      "l": 2
+    },
+    {
+      "id": "cds045",
+      "q": "Bir sayının 4 fazlasının 3 katı 60 ise sayı kaçtır?",
+      "a": ["14", "16", "18", "20"],
+      "c": 1,
+      "d": "60 ÷ 3 = 20. 20 - 4 = 16.",
+      "l": 2
+    },
+    {
+      "id": "cds046",
+      "q": "Bir sayının 6 katının 5 fazlası 47 ise sayı kaçtır?",
+      "a": ["6", "7", "8", "9"],
+      "c": 1,
+      "d": "47 - 5 = 42. 42 ÷ 6 = 7.",
+      "l": 2
+    },
+    {
+      "id": "cds047",
+      "q": "Bir sayının 3 katı, aynı sayının 2 katından 9 fazladır. Sayı kaçtır?",
+      "a": ["7", "8", "9", "10"],
+      "c": 2,
+      "d": "Üç kat ile iki kat arasındaki fark sayının kendisidir. Sayı 9'dur.",
+      "l": 2
+    },
+    {
+      "id": "cds048",
+      "q": "Bir sayının 5 katı, sayının kendisinden 32 fazladır. Sayı kaçtır?",
+      "a": ["6", "7", "8", "9"],
+      "c": 2,
+      "d": "5 kat ile 1 kat arasındaki fark 4 kattır. 32 ÷ 4 = 8.",
+      "l": 2
+    },
+    {
+      "id": "cds049",
+      "q": "Bir sayının 5 katı ile 2 katının toplamı 63'tür. Sayı kaçtır?",
+      "a": ["7", "8", "9", "10"],
+      "c": 2,
+      "d": "Toplam 7 kattır. 63 ÷ 7 = 9.",
+      "l": 2
+    },
+    {
+      "id": "cds050",
+      "q": "Bir sayının 4 katı, 60 sayısından 8 eksiktir. Sayı kaçtır?",
+      "a": ["11", "12", "13", "14"],
+      "c": 2,
+      "d": "60 - 8 = 52. 52 ÷ 4 = 13.",
+      "l": 2
+    },
+    {
+      "id": "cds051",
+      "q": "Bir kalemin fiyatı x TL ise 4 kalemin fiyatını gösteren ifade hangisidir?",
+      "a": ["x + 4", "4 + x", "x - 4", "4 × x"],
+      "c": 3,
+      "d": "Dört kalemin toplam fiyatı 4 × x olur.",
+      "l": 2
+    },
+    {
+      "id": "cds052",
+      "q": "Bir sayının 9 fazlasını gösteren ifade hangisidir?",
+      "a": ["9 - x", "x + 9", "9 × x", "x ÷ 9"],
+      "c": 1,
+      "d": "Bir sayıya 9 eklemek x + 9 şeklinde gösterilir.",
+      "l": 2
+    },
+    {
+      "id": "cds053",
+      "q": "Bir sayının 3 eksiğini gösteren ifade hangisidir?",
+      "a": ["x + 3", "3 - x", "x - 3", "3 × x"],
+      "c": 2,
+      "d": "Sayıdan 3 çıkarmak x - 3 şeklinde yazılır.",
+      "l": 2
+    },
+    {
+      "id": "cds054",
+      "q": "Bir sayının 7 katını gösteren ifade hangisidir?",
+      "a": ["7 + x", "x - 7", "x ÷ 7", "7 × x"],
+      "c": 3,
+      "d": "Bir sayının 7 katı 7 × x şeklinde gösterilir.",
+      "l": 2
+    },
+    {
+      "id": "cds055",
+      "q": "Bir sayının yarısını gösteren ifade hangisidir?",
+      "a": ["x ÷ 2", "x + 2", "2 × x", "x - 2"],
+      "c": 0,
+      "d": "Bir sayıyı ikiye bölmek yarısını bulur.",
+      "l": 2
+    },
+    {
+      "id": "cds056",
+      "q": "Bir sayının 2 katının 5 fazlasını gösteren ifade hangisidir?",
+      "a": ["2 + x + 5", "2 × (x + 5)", "2 × x + 5", "x + 10"],
+      "c": 2,
+      "d": "Önce sayı 2 ile çarpılır, sonra 5 eklenir.",
+      "l": 2
+    },
+    {
+      "id": "cds057",
+      "q": "Bir sayının 4 katının 3 eksiğini gösteren ifade hangisidir?",
+      "a": ["4 × x + 3", "4 × x - 3", "x - 12", "4 + x - 3"],
+      "c": 1,
+      "d": "Önce x sayısının 4 katı alınır, ardından 3 çıkarılır.",
+      "l": 2
+    },
+    {
+      "id": "cds058",
+      "q": "Bir sayının 5 fazlasının 2 katını gösteren ifade hangisidir?",
+      "a": ["2 × x + 5", "x + 10", "5 × x + 2", "2 × (x + 5)"],
+      "c": 3,
+      "d": "Önce x'e 5 eklenir, sonra toplam 2 ile çarpılır.",
+      "l": 2
+    },
+    {
+      "id": "cds059",
+      "q": "Ali'nin yaşı x ise Ali'den 4 yaş büyük kardeşinin yaşı hangisiyle gösterilir?",
+      "a": ["x + 4", "x - 4", "4 × x", "x ÷ 4"],
+      "c": 0,
+      "d": "Ali'nin yaşına 4 eklenir.",
+      "l": 2
+    },
+    {
+      "id": "cds060",
+      "q": "Bir kutuda x tane bilye vardır. 3 kutudaki bilye sayısı hangisidir?",
+      "a": ["x + 3", "x - 3", "3 × x", "x ÷ 3"],
+      "c": 2,
+      "d": "Üç kutunun her birinde x bilye varsa toplam 3 × x olur.",
+      "l": 2
+    },
+    {
+      "id": "cds061",
+      "q": "Bir sayının 3 katı ile 12'nin toplamı 42'dir. Sayı kaçtır?",
+      "a": ["8", "9", "10", "12"],
+      "c": 2,
+      "d": "42 - 12 = 30. 30 ÷ 3 = 10.",
+      "l": 2
+    },
+    {
+      "id": "cds062",
+      "q": "Bir sayının 4 katı ile 8'in farkı 32'dir. Sayı kaçtır?",
+      "a": ["8", "9", "10", "11"],
+      "c": 2,
+      "d": "32 + 8 = 40. 40 ÷ 4 = 10.",
+      "l": 2
+    },
+    {
+      "id": "cds063",
+      "q": "Bir sayının 2 katının 6 fazlası, sayının 4 katına eşittir. Sayı kaçtır?",
+      "a": ["2", "3", "4", "6"],
+      "c": 1,
+      "d": "İki kat ile dört kat arasındaki fark iki kattır. 6 ÷ 2 = 3.",
+      "l": 2
+    },
+    {
+      "id": "cds064",
+      "q": "Bir sayının 5 katı ile 10'un toplamı 60'tır. Sayı kaçtır?",
+      "a": ["8", "9", "10", "12"],
+      "c": 2,
+      "d": "60 - 10 = 50. 50 ÷ 5 = 10.",
+      "l": 2
+    },
+    {
+      "id": "cds065",
+      "q": "Bir sayının 3 katından 5 çıkarıldığında 31 kalıyor. Sayı kaçtır?",
+      "a": ["10", "11", "12", "13"],
+      "c": 2,
+      "d": "31 + 5 = 36. 36 ÷ 3 = 12.",
+      "l": 2
+    },
+    {
+      "id": "cds066",
+      "q": "Bir sayının 2 katı ile 18'in toplamı 50'dir. Sayı kaçtır?",
+      "a": ["14", "15", "16", "17"],
+      "c": 2,
+      "d": "50 - 18 = 32. 32 ÷ 2 = 16.",
+      "l": 2
+    },
+    {
+      "id": "cds067",
+      "q": "Bir sayının 6 katı, 4 katından 14 fazladır. Sayı kaçtır?",
+      "a": ["5", "6", "7", "8"],
+      "c": 2,
+      "d": "6 kat ile 4 kat arasındaki fark 2 kattır. 14 ÷ 2 = 7.",
+      "l": 2
+    },
+    {
+      "id": "cds068",
+      "q": "Bir sayının 3 katı, 2 katından 11 fazladır. Sayı kaçtır?",
+      "a": ["9", "10", "11", "12"],
+      "c": 2,
+      "d": "Üç kat ile iki kat arasındaki fark sayının kendisidir. Sayı 11'dir.",
+      "l": 2
+    },
+    {
+      "id": "cds069",
+      "q": "Bir sayının 4 katı, 2 katının 18 fazlasıdır. Sayı kaçtır?",
+      "a": ["7", "8", "9", "10"],
+      "c": 2,
+      "d": "4 kat ile 2 kat arasındaki fark 2 kattır. 18 ÷ 2 = 9.",
+      "l": 2
+    },
+    {
+      "id": "cds070",
+      "q": "Bir sayının 5 katı ile 2 katının toplamı 56'dır. Sayı kaçtır?",
+      "a": ["6", "7", "8", "9"],
+      "c": 2,
+      "d": "Toplam 7 kattır. 56 ÷ 7 = 8.",
+      "l": 2
+    },
+    {
+      "id": "cds071",
+      "q": "Bir defter x TL, bir kalem 8 TL'dir. 3 defter ve 2 kalemin toplam fiyatını gösteren ifade hangisidir?",
+      "a": ["3x + 16", "3x + 8", "x + 16", "3 + x + 16"],
+      "c": 0,
+      "d": "Üç defter 3x TL, iki kalem 16 TL eder. Toplam 3x + 16'dır.",
+      "l": 3
+    },
+    {
+      "id": "cds072",
+      "q": "Bir sayının 3 katının 4 fazlası 25 ise sayı kaçtır?",
+      "a": ["6", "7", "8", "9"],
+      "c": 1,
+      "d": "25 - 4 = 21. 21 ÷ 3 = 7.",
+      "l": 3
+    },
+    {
+      "id": "cds073",
+      "q": "Bir sayının 2 katının 5 eksiği 19 ise sayı kaçtır?",
+      "a": ["10", "11", "12", "13"],
+      "c": 2,
+      "d": "19 + 5 = 24. 24 ÷ 2 = 12.",
+      "l": 3
+    },
+    {
+      "id": "cds074",
+      "q": "Bir sayının 4 katı ile 3 katının toplamı 63'tür. Sayı kaçtır?",
+      "a": ["7", "8", "9", "10"],
+      "c": 2,
+      "d": "Toplam 7 kattır. 63 ÷ 7 = 9.",
+      "l": 3
+    },
+    {
+      "id": "cds075",
+      "q": "Bir sayının 5 katından 2 katı çıkarıldığında 24 kalıyor. Sayı kaçtır?",
+      "a": ["6", "7", "8", "9"],
+      "c": 2,
+      "d": "5 kat ile 2 kat arasındaki fark 3 kattır. 24 ÷ 3 = 8.",
+      "l": 3
+    },
+    {
+      "id": "cds076",
+      "q": "Bir sayının 3 katı ile 15'in toplamı, sayının 6 katına eşittir. Sayı kaçtır?",
+      "a": ["4", "5", "6", "7"],
+      "c": 1,
+      "d": "6 kat ile 3 kat arasındaki fark 3 kattır. 15 ÷ 3 = 5.",
+      "l": 3
+    },
+    {
+      "id": "cds077",
+      "q": "Bir sayının 4 katının 6 fazlası, aynı sayının 6 katından 8 eksiktir. Sayı kaçtır?",
+      "a": ["5", "6", "7", "8"],
+      "c": 2,
+      "d": "4 kat + 6 = 6 kat - 8. Aradaki fark 14, yani 2 kattır. Sayı 7'dir.",
+      "l": 3
+    },
+    {
+      "id": "cds078",
+      "q": "Bir sayının 3 katının 9 fazlası, 2 katının 20 fazlasına eşittir. Sayı kaçtır?",
+      "a": ["9", "10", "11", "12"],
+      "c": 2,
+      "d": "3 kat + 9 = 2 kat + 20 olduğundan sayı 11'dir.",
+      "l": 3
+    },
+    {
+      "id": "cds079",
+      "q": "Bir sayının 5 katı ile 12'nin toplamı, 3 katının 30 fazlasına eşittir. Sayı kaçtır?",
+      "a": ["8", "9", "10", "11"],
+      "c": 1,
+      "d": "5 kat + 12 = 3 kat + 30. İki kat = 18 olduğundan sayı 9'dur.",
+      "l": 3
+    },
+    {
+      "id": "cds080",
+      "q": "Bir sayının 7 katı, 4 katından 21 fazladır. Sayı kaçtır?",
+      "a": ["5", "6", "7", "8"],
+      "c": 2,
+      "d": "7 kat ile 4 kat arasındaki fark 3 kattır. 21 ÷ 3 = 7.",
+      "l": 3
+    },
+    {
+      "id": "cds081",
+      "q": "Bir otobüste 28 yolcu vardır. İlk durakta 9 yolcu iner, 6 yolcu biner. Otobüste kaç yolcu olur?",
+      "a": ["23", "24", "25", "26"],
+      "c": 2,
+      "d": "28 - 9 + 6 = 25.",
+      "l": 2
+    },
+    {
+      "id": "cds082",
+      "q": "Bir kırtasiye pazartesi 250, salı 300, çarşamba 350 defter satmıştır. Toplam kaç defter satmıştır?",
+      "a": ["850", "900", "950", "1000"],
+      "c": 1,
+      "d": "250 + 300 + 350 = 900.",
+      "l": 2
+    },
+    {
+      "id": "cds083",
+      "q": "Bir çiftçi 6 kasanın her birine 24 elma koyuyor. 18 elma da ayrı bir sepete koyarsa toplam kaç elması olur?",
+      "a": ["144", "152", "158", "162"],
+      "c": 3,
+      "d": "6 × 24 = 144. 144 + 18 = 162.",
+      "l": 2
+    },
+    {
+      "id": "cds084",
+      "q": "Bir sınıfta 32 öğrenci vardır. Öğrenciler 4'er kişilik gruplara ayrılırsa kaç grup oluşur?",
+      "a": ["6", "7", "8", "9"],
+      "c": 2,
+      "d": "32 ÷ 4 = 8 grup.",
+      "l": 2
+    },
+    {
+      "id": "cds085",
+      "q": "Bir kitapçı 5 gün boyunca her gün 18 kitap satıyor. Toplam kaç kitap satar?",
+      "a": ["80", "85", "90", "95"],
+      "c": 2,
+      "d": "5 × 18 = 90.",
+      "l": 2
+    },
+    {
+      "id": "cds086",
+      "q": "Bir mağazada 120 tişört vardır. Önce 35, sonra 28 tişört satılırsa kaç tişört kalır?",
+      "a": ["57", "62", "67", "72"],
+      "c": 0,
+      "d": "120 - 35 - 28 = 57.",
+      "l": 2
+    },
+    {
+      "id": "cds087",
+      "q": "Bir öğrenci her gün 12 sayfa kitap okuyor. 7 günde 18 sayfa daha okursa toplam kaç sayfa okur?",
+      "a": ["96", "102", "108", "114"],
+      "c": 1,
+      "d": "7 × 12 = 84. 84 + 18 = 102.",
+      "l": 2
+    },
+    {
+      "id": "cds088",
+      "q": "Bir okulda 8 sınıfın her birinde 25 öğrenci vardır. 16 öğrenci başka okula giderse kaç öğrenci kalır?",
+      "a": ["174", "184", "194", "200"],
+      "c": 1,
+      "d": "8 × 25 = 200. 200 - 16 = 184.",
+      "l": 2
+    },
+    {
+      "id": "cds089",
+      "q": "Bir çiftçi 4 gün boyunca her gün 25 kg elma topluyor. Ayrıca 15 kg daha elma toplarsa toplam kaç kg elma toplamış olur?",
+      "a": ["105", "110", "115", "120"],
+      "c": 2,
+      "d": "4 × 25 = 100. 100 + 15 = 115.",
+      "l": 2
+    },
+    {
+      "id": "cds090",
+      "q": "Bir salonda 9 sıra ve her sırada 14 koltuk vardır. 23 koltuk boşsa kaç koltuk doludur?",
+      "a": ["93", "103", "113", "126"],
+      "c": 1,
+      "d": "9 × 14 = 126. 126 - 23 = 103.",
+      "l": 2
+    },
+    {
+      "id": "cds091",
+      "q": "Bir geziye 3 otobüsle 32'şer öğrenci katılacaktır. 5 öğrenci geziye katılamazsa kaç öğrenci gider?",
+      "a": ["86", "89", "91", "96"],
+      "c": 2,
+      "d": "3 × 32 = 96. 96 - 5 = 91.",
+      "l": 3
+    },
+    {
+      "id": "cds092",
+      "q": "Bir mağaza 4 gün boyunca her gün 35 ürün satıyor. Sonraki gün 28 ürün daha satarsa toplam satış kaç olur?",
+      "a": ["158", "168", "178", "188"],
+      "c": 1,
+      "d": "4 × 35 = 140. 140 + 28 = 168.",
+      "l": 3
+    },
+    {
+      "id": "cds093",
+      "q": "Bir okulda 6 sınıfın her birinde 28 öğrenci vardır. 12 öğrenci yeni kayıt yaptırırsa toplam öğrenci sayısı kaç olur?",
+      "a": ["168", "176", "180", "184"],
+      "c": 2,
+      "d": "6 × 28 = 168. 168 + 12 = 180.",
+      "l": 3
+    },
+    {
+      "id": "cds094",
+      "q": "Bir market 240 yumurtayı 12'li kolilere yerleştiriyor. 5 koli satılırsa kaç yumurta kalır?",
+      "a": ["160", "170", "180", "190"],
+      "c": 2,
+      "d": "5 koli 5 × 12 = 60 yumurta eder. 240 - 60 = 180.",
+      "l": 3
+    },
+    {
+      "id": "cds095",
+      "q": "Bir öğrenci 4 hafta boyunca haftada 45 soru çözüyor. Daha sonra 30 soru daha çözerse toplam kaç soru çözmüş olur?",
+      "a": ["190", "200", "210", "220"],
+      "c": 2,
+      "d": "4 × 45 = 180. 180 + 30 = 210.",
+      "l": 3
+    },
+    {
+      "id": "cds096",
+      "q": "Bir depoda 8 rafın her birinde 36 kutu vardır. 75 kutu gönderilirse depoda kaç kutu kalır?",
+      "a": ["203", "213", "223", "233"],
+      "c": 1,
+      "d": "8 × 36 = 288. 288 - 75 = 213.",
+      "l": 3
+    },
+    {
+      "id": "cds097",
+      "q": "Bir sayının 4 katına 12 eklenince 52 oluyor. Bu sayının 3 katı kaçtır?",
+      "a": ["24", "27", "30", "33"],
+      "c": 2,
+      "d": "52 - 12 = 40. 40 ÷ 4 = 10. Sayının 3 katı 30'dur.",
+      "l": 3
+    },
+    {
+      "id": "cds098",
+      "q": "Bir okulda 7 sınıfın her birinde 24 öğrenci vardır. 8 öğrenci başka okula geçerse okulda kaç öğrenci kalır?",
+      "a": ["152", "158", "160", "168"],
+      "c": 2,
+      "d": "7 × 24 = 168. 168 - 8 = 160.",
+      "l": 3
+    },
+    {
+      "id": "cds099",
+      "q": "Bir manav 5 kasanın her birinde 28 kg portakal bulunduruyor. 46 kg portakal satarsa kaç kg portakal kalır?",
+      "a": ["84", "94", "104", "114"],
+      "c": 1,
+      "d": "5 × 28 = 140. 140 - 46 = 94.",
+      "l": 3
+    },
+    {
+      "id": "cds100",
+      "q": "Bir sayının 3 katı ile 18'in toplamı, sayının 5 katından 6 eksiktir. Sayı kaçtır?",
+      "a": ["10", "11", "12", "13"],
+      "c": 2,
+      "d": "3 kat + 18 = 5 kat - 6. İki kat = 24. Sayı 12'dir.",
+      "l": 3
+    }
+  ]
+}
