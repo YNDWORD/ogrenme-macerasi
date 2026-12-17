@@ -8,57 +8,256 @@
 
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f4ff;color:#29314a}
-header{background:linear-gradient(135deg,#4935a8,#2475c9);color:white;text-align:center;padding:35px 15px 42px;border-radius:0 0 30px 30px}
-header h1{font-size:clamp(27px,5vw,40px);margin:8px}
+
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f4ff;
+ color:#29314a;
+}
+
+header{
+ background:linear-gradient(135deg,#4935a8,#2475c9);
+ color:white;
+ text-align:center;
+ padding:35px 15px 42px;
+ border-radius:0 0 30px 30px;
+}
+
+header h1{
+ font-size:clamp(27px,5vw,40px);
+ margin:8px;
+}
+
 header p{margin:8px}
-main{max-width:1000px;margin:25px auto;padding:0 15px}
-.back{display:inline-block;background:white;padding:12px 17px;border-radius:12px;text-decoration:none;color:#4935a8;font-weight:bold}
-h2{text-align:center;margin:25px 0 8px}
-.subtitle{text-align:center;color:#737b91;margin-bottom:25px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.topic{border:0;border-radius:20px;padding:22px 12px;min-height:155px;cursor:pointer;color:white;text-align:center;box-shadow:0 6px 14px #0002;transition:.2s}
-.topic:hover{transform:translateY(-4px);filter:brightness(1.04)}
+
+main{
+ max-width:1000px;
+ margin:25px auto;
+ padding:0 15px;
+}
+
+.back{
+ display:inline-block;
+ background:white;
+ padding:12px 17px;
+ border-radius:12px;
+ text-decoration:none;
+ color:#4935a8;
+ font-weight:bold;
+}
+
+h2{
+ text-align:center;
+ margin:25px 0 8px;
+}
+
+.subtitle{
+ text-align:center;
+ color:#737b91;
+ margin-bottom:25px;
+}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:16px;
+}
+
+.topic{
+ border:0;
+ border-radius:20px;
+ padding:22px 12px;
+ min-height:155px;
+ cursor:pointer;
+ color:white;
+ text-align:center;
+ box-shadow:0 6px 14px #0002;
+ transition:.2s;
+}
+
+.topic:hover{
+ transform:translateY(-4px);
+ filter:brightness(1.05);
+}
+
 .topic .emoji{font-size:38px}
-.topic h3{font-size:17px;margin:8px 0}
-.topic p{margin:4px;font-size:13px}
-.orange{background:linear-gradient(135deg,#ffad42,#ed762b)}
-.blue{background:linear-gradient(135deg,#39a9e8,#2460b9)}
-.purple{background:linear-gradient(135deg,#9875e8,#6345bd)}
-.green{background:linear-gradient(135deg,#42bd85,#168568)}
-.pink{background:linear-gradient(135deg,#ef7fa5,#c83e82)}
-.gold{background:linear-gradient(135deg,#e9b94d,#b47b22)}
-.teal{background:linear-gradient(135deg,#35b9b3,#188783)}
-.panel{background:white;border-radius:20px;padding:22px;margin-top:22px;box-shadow:0 5px 18px #0000000c}
+
+.topic h3{
+ font-size:17px;
+ margin:8px 0;
+}
+
+.topic p{
+ margin:4px;
+ font-size:13px;
+}
+
+.panel{
+ background:white;
+ border-radius:20px;
+ padding:22px;
+ margin-top:22px;
+ box-shadow:0 5px 18px #0000000c;
+}
+
 .hidden{display:none!important}
-.stats{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:15px 0}
-.stat{background:#f0efff;padding:10px 15px;border-radius:12px;font-weight:bold;font-size:14px}
-.question{font-size:20px;line-height:1.5;font-weight:bold;margin:20px 0}
-.visual{background:#f5f7fc;border-radius:16px;padding:15px;margin:15px 0;text-align:center}
-.visual svg{width:100%;max-width:430px;height:auto}
-.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.answer{padding:15px;border:2px solid #e1e4ef;background:white;border-radius:13px;text-align:left;font-size:16px;cursor:pointer;color:#29314a}
-.answer:hover{border-color:#7664d1;background:#f7f5ff}
+
+.stats{
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ flex-wrap:wrap;
+ margin:15px 0;
+}
+
+.stat{
+ background:#f0efff;
+ padding:10px 15px;
+ border-radius:12px;
+ font-weight:bold;
+ font-size:14px;
+}
+
+.question{
+ font-size:20px;
+ line-height:1.5;
+ font-weight:bold;
+ margin:20px 0;
+}
+
+.visual{
+ background:#f5f7fc;
+ border-radius:16px;
+ padding:15px;
+ margin:15px 0;
+ text-align:center;
+}
+
+.visual svg{
+ width:100%;
+ max-width:430px;
+ height:auto;
+}
+
+.answers{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+
+.answer{
+ padding:15px;
+ border:2px solid #e1e4ef;
+ background:white;
+ border-radius:13px;
+ text-align:left;
+ font-size:16px;
+ cursor:pointer;
+ color:#29314a;
+ min-height:54px;
+}
+
+.answer:hover{
+ border-color:#7664d1;
+ background:#f7f5ff;
+}
+
 .answer:disabled{cursor:default}
-.correct{background:#dff7e8!important;border-color:#2aaf69!important}
-.wrong{background:#ffe4e6!important;border-color:#df5965!important}
-.feedback{padding:15px;border-radius:13px;margin-top:16px;line-height:1.5}
-.good{background:#e1f7e9;color:#17683b}
-.bad{background:#fff0dc;color:#855016}
-.btn{border:0;border-radius:12px;padding:13px 20px;background:#4935a8;color:white;font-size:15px;font-weight:bold;cursor:pointer;margin-top:15px}
+
+.correct{
+ background:#dff7e8!important;
+ border-color:#2aaf69!important;
+}
+
+.wrong{
+ background:#ffe4e6!important;
+ border-color:#df5965!important;
+}
+
+.feedback{
+ padding:15px;
+ border-radius:13px;
+ margin-top:16px;
+ line-height:1.5;
+}
+
+.good{
+ background:#e1f7e9;
+ color:#17683b;
+}
+
+.bad{
+ background:#fff0dc;
+ color:#855016;
+}
+
+.btn{
+ border:0;
+ border-radius:12px;
+ padding:13px 20px;
+ background:#4935a8;
+ color:white;
+ font-size:15px;
+ font-weight:bold;
+ cursor:pointer;
+ margin-top:15px;
+}
+
 .btn:hover{filter:brightness(1.1)}
-.btn.secondary{background:#e9e8f8;color:#4935a8}
-.progress{height:10px;background:#e9eaf2;border-radius:20px;overflow:hidden;margin:12px 0}
-.progress div{height:100%;background:#36b77c;width:0%;transition:.3s}
-.status{padding:14px;border-radius:12px;background:#f0efff;color:#4935a8;text-align:center;margin:15px 0}
-.error{background:#fff0dc;color:#855016}
-footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
-@media(max-width:750px){.grid{grid-template-columns:repeat(2,1fr)}}
+
+.btn.secondary{
+ background:#e9e8f8;
+ color:#4935a8;
+}
+
+.progress{
+ height:10px;
+ background:#e9eaf2;
+ border-radius:20px;
+ overflow:hidden;
+ margin:12px 0;
+}
+
+.progress div{
+ height:100%;
+ background:#36b77c;
+ width:0%;
+ transition:.3s;
+}
+
+.status{
+ padding:14px;
+ border-radius:12px;
+ background:#f0efff;
+ color:#4935a8;
+ text-align:center;
+ margin:15px 0;
+ line-height:1.5;
+}
+
+.status.error{
+ background:#fff0dc;
+ color:#855016;
+}
+
+footer{
+ text-align:center;
+ color:#858ba0;
+ padding:25px;
+ font-size:13px;
+}
+
+@media(max-width:750px){
+ .grid{grid-template-columns:repeat(2,1fr)}
+}
+
 @media(max-width:480px){
  .grid{grid-template-columns:1fr}
  .topic{min-height:120px}
  .answers{grid-template-columns:1fr}
  .question{font-size:18px}
+ .panel{padding:17px}
 }
 </style>
 </head>
@@ -78,14 +277,20 @@ footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
 <section id="home">
 
 <h2>🎯 Bir Konu Seç!</h2>
-<p class="subtitle">Bütün konular açık. İstediğin maceradan başlayabilirsin.</p>
 
-<div id="loadStatus" class="status">📚 Matematik dünyası hazırlanıyor...</div>
+<p class="subtitle">
+Bütün konular açık. İstediğin maceradan başlayabilirsin.
+</p>
+
+<div id="loadStatus" class="status">
+📚 Matematik dünyası hazırlanıyor...
+</div>
 
 <div class="grid" id="topics"></div>
 
 <div class="panel">
 <h3>🏆 Başarı Durumun</h3>
+
 <div class="stats">
 <div class="stat">⭐ Puan: <span id="totalScore">0</span></div>
 <div class="stat">✅ Doğru: <span id="totalCorrect">0</span></div>
@@ -97,7 +302,9 @@ footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
 
 <section id="game" class="hidden">
 
-<button class="btn secondary" onclick="goHome()">← Konulara Dön</button>
+<button class="btn secondary" onclick="goHome()">
+← Konulara Dön
+</button>
 
 <div class="panel">
 
@@ -105,10 +312,14 @@ footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
 
 <div class="stats">
 <div class="stat">⭐ Puan: <span id="score">0</span></div>
-<div class="stat">Soru: <span id="number">1</span>/<span id="count">0</span></div>
+<div class="stat">
+Soru: <span id="number">1</span>/<span id="count">0</span>
+</div>
 </div>
 
-<div class="progress"><div id="bar"></div></div>
+<div class="progress">
+<div id="bar"></div>
+</div>
 
 <div id="question" class="question"></div>
 
@@ -118,7 +329,9 @@ footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
 
 <div id="feedback" class="hidden"></div>
 
-<button id="next" class="btn hidden" onclick="nextQuestion()">Sonraki Soru →</button>
+<button id="next" class="btn hidden" onclick="nextQuestion()">
+Sonraki Soru →
+</button>
 
 </div>
 </section>
@@ -135,9 +348,13 @@ footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
 
 <p id="resultText"></p>
 
-<button class="btn" onclick="restartTopic()">Tekrar Oyna</button>
+<button class="btn" onclick="restartTopic()">
+Tekrar Oyna
+</button>
 
-<button class="btn secondary" onclick="goHome()">Konulara Dön</button>
+<button class="btn secondary" onclick="goHome()">
+Konulara Dön
+</button>
 
 </div>
 </section>
@@ -148,31 +365,36 @@ footer{text-align:center;color:#858ba0;padding:25px;font-size:13px}
 
 <script>
 
-/* ==================================================
+/* =========================================
    MATEMATİK MACERASI
-   Konular ve sorular harici JSON dosyalarından okunur.
-   Yeni konu eklemek için HTML değiştirilmez.
-================================================== */
+   Harici JSON soru havuzu sistemi
+========================================= */
 
-const CONFIG_URL = "matematik/konular.json";
+const CONFIG_URL="matematik/konular.json";
 
-let topics = [];
-let currentTopic = null;
-let currentQuestions = [];
-let currentIndex = 0;
-let score = 0;
-let correct = 0;
-let order = [];
+let topics=[];
+let currentTopic=null;
+let currentQuestions=[];
+let currentIndex=0;
+let score=0;
+let correct=0;
+let order=[];
 
-const topicCache = new Map();
+const topicCache=new Map();
+
+let gameRequest=0;
+
+
+/* =========================================
+   KAYIT SİSTEMİ
+========================================= */
 
 function loadSavedData(){
 
  try{
 
-  const old = JSON.parse(
-   localStorage.getItem("matematikMacerasi") ||
-   "{}"
+  const old=JSON.parse(
+   localStorage.getItem("matematikMacerasi")||"{}"
   );
 
   return {
@@ -180,8 +402,7 @@ function loadSavedData(){
    correct:Number(old.correct)||0,
    done:Number(old.done)||0,
    seen:old.seen && typeof old.seen==="object"
-    ? old.seen
-    : {}
+    ?old.seen:{}
   };
 
  }catch(error){
@@ -197,12 +418,8 @@ function loadSavedData(){
 
 }
 
-let saved = loadSavedData();
+let saved=loadSavedData();
 
-
-/* -------------------------------
-   KAYIT VE PUANLAR
--------------------------------- */
 
 function save(){
 
@@ -226,35 +443,35 @@ function save(){
 }
 
 
-/* -------------------------------
+/* =========================================
    SES EFEKTLERİ
--------------------------------- */
+========================================= */
 
-let audioContext = null;
+let audioContext=null;
 
 function playSound(type){
 
  try{
 
-  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
 
   if(!AudioCtx)return;
 
   if(!audioContext){
-   audioContext = new AudioCtx();
+   audioContext=new AudioCtx();
   }
 
   if(audioContext.state==="suspended"){
    audioContext.resume();
   }
 
-  const oscillator = audioContext.createOscillator();
-  const gain = audioContext.createGain();
+  const oscillator=audioContext.createOscillator();
+  const gain=audioContext.createGain();
 
   oscillator.connect(gain);
   gain.connect(audioContext.destination);
 
-  const now = audioContext.currentTime;
+  const now=audioContext.currentTime;
 
   if(type==="correct"){
 
@@ -305,17 +522,34 @@ function playSound(type){
 }
 
 
-/* -------------------------------
-   JSON DOSYALARINI OKUMA
--------------------------------- */
+/* =========================================
+   JSON OKUMA
+========================================= */
+
+async function fetchJSON(path){
+
+ const response=await fetch(path,{cache:"no-cache"});
+
+ if(!response.ok){
+
+  throw new Error(
+   path+" dosyası bulunamadı. HTTP "+response.status
+  );
+
+ }
+
+ return await response.json();
+
+}
+
 
 function resolveBankPath(file){
 
- if(typeof file!=="string" || !file.trim()){
-  throw new Error("Konu için JSON dosya adı belirtilmemiş.");
+ if(typeof file!=="string"||!file.trim()){
+  throw new Error("Konu JSON dosya adı belirtilmemiş.");
  }
 
- const clean = file.trim();
+ const clean=file.trim();
 
  if(/^https?:\/\//i.test(clean)){
   return clean;
@@ -330,60 +564,55 @@ function resolveBankPath(file){
 }
 
 
-async function fetchJSON(path){
-
- const response = await fetch(path,{cache:"no-cache"});
-
- if(!response.ok){
-  throw new Error(
-   path+" dosyası bulunamadı. HTTP "+response.status
-  );
- }
-
- return await response.json();
-
-}
-
-
-/* -------------------------------
-   KONU LİSTESİNİ YÜKLE
--------------------------------- */
+/* =========================================
+   KONULARI YÜKLE
+========================================= */
 
 async function loadTopics(){
 
- const status = document.getElementById("loadStatus");
- const container = document.getElementById("topics");
+ const status=document.getElementById("loadStatus");
 
  try{
 
-  const config = await fetchJSON(CONFIG_URL);
+  const config=await fetchJSON(CONFIG_URL);
 
-  const list = Array.isArray(config)
-   ? config
-   : config.topics;
+  const list=Array.isArray(config)
+   ?config
+   :config.topics;
 
-  if(!Array.isArray(list) || list.length===0){
+  if(!Array.isArray(list)||list.length===0){
    throw new Error("konular.json içinde topics listesi bulunamadı.");
   }
 
-  topics = list.map((item,index)=>({
+  const ids=new Set();
 
-   id:String(item.id || "konu-"+(index+1)),
+  topics=list.map((item,index)=>{
 
-   name:String(item.title || item.name || "İsimsiz Konu"),
+   const id=String(item.id||"konu-"+(index+1));
 
-   emoji:String(item.icon || item.emoji || "📘"),
+   if(ids.has(id)){
+    throw new Error("Tekrarlanan konu ID'si: "+id);
+   }
 
-   color:String(item.color || "blue"),
+   ids.add(id);
 
-   file:resolveBankPath(
-    item.file ||
-    (typeof item.target==="string" && item.target.endsWith(".json")
-     ? item.target
-     : "")
-   )
+   return {
 
-  }));
+    id:id,
+
+    name:String(item.title||item.name||"İsimsiz Konu"),
+
+    emoji:String(item.icon||item.emoji||"📘"),
+
+    color:String(item.color||"#4935A8"),
+
+    file:resolveBankPath(item.file),
+
+    target:Number(item.target)||0
+
+   };
+
+  });
 
   renderTopics();
 
@@ -393,11 +622,10 @@ async function loadTopics(){
 
   console.error(error);
 
-  status.textContent =
+  status.textContent=
    "⚠️ Konular yüklenemedi: "+error.message+
    " Lütfen matematik/konular.json dosyasını kontrol et.";
 
-  status.classList.remove("hidden");
   status.classList.add("error");
 
  }
@@ -405,9 +633,9 @@ async function loadTopics(){
 }
 
 
-/* -------------------------------
-   SORU BANKASINI YÜKLE
--------------------------------- */
+/* =========================================
+   SORU HAVUZUNU YÜKLE
+========================================= */
 
 async function loadQuestionBank(topic){
 
@@ -415,7 +643,7 @@ async function loadQuestionBank(topic){
   return topicCache.get(topic.id);
  }
 
- const bank = await fetchJSON(topic.file);
+ const bank=await fetchJSON(topic.file);
 
  let rawQuestions;
 
@@ -431,56 +659,63 @@ async function loadQuestionBank(topic){
   throw new Error(topic.name+" dosyasında soru listesi bulunamadı.");
  }
 
- const questions = rawQuestions.map((raw,index)=>{
+ const questions=rawQuestions.map((raw,index)=>{
 
-  const text = raw.q ?? raw.question ?? raw.text;
-  const answers = raw.a ?? raw.options ?? raw.answers;
+  const text=raw.q??raw.question??raw.text;
 
-  let answerIndex = raw.c ?? raw.correctIndex ?? raw.answerIndex;
+  const answers=raw.a??raw.options??raw.answers;
+
+  let answerIndex=raw.c??raw.correctIndex??raw.answerIndex;
 
   if(typeof answerIndex==="string"){
 
    const letter=answerIndex.trim().toUpperCase();
 
    if(/^[A-F]$/.test(letter)){
+
     answerIndex=letter.charCodeAt(0)-65;
-   }else if(Array.isArray(answers) && answers.includes(answerIndex)){
+
+   }else if(Array.isArray(answers)&&answers.includes(answerIndex)){
+
     answerIndex=answers.indexOf(answerIndex);
+
    }else{
+
     answerIndex=Number(answerIndex);
+
    }
 
   }
 
-  const difficulty = Number(raw.l ?? raw.level ?? 2);
+  const difficulty=Number(raw.l??raw.level??2);
 
   return {
 
-   id:String(raw.id || topic.id+"-"+(index+1)),
+   id:String(raw.id||topic.id+"-"+(index+1)),
 
-   q:String(text ?? ""),
+   q:String(text??""),
 
    a:Array.isArray(answers)
-    ? answers.map(x=>String(x))
-    : [],
+    ?answers.map(x=>String(x))
+    :[],
 
    c:Number(answerIndex),
 
-   d:String(raw.d ?? raw.explanation ?? ""),
+   d:String(raw.d??raw.explanation??""),
 
-   l:[1,2,3].includes(difficulty) ? difficulty : 2,
+   l:[1,2,3].includes(difficulty)?difficulty:2,
 
-   v:raw.v ?? raw.visual ?? null
+   v:raw.v??raw.visual??null
 
   };
 
  }).filter(question=>{
 
-  const valid =
-   question.q.trim()!=="" &&
-   question.a.length>=2 &&
-   Number.isInteger(question.c) &&
-   question.c>=0 &&
+  const valid=
+   question.q.trim()!==""&&
+   question.a.length>=2&&
+   Number.isInteger(question.c)&&
+   question.c>=0&&
    question.c<question.a.length;
 
   if(!valid){
@@ -492,10 +727,10 @@ async function loadQuestionBank(topic){
  });
 
  if(questions.length===0){
-  throw new Error(topic.name+" soru dosyasında kullanılabilir soru bulunamadı.");
+  throw new Error(topic.name+" soru dosyasında geçerli soru bulunamadı.");
  }
 
- const ids = questions.map(q=>q.id);
+ const ids=questions.map(q=>q.id);
 
  if(new Set(ids).size!==ids.length){
   throw new Error(topic.name+" soru dosyasında tekrarlanan soru ID'si var.");
@@ -508,9 +743,10 @@ async function loadQuestionBank(topic){
 }
 
 
-/* -------------------------------
+/* =========================================
    KONU KARTLARI
--------------------------------- */
+   HEX RENK DESTEĞİ
+========================================= */
 
 function renderTopics(){
 
@@ -522,8 +758,15 @@ function renderTopics(){
 
   const button=document.createElement("button");
 
-  button.className="topic "+topic.color;
+  button.className="topic";
   button.type="button";
+
+  button.style.background=
+   "linear-gradient(135deg,"+
+   "color-mix(in srgb,"+topic.color+" 75%,white),"+
+   "color-mix(in srgb,"+topic.color+" 75%,black))";
+
+  button.style.backgroundColor=topic.color;
 
   const emoji=document.createElement("div");
   emoji.className="emoji";
@@ -533,7 +776,10 @@ function renderTopics(){
   title.textContent=topic.name;
 
   const info=document.createElement("p");
-  info.textContent="Soru havuzunu keşfet! • Orta → Zor";
+
+  info.textContent=topic.target
+   ?topic.target+" soru hedefi • Maceraya Başla!"
+   :"Soru havuzunu keşfet!";
 
   button.append(emoji,title,info);
 
@@ -548,11 +794,10 @@ function renderTopics(){
 }
 
 
-/* -------------------------------
+/* =========================================
    SORULARI KARIŞTIR
-   Önce orta, sonra orta-zor, sonra zor.
-   Zorluk seviyesi öğrenciye gösterilmez.
--------------------------------- */
+   ORTA → ORTA-ZOR → ZOR
+========================================= */
 
 function shuffle(array){
 
@@ -574,7 +819,9 @@ function shuffle(array){
 function arrangeQuestions(questions){
 
  const medium=shuffle(questions.filter(q=>q.l===1));
+
  const mediumHard=shuffle(questions.filter(q=>q.l===2));
+
  const hard=shuffle(questions.filter(q=>q.l===3));
 
  return [...medium,...mediumHard,...hard];
@@ -582,15 +829,17 @@ function arrangeQuestions(questions){
 }
 
 
-/* -------------------------------
+/* =========================================
    OYUNU BAŞLAT
--------------------------------- */
+========================================= */
 
 async function startTopic(id){
 
  const topic=topics.find(t=>t.id===id);
 
  if(!topic)return;
+
+ const requestId=++gameRequest;
 
  currentTopic=topic;
 
@@ -605,19 +854,24 @@ async function startTopic(id){
   "Sorular hazırlanıyor...";
 
  document.getElementById("answers").innerHTML="";
+
+ document.getElementById("visual").classList.add("hidden");
+
  document.getElementById("feedback").className="hidden";
+
  document.getElementById("next").classList.add("hidden");
 
  try{
 
   const allQuestions=await loadQuestionBank(topic);
 
-  // Daha önce cevaplanan sorular tekrar gösterilmez.
-  const seen=new Set(saved.seen[topic.id] || []);
+  if(requestId!==gameRequest)return;
+
+  const seen=new Set(saved.seen[topic.id]||[]);
 
   let available=allQuestions.filter(q=>!seen.has(q.id));
 
-  // Havuzdaki bütün sorular bitince yeni tur başlatılır.
+  // Bütün sorular bitince yeni tur başlar.
   if(available.length===0){
 
    saved.seen[topic.id]=[];
@@ -642,6 +896,8 @@ async function startTopic(id){
 
  }catch(error){
 
+  if(requestId!==gameRequest)return;
+
   console.error(error);
 
   document.getElementById("question").textContent=
@@ -649,14 +905,16 @@ async function startTopic(id){
 
   document.getElementById("answers").innerHTML="";
 
+  document.getElementById("visual").classList.add("hidden");
+
  }
 
 }
 
 
-/* -------------------------------
+/* =========================================
    SORUYU GÖSTER
--------------------------------- */
+========================================= */
 
 function showQuestion(){
 
@@ -675,7 +933,7 @@ function showQuestion(){
 
  const visual=document.getElementById("visual");
 
- if(typeof q.v==="string" && q.v.trim().startsWith("<svg")){
+ if(typeof q.v==="string"&&q.v.trim().startsWith("<svg")){
 
   visual.innerHTML=q.v;
   visual.classList.remove("hidden");
@@ -711,15 +969,12 @@ function showQuestion(){
 
  document.getElementById("next").classList.add("hidden");
 
- document.getElementById("bar").style.width=
-  (currentIndex/order.length*100)+"%";
-
 }
 
 
-/* -------------------------------
+/* =========================================
    CEVABI KONTROL ET
--------------------------------- */
+========================================= */
 
 function choose(index){
 
@@ -739,7 +994,7 @@ function choose(index){
    button.classList.add("correct");
   }
 
-  if(i===index && index!==q.c){
+  if(i===index&&index!==q.c){
    button.classList.add("wrong");
   }
 
@@ -750,6 +1005,7 @@ function choose(index){
  fb.innerHTML="";
 
  const heading=document.createElement("strong");
+
  const explanation=document.createElement("div");
 
  explanation.style.marginTop="7px";
@@ -778,11 +1034,11 @@ function choose(index){
 
  }
 
- explanation.textContent=q.d || "";
+ explanation.textContent=q.d||"";
 
  fb.append(heading,explanation);
 
- // Çözülen soruyu kayıt altına al.
+ // Soruyu cevaplandığı anda kaydet.
  if(!saved.seen[currentTopic.id]){
   saved.seen[currentTopic.id]=[];
  }
@@ -806,15 +1062,15 @@ function choose(index){
 
  next.textContent=
   currentIndex===order.length-1
-   ? "Sonuçları Gör 🏆"
-   : "Sonraki Soru →";
+   ?"Sonuçları Gör 🏆"
+   :"Sonraki Soru →";
 
 }
 
 
-/* -------------------------------
+/* =========================================
    SONRAKİ SORU
--------------------------------- */
+========================================= */
 
 function nextQuestion(){
 
@@ -833,9 +1089,9 @@ function nextQuestion(){
 }
 
 
-/* -------------------------------
+/* =========================================
    SONUÇ EKRANI
--------------------------------- */
+========================================= */
 
 function finish(){
 
@@ -857,9 +1113,9 @@ function finish(){
 }
 
 
-/* -------------------------------
+/* =========================================
    TEKRAR OYNA
--------------------------------- */
+========================================= */
 
 function restartTopic(){
 
@@ -870,11 +1126,13 @@ function restartTopic(){
 }
 
 
-/* -------------------------------
+/* =========================================
    ANA EKRANA DÖN
--------------------------------- */
+========================================= */
 
 function goHome(){
+
+ gameRequest++;
 
  document.getElementById("game").classList.add("hidden");
 
@@ -887,11 +1145,12 @@ function goHome(){
 }
 
 
-/* -------------------------------
-   BAŞLAT
--------------------------------- */
+/* =========================================
+   SİSTEMİ BAŞLAT
+========================================= */
 
 save();
+
 loadTopics();
 
 </script>
