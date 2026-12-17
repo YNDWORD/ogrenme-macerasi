@@ -1,1 +1,398 @@
-
+{
+  "name": "Medeniyetlerin Şifreleri",
+  "color": "orange",
+  "questions": [
+    {
+      "topic": "Sümerler",
+      "level": "Orta",
+      "q": "Tarihte bilinen ilk yazı örneklerini geliştiren uygarlık hangisidir?",
+      "options": ["Hititler", "Sümerler", "Lidyalılar", "İyonyalılar"],
+      "answer": 1,
+      "explanation": "Sümerler, Mezopotamya'da çivi yazısını geliştirerek yazılı tarihin başlamasında önemli rol oynamıştır."
+    },
+    {
+      "topic": "Sümerler",
+      "level": "Orta",
+      "q": "Sümerlerin geliştirdiği yazı sistemi nasıl adlandırılır?",
+      "options": ["Hiyeroglif", "Latin alfabesi", "Çivi yazısı", "Kiril alfabesi"],
+      "answer": 2,
+      "explanation": "Sümerler, kil tabletler üzerine çivi biçiminde işaretler kullanarak yazı yazmıştır."
+    },
+    {
+      "topic": "Sümerler",
+      "level": "Orta",
+      "q": "Sümer şehirlerinin her birinin kendi yöneticisine sahip olması aşağıdakilerden hangisini gösterir?",
+      "options": ["Şehir devletleri hâlinde örgütlendiklerini", "Tek bir dünya devleti kurduklarını", "Demokratik seçimlerle yönetildiklerini", "Sürekli göçebe yaşadıklarını"],
+      "answer": 0,
+      "explanation": "Sümerler, Ur, Uruk ve Lagaş gibi bağımsız şehir devletleri hâlinde yaşamıştır."
+    },
+    {
+      "topic": "Babiller",
+      "level": "Orta",
+      "q": "Hammurabi Kanunları hangi uygarlığa aittir?",
+      "options": ["Lidyalılar", "İyonyalılar", "Sümerler", "Babiller"],
+      "answer": 3,
+      "explanation": "Babil Kralı Hammurabi tarafından hazırlatılan kanunlar, Mezopotamya hukuk tarihinin önemli örneklerindendir."
+    },
+    {
+      "topic": "Asurlular",
+      "level": "Orta",
+      "q": "Asurlu tüccarların Anadolu'da ticaret merkezleri kurduğu önemli yerleşim yeri hangisidir?",
+      "options": ["Truva", "Kültepe", "Efes", "Hattuşa"],
+      "answer": 1,
+      "explanation": "Asurlu tüccarlar, Kültepe gibi merkezlerde ticaret yapmış ve yazılı belgeler bırakmıştır."
+    },
+    {
+      "topic": "Hititler",
+      "level": "Orta",
+      "q": "Hitit Devleti'nin başkenti aşağıdakilerden hangisidir?",
+      "options": ["Hattuşa", "Babil", "Uruk", "Sard"],
+      "answer": 0,
+      "explanation": "Hattuşa, Hitit Devleti'nin başkenti ve önemli bir siyasi merkezidir."
+    },
+    {
+      "topic": "Lidyalılar",
+      "level": "Orta",
+      "q": "Tarihte madeni parayı ilk kullanan uygarlıklardan biri olarak bilinen uygarlık hangisidir?",
+      "options": ["Hititler", "Babiller", "Lidyalılar", "Sümerler"],
+      "answer": 2,
+      "explanation": "Lidyalılar, madeni paranın kullanılmasında öncü uygarlıklardan biri olmuştur."
+    },
+    {
+      "topic": "İyonyalılar",
+      "level": "Orta",
+      "q": "İyonyalılar özellikle hangi alandaki çalışmalarıyla tanınmıştır?",
+      "options": ["Matbaanın icadı", "Buharlı makineler", "Modern otomobil üretimi", "Bilim ve düşünce"],
+      "answer": 3,
+      "explanation": "İyonya'da doğayı ve evreni akıl yoluyla açıklamaya çalışan bilim insanları ve düşünürler yetişmiştir."
+    },
+    {
+      "topic": "Sümerler",
+      "level": "Orta",
+      "q": "Sümerlerin yazıyı geliştirmesinde aşağıdakilerden hangisinin etkili olduğu düşünülebilir?",
+      "options": ["Ticaret ve ürün kayıtlarını tutma ihtiyacı", "Uçak yolculuklarını planlama", "Elektrik üretimini kaydetme", "Modern okul sistemini oluşturma"],
+      "answer": 0,
+      "explanation": "Ürün, vergi ve ticaret kayıtlarını tutma ihtiyacı yazının gelişmesinde etkili olmuştur."
+    },
+    {
+      "topic": "Babiller",
+      "level": "Orta",
+      "q": "Hammurabi Kanunları'nın hazırlanması öncelikle hangi ihtiyacı karşılamaya yöneliktir?",
+      "options": ["Deniz yolculuklarını artırmak", "Toplumda düzen ve hukuk kuralları oluşturmak", "Yeni tarım ürünleri yetiştirmek", "Ticaret gemileri yapmak"],
+      "answer": 1,
+      "explanation": "Kanunlar, toplumdaki anlaşmazlıkları ve suçları belirli kurallara göre düzenlemeyi amaçlamıştır."
+    },
+    {
+      "topic": "Asurlular",
+      "level": "Orta",
+      "q": "Asurlu tüccarların Anadolu'ya yazılı belgeler getirmesi hangi gelişme açısından önemlidir?",
+      "options": ["Anadolu'da tarımın sona ermesi", "Demir yollarının kurulması", "Anadolu'da yazılı belgelerin kullanılmaya başlanması", "Matbaanın bulunması"],
+      "answer": 2,
+      "explanation": "Asurlu tüccarların getirdiği çivi yazılı tabletler, Anadolu'da yazılı tarih döneminin başlamasında etkili olmuştur."
+    },
+    {
+      "topic": "Hititler",
+      "level": "Orta",
+      "q": "Hititlerin yıllıklarında kralların yaptığı seferleri ve önemli olayları kaydetmesi hangi anlayışı gösterir?",
+      "options": ["Geçmiş olayları kayıt altına alma", "Yalnızca masal anlatma", "Ticaret parası basma", "Deniz taşımacılığını geliştirme"],
+      "answer": 0,
+      "explanation": "Hitit yıllıkları, kralların faaliyetlerini ve önemli olayları kaydederek tarihî bilgi bırakmıştır."
+    },
+    {
+      "topic": "Lidyalılar",
+      "level": "Orta",
+      "q": "Paranın kullanılmaya başlanması ticareti nasıl etkilemiştir?",
+      "options": ["Ticaretin tamamen durmasına neden olmuştur", "Ürünlerin değerini belirlemeyi imkânsızlaştırmıştır", "Alışverişte takası zorunlu hâle getirmiştir", "Alışverişi kolaylaştırmıştır"],
+      "answer": 3,
+      "explanation": "Para, malların değerini karşılaştırmayı ve alışveriş yapmayı kolaylaştırmıştır."
+    },
+    {
+      "topic": "İyonyalılar",
+      "level": "Orta",
+      "q": "İyonyalı düşünürlerin doğa olaylarını akıl yoluyla açıklamaya çalışması hangi alanın gelişmesine katkı sağlamıştır?",
+      "options": ["Sadece el sanatlarının", "Bilimsel düşüncenin", "Modern sanayinin", "Matbaanın"],
+      "answer": 1,
+      "explanation": "Gözlem ve akıl yürütmeye dayalı açıklamalar, bilimsel düşüncenin gelişmesine katkı sağlamıştır."
+    },
+    {
+      "topic": "Mezopotamya Uygarlıkları",
+      "level": "Orta",
+      "q": "Sümerler ve Babiller gibi uygarlıkların geliştiği Mezopotamya'nın verimli topraklara sahip olması hangi faaliyeti desteklemiştir?",
+      "options": ["Tarım", "Kutba yolculuk", "Buzul araştırmaları", "Modern sanayi"],
+      "answer": 0,
+      "explanation": "Fırat ve Dicle nehirleri çevresindeki verimli topraklar tarımsal üretimi desteklemiştir."
+    },
+    {
+      "topic": "Sümerler",
+      "level": "Orta-Üst",
+      "q": "Sümerlerin kil tabletler üzerine yazı yazması, yazının günümüze ulaşmasını nasıl sağlamıştır?",
+      "options": ["Tabletlerin kâğıda dönüşmesini sağlayarak", "Yazıların yalnızca sözlü aktarılmasını sağlayarak", "Kil tabletlerin dayanıklı koşullarda korunabilmesi sayesinde", "Yazının taşınmasını imkânsız hâle getirerek"],
+      "answer": 2,
+      "explanation": "Kil tabletler uygun koşullarda binlerce yıl korunabilmiş ve geçmişten yazılı belgeler kalmasını sağlamıştır."
+    },
+    {
+      "topic": "Sümerler",
+      "level": "Orta-Üst",
+      "q": "Sümerlerin tapınaklarına ve yönetim merkezlerine ilişkin kalıntılar, bu uygarlık hakkında hangi konuda bilgi verebilir?",
+      "options": ["Modern ulaşım sistemleri", "İnançları ve toplumsal örgütlenmeleri", "Günümüzdeki nüfusları", "Sanayi üretim miktarları"],
+      "answer": 1,
+      "explanation": "Yapılar, geçmiş toplumların inançları, yönetimleri ve toplumsal yaşamları hakkında bilgi sağlayabilir."
+    },
+    {
+      "topic": "Babiller",
+      "level": "Orta-Üst",
+      "q": "Hammurabi Kanunları'nın taş bir stel üzerine yazılması neyi amaçlamış olabilir?",
+      "options": ["Kanunları görünür ve kalıcı hâle getirmek", "Ticaret gemilerini yönlendirmek", "Tarım alanlarını sulamak", "Yalnızca kralın okuyabileceği gizli belgeler hazırlamak"],
+      "answer": 0,
+      "explanation": "Kanunların taş üzerine yazılması, kuralların kalıcı biçimde kaydedilmesine yardımcı olmuştur."
+    },
+    {
+      "topic": "Babiller",
+      "level": "Orta-Üst",
+      "q": "Hammurabi Kanunları'nda suçlara karşılık cezaların belirlenmiş olması hangi kavramla ilişkilidir?",
+      "options": ["Göçebelik", "Denizcilik", "Sanayileşme", "Hukuk"],
+      "answer": 3,
+      "explanation": "Yazılı kanunlar, toplumda hangi davranışların suç sayıldığını ve bunların karşılığını belirleyen hukuk kurallarıdır."
+    },
+    {
+      "topic": "Asurlular",
+      "level": "Orta-Üst",
+      "q": "Kültepe'de bulunan Asur ticaret tabletleri hangi bilgileri içerebilir?",
+      "options": ["Uzay araştırmalarını", "Borç, alışveriş ve ticaret kayıtlarını", "Modern seçim sonuçlarını", "Buharlı makinelerin çalışma şeklini"],
+      "answer": 1,
+      "explanation": "Tabletlerde alışveriş, borç, anlaşma ve ticari faaliyetlerle ilgili kayıtlar bulunmuştur."
+    },
+    {
+      "topic": "Asurlular",
+      "level": "Orta-Üst",
+      "q": "Asurlu tüccarların farklı bölgeler arasında ticaret yapması aşağıdakilerden hangisini geliştirmiştir?",
+      "options": ["Toplumlar arasındaki ekonomik ve kültürel ilişkileri", "Bütün şehirlerin birbirinden kopmasını", "Yazılı belgelerin ortadan kalkmasını", "Tarım faaliyetlerinin tamamen sona ermesini"],
+      "answer": 0,
+      "explanation": "Ticaret, farklı bölgelerde yaşayan insanların mal ve bilgi alışverişinde bulunmasına katkı sağlamıştır."
+    },
+    {
+      "topic": "Hititler",
+      "level": "Orta-Üst",
+      "q": "Hititlerin krallarının faaliyetlerini yıllıklara kaydetmesi günümüz tarihçilerine hangi imkânı sağlar?",
+      "options": ["Gelecekteki olayları kesin olarak bilme", "Bütün tarihî olayları tek kaynaktan öğrenme", "Geçmişte yaşanan siyasi ve askerî olayları inceleme", "Hititlerin kullandığı bütün dilleri çözme"],
+      "answer": 2,
+      "explanation": "Hitit yıllıkları, dönemin siyasi ve askerî olaylarını anlamamıza yardımcı olan yazılı kaynaklardır."
+    },
+    {
+      "topic": "Hititler",
+      "level": "Orta-Üst",
+      "q": "Hititler ile Mısırlılar arasında yapılan Kadeş Antlaşması neden önemlidir?",
+      "options": ["İlk madeni paranın basılmasını sağlamıştır", "İki uygarlık arasında barış ve ilişkiler açısından önemli bir belge olmuştur", "Çivi yazısının bulunmasını sağlamıştır", "Anadolu'da ilk tarım faaliyetini başlatmıştır"],
+      "answer": 1,
+      "explanation": "Kadeş Antlaşması, Hititler ve Mısırlılar arasında yapılan önemli bir barış antlaşmasıdır."
+    },
+    {
+      "topic": "Lidyalılar",
+      "level": "Orta-Üst",
+      "q": "Lidyalıların ticarette parayı kullanması aşağıdakilerden hangisini kolaylaştırmıştır?",
+      "options": ["Ürünlerin değerini karşılaştırmayı ve alışverişi", "Üretimin tamamen sona ermesini", "Ticaret yollarının kapanmasını", "Bütün malların aynı değerde olmasını"],
+      "answer": 0,
+      "explanation": "Para, alışverişte ortak bir değer ölçüsü oluşturarak ticaretin kolaylaşmasına katkıda bulunmuştur."
+    },
+    {
+      "topic": "Lidyalılar",
+      "level": "Orta-Üst",
+      "q": "Lidyalıların ticaret yolları üzerinde bulunması hangi faaliyetin gelişmesini desteklemiştir?",
+      "options": ["Buzul taşımacılığı", "Uzay ticareti", "Kutup araştırmaları", "Bölgeler arası mal alışverişi"],
+      "answer": 3,
+      "explanation": "Ticaret yolları üzerindeki konum, farklı bölgeler arasında mal alışverişini desteklemiştir."
+    },
+    {
+      "topic": "İyonyalılar",
+      "level": "Orta-Üst",
+      "q": "İyonya'da Thales gibi düşünürlerin doğa olaylarını araştırması hangi yaklaşımın örneğidir?",
+      "options": ["Olayları yalnızca efsanelerle açıklamak", "Gözlem ve akıl yoluyla açıklama aramak", "Bilimsel araştırmaları yasaklamak", "Bütün bilgileri sözlü aktarmak"],
+      "answer": 1,
+      "explanation": "Thales gibi düşünürler doğayı akıl yoluyla açıklamaya çalışarak bilimsel düşünceye katkıda bulunmuştur."
+    },
+    {
+      "topic": "İyonyalılar",
+      "level": "Orta-Üst",
+      "q": "İyonya'daki şehirlerin deniz ticareti ve farklı kültürlerle ilişkileri hangi gelişmeye katkı sağlamış olabilir?",
+      "options": ["Bilgi ve düşüncelerin yayılmasına", "Bütün şehirlerin aynı anda terk edilmesine", "Yazının tamamen unutulmasına", "Tarımın yasaklanmasına"],
+      "answer": 0,
+      "explanation": "Ticaret ve kültürel etkileşim, farklı düşüncelerin ve bilgilerin yayılmasına yardımcı olmuştur."
+    },
+    {
+      "topic": "Mezopotamya Uygarlıkları",
+      "level": "Orta-Üst",
+      "q": "Mezopotamya'da farklı uygarlıkların kurulup gelişmesinde nehirlerin etkisi aşağıdakilerden hangisidir?",
+      "options": ["Bölgeyi tamamen yaşanmaz hâle getirmeleri", "İnsanların tarım yapmasını engellemeleri", "Su ve verimli toprak sağlayarak yerleşimi desteklemeleri", "Deniz ulaşımını zorunlu kılmaları"],
+      "answer": 2,
+      "explanation": "Fırat ve Dicle nehirleri su ihtiyacını karşılamış ve tarımsal üretimi desteklemiştir."
+    },
+    {
+      "topic": "Sümerler",
+      "level": "Orta-Üst",
+      "q": "Sümerlerin matematik ve astronomi alanındaki çalışmaları hangi ihtiyacın karşılanmasına da yardımcı olmuş olabilir?",
+      "options": ["Modern uçakların tasarlanmasına", "Takvim ve zaman hesaplamalarına", "Elektrikli araçların üretilmesine", "Matbaanın kurulmasına"],
+      "answer": 1,
+      "explanation": "Matematik ve gökyüzü gözlemleri, zamanı ve takvimleri hesaplamada kullanılabilmiştir."
+    },
+    {
+      "topic": "Hititler",
+      "level": "Orta-Üst",
+      "q": "Hititlerin farklı toplumlarla antlaşmalar yapması devletler arası ilişkiler açısından neyi gösterir?",
+      "options": ["Diplomasi ve anlaşma yöntemlerinden yararlandıklarını", "Hiçbir devletle ilişki kurmadıklarını", "Ticaretin tamamen yasaklandığını", "Yazılı belgeleri kullanmadıklarını"],
+      "answer": 0,
+      "explanation": "Antlaşmalar, devletlerin sorunları çözmek ve ilişkilerini düzenlemek için diplomasi yöntemini kullandığını gösterir."
+    },
+    {
+      "topic": "Asurlular",
+      "level": "Orta-Üst",
+      "q": "Asurluların Anadolu'da ticaret yaparken çivi yazılı tabletler kullanması hangi iki alanın ilişkisini gösterir?",
+      "options": ["Spor ve müzik", "Mimari ve tiyatro", "Astronomi ve resim", "Ticaret ve yazı"],
+      "answer": 3,
+      "explanation": "Ticari işlemlerin tabletlerle kaydedilmesi, yazının ekonomik yaşamda kullanıldığını gösterir."
+    },
+    {
+      "topic": "Lidyalılar",
+      "level": "Orta-Üst",
+      "q": "Takas yönteminde iki kişinin ihtiyaç duyduğu malları doğrudan değiştirmesi gerekir. Para kullanımı bu sorunu nasıl azaltmıştır?",
+      "options": ["Her malın ücretsiz olmasını sağlayarak", "Alışveriş için ortak bir değer aracı sunarak", "Ürünlerin üretilmesini engelleyerek", "Ticareti yalnızca yöneticilere bırakarak"],
+      "answer": 1,
+      "explanation": "Para, karşılıklı ihtiyaçların aynı anda uyuşması zorunluluğunu azaltarak alışverişi kolaylaştırmıştır."
+    },
+    {
+      "topic": "İyonyalılar",
+      "level": "Orta-Üst",
+      "q": "İyonya'da bilimsel düşüncenin gelişmesinde farklı toplumlarla etkileşimin etkisi ne olabilir?",
+      "options": ["Yeni bilgilere ulaşmayı ve farklı fikirleri tartışmayı kolaylaştırması", "Bilgi alışverişini tamamen durdurması", "Araştırma yapmayı yasaklaması", "Bütün düşünürlerin aynı görüşte olmasını sağlaması"],
+      "answer": 0,
+      "explanation": "Farklı kültürlerle kurulan ilişkiler, bilgi ve düşüncelerin karşılaşmasına ve gelişmesine katkı sağlamıştır."
+    },
+    {
+      "topic": "Yazının Gelişimi",
+      "level": "Zor",
+      "q": "Bir araştırmacı Sümerlere ait kil tabletlerde ürün miktarları ve alışveriş kayıtları buluyor. Bu belgelerden hangi sonuca ulaşmak daha doğrudur?",
+      "options": ["Sümerlerin yalnızca savaşla uğraştığına", "Sümerlerin modern bankalar kurduğuna", "Yazının ekonomik faaliyetlerin kaydedilmesinde kullanıldığına", "Bütün Sümer halkının yazı yazabildiğine"],
+      "answer": 2,
+      "explanation": "Ticari kayıtlar, yazının ekonomik faaliyetleri düzenlemek ve bilgileri saklamak için kullanıldığını gösterir."
+    },
+    {
+      "topic": "Babiller",
+      "level": "Zor",
+      "q": "Hammurabi Kanunları'nın günümüze ulaşması tarih araştırmaları açısından neden değerlidir?",
+      "options": ["Babil'deki bütün insanların yaşamını eksiksiz anlatması", "Günümüzdeki tüm hukuk sistemlerinin aynısı olması", "Yalnızca savaşların tarihini göstermesi", "Dönemin hukuk anlayışı ve toplumsal düzeni hakkında bilgi vermesi"],
+      "answer": 3,
+      "explanation": "Kanunlar, Babil toplumunda suç, ceza ve toplumsal düzen anlayışının incelenmesini sağlar."
+    },
+    {
+      "topic": "Asurlular",
+      "level": "Zor",
+      "q": "Kültepe'de bulunan bir tablette bir tüccarın başka bir kişiye borç verdiği yazmaktadır. Bu belge hangi konuda kanıt oluşturur?",
+      "options": ["Anadolu'da modern bankaların bulunduğuna", "Ticari ilişkilerde borç ve anlaşmaların kaydedildiğine", "Bütün insanların aynı mesleği yaptığına", "Ticaretin yalnızca takasla yapıldığına"],
+      "answer": 1,
+      "explanation": "Borç kayıtları, ticaretin belirli kurallar ve yazılı anlaşmalarla yürütülebildiğini gösterir."
+    },
+    {
+      "topic": "Hititler",
+      "level": "Zor",
+      "q": "Hitit yıllıklarında kralın başarılarının yanı sıra başarısızlıklarının da kaydedilmesi neden önemlidir?",
+      "options": ["Tarihî olayların daha gerçekçi değerlendirilmesine katkı sağlaması", "Yıllıkların yalnızca masal olduğunu göstermesi", "Bütün olayların değiştirildiğini kanıtlaması", "Tarih araştırmalarını gereksiz hâle getirmesi"],
+      "answer": 0,
+      "explanation": "Başarı ve başarısızlıkların birlikte kaydedilmesi, geçmiş olayların daha dengeli değerlendirilmesine yardımcı olur."
+    },
+    {
+      "topic": "Kadeş Antlaşması",
+      "level": "Zor",
+      "q": "Kadeş Antlaşması'nın yazılı olarak düzenlenmiş olması günümüz tarihçileri için neden önemlidir?",
+      "options": ["Antlaşmanın bütün ayrıntılarının günümüzde hâlâ değişmeden uygulandığını gösterdiği için", "Hititlerin yazıyı ilk kez bu antlaşmada bulduğunu kanıtladığı için", "Geçmiş devletler arasındaki diplomatik ilişkiler hakkında doğrudan kanıt sunduğu için", "Anadolu'da paranın ilk kez kullanıldığını gösterdiği için"],
+      "answer": 2,
+      "explanation": "Yazılı antlaşmalar, devletler arasındaki ilişkilerin ve diplomasi anlayışının incelenmesine yardımcı olur."
+    },
+    {
+      "topic": "Lidyalılar",
+      "level": "Zor",
+      "q": "Lidyalıların para kullanmasıyla ticaretin kolaylaşması aşağıdaki gelişmelerden hangisini desteklemiş olabilir?",
+      "options": ["Üretimin tamamen durmasını", "Takasın bütün toplumlarda zorunlu olmasını", "Ticaret yollarının ortadan kalkmasını", "Alışverişin daha geniş bölgelerde yapılmasını"],
+      "answer": 3,
+      "explanation": "Ortak bir değer aracı olan para, farklı bölgelerdeki insanlar arasında alışverişi kolaylaştırmıştır."
+    },
+    {
+      "topic": "İyonyalılar",
+      "level": "Zor",
+      "q": "Bir İyonya düşünürü gökyüzünü gözlemleyerek doğa olaylarına açıklama getirmeye çalışıyor. Bu çalışma hangi bilimsel yöntemin temelini yansıtır?",
+      "options": ["Gözlem ve akıl yürütme", "Yalnızca söylentilere inanma", "Kanıtları incelemeyi reddetme", "Olayları rastgele açıklama"],
+      "answer": 0,
+      "explanation": "Bilimsel düşünce, gözlem yapmayı, sorular sormayı ve akıl yoluyla açıklamalar geliştirmeyi gerektirir."
+    },
+    {
+      "topic": "Uygarlıklar Arası Etkileşim",
+      "level": "Zor",
+      "q": "Asurlu tüccarların Anadolu'ya yazılı belgeler getirmesi, farklı uygarlıklar arasındaki etkileşimin hangi yönünü gösterir?",
+      "options": ["Sadece askerî güç aktarımını", "Ticaret yoluyla bilgi ve kültür aktarımını", "Bütün toplumların aynı yönetim biçimini benimsemesini", "Tarımın her bölgede sona ermesini"],
+      "answer": 1,
+      "explanation": "Ticaret yalnızca malların değil, yazı ve bilgi gibi kültürel unsurların da farklı bölgelere taşınmasını sağlayabilir."
+    },
+    {
+      "topic": "Yazının Önemi",
+      "level": "Zor",
+      "q": "Yazının bulunması tarih araştırmalarında neden önemli bir dönüm noktası kabul edilir?",
+      "options": ["İnsanların sözlü iletişimi bırakmasını sağladığı için", "Bütün toplumların aynı anda yazı kullanmasını sağladığı için", "Bilgilerin kaydedilmesini ve gelecek kuşaklara aktarılmasını kolaylaştırdığı için", "Geçmişteki bütün olayların eksiksiz kaydedilmesini sağladığı için"],
+      "answer": 2,
+      "explanation": "Yazı, bilgilerin kalıcı biçimde kaydedilmesine ve geçmiş hakkında doğrudan yazılı kaynakların oluşmasına imkân vermiştir."
+    },
+    {
+      "topic": "Uygarlıkların Katkıları",
+      "level": "Zor",
+      "q": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "options": ["Hititler - Madeni para", "Lidyalılar - Çivi yazısı", "Babiller - Kültepe ticaret kolonileri", "Sümerler - Çivi yazısı"],
+      "answer": 3,
+      "explanation": "Çivi yazısının geliştirilmesi Sümerlerin insanlık tarihine önemli katkılarından biridir."
+    },
+    {
+      "topic": "Uygarlıkların Katkıları",
+      "level": "Zor",
+      "q": "Bir öğrenci, Sümerlerin yazıyı geliştirmesini, Lidyalıların parayı kullanmasını ve Hititlerin antlaşmalar yapmasını birlikte inceliyor. Bu uygarlıkların ortak özelliği hangisidir?",
+      "options": ["İnsanlık tarihinin gelişimine farklı alanlarda katkıda bulunmaları", "Aynı bölgede aynı dönemde yaşamaları", "Yalnızca tarımla uğraşmaları", "Aynı yazı sistemini kullanmaları"],
+      "answer": 0,
+      "explanation": "Bu uygarlıklar farklı alanlarda geliştirdikleri uygulamalarla insanlık tarihine katkı sağlamıştır."
+    },
+    {
+      "topic": "Uygarlıklar Arası Etkileşim",
+      "level": "Zor",
+      "q": "Bir bölgede başka bir uygarlığa ait mühür ve ticaret tabletlerinin bulunması hangi yorumu destekleyebilir?",
+      "options": ["Bölgede hiç ticaret yapılmadığını", "Toplumlar arasında ekonomik ilişkiler kurulmuş olabileceğini", "Bütün insanların aynı dili konuştuğunu", "Buluntuların kesinlikle aynı kişi tarafından yapıldığını"],
+      "answer": 1,
+      "explanation": "Farklı uygarlıklara ait ticari belgeler ve eşyalar, toplumlar arasında alışveriş ve etkileşim bulunduğuna işaret edebilir."
+    },
+    {
+      "topic": "Hukuk ve Yönetim",
+      "level": "Zor",
+      "q": "Sümer şehir devletleri ile Hammurabi Kanunları birlikte düşünüldüğünde Mezopotamya uygarlıklarının hangi konuda gelişme gösterdiği anlaşılır?",
+      "options": ["Modern demokrasi ve sanayi", "Uzay ve havacılık", "Yönetim ve hukuk düzeni", "Elektrik ve bilgisayar teknolojisi"],
+      "answer": 2,
+      "explanation": "Şehir devletleri yönetim biçimlerine, Hammurabi Kanunları ise yazılı hukuk düzenine örnek oluşturur."
+    },
+    {
+      "topic": "Bilim ve Düşünce",
+      "level": "Zor",
+      "q": "İyonya'daki düşünürlerin doğayı sorgulaması ile günümüz bilim insanlarının araştırmaları arasında hangi ortak yön vardır?",
+      "options": ["Her sorunun cevabını önceden bildiklerini düşünmeleri", "Gözlem yapmadan sonuç açıklamaları", "Bilgileri hiç değiştirmeden kabul etmeleri", "Sorular sorarak ve akıl yürüterek açıklama aramaları"],
+      "answer": 3,
+      "explanation": "Bilimsel düşüncenin temelinde merak, soru sorma, gözlem ve akıl yürütme bulunur."
+    },
+    {
+      "topic": "Ticaret ve Ekonomi",
+      "level": "Zor",
+      "q": "Asur ticaret kolonileri ile Lidyalıların para kullanımı birlikte değerlendirildiğinde hangi sonuç çıkarılabilir?",
+      "options": ["Ticaretin farklı dönemlerde farklı araç ve yöntemlerle geliştiği", "Ticaretin yalnızca savaş yoluyla yapıldığı", "Bütün uygarlıkların aynı ekonomik sistemi kullandığı", "Takasın tarihin hiçbir döneminde kullanılmadığı"],
+      "answer": 0,
+      "explanation": "Ticaretin gelişiminde farklı uygarlıklar çeşitli yöntemler kullanmış; yazılı kayıtlar ve para gibi araçlar ekonomik yaşamı değiştirmiştir."
+    },
+    {
+      "topic": "Tarihî Kaynaklar",
+      "level": "Zor",
+      "q": "Bir tarihçi Kültepe tabletlerini, Hitit yıllıklarını ve Babil kanunlarını karşılaştırıyor. Bu belgelerin farklı olması araştırmacıya ne kazandırır?",
+      "options": ["Bütün belgelerin aynı bilgiyi verdiğini kanıtlar", "Geçmişi farklı yönlerden ve kaynaklardan inceleme imkânı sağlar", "Tarihî bilgilerin tamamını gereksiz hâle getirir", "Yalnızca tek bir uygarlığın incelenmesini zorunlu kılar"],
+      "answer": 1,
+      "explanation": "Farklı türde yazılı kaynaklar, geçmişin ticaret, yönetim, hukuk ve toplumsal yaşam gibi yönlerini birlikte değerlendirmeyi sağlar."
+    }
+  ]
+}
