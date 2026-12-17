@@ -66,6 +66,7 @@ body {
 .heading {
   font-size: 25px;
   margin: 0 0 7px;
+  color: #18334d;
 }
 
 .sub {
@@ -80,67 +81,93 @@ body {
   gap: 18px;
 }
 
+/* GENEL KART TASARIMI */
+
 .game {
   position: relative;
   overflow: hidden;
-  background: #fff;
-  border: 1px solid #d8eaf5;
-  border-radius: 22px;
-  padding: 23px;
-  box-shadow: 0 8px 22px #164e7110;
+  border: none;
+  border-radius: 23px;
+  padding: 24px;
+  box-shadow: 0 8px 22px #164e7118;
   display: flex;
   flex-direction: column;
-  min-height: 270px;
+  min-height: 285px;
   transition: transform .2s, box-shadow .2s;
 }
 
 .game:hover {
   transform: translateY(-5px);
-  box-shadow: 0 13px 27px #164e7120;
+  box-shadow: 0 14px 28px #164e7128;
 }
 
 .game::before {
   content: "";
   position: absolute;
-  width: 120px;
-  height: 120px;
-  right: -48px;
-  top: -48px;
+  width: 125px;
+  height: 125px;
+  right: -45px;
+  top: -45px;
   border-radius: 50%;
-  background: var(--game-color);
-  opacity: .10;
+  background: #ffffff;
+  opacity: .22;
+  pointer-events: none;
 }
 
 .game .symbol {
+  position: relative;
+  z-index: 1;
   width: 65px;
   height: 65px;
   display: grid;
   place-items: center;
   border-radius: 19px;
-  background: var(--game-light);
+  background: #ffffffb8;
   font-size: 38px;
 }
 
 .game h2 {
+  position: relative;
+  z-index: 1;
   font-size: 21px;
+  font-weight: 800;
   margin: 15px 0 9px;
-  color: var(--game-color);
+  letter-spacing: .2px;
 }
 
 .game p {
-  color: #5d7184;
-  line-height: 1.55;
+  position: relative;
+  z-index: 1;
+  line-height: 1.65;
   margin: 0 0 20px;
   font-size: 14px;
+  font-weight: 500;
+}
+
+.game-label {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  width: fit-content;
+  margin-top: 12px;
+  margin-bottom: 2px;
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #ffffffd9;
+  border: 1px solid #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  color: #24364a;
 }
 
 .button {
+  position: relative;
+  z-index: 1;
   display: block;
   margin-top: auto;
   text-align: center;
   padding: 13px 16px;
   border-radius: 12px;
-  background: var(--game-color);
   color: white;
   text-decoration: none;
   font-weight: bold;
@@ -148,39 +175,65 @@ body {
 }
 
 .button:hover {
-  filter: brightness(.91);
+  filter: brightness(.88);
   transform: translateY(-1px);
 }
 
-/* OYUN KARTLARININ RENKLERİ */
+/* TÜRKİYE'Yİ KEŞFET */
 
 .turkiye {
-  --game-color: #1685b5;
-  --game-light: #e2f5ff;
+  background: linear-gradient(145deg, #b9e8ff, #72c7ed);
 }
+
+.turkiye h2 {
+  color: #07517d;
+}
+
+.turkiye p {
+  color: #173d55;
+}
+
+.turkiye .button {
+  background: #075b8b;
+}
+
+/* TARİH DEDEKTİFLERİ */
 
 .tarih {
-  --game-color: #8255d9;
-  --game-light: #f0e9ff;
+  background: linear-gradient(145deg, #e1caff, #b99af3);
 }
+
+.tarih h2 {
+  color: #49227f;
+}
+
+.tarih p {
+  color: #382750;
+}
+
+.tarih .button {
+  background: #57319b;
+}
+
+/* HARİTA AVCILARI */
 
 .harita {
-  --game-color: #249b70;
-  --game-light: #e3f8ed;
+  background: linear-gradient(145deg, #baf1d4, #72d5a5);
 }
 
-.game-label {
-  display: inline-block;
-  width: fit-content;
-  margin-top: 2px;
-  margin-bottom: 12px;
-  padding: 5px 10px;
-  border-radius: 20px;
-  background: var(--game-light);
-  color: var(--game-color);
-  font-size: 11px;
-  font-weight: bold;
+.harita h2 {
+  color: #075c3c;
 }
+
+.harita p {
+  color: #194b36;
+}
+
+.harita .button {
+  background: #126b47;
+}
+
+/* BİLGİ ALANI */
 
 .tip {
   margin-top: 24px;
@@ -199,6 +252,8 @@ footer {
   font-size: 13px;
 }
 
+/* MOBİL UYUMLULUK */
+
 @media (max-width: 600px) {
   .hero {
     padding: 25px 15px 35px;
@@ -214,7 +269,7 @@ footer {
   }
 
   .game {
-    min-height: 245px;
+    min-height: 265px;
   }
 }
 </style>
@@ -222,9 +277,14 @@ footer {
 
 <body>
 
+<!-- ÜST BAŞLIK -->
+
 <header class="hero">
   <div class="wrap">
-    <a class="back" href="index.html">← Ana sayfaya dön</a>
+
+    <a class="back" href="index.html">
+      ← Ana sayfaya dön
+    </a>
 
     <div class="emoji">🌍</div>
 
@@ -235,8 +295,11 @@ footer {
       Türkiye'nin güzelliklerini tanı.
       Hangi göreve hazırsın?
     </p>
+
   </div>
 </header>
+
+<!-- OYUN KARTLARI -->
 
 <main class="wrap main">
 
@@ -249,12 +312,15 @@ footer {
 
   <section class="games" aria-label="Sosyal Bilgiler oyunları">
 
-    <!-- TÜRKİYE'Yİ KEŞFET -->
+    <!-- 1. TÜRKİYE'Yİ KEŞFET -->
+
     <article class="game turkiye">
 
       <div class="symbol">🗺️</div>
 
-      <span class="game-label">Türkiye ve Coğrafya</span>
+      <span class="game-label">
+        Türkiye ve Coğrafya
+      </span>
 
       <h2>Türkiye'yi Keşfet</h2>
 
@@ -270,12 +336,15 @@ footer {
 
     </article>
 
-    <!-- TARİH DEDEKTİFLERİ -->
+    <!-- 2. TARİH DEDEKTİFLERİ -->
+
     <article class="game tarih">
 
       <div class="symbol">🏛️</div>
 
-      <span class="game-label">Tarih ve Kültürel Miras</span>
+      <span class="game-label">
+        Tarih ve Kültürel Miras
+      </span>
 
       <h2>Tarih Dedektifleri</h2>
 
@@ -291,12 +360,15 @@ footer {
 
     </article>
 
-    <!-- HARİTA AVCILARI -->
+    <!-- 3. HARİTA AVCILARI -->
+
     <article class="game harita">
 
       <div class="symbol">🧭</div>
 
-      <span class="game-label">Harita ve Yön Bulma</span>
+      <span class="game-label">
+        Harita ve Yön Bulma
+      </span>
 
       <h2>Harita Avcıları</h2>
 
@@ -313,6 +385,8 @@ footer {
     </article>
 
   </section>
+
+  <!-- İPUCU -->
 
   <div class="tip">
     ⭐ <strong>Dedektif ipucu:</strong>
