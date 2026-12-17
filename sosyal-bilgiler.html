@@ -1,13 +1,331 @@
+
 <!DOCTYPE html>
-<html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#176b9b"><title>Sosyal Bilgiler Oyunları | Öğrenme Maceraları</title>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#176b9b">
+<title>Sosyal Bilgiler Oyunları | Öğrenme Maceraları</title>
+
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f1f8ff;color:#18334d}.hero{padding:30px 18px 42px;text-align:center;color:white;background:linear-gradient(130deg,#145b91,#27a5b5)}.wrap{width:min(100% - 32px,950px);margin:auto}.back{display:inline-block;color:#fff;text-decoration:none;font-weight:bold;margin-bottom:18px}.back:hover{text-decoration:underline}.hero .emoji{font-size:52px}.hero h1{font-size:clamp(30px,6vw,46px);margin:10px 0}.hero p{max-width:650px;margin:auto;line-height:1.55;color:#e8f8ff}.main{padding:32px 0 55px}.heading{font-size:25px;margin:0 0 7px}.sub{color:#5d7184;margin:0 0 22px;line-height:1.5}.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}.game{background:#fff;border:1px solid #d8eaf5;border-radius:22px;padding:22px;box-shadow:0 8px 22px #164e7110;display:flex;flex-direction:column;min-height:235px}.game .symbol{font-size:38px}.game h2{font-size:21px;margin:12px 0 8px}.game p{color:#5d7184;line-height:1.5;margin:0 0 20px}.button{display:inline-block;margin-top:auto;text-align:center;padding:12px 16px;border-radius:12px;background:#176b9b;color:white;text-decoration:none;font-weight:bold}.button:hover{background:#104e73}.coming{background:#f6f8fa;border:1px dashed #bdcbd5}.coming .button{background:#e7edf2;color:#718096;cursor:default}.tip{margin-top:22px;padding:15px 18px;background:#e1f4f7;border-radius:14px;color:#315d6c;line-height:1.5;font-size:14px}footer{text-align:center;color:#728598;padding:0 16px 25px;font-size:13px}
-</style></head><body>
-<header class="hero"><div class="wrap"><a class="back" href="index.html">← Ana sayfaya dön</a><div class="emoji">🌍</div><h1>Sosyal Bilgiler Maceraları</h1><p>Haritaları keşfet, geçmişin izini sür, Türkiye'nin güzelliklerini tanı. Hangi göreve hazırsın?</p></div></header>
-<main class="wrap main"><h2 class="heading">Bir oyun seç!</h2><p class="sub">Her oyun ayrı bir macera. Yeni oyunlar geldikçe bu sayfaya eklenecek.</p>
-<section class="games" aria-label="Sosyal Bilgiler oyunları">
-<article class="game"><div class="symbol">🗺️</div><h2>Türkiye'yi Keşfet</h2><p>Türkiye'nin göreceli konumunu, şehirlerini, tarihî ve doğal güzelliklerini sorularla keşfet. 100 soruluk macera seni bekliyor!</p><a class="button" href="turkiyeyi-kesfet.html">Oyuna başla →</a></article>
-<article class="game coming"><div class="symbol">🏛️</div><h2>Tarih Dedektifleri</h2><p>Tarihî eserlerin ve uygarlıkların izini sür. Bu macera yakında burada olacak.</p><span class="button">Yakında</span></article>
-<article class="game coming"><div class="symbol">🧭</div><h2>Harita Avcıları</h2><p>Yönleri, bölgeleri, denizleri ve komşu ülkeleri bul. Yeni görevler hazırlanıyor.</p><span class="button">Yakında</span></article>
-</section><div class="tip">⭐ İpucu: Bir oyunu bitirdiğinde ana sayfaya dönerek başka bir dersin macerasını da seçebilirsin.</div></main>
-<footer>Öğrenme Maceraları · Sosyal Bilgiler</footer></body></html>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f8ff;
+  color: #18334d;
+}
+
+.hero {
+  padding: 30px 18px 42px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(130deg, #145b91, #27a5b5);
+}
+
+.wrap {
+  width: min(100% - 32px, 950px);
+  margin: auto;
+}
+
+.back {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.hero .emoji {
+  font-size: 52px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 6vw, 46px);
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.55;
+  color: #e8f8ff;
+}
+
+.main {
+  padding: 32px 0 55px;
+}
+
+.heading {
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.sub {
+  color: #5d7184;
+  margin: 0 0 22px;
+  line-height: 1.5;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.game {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d8eaf5;
+  border-radius: 22px;
+  padding: 23px;
+  box-shadow: 0 8px 22px #164e7110;
+  display: flex;
+  flex-direction: column;
+  min-height: 270px;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.game:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 13px 27px #164e7120;
+}
+
+.game::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  right: -48px;
+  top: -48px;
+  border-radius: 50%;
+  background: var(--game-color);
+  opacity: .10;
+}
+
+.game .symbol {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border-radius: 19px;
+  background: var(--game-light);
+  font-size: 38px;
+}
+
+.game h2 {
+  font-size: 21px;
+  margin: 15px 0 9px;
+  color: var(--game-color);
+}
+
+.game p {
+  color: #5d7184;
+  line-height: 1.55;
+  margin: 0 0 20px;
+  font-size: 14px;
+}
+
+.button {
+  display: block;
+  margin-top: auto;
+  text-align: center;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: var(--game-color);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: filter .2s, transform .2s;
+}
+
+.button:hover {
+  filter: brightness(.91);
+  transform: translateY(-1px);
+}
+
+/* OYUN KARTLARININ RENKLERİ */
+
+.turkiye {
+  --game-color: #1685b5;
+  --game-light: #e2f5ff;
+}
+
+.tarih {
+  --game-color: #8255d9;
+  --game-light: #f0e9ff;
+}
+
+.harita {
+  --game-color: #249b70;
+  --game-light: #e3f8ed;
+}
+
+.game-label {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 2px;
+  margin-bottom: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: var(--game-light);
+  color: var(--game-color);
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.tip {
+  margin-top: 24px;
+  padding: 16px 18px;
+  background: #e1f4f7;
+  border-radius: 14px;
+  color: #315d6c;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  color: #728598;
+  padding: 0 16px 25px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 25px 15px 35px;
+  }
+
+  .main {
+    padding-top: 25px;
+  }
+
+  .games {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .game {
+    min-height: 245px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="index.html">← Ana sayfaya dön</a>
+
+    <div class="emoji">🌍</div>
+
+    <h1>Sosyal Bilgiler Maceraları</h1>
+
+    <p>
+      Haritaları keşfet, geçmişin izini sür,
+      Türkiye'nin güzelliklerini tanı.
+      Hangi göreve hazırsın?
+    </p>
+  </div>
+</header>
+
+<main class="wrap main">
+
+  <h2 class="heading">🎯 Bir oyun seç!</h2>
+
+  <p class="sub">
+    Her oyun ayrı bir macera. Birini seç, bilgilerini keşfet
+    ve yeni görevleri tamamla!
+  </p>
+
+  <section class="games" aria-label="Sosyal Bilgiler oyunları">
+
+    <!-- TÜRKİYE'Yİ KEŞFET -->
+    <article class="game turkiye">
+
+      <div class="symbol">🗺️</div>
+
+      <span class="game-label">Türkiye ve Coğrafya</span>
+
+      <h2>Türkiye'yi Keşfet</h2>
+
+      <p>
+        Türkiye'nin göreceli konumunu, şehirlerini,
+        tarihî ve doğal güzelliklerini sorularla keşfet.
+        100 soruluk macera seni bekliyor!
+      </p>
+
+      <a class="button" href="turkiyeyi-kesfet.html">
+        Oyuna başla →
+      </a>
+
+    </article>
+
+    <!-- TARİH DEDEKTİFLERİ -->
+    <article class="game tarih">
+
+      <div class="symbol">🏛️</div>
+
+      <span class="game-label">Tarih ve Kültürel Miras</span>
+
+      <h2>Tarih Dedektifleri</h2>
+
+      <p>
+        Geçmişin sırlarını çöz! İlk yerleşimlerden
+        uygarlıklara, tarihî olaylardan ortak mirasımıza
+        uzanan heyecanlı bir yolculuğa çık.
+      </p>
+
+      <a class="button" href="tarih-dedektifleri.html">
+        Dedektifliğe başla →
+      </a>
+
+    </article>
+
+    <!-- HARİTA AVCILARI -->
+    <article class="game harita">
+
+      <div class="symbol">🧭</div>
+
+      <span class="game-label">Harita ve Yön Bulma</span>
+
+      <h2>Harita Avcıları</h2>
+
+      <p>
+        Haritaların gizemini çöz! Yönleri, bölgeleri,
+        denizleri, komşu ülkeleri ve coğrafi konumları
+        keşfederek görevleri tamamla.
+      </p>
+
+      <a class="button" href="harita-avcilari.html">
+        Avlanmaya başla →
+      </a>
+
+    </article>
+
+  </section>
+
+  <div class="tip">
+    ⭐ <strong>Dedektif ipucu:</strong>
+    Bir oyunu bitirdiğinde ana sayfaya dönerek başka bir
+    dersin macerasını da seçebilirsin. Her yeni görev
+    sana yeni bilgiler kazandıracak!
+  </div>
+
+</main>
+
+<footer>
+  Öğrenme Maceraları · Sosyal Bilgiler
+</footer>
+
+</body>
+</html>
