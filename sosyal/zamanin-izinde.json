@@ -1,0 +1,411 @@
+
+{
+  "name": "Zamanın İzinde",
+  "color": "blue",
+  "questions": [
+    {
+      "topic": "Milat",
+      "level": "Orta",
+      "q": "Milat kavramı tarihî olayların tarihlendirilmesinde hangi noktayı ifade eder?",
+      "options": ["Takvimin başlangıç kabul edilen noktasını", "İlk yazının bulunduğu yılı", "İlk yerleşik hayatın başladığı yılı", "İlk devletin kurulduğu yılı"],
+      "answer": 0,
+      "explanation": "Milat, günümüzde yaygın kullanılan miladi takvimde başlangıç kabul edilen noktadır."
+    },
+    {
+      "topic": "MÖ ve MS",
+      "level": "Orta",
+      "q": "MÖ kısaltmasının açılımı hangisidir?",
+      "options": ["Milattan sonra", "Milattan önce", "Milletler öncesi", "Medeniyet öncesi"],
+      "answer": 1,
+      "explanation": "MÖ, Milattan Önce ifadesinin kısaltmasıdır."
+    },
+    {
+      "topic": "MÖ ve MS",
+      "level": "Orta",
+      "q": "MS 1453 tarihi hangi döneme aittir?",
+      "options": ["Milattan önce", "Milattan sonra", "Tarih öncesi", "Milat öncesi"],
+      "answer": 1,
+      "explanation": "MS, Milattan Sonra anlamına gelir."
+    },
+    {
+      "topic": "Tarih ve Zaman",
+      "level": "Orta",
+      "q": "Tarihî olayları oluş sırasına göre dizmeye ne ad verilir?",
+      "options": ["Kronoloji", "Arkeoloji", "Coğrafya", "Antropoloji"],
+      "answer": 0,
+      "explanation": "Kronoloji, olayları zaman sırasına göre düzenleyen bilim alanıdır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta",
+      "q": "MS 1750 yılı hangi yüzyılın içindedir?",
+      "options": ["15. yüzyıl", "16. yüzyıl", "17. yüzyıl", "18. yüzyıl"],
+      "answer": 3,
+      "explanation": "1701-1800 yılları 18. yüzyıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta",
+      "q": "MS 2026 yılı hangi yüzyıldadır?",
+      "options": ["19. yüzyıl", "20. yüzyıl", "21. yüzyıl", "22. yüzyıl"],
+      "answer": 2,
+      "explanation": "2001-2100 yılları 21. yüzyıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta",
+      "q": "MÖ 450 yılı hangi yüzyıla aittir?",
+      "options": ["3. yüzyıl", "4. yüzyıl", "5. yüzyıl", "6. yüzyıl"],
+      "answer": 2,
+      "explanation": "MÖ 500-401 yılları MÖ 5. yüzyıldır."
+    },
+    {
+      "topic": "Zaman Sıralaması",
+      "level": "Orta",
+      "q": "Aşağıdaki tarihlerden hangisi en eskidir?",
+      "options": ["MS 200", "MÖ 100", "MS 50", "MÖ 500"],
+      "answer": 3,
+      "explanation": "MÖ 500, diğer verilen tarihlerden daha eskidir."
+    },
+    {
+      "topic": "MÖ ve MS",
+      "level": "Orta",
+      "q": "MÖ döneminde yıllar ilerledikçe sayılar nasıl değişir?",
+      "options": ["Artar", "Azalır", "Değişmez", "Önce artar sonra azalır"],
+      "answer": 1,
+      "explanation": "MÖ döneminde Milat'a yaklaştıkça yıl sayıları küçülür."
+    },
+    {
+      "topic": "MÖ ve MS",
+      "level": "Orta",
+      "q": "MS döneminde yıllar ilerledikçe sayılar nasıl değişir?",
+      "options": ["Azalır", "Değişmez", "Artar", "Sıfırlanır"],
+      "answer": 2,
+      "explanation": "MS döneminde günümüze doğru ilerledikçe yıl sayıları artar."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta",
+      "q": "MS 900 yılı hangi yüzyıldadır?",
+      "options": ["8. yüzyıl", "9. yüzyıl", "10. yüzyıl", "11. yüzyıl"],
+      "answer": 1,
+      "explanation": "801-900 yılları 9. yüzyıldır."
+    },
+    {
+      "topic": "Tarih ve Zaman",
+      "level": "Orta",
+      "q": "Geçmişte yaşanan olayların zamanını belirlemek neden önemlidir?",
+      "options": ["Olayların sırasını ve birbirleriyle ilişkisini anlamak için", "Olayları değiştirmek için", "Bütün olayları aynı tarihe toplamak için", "Geçmişi unutmak için"],
+      "answer": 0,
+      "explanation": "Tarihleri bilmek olayların sırasını ve neden-sonuç ilişkilerini anlamamıza yardımcı olur."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta",
+      "q": "MÖ 100 yılı hangi yüzyıldadır?",
+      "options": ["1. yüzyıl", "2. yüzyıl", "3. yüzyıl", "10. yüzyıl"],
+      "answer": 0,
+      "explanation": "MÖ 100 yılı, MÖ 1. yüzyılın son dönemindedir."
+    },
+    {
+      "topic": "Zaman Sıralaması",
+      "level": "Orta",
+      "q": "Aşağıdaki tarihlerden hangisi en yenidir?",
+      "options": ["MÖ 300", "MS 120", "MÖ 50", "MS 450"],
+      "answer": 3,
+      "explanation": "MS 450, verilen tarihler arasında en yeni tarihtir."
+    },
+    {
+      "topic": "Zaman Şeridi",
+      "level": "Orta",
+      "q": "Bir tarih şeridinde geçmişten günümüze doğru ilerlerken olaylar hangi yönde sıralanır?",
+      "options": ["Sağdan sola", "Soldan sağa", "Yukarıdan aşağıya", "Rastgele"],
+      "answer": 1,
+      "visual": "timeline",
+      "explanation": "Zaman şeritlerinde geçmiş genellikle solda, daha yakın dönemler sağda gösterilir."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MS 301 yılı hangi yüzyıldadır?",
+      "options": ["2. yüzyıl", "3. yüzyıl", "4. yüzyıl", "5. yüzyıl"],
+      "answer": 2,
+      "explanation": "301-400 yılları 4. yüzyıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MÖ 725 yılı hangi yüzyıldadır?",
+      "options": ["6. yüzyıl", "7. yüzyıl", "8. yüzyıl", "9. yüzyıl"],
+      "answer": 2,
+      "explanation": "MÖ 800-701 yılları MÖ 8. yüzyıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MS 1101-1200 yılları hangi yüzyılı oluşturur?",
+      "options": ["10. yüzyıl", "11. yüzyıl", "12. yüzyıl", "13. yüzyıl"],
+      "answer": 2,
+      "explanation": "1101-1200 yılları 12. yüzyıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MÖ 850, MÖ 450 ve MÖ 150 tarihleri sırasıyla hangi yüzyıllardadır?",
+      "options": ["8, 4 ve 1", "9, 5 ve 2", "9, 4 ve 2", "8, 5 ve 3"],
+      "answer": 1,
+      "explanation": "MÖ 850 9. yüzyıl, MÖ 450 5. yüzyıl, MÖ 150 ise 2. yüzyıldadır."
+    },
+    {
+      "topic": "Zaman Sıralaması",
+      "level": "Orta-Üst",
+      "q": "Aşağıdaki olayların kronolojik sıralaması hangisinde doğru verilmiştir?",
+      "options": ["MÖ 200, MÖ 500, MS 100", "MS 100, MÖ 200, MÖ 500", "MÖ 500, MÖ 200, MS 100", "MÖ 200, MS 100, MÖ 500"],
+      "answer": 2,
+      "explanation": "MÖ 500 en eski, ardından MÖ 200 ve MS 100 gelir."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MÖ 300 ile MÖ 200 arasında kaç yıllık zaman vardır?",
+      "options": ["50", "100", "200", "500"],
+      "answer": 1,
+      "explanation": "300 ile 200 arasındaki fark 100 yıldır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MS 1200 yılında başlayan bir çalışma 1250 yılında sona ermiştir. Çalışma kaç yıl sürmüştür?",
+      "options": ["25", "40", "50", "100"],
+      "answer": 2,
+      "explanation": "1250 - 1200 = 50 yıldır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MÖ 600 ile MS 600 arasında yaklaşık kaç yıllık zaman vardır?",
+      "options": ["600", "1.000", "1.200", "1.500"],
+      "answer": 2,
+      "explanation": "İki tarih arasındaki süre yaklaşık 1.200 yıldır. Miladi takvimde sıfır yılı bulunmaz."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MÖ 250 ile MÖ 150 arasında kaç yıl vardır?",
+      "options": ["50", "100", "150", "200"],
+      "answer": 1,
+      "explanation": "250 - 150 = 100 yıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MS 1453 yılı hangi yüzyıldadır?",
+      "options": ["13. yüzyıl", "14. yüzyıl", "15. yüzyıl", "16. yüzyıl"],
+      "answer": 2,
+      "explanation": "1401-1500 yılları 15. yüzyıldır."
+    },
+    {
+      "topic": "Tarih ve Zaman",
+      "level": "Orta-Üst",
+      "q": "Bir tarihçi iki olayın hangisinin önce gerçekleştiğini araştırıyor. Öncelikle hangi bilgiyi karşılaştırmalıdır?",
+      "options": ["Olayların tarihlerini", "Olayların kahramanlarını", "Olayların geçtiği yerlerin iklimini", "Olayların anlatım uzunluğunu"],
+      "answer": 0,
+      "explanation": "Olayların tarihlerini karşılaştırmak kronolojik sıralama yapmayı sağlar."
+    },
+    {
+      "topic": "Zaman Şeridi",
+      "level": "Orta-Üst",
+      "q": "Bir zaman şeridinde MÖ 500 ve MÖ 200 tarihleri gösterilecektir. Hangisi daha solda yer almalıdır?",
+      "options": ["MÖ 200", "MÖ 500", "İkisi aynı noktada", "MS 100"],
+      "answer": 1,
+      "visual": "timeline",
+      "explanation": "MÖ 500, MÖ 200'den daha eskidir ve zaman şeridinde daha solda yer alır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MS 1900 yılı hangi yüzyıla aittir?",
+      "options": ["18. yüzyıl", "19. yüzyıl", "20. yüzyıl", "21. yüzyıl"],
+      "answer": 1,
+      "explanation": "1801-1900 yılları 19. yüzyıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MS 1901 yılı hangi yüzyılın başlangıcıdır?",
+      "options": ["18. yüzyıl", "19. yüzyıl", "20. yüzyıl", "21. yüzyıl"],
+      "answer": 2,
+      "explanation": "1901 yılı 20. yüzyılın ilk yılıdır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MÖ 400 ile MÖ 300 arasında kaç yıl vardır?",
+      "options": ["50", "100", "200", "300"],
+      "answer": 1,
+      "explanation": "İki tarih arasındaki fark 100 yıldır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Orta-Üst",
+      "q": "MS 700 yılında başlayan bir dönem 800 yılında bitmiştir. Bu dönem kaç yıl sürmüştür?",
+      "options": ["50", "75", "100", "200"],
+      "answer": 2,
+      "explanation": "800 - 700 = 100 yıldır."
+    },
+    {
+      "topic": "Tarih ve Zaman",
+      "level": "Orta-Üst",
+      "q": "Bir olayın tarihini öğrenmek için kullanılan eski yazılı belgeler hangi kaynak grubuna girer?",
+      "options": ["Yazılı kaynaklar", "Sözlü kaynaklar", "Doğal kaynaklar", "İklim kaynakları"],
+      "answer": 0,
+      "explanation": "Kitabeler, mektuplar ve yazılı belgeler yazılı tarih kaynaklarıdır."
+    },
+    {
+      "topic": "Tarih ve Zaman",
+      "level": "Orta-Üst",
+      "q": "Geçmişte yaşanan olayları araştıran bilim insanına ne ad verilir?",
+      "options": ["Astronom", "Tarihçi", "Mimar", "Botanikçi"],
+      "answer": 1,
+      "explanation": "Tarihçiler geçmişteki insan faaliyetlerini ve olayları kaynaklardan yararlanarak inceler."
+    },
+    {
+      "topic": "Kronoloji",
+      "level": "Orta-Üst",
+      "q": "Bir öğrenci ailesinin geçmişini araştırırken önce büyükannesinin, sonra annesinin, en son kendisinin doğum tarihini sıralıyor. Hangi beceriyi kullanıyor?",
+      "options": ["Kronolojik sıralama", "Harita okuma", "Deney yapma", "Ölçme"],
+      "answer": 0,
+      "explanation": "Doğum tarihlerini eskiden yeniye sıralamak kronolojik sıralamadır."
+    },
+    {
+      "topic": "Zaman Şeridi",
+      "level": "Orta-Üst",
+      "q": "Aşağıdaki tarihlerden hangisi bir zaman şeridinde diğerlerinden daha sağda yer almalıdır?",
+      "options": ["MÖ 700", "MÖ 100", "MS 100", "MÖ 300"],
+      "answer": 2,
+      "visual": "timeline",
+      "explanation": "MS 100, verilen tarihler arasındaki en yeni tarihtir."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Zor",
+      "q": "MÖ 300 ile MÖ 200 arasında kaç yıllık zaman vardır?",
+      "options": ["50", "100", "200", "300"],
+      "answer": 1,
+      "explanation": "MÖ döneminde iki tarih arasındaki fark çıkarılarak bulunur: 300 - 200 = 100 yıl."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Zor",
+      "q": "MÖ 100 ile MS 1 arasında kaç yıllık zaman vardır?",
+      "options": ["50", "99", "100", "101"],
+      "answer": 2,
+      "explanation": "Miladi takvimde sıfır yılı bulunmaz. MÖ 100 yılından MS 1 yılına kadar geçen süre 100 yıldır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Zor",
+      "q": "MÖ 500 ile MS 500 arasında kaç yıllık zaman vardır?",
+      "options": ["500", "999", "1.000", "1.500"],
+      "answer": 1,
+      "explanation": "Miladi takvimde sıfır yılı bulunmadığı için MÖ 500 ile MS 500 arasında 999 yıl vardır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Zor",
+      "q": "MS 1000, MS 1001 ve MS 1100 yılları sırasıyla hangi yüzyıllardadır?",
+      "options": ["10, 11 ve 11", "10, 10 ve 11", "11, 11 ve 12", "9, 10 ve 11"],
+      "answer": 1,
+      "explanation": "MS 1000, 10. yüzyılın son yılıdır. 1001-1100 yılları ise 11. yüzyıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Zor",
+      "q": "MS 1500 yılı hangi yüzyılın son yılıdır?",
+      "options": ["14. yüzyıl", "15. yüzyıl", "16. yüzyıl", "17. yüzyıl"],
+      "answer": 1,
+      "explanation": "1401-1500 yılları 15. yüzyıldır."
+    },
+    {
+      "topic": "Kronoloji",
+      "level": "Zor",
+      "q": "Bir tarihçi şu tarihleri inceliyor: MÖ 700, MÖ 250, MS 250 ve MS 700. Doğru sıralama hangisidir?",
+      "options": ["MS 700, MS 250, MÖ 250, MÖ 700", "MÖ 250, MÖ 700, MS 250, MS 700", "MÖ 700, MÖ 250, MS 250, MS 700", "MÖ 700, MS 250, MÖ 250, MS 700"],
+      "answer": 2,
+      "explanation": "En eski tarihten en yeniye doğru MÖ 700, MÖ 250, MS 250 ve MS 700 sıralanır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Zor",
+      "q": "MÖ 800 ile MÖ 300 arasında kaç yıllık zaman vardır?",
+      "options": ["300", "400", "500", "600"],
+      "answer": 2,
+      "explanation": "800 - 300 = 500 yıldır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Zor",
+      "q": "MÖ 200 ile MS 200 arasında kaç yıllık zaman vardır?",
+      "options": ["200", "300", "399", "500"],
+      "answer": 2,
+      "explanation": "Miladi takvimde sıfır yılı bulunmadığından iki tarih arasındaki süre 399 yıldır."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Zor",
+      "q": "Bir olay MS 12. yüzyılda gerçekleşmiştir. Aşağıdaki tarihlerden hangisi bu yüzyıla ait değildir?",
+      "options": ["1101", "1150", "1200", "1201"],
+      "answer": 3,
+      "explanation": "12. yüzyıl 1101-1200 yılları arasındadır. 1201 yılı 13. yüzyıldadır."
+    },
+    {
+      "topic": "Zaman Şeridi",
+      "level": "Zor",
+      "q": "Bir zaman şeridinde A olayı MÖ 600, B olayı MÖ 200, C olayı MS 100 yılında gerçekleşmiştir. Olayların doğru sırası hangisidir?",
+      "options": ["C - B - A", "B - A - C", "A - B - C", "A - C - B"],
+      "answer": 2,
+      "visual": "timeline",
+      "explanation": "MÖ 600 en eski, MÖ 200 ondan sonra, MS 100 ise en yeni olaydır."
+    },
+    {
+      "topic": "Zaman Hesaplama",
+      "level": "Zor",
+      "q": "MÖ 900 ile MÖ 100 arasında kaç yıllık zaman vardır?",
+      "options": ["600", "700", "800", "900"],
+      "answer": 2,
+      "explanation": "900 - 100 = 800 yıldır."
+    },
+    {
+      "topic": "Tarih ve Zaman",
+      "level": "Zor",
+      "q": "Bir tarihçi aynı olayla ilgili iki farklı yazılı belge bulmuştur. Belgelerdeki tarih bilgileri farklıdır. En doğru yaklaşım hangisidir?",
+      "options": ["Belgelerden birini hemen yok saymak", "Belgeleri karşılaştırıp güvenilirliklerini araştırmak", "Sadece daha uzun olan belgeyi kabul etmek", "Tarihleri önemsememek"],
+      "answer": 1,
+      "explanation": "Tarihçiler kaynakları karşılaştırır, güvenilirliklerini ve oluşturulma koşullarını değerlendirir."
+    },
+    {
+      "topic": "Yüzyıl Hesaplama",
+      "level": "Zor",
+      "q": "MÖ 1. yüzyıl hangi yılları kapsar?",
+      "options": ["MÖ 1-100", "MÖ 101-200", "MÖ 100-200", "MÖ 1-99"],
+      "answer": 0,
+      "explanation": "MÖ 1. yüzyıl MÖ 100 yılından MÖ 1 yılına kadar sürer."
+    },
+    {
+      "topic": "Kronoloji",
+      "level": "Zor",
+      "q": "Bir olay MS 850 yılında, başka bir olay MS 950 yılında yaşanmıştır. İkinci olay birinciden kaç yıl sonra gerçekleşmiştir?",
+      "options": ["50", "100", "150", "200"],
+      "answer": 1,
+      "explanation": "950 - 850 = 100 yıldır."
+    },
+    {
+      "topic": "Zaman ve Yüzyıl",
+      "level": "Zor",
+      "q": "Bir tarihî olayın MS 19. yüzyılda gerçekleştiği biliniyor. Aşağıdaki tarihlerden hangisi bu bilgiyle uyumludur?",
+      "options": ["1800", "1850", "1901", "2000"],
+      "answer": 1,
+      "explanation": "19. yüzyıl 1801-1900 yılları arasındadır. 1850 bu aralıkta yer alır."
+    }
+  ]
+}
