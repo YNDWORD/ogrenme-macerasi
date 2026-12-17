@@ -1,1 +1,1321 @@
-
+{
+  "questions": [
+    {
+      "id": "ig001",
+      "q": "Bir araştırmada elde edilen bilgilere ne ad verilir?",
+      "a": [
+        "Veri",
+        "İşlem",
+        "Açı",
+        "Ölçü"
+      ],
+      "c": 0,
+      "d": "Araştırma sonucunda elde edilen bilgilere veri denir.",
+      "l": 1
+    },
+    {
+      "id": "ig002",
+      "q": "Öğrencilerin en sevdiği meyveyi öğrenmek için hangi soru sorulmalıdır?",
+      "a": [
+        "Bugün hava kaç derece?",
+        "En sevdiğin meyve hangisidir?",
+        "Boyun kaç santimetre?",
+        "Saat kaçta uyudun?"
+      ],
+      "c": 1,
+      "d": "Araştırma sorusu, öğrenilmek istenen bilgiyle doğrudan ilgili olmalıdır.",
+      "l": 1
+    },
+    {
+      "id": "ig003",
+      "q": "Bir sıklık tablosunda 8 sayısı neyi gösterir?",
+      "a": [
+        "Verinin 8 farklı türü olduğunu",
+        "Araştırmanın 8 gün sürdüğünü",
+        "Verinin 8 kez tekrarlandığını",
+        "Toplam 8 soru sorulduğunu"
+      ],
+      "c": 2,
+      "d": "Sıklık, bir verinin kaç kez görüldüğünü belirtir.",
+      "l": 1
+    },
+    {
+      "id": "ig004",
+      "q": "Bir sınıfta 7 öğrenci elmayı, 5 öğrenci armudu seçmiştir. Toplam kaç öğrenci seçim yapmıştır?",
+      "a": [
+        "10",
+        "11",
+        "13",
+        "12"
+      ],
+      "c": 3,
+      "d": "7 + 5 = 12 öğrenci.",
+      "l": 1
+    },
+    {
+      "id": "ig005",
+      "q": "Bir veri grubunda 3, 5, 5, 7, 8 sayıları vardır. En çok tekrar eden sayı hangisidir?",
+      "a": [
+        "5",
+        "3",
+        "7",
+        "8"
+      ],
+      "c": 0,
+      "d": "5 sayısı iki kez, diğerleri birer kez görülür.",
+      "l": 1
+    },
+    {
+      "id": "ig006",
+      "q": "Bir grafikte yatay eksende genellikle ne gösterilir?",
+      "a": [
+        "Yalnızca başlık",
+        "Kategoriler veya zaman",
+        "Sadece sonuç cümlesi",
+        "Grafiğin rengi"
+      ],
+      "c": 1,
+      "d": "Yatay eksende günler veya veri kategorileri yer alabilir.",
+      "l": 1
+    },
+    {
+      "id": "ig007",
+      "q": "Bir grafikte 1 şekil 2 öğrenciyi gösteriyorsa 4 şekil kaç öğrenciyi gösterir?",
+      "a": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "c": 2,
+      "d": "4 × 2 = 8 öğrenci.",
+      "l": 1
+    },
+    {
+      "id": "ig008",
+      "q": "Bir sınıfta 12 kız ve 13 erkek öğrenci vardır. Sınıf mevcudu kaçtır?",
+      "a": [
+        "24",
+        "26",
+        "27",
+        "25"
+      ],
+      "c": 3,
+      "d": "12 + 13 = 25 öğrenci.",
+      "l": 1
+    },
+    {
+      "id": "ig009",
+      "q": "Bir araştırmada mavi 9, kırmızı 6, yeşil 4 kez seçilmiştir. En çok seçilen renk hangisidir?",
+      "a": [
+        "Mavi",
+        "Kırmızı",
+        "Yeşil",
+        "Hepsi eşit"
+      ],
+      "c": 0,
+      "d": "En büyük sıklık 9 olduğu için mavi en çok seçilmiştir.",
+      "l": 1
+    },
+    {
+      "id": "ig010",
+      "q": "Bir veri grubunda 4, 6, 6, 8, 9 sayıları vardır. 6 sayısı kaç kez görülür?",
+      "a": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "c": 1,
+      "d": "6 sayısı iki kez yer alır.",
+      "l": 1
+    },
+    {
+      "id": "ig011",
+      "q": "Bir grafikte 1 birim 5 kitabı gösteriyor. 3 birim kaç kitaptır?",
+      "a": [
+        "8",
+        "10",
+        "15",
+        "20"
+      ],
+      "c": 2,
+      "d": "3 × 5 = 15 kitap.",
+      "l": 1,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Kitap Tercihleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"59.2\" y=\"112.0\" width=\"44\" height=\"33.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"81.2\" y=\"107.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">4</text><text x=\"81.2\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Şiir</text><rect x=\"124.4\" y=\"79.0\" width=\"44\" height=\"66.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"146.4\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">8</text><text x=\"146.4\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Masal</text><rect x=\"189.6\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"211.6\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">12</text><text x=\"211.6\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Macera</text><rect x=\"254.8\" y=\"95.5\" width=\"44\" height=\"49.5\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"276.8\" y=\"90.5\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">6</text><text x=\"276.8\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Bilim</text></svg>"
+    },
+    {
+      "id": "ig012",
+      "q": "Bir sınıfta 8 öğrenci futbolu, 7 öğrenci basketbolu seçmiştir. İki sporu seçenlerin toplamı kaçtır?",
+      "a": [
+        "14",
+        "16",
+        "17",
+        "15"
+      ],
+      "c": 3,
+      "d": "8 + 7 = 15 öğrenci.",
+      "l": 1
+    },
+    {
+      "id": "ig013",
+      "q": "Bir haftada okunan sayfa sayıları 10, 15, 20, 25'tir. En az sayfa hangi değerdir?",
+      "a": [
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "c": 0,
+      "d": "En küçük değer 10'dur.",
+      "l": 1
+    },
+    {
+      "id": "ig014",
+      "q": "Bir tabloda kediyi 11, köpeği 8 öğrenci seçmiştir. Kedi kaç öğrenci daha fazla seçilmiştir?",
+      "a": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "c": 1,
+      "d": "11 − 8 = 3 öğrenci.",
+      "l": 1
+    },
+    {
+      "id": "ig015",
+      "q": "Bir sınıfta 20 öğrencinin 9'u servisle, 6'sı yürüyerek gelmiştir. Geri kalan kaç öğrenci vardır?",
+      "a": [
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "c": 2,
+      "d": "20 − 9 − 6 = 5 öğrenci.",
+      "l": 1
+    },
+    {
+      "id": "ig016",
+      "q": "Bir grafikte sütunların yüksekliği neyi gösterir?",
+      "a": [
+        "Araştırmacının yaşını",
+        "Grafiğin sayfa numarasını",
+        "Yalnızca kategori adlarını",
+        "Verilerin değerini veya sıklığını"
+      ],
+      "c": 3,
+      "d": "Sütun yüksekliği ilgili kategorinin sayısal değerini gösterir.",
+      "l": 1
+    },
+    {
+      "id": "ig017",
+      "q": "Bir veri grubunda 2, 2, 4, 5, 5, 5 sayıları vardır. En sık görülen sayı hangisidir?",
+      "a": [
+        "5",
+        "2",
+        "4",
+        "Hepsi eşit"
+      ],
+      "c": 0,
+      "d": "5 sayısı üç kez tekrar eder.",
+      "l": 1
+    },
+    {
+      "id": "ig018",
+      "q": "Bir araştırmada 14 öğrenci resim, 10 öğrenci müzik seçmiştir. Toplam kaç öğrenci vardır?",
+      "a": [
+        "22",
+        "24",
+        "23",
+        "25"
+      ],
+      "c": 1,
+      "d": "14 + 10 = 24 öğrenci.",
+      "l": 1
+    },
+    {
+      "id": "ig019",
+      "q": "Bir grafikte 1 kare 3 kişiyi gösterir. 6 kare kaç kişidir?",
+      "a": [
+        "9",
+        "15",
+        "18",
+        "21"
+      ],
+      "c": 2,
+      "d": "6 × 3 = 18 kişi.",
+      "l": 1
+    },
+    {
+      "id": "ig020",
+      "q": "Bir veri grubunda 7, 9, 9, 10 sayıları vardır. 9 sayısının sıklığı kaçtır?",
+      "a": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "c": 3,
+      "d": "9 sayısı iki kez görülür.",
+      "l": 1
+    },
+    {
+      "id": "ig021",
+      "q": "Pazartesi 12, salı 18, çarşamba 15 ürün satılmıştır. Toplam satış kaçtır?",
+      "a": [
+        "45",
+        "40",
+        "42",
+        "48"
+      ],
+      "c": 0,
+      "d": "12 + 18 + 15 = 45 ürün.",
+      "l": 2
+    },
+    {
+      "id": "ig022",
+      "q": "Bir sınıfta 14 öğrenci futbolu, 9 öğrenci basketbolu, 7 öğrenci voleybolu seçmiştir. Toplam kaç öğrenci seçim yapmıştır?",
+      "a": [
+        "28",
+        "30",
+        "29",
+        "31"
+      ],
+      "c": 1,
+      "d": "14 + 9 + 7 = 30 öğrenci.",
+      "l": 2
+    },
+    {
+      "id": "ig023",
+      "q": "Bir grafikte A=25, B=35, C=20 değerindedir. B, A'dan kaç fazladır?",
+      "a": [
+        "5",
+        "15",
+        "10",
+        "20"
+      ],
+      "c": 2,
+      "d": "35 − 25 = 10.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Mağaza Satışları</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"74.3\" width=\"44\" height=\"70.7\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"69.3\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">25</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"179.0\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">35</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"88.4\" width=\"44\" height=\"56.6\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"260.5\" y=\"83.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">20</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig024",
+      "q": "Bir veri grubunda 4, 6, 6, 7, 8, 8, 8 vardır. En sık görülen sayı hangisidir?",
+      "a": [
+        "4",
+        "6",
+        "7",
+        "8"
+      ],
+      "c": 3,
+      "d": "8 sayısı üç kez görülür.",
+      "l": 2
+    },
+    {
+      "id": "ig025",
+      "q": "Bir sınıfta 28 öğrencinin 12'si satranç, 9'u resim seçmiştir. Geri kalanlar müzik seçmiştir. Müzik kaç kişi tarafından seçilmiştir?",
+      "a": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "c": 0,
+      "d": "28 − 12 − 9 = 7 öğrenci.",
+      "l": 2
+    },
+    {
+      "id": "ig026",
+      "q": "Bir grafikte 1 birim 4 öğrenciyi gösteriyor. 7 birim kaç öğrencidir?",
+      "a": [
+        "24",
+        "28",
+        "32",
+        "36"
+      ],
+      "c": 1,
+      "d": "7 × 4 = 28 öğrenci.",
+      "l": 2
+    },
+    {
+      "id": "ig027",
+      "q": "Bir mağaza dört günde 16, 20, 18 ve 26 ürün satmıştır. Toplam satış kaçtır?",
+      "a": [
+        "70",
+        "75",
+        "80",
+        "85"
+      ],
+      "c": 2,
+      "d": "16 + 20 + 18 + 26 = 80 ürün.",
+      "l": 2
+    },
+    {
+      "id": "ig028",
+      "q": "Bir veri grubunda 3, 3, 5, 6, 6, 6, 8 sayıları vardır. 6 sayısı kaç kez tekrar eder?",
+      "a": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "c": 3,
+      "d": "6 sayısı üç kez görülür.",
+      "l": 2
+    },
+    {
+      "id": "ig029",
+      "q": "Bir araştırmada 40 öğrencinin 15'i elma, 12'si muz seçmiştir. Geri kalanlar portakal seçmiştir. Portakalı kaç öğrenci seçmiştir?",
+      "a": [
+        "13",
+        "11",
+        "12",
+        "14"
+      ],
+      "c": 0,
+      "d": "40 − 15 − 12 = 13 öğrenci.",
+      "l": 2
+    },
+    {
+      "id": "ig030",
+      "q": "Bir grafikte A sütunu 5 birim, B sütunu 8 birimdir. 1 birim 6 kitabı gösteriyorsa B, A'dan kaç kitap fazladır?",
+      "a": [
+        "12",
+        "18",
+        "24",
+        "30"
+      ],
+      "c": 1,
+      "d": "Birim farkı 3'tür. 3 × 6 = 18 kitap.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Grafik Birimleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"102.7\" y=\"83.1\" width=\"44\" height=\"61.9\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"124.7\" y=\"78.1\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">5</text><text x=\"124.7\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"211.3\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"233.3\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">8</text><text x=\"233.3\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text></svg>"
+    },
+    {
+      "id": "ig031",
+      "q": "Bir sınıfta çözülen soru sayıları 18, 24, 30 ve 22'dir. En yüksek ve en düşük değer arasındaki fark kaçtır?",
+      "a": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "c": 2,
+      "d": "30 − 18 = 12.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Çözülen Soru Sayıları</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"59.2\" y=\"85.6\" width=\"44\" height=\"59.4\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"81.2\" y=\"80.6\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">18</text><text x=\"81.2\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"124.4\" y=\"65.8\" width=\"44\" height=\"79.2\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"146.4\" y=\"60.8\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">24</text><text x=\"146.4\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"189.6\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"211.6\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">30</text><text x=\"211.6\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text><rect x=\"254.8\" y=\"72.4\" width=\"44\" height=\"72.6\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"276.8\" y=\"67.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">22</text><text x=\"276.8\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">D</text></svg>"
+    },
+    {
+      "id": "ig032",
+      "q": "Bir grafikte 1 şekil 5 kişiyi gösteriyor. 7 şekil kaç kişiyi gösterir?",
+      "a": [
+        "25",
+        "30",
+        "40",
+        "35"
+      ],
+      "c": 3,
+      "d": "7 × 5 = 35 kişi.",
+      "l": 2
+    },
+    {
+      "id": "ig033",
+      "q": "Bir kütüphanede pazartesi 24, salı 18, çarşamba 30 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+      "a": [
+        "72",
+        "62",
+        "68",
+        "78"
+      ],
+      "c": 0,
+      "d": "24 + 18 + 30 = 72 kitap.",
+      "l": 2
+    },
+    {
+      "id": "ig034",
+      "q": "Bir veri grubunda 2, 4, 4, 5, 7, 7, 7, 9 vardır. En sık görülen sayı hangisidir?",
+      "a": [
+        "4",
+        "7",
+        "5",
+        "9"
+      ],
+      "c": 1,
+      "d": "7 sayısı üç kez tekrar eder.",
+      "l": 2
+    },
+    {
+      "id": "ig035",
+      "q": "Bir sınıfta 32 öğrencinin 13'ü servisle, 11'i yürüyerek gelmiştir. Ailesiyle gelen kaç öğrenci vardır?",
+      "a": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "c": 2,
+      "d": "32 − 13 − 11 = 8 öğrenci.",
+      "l": 2
+    },
+    {
+      "id": "ig036",
+      "q": "Bir grafikte A=18, B=24, C=30'dur. Üç değerin toplamı kaçtır?",
+      "a": [
+        "62",
+        "68",
+        "74",
+        "72"
+      ],
+      "c": 3,
+      "d": "18 + 24 + 30 = 72.",
+      "l": 2,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Kategori Değerleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"85.6\" width=\"44\" height=\"59.4\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"80.6\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">18</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"65.8\" width=\"44\" height=\"79.2\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"179.0\" y=\"60.8\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">24</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"260.5\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">30</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig037",
+      "q": "Bir okul 5 günde 12, 15, 14, 18 ve 21 kilogram kâğıt toplamıştır. Toplam kaç kilogramdır?",
+      "a": [
+        "80",
+        "70",
+        "75",
+        "85"
+      ],
+      "c": 0,
+      "d": "12 + 15 + 14 + 18 + 21 = 80 kg.",
+      "l": 2
+    },
+    {
+      "id": "ig038",
+      "q": "Bir veri grubunda 5, 5, 6, 7, 7, 7, 8, 9 sayıları vardır. 7'nin sıklığı 5'in sıklığından kaç fazladır?",
+      "a": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "c": 1,
+      "d": "7 sayısı üç kez, 5 sayısı iki kez görülür. Fark 1'dir.",
+      "l": 2
+    },
+    {
+      "id": "ig039",
+      "q": "Bir grafikte 1 birim 10 litreyi gösteriyor. 6 birim kaç litredir?",
+      "a": [
+        "16",
+        "50",
+        "60",
+        "70"
+      ],
+      "c": 2,
+      "d": "6 × 10 = 60 litre.",
+      "l": 2
+    },
+    {
+      "id": "ig040",
+      "q": "Bir araştırmada 50 öğrencinin 18'i futbol, 12'si basketbol, 9'u voleybol seçmiştir. Geri kalanlar yüzmeyi seçmiştir. Yüzmeyi kaç öğrenci seçmiştir?",
+      "a": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "c": 3,
+      "d": "50 − 18 − 12 − 9 = 11 öğrenci.",
+      "l": 2
+    },
+    {
+      "id": "ig041",
+      "q": "Tabloda kitap türleri: masal 12, macera 18, bilim 9, şiir 6. Macera, bilimden kaç fazla seçilmiştir?",
+      "a": [
+        "9",
+        "6",
+        "8",
+        "12"
+      ],
+      "c": 0,
+      "d": "18 − 9 = 9 öğrenci.",
+      "l": 2
+    },
+    {
+      "id": "ig042",
+      "q": "Bir grafikte 1 kare 4 öğrenciyi gösterir. A=6 kare, B=9 kare ise toplam kaç öğrenci vardır?",
+      "a": [
+        "48",
+        "60",
+        "56",
+        "64"
+      ],
+      "c": 1,
+      "d": "(6 + 9) × 4 = 60 öğrenci.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Öğrenci Sayıları</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"102.7\" y=\"79.0\" width=\"44\" height=\"66.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"124.7\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">6</text><text x=\"124.7\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"211.3\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"233.3\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">9</text><text x=\"233.3\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text></svg>"
+    },
+    {
+      "id": "ig043",
+      "q": "Bir veri grubunda 10, 12, 12, 13, 13, 13, 14, 15 vardır. 13 sayısı kaç kez görülür?",
+      "a": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "c": 2,
+      "d": "13 sayısı üç kez tekrar eder.",
+      "l": 3
+    },
+    {
+      "id": "ig044",
+      "q": "Bir okulda 5A 28, 5B 31, 5C 29 öğrenciye sahiptir. Üç sınıfın toplamı kaçtır?",
+      "a": [
+        "86",
+        "87",
+        "89",
+        "88"
+      ],
+      "c": 3,
+      "d": "28 + 31 + 29 = 88 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig045",
+      "q": "Bir grafikte pazartesi 35, salı 28, çarşamba 42, perşembe 25 ürün satılmıştır. En çok ve en az satış arasındaki fark kaçtır?",
+      "a": [
+        "17",
+        "15",
+        "18",
+        "20"
+      ],
+      "c": 0,
+      "d": "42 − 25 = 17 ürün.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Günlük Satışlar</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"59.2\" y=\"62.5\" width=\"44\" height=\"82.5\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"81.2\" y=\"57.5\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">35</text><text x=\"81.2\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Pzt</text><rect x=\"124.4\" y=\"79.0\" width=\"44\" height=\"66.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"146.4\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">28</text><text x=\"146.4\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Sal</text><rect x=\"189.6\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"211.6\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">42</text><text x=\"211.6\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Çrş</text><rect x=\"254.8\" y=\"86.1\" width=\"44\" height=\"58.9\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"276.8\" y=\"81.1\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">25</text><text x=\"276.8\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Prş</text></svg>"
+    },
+    {
+      "id": "ig046",
+      "q": "Bir sınıfta 45 öğrencinin 16'sı futbol, 12'si basketbol, 8'i voleybol seçmiştir. Yüzmeyi seçen kaç öğrenci vardır?",
+      "a": [
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "c": 1,
+      "d": "45 − 16 − 12 − 8 = 9 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig047",
+      "q": "Bir grafikte 1 sembol 6 kitabı gösterir. 4 sembol ve 3 sembolün gösterdiği kitapların toplamı kaçtır?",
+      "a": [
+        "36",
+        "40",
+        "42",
+        "48"
+      ],
+      "c": 2,
+      "d": "(4 + 3) × 6 = 42 kitap.",
+      "l": 3
+    },
+    {
+      "id": "ig048",
+      "q": "Bir veri grubunda 4, 4, 5, 6, 6, 6, 7, 8, 8 vardır. 6 sayısının sıklığı ile 8 sayısının sıklığı arasındaki fark kaçtır?",
+      "a": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "c": 3,
+      "d": "6 üç kez, 8 iki kez görülür. Fark 1'dir.",
+      "l": 3
+    },
+    {
+      "id": "ig049",
+      "q": "Bir okul üç ayda 125, 140 ve 135 kitap toplamıştır. Toplam kitap sayısı kaçtır?",
+      "a": [
+        "400",
+        "390",
+        "395",
+        "410"
+      ],
+      "c": 0,
+      "d": "125 + 140 + 135 = 400 kitap.",
+      "l": 3
+    },
+    {
+      "id": "ig050",
+      "q": "Bir grafikte A kategorisi 24, B kategorisi 36, C kategorisi 18'dir. A ve C toplamı B'den kaç fazladır?",
+      "a": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "c": 1,
+      "d": "24 + 18 = 42. 42 − 36 = 6.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Kategori Değerleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"79.0\" width=\"44\" height=\"66.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">24</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"179.0\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">36</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"95.5\" width=\"44\" height=\"49.5\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"260.5\" y=\"90.5\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">18</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig051",
+      "q": "Bir araştırmada 72 öğrencinin 30'u futbol, 18'i basketbol, 12'si voleybol seçmiştir. Geri kalanlar yüzmeyi seçmiştir. Yüzmeyi seçenlerin sayısı kaçtır?",
+      "a": [
+        "10",
+        "14",
+        "12",
+        "16"
+      ],
+      "c": 2,
+      "d": "72 − 30 − 18 − 12 = 12 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig052",
+      "q": "Bir grafikte 1 birim 8 kişiyi gösterir. A 4 birim, B 7 birim, C 5 birimdir. Toplam kaç kişi vardır?",
+      "a": [
+        "120",
+        "136",
+        "144",
+        "128"
+      ],
+      "c": 3,
+      "d": "(4 + 7 + 5) × 8 = 128 kişi.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Birimlere Göre Kişiler</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"88.4\" width=\"44\" height=\"56.6\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"83.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">4</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"179.0\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">7</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"74.3\" width=\"44\" height=\"70.7\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"260.5\" y=\"69.3\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">5</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig053",
+      "q": "Bir veri grubunda 2, 3, 3, 4, 5, 5, 5, 6, 7, 7 vardır. En çok tekrar eden sayının sıklığı kaçtır?",
+      "a": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "c": 0,
+      "d": "5 sayısı üç kez görülür.",
+      "l": 3
+    },
+    {
+      "id": "ig054",
+      "q": "Bir okulda pazartesi 45, salı 38, çarşamba 52 ve perşembe 40 atık pil toplanmıştır. Dört günün toplamı kaçtır?",
+      "a": [
+        "165",
+        "175",
+        "170",
+        "180"
+      ],
+      "c": 1,
+      "d": "45 + 38 + 52 + 40 = 175 pil.",
+      "l": 3
+    },
+    {
+      "id": "ig055",
+      "q": "Bir grafikte 1 şekil 7 öğrenciyi gösterir. 8 şekil kaç öğrencidir?",
+      "a": [
+        "49",
+        "63",
+        "56",
+        "64"
+      ],
+      "c": 2,
+      "d": "8 × 7 = 56 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig056",
+      "q": "Bir sınıfta 36 öğrencinin 14'ü satranç, 9'u resim, 8'i müzik seçmiştir. Geri kalanlar drama seçmiştir. Drama kaç öğrenci tarafından seçilmiştir?",
+      "a": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "c": 3,
+      "d": "36 − 14 − 9 − 8 = 5 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig057",
+      "q": "Bir veri grubunda 6, 6, 7, 8, 8, 8, 9, 10, 10 vardır. 8 sayısı diğer tüm tek tek değerlerden kaç fazla tekrar etmiştir?",
+      "a": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "c": 0,
+      "d": "8 sayısı üç kez, 6 ve 10 sayıları ikişer kez görülür. En yakın sıklık farkı 1'dir.",
+      "l": 3
+    },
+    {
+      "id": "ig058",
+      "q": "Bir grafikte üç takımın puanları 48, 56 ve 63'tür. Üç takımın toplam puanı kaçtır?",
+      "a": [
+        "157",
+        "167",
+        "163",
+        "169"
+      ],
+      "c": 1,
+      "d": "48 + 56 + 63 = 167 puan.",
+      "l": 3
+    },
+    {
+      "id": "ig059",
+      "q": "Bir mağaza ilk hafta 125, ikinci hafta 148, üçüncü hafta 137 ürün satmıştır. İkinci ve üçüncü haftaların toplamı ilk haftadan kaç fazladır?",
+      "a": [
+        "150",
+        "155",
+        "160",
+        "165"
+      ],
+      "c": 2,
+      "d": "148 + 137 = 285. 285 − 125 = 160.",
+      "l": 3
+    },
+    {
+      "id": "ig060",
+      "q": "Bir grafikte A=32, B=48, C=40 değerindedir. B'nin değeri A'nın kaç katıdır?",
+      "a": [
+        "1,25",
+        "2",
+        "2,5",
+        "1,5"
+      ],
+      "c": 3,
+      "d": "48 ÷ 32 = 1,5.",
+      "l": 3
+    },
+    {
+      "id": "ig061",
+      "q": "Bir araştırmada 80 öğrencinin 24'ü kitap okumayı, 20'si spor yapmayı, 16'sı müzik dinlemeyi seçmiştir. Geri kalanlar resim yapmayı seçmiştir. Resmi kaç öğrenci seçmiştir?",
+      "a": [
+        "20",
+        "18",
+        "22",
+        "24"
+      ],
+      "c": 0,
+      "d": "80 − 24 − 20 − 16 = 20 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig062",
+      "q": "Bir veri grubunda 11, 12, 12, 13, 14, 14, 14, 15, 15 vardır. 14 sayısının sıklığı 12 ve 15 sayılarının toplam sıklığından kaç eksiktir?",
+      "a": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "c": 1,
+      "d": "14 sayısı üç kez; 12 ve 15 sayıları toplam dört kez görülür. 14'ün sıklığı 1 eksiktir.",
+      "l": 3
+    },
+    {
+      "id": "ig063",
+      "q": "Bir grafikte 1 birim 12 kişiyi gösterir. 3 kategori sırasıyla 5, 4 ve 6 birimdir. Toplam kaç kişi vardır?",
+      "a": [
+        "168",
+        "172",
+        "180",
+        "192"
+      ],
+      "c": 2,
+      "d": "(5 + 4 + 6) × 12 = 180 kişi.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Kategori Birimleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"62.5\" width=\"44\" height=\"82.5\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"57.5\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">5</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"79.0\" width=\"44\" height=\"66.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"179.0\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">4</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"260.5\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">6</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig064",
+      "q": "Bir okulun dört sınıfı sırasıyla 27, 29, 31 ve 33 kilogram kâğıt toplamıştır. Toplam kaç kilogram kâğıt toplanmıştır?",
+      "a": [
+        "110",
+        "115",
+        "125",
+        "120"
+      ],
+      "c": 3,
+      "d": "27 + 29 + 31 + 33 = 120 kg.",
+      "l": 3
+    },
+    {
+      "id": "ig065",
+      "q": "Bir grafikte A kategorisi 45, B kategorisi 60, C kategorisi 35'tir. A ve C toplamı B'den kaç fazladır?",
+      "a": [
+        "20",
+        "10",
+        "15",
+        "25"
+      ],
+      "c": 0,
+      "d": "45 + 35 = 80. 80 − 60 = 20.",
+      "l": 3
+    },
+    {
+      "id": "ig066",
+      "q": "Bir araştırmada 90 öğrencinin 32'si futbol, 25'i basketbol, 18'i voleybol seçmiştir. Diğerleri yüzmeyi seçmiştir. Yüzmeyi seçen kaç öğrencidir?",
+      "a": [
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "c": 1,
+      "d": "90 − 32 − 25 − 18 = 15 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig067",
+      "q": "Bir sütun grafiğinde 1 birim 9 kitabı gösterir. En yüksek sütun 8 birim, en düşük sütun 3 birimdir. Aradaki fark kaç kitaptır?",
+      "a": [
+        "36",
+        "54",
+        "45",
+        "63"
+      ],
+      "c": 2,
+      "d": "(8 − 3) × 9 = 45 kitap.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">En Yüksek ve En Düşük</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"102.7\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"124.7\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">8</text><text x=\"124.7\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Yüksek</text><rect x=\"211.3\" y=\"107.9\" width=\"44\" height=\"37.1\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"233.3\" y=\"102.9\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">3</text><text x=\"233.3\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Düşük</text></svg>"
+    },
+    {
+      "id": "ig068",
+      "q": "Bir veri grubunda 2, 2, 3, 4, 4, 4, 5, 6, 6, 6, 6 vardır. En sık görülen sayı kaç kez tekrar etmiştir?",
+      "a": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "c": 3,
+      "d": "6 sayısı dört kez tekrar eder.",
+      "l": 3
+    },
+    {
+      "id": "ig069",
+      "q": "Bir kütüphane üç ayda 235, 248 ve 217 kitap ödünç vermiştir. Toplam kaç kitap ödünç verilmiştir?",
+      "a": [
+        "700",
+        "690",
+        "695",
+        "710"
+      ],
+      "c": 0,
+      "d": "235 + 248 + 217 = 700 kitap.",
+      "l": 3
+    },
+    {
+      "id": "ig070",
+      "q": "Bir grafikte 1 sembol 8 kişiyi gösterir. A kategorisi 9 sembol, B kategorisi 6 semboldür. A kategorisi B'den kaç kişi fazladır?",
+      "a": [
+        "16",
+        "24",
+        "32",
+        "40"
+      ],
+      "c": 1,
+      "d": "(9 − 6) × 8 = 24 kişi.",
+      "l": 3
+    },
+    {
+      "id": "ig071",
+      "q": "Bir okulda 5. sınıflarda 86, 6. sınıflarda 94, 7. sınıflarda 78 öğrenci vardır. 5. ve 7. sınıfların toplamı 6. sınıflardan kaç fazladır?",
+      "a": [
+        "60",
+        "65",
+        "70",
+        "75"
+      ],
+      "c": 2,
+      "d": "86 + 78 = 164. 164 − 94 = 70 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig072",
+      "q": "Bir araştırmada 120 öğrencinin 38'i elma, 32'si muz, 25'i portakal seçmiştir. Geri kalanlar çilek seçmiştir. Çileği seçen kaç öğrenci vardır?",
+      "a": [
+        "20",
+        "30",
+        "35",
+        "25"
+      ],
+      "c": 3,
+      "d": "120 − 38 − 32 − 25 = 25 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig073",
+      "q": "Bir grafikte 1 birim 15 litreyi gösterir. Üç günün değerleri 4, 6 ve 5 birimdir. Üç günde toplam kaç litre su tüketilmiştir?",
+      "a": [
+        "225",
+        "210",
+        "240",
+        "250"
+      ],
+      "c": 0,
+      "d": "(4 + 6 + 5) × 15 = 225 litre.",
+      "l": 3
+    },
+    {
+      "id": "ig074",
+      "q": "Bir veri grubunda 1, 2, 2, 3, 3, 3, 4, 4, 4, 4 sayıları vardır. 4 sayısının sıklığı, 2 ve 3 sayılarının toplam sıklığından kaç eksiktir?",
+      "a": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "c": 1,
+      "d": "4 sayısı dört kez, 2 ve 3 sayıları toplam beş kez görülür. 4'ün sıklığı 1 eksiktir.",
+      "l": 3
+    },
+    {
+      "id": "ig075",
+      "q": "Bir mağazanın aylık satışları 320, 285, 340 ve 355 üründür. En yüksek ve en düşük ay arasındaki satış farkı kaçtır?",
+      "a": [
+        "55",
+        "60",
+        "70",
+        "75"
+      ],
+      "c": 2,
+      "d": "355 − 285 = 70 ürün.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Aylık Satışlar</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"59.2\" y=\"55.8\" width=\"44\" height=\"89.2\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"81.2\" y=\"50.8\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">320</text><text x=\"81.2\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">1</text><rect x=\"124.4\" y=\"65.5\" width=\"44\" height=\"79.5\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"146.4\" y=\"60.5\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">285</text><text x=\"146.4\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">2</text><rect x=\"189.6\" y=\"50.2\" width=\"44\" height=\"94.8\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"211.6\" y=\"45.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">340</text><text x=\"211.6\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">3</text><rect x=\"254.8\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"276.8\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">355</text><text x=\"276.8\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">4</text></svg>"
+    },
+    {
+      "id": "ig076",
+      "q": "Bir grafikte A=54, B=72, C=90 değerindedir. Üç değerin toplamının 6'da biri kaçtır?",
+      "a": [
+        "30",
+        "32",
+        "40",
+        "36"
+      ],
+      "c": 3,
+      "d": "54 + 72 + 90 = 216. 216 ÷ 6 = 36.",
+      "l": 3
+    },
+    {
+      "id": "ig077",
+      "q": "Bir okulda 5A 28, 5B 32, 5C 30 ve 5D 26 öğrenciye sahiptir. Öğrenci sayısı 30'dan fazla olan sınıfların toplam mevcudu kaçtır?",
+      "a": [
+        "32",
+        "28",
+        "30",
+        "34"
+      ],
+      "c": 0,
+      "d": "30'dan fazla olan yalnızca 5B'dir ve mevcudu 32'dir.",
+      "l": 3
+    },
+    {
+      "id": "ig078",
+      "q": "Bir araştırmada 100 öğrencinin 28'i futbol, 24'ü basketbol, 18'i voleybol, 16'sı yüzme seçmiştir. Geri kalanlar satranç seçmiştir. Satranç kaç öğrenci tarafından seçilmiştir?",
+      "a": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "c": 1,
+      "d": "100 − 28 − 24 − 18 − 16 = 14 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig079",
+      "q": "Bir grafikte 1 birim 5 kişiyi gösterir. A=8 birim, B=11 birim, C=9 birimdir. B kategorisinin A ve C toplamından farkı kaç kişidir?",
+      "a": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "c": 2,
+      "d": "A ve C toplamı 17 birimdir. B 11 birim olduğundan fark 6 birim, yani 30 kişidir.",
+      "l": 3
+    },
+    {
+      "id": "ig080",
+      "q": "Bir veri grubunda 3, 3, 4, 5, 5, 5, 6, 7, 7, 7, 7 vardır. En sık görülen sayı ile en az tekrar eden sayı arasındaki sıklık farkı kaçtır?",
+      "a": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "c": 3,
+      "d": "7 sayısı dört kez, en az tekrar eden 4 ve 6 sayıları birer kez görülür. Sıklık farkı 3'tür.",
+      "l": 3
+    },
+    {
+      "id": "ig081",
+      "q": "Bir okul kampanyasında ilk gün 145, ikinci gün 168, üçüncü gün 157 kitap toplanmıştır. Üç günün toplamından 200 çıkarılırsa kaç kitap kalır?",
+      "a": [
+        "270",
+        "260",
+        "265",
+        "280"
+      ],
+      "c": 0,
+      "d": "145 + 168 + 157 = 470. 470 − 200 = 270 kitap.",
+      "l": 3
+    },
+    {
+      "id": "ig082",
+      "q": "Bir grafikte en yüksek değer 96, en düşük değer 36'dır. En yüksek değer, en düşük değerden kaç fazladır?",
+      "a": [
+        "50",
+        "60",
+        "55",
+        "65"
+      ],
+      "c": 1,
+      "d": "96 − 36 = 60.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">En Yüksek ve En Düşük</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"102.7\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"124.7\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">96</text><text x=\"124.7\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Yüksek</text><rect x=\"211.3\" y=\"107.9\" width=\"44\" height=\"37.1\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"233.3\" y=\"102.9\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">36</text><text x=\"233.3\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Düşük</text></svg>"
+    },
+    {
+      "id": "ig083",
+      "q": "Bir sınıftaki 40 öğrencinin tercihleri: futbol 14, basketbol 10, voleybol 8, yüzme 8. Futbol ve basketbolu seçenlerin toplamı diğer iki tercihin toplamından kaç fazladır?",
+      "a": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "c": 2,
+      "d": "14 + 10 = 24, 8 + 8 = 16. Fark 8.",
+      "l": 3
+    },
+    {
+      "id": "ig084",
+      "q": "Bir grafikte 1 sembol 4 ürünü gösterir. A=12 sembol, B=9 sembol, C=15 semboldür. Toplam kaç ürün gösterilmiştir?",
+      "a": [
+        "136",
+        "140",
+        "148",
+        "144"
+      ],
+      "c": 3,
+      "d": "(12 + 9 + 15) × 4 = 144 ürün.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Ürün Sembolleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"65.8\" width=\"44\" height=\"79.2\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"60.8\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">12</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"85.6\" width=\"44\" height=\"59.4\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"179.0\" y=\"80.6\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">9</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"260.5\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">15</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig085",
+      "q": "Bir okulun dört haftada topladığı atık kâğıt miktarları 75, 90, 85 ve 110 kg'dır. İlk iki haftanın toplamı son iki haftanın toplamından kaç kg azdır?",
+      "a": [
+        "30",
+        "20",
+        "25",
+        "35"
+      ],
+      "c": 0,
+      "d": "İlk iki hafta 165 kg, son iki hafta 195 kg. Fark 30 kg.",
+      "l": 3
+    },
+    {
+      "id": "ig086",
+      "q": "Bir araştırmada 150 öğrencinin 45'i kitap, 38'i spor, 27'si müzik etkinliğini seçmiştir. Geri kalanlar resim etkinliğini seçmiştir. Resmi seçen kaç öğrenci vardır?",
+      "a": [
+        "35",
+        "40",
+        "45",
+        "50"
+      ],
+      "c": 1,
+      "d": "150 − 45 − 38 − 27 = 40 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig087",
+      "q": "Bir grafikte 1 birim 6 öğrenciyi gösterir. A=7, B=9, C=4 birimdir. B ve C toplamı A'dan kaç öğrenci fazladır?",
+      "a": [
+        "24",
+        "30",
+        "36",
+        "42"
+      ],
+      "c": 2,
+      "d": "(9 + 4 − 7) × 6 = 36 öğrenci.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Kategori Birimleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"68.0\" width=\"44\" height=\"77.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"63.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">7</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"179.0\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">9</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"101.0\" width=\"44\" height=\"44.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"260.5\" y=\"96.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">4</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig088",
+      "q": "Bir veri grubunda 5, 5, 6, 6, 6, 7, 7, 8, 8, 8, 8 vardır. En sık görülen sayının sıklığı, 6 sayısının sıklığından kaç fazladır?",
+      "a": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "c": 3,
+      "d": "8 sayısı dört kez, 6 sayısı üç kez görülür. Fark 1'dir.",
+      "l": 3
+    },
+    {
+      "id": "ig089",
+      "q": "Bir okulda üç sınıfın topladığı plastik şişe sayıları 128, 145 ve 137'dir. Toplam şişe sayısının 100 eksiği kaçtır?",
+      "a": [
+        "310",
+        "300",
+        "305",
+        "315"
+      ],
+      "c": 0,
+      "d": "128 + 145 + 137 = 410. 410 − 100 = 310.",
+      "l": 3
+    },
+    {
+      "id": "ig090",
+      "q": "Bir grafikte A=84, B=108, C=96 değerindedir. B ve C toplamı A'nın kaç fazlasıdır?",
+      "a": [
+        "108",
+        "120",
+        "114",
+        "126"
+      ],
+      "c": 1,
+      "d": "108 + 96 − 84 = 120.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Grafik Değerleri</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"68.0\" width=\"44\" height=\"77.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"63.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">84</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"179.0\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">108</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"57.0\" width=\"44\" height=\"88.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"260.5\" y=\"52.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">96</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig091",
+      "q": "Bir araştırmada 200 öğrencinin 56'sı futbol, 48'i basketbol, 42'si voleybol, 34'ü yüzme seçmiştir. Geri kalanlar satranç seçmiştir. Satranç kaç öğrenci tarafından seçilmiştir?",
+      "a": [
+        "18",
+        "22",
+        "20",
+        "24"
+      ],
+      "c": 2,
+      "d": "200 − 56 − 48 − 42 − 34 = 20 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig092",
+      "q": "Bir grafikte 1 birim 12 kitabı gösterir. Dört kategorinin değerleri 3, 5, 4 ve 6 birimdir. En yüksek ve en düşük kategori arasındaki fark kaç kitaptır?",
+      "a": [
+        "24",
+        "30",
+        "42",
+        "36"
+      ],
+      "c": 3,
+      "d": "(6 − 3) × 12 = 36 kitap.",
+      "l": 3
+    },
+    {
+      "id": "ig093",
+      "q": "Bir sınıfta 48 öğrencinin 18'i resim, 12'si müzik, 10'u drama seçmiştir. Geri kalanlar satranç seçmiştir. Satranç ve drama tercih edenlerin toplamı kaçtır?",
+      "a": [
+        "18",
+        "16",
+        "20",
+        "22"
+      ],
+      "c": 0,
+      "d": "Satranç 48 − 18 − 12 − 10 = 8. 8 + 10 = 18 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig094",
+      "q": "Bir veri grubunda 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, 5 vardır. En sık görülen sayının sıklığı ile en az görülen sayıların sıklığı arasındaki fark kaçtır?",
+      "a": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "c": 1,
+      "d": "4 sayısı dört kez, en az tekrar eden 2 ve 5 sayıları ikişer kez görülür. Fark 2'dir.",
+      "l": 3
+    },
+    {
+      "id": "ig095",
+      "q": "Bir mağazanın dört günlük satışları 215, 198, 237 ve 250 üründür. İlk ve son gün satışlarının toplamı, ikinci ve üçüncü gün satışlarının toplamından kaç fazladır?",
+      "a": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "c": 2,
+      "d": "215 + 250 = 465. 198 + 237 = 435. Fark 30.",
+      "l": 3
+    },
+    {
+      "id": "ig096",
+      "q": "Bir grafikte 1 şekil 9 kişiyi gösterir. A kategorisi 8 şekil, B kategorisi 11 şekil, C kategorisi 7 şekildir. Üç kategorinin toplamı kaç kişidir?",
+      "a": [
+        "216",
+        "225",
+        "243",
+        "234"
+      ],
+      "c": 3,
+      "d": "(8 + 11 + 7) × 9 = 234 kişi.",
+      "l": 3,
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">Sembol Grafiği</text><path d=\"M38 145H320 M38 38V145\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"75.5\" y=\"73.0\" width=\"44\" height=\"72.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"97.5\" y=\"68.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">8</text><text x=\"97.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">A</text><rect x=\"157.0\" y=\"46.0\" width=\"44\" height=\"99.0\" rx=\"3\" fill=\"#16a34a\"/><text x=\"179.0\" y=\"41.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">11</text><text x=\"179.0\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">B</text><rect x=\"238.5\" y=\"82.0\" width=\"44\" height=\"63.0\" rx=\"3\" fill=\"#60a5fa\"/><text x=\"260.5\" y=\"77.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">7</text><text x=\"260.5\" y=\"162\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">C</text></svg>"
+    },
+    {
+      "id": "ig097",
+      "q": "Bir okulun üç ayda düzenlediği etkinliklere katılan öğrenci sayıları 125, 148 ve 137'dir. Üç ay toplamının 2 katı kaçtır?",
+      "a": [
+        "820",
+        "800",
+        "810",
+        "840"
+      ],
+      "c": 0,
+      "d": "125 + 148 + 137 = 410. 410 × 2 = 820.",
+      "l": 3
+    },
+    {
+      "id": "ig098",
+      "q": "Bir araştırmada 240 öğrencinin 72'si futbol, 64'ü basketbol, 48'i voleybol, 26'sı yüzme seçmiştir. Geri kalanlar satranç seçmiştir. Satranç kaç öğrenci tarafından seçilmiştir?",
+      "a": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "c": 1,
+      "d": "240 − 72 − 64 − 48 − 26 = 30 öğrenci.",
+      "l": 3
+    },
+    {
+      "id": "ig099",
+      "q": "Bir grafikte 1 birim 7 ürünü gösterir. A=9 birim, B=12 birim, C=8 birimdir. A ve C toplamı B'den kaç ürün fazladır?",
+      "a": [
+        "28",
+        "42",
+        "35",
+        "49"
+      ],
+      "c": 2,
+      "d": "(9 + 8 − 12) × 7 = 35 ürün.",
+      "l": 3
+    },
+    {
+      "id": "ig100",
+      "q": "Bir veri grubunda 1, 1, 2, 2, 2, 3, 3, 4, 4, 4, 4, 5 vardır. En sık görülen sayının sıklığı, 1 ve 5 sayılarının toplam sıklığından kaç fazladır?",
+      "a": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "c": 3,
+      "d": "4 sayısı dört kez, 1 ve 5 sayıları toplam üç kez görülür. Fark 1'dir.",
+      "l": 3
+    }
+  ]
+}
