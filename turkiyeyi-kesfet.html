@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#123b57">
-<title>Türkiye'yi Keşfet - Öğrenme Maceraları</title>
+<title>Türkiye'yi Keşfet - Macera Oyunu</title>
 
 <style>
 :root{
@@ -42,6 +43,7 @@ h1{
 .subtitle{text-align:center;color:#d9f4ff;margin:0 0 20px}
 .hero{text-align:center;font-size:76px;margin:4px}
 .intro{text-align:center;line-height:1.6;font-size:17px}
+
 .btn{
   border:0;
   border-radius:14px;
@@ -81,13 +83,33 @@ h1{
   box-shadow:0 7px 0 #0003;
   transition:transform .2s,filter .2s;
 }
-.game-card:hover{transform:translateY(-5px);filter:brightness(1.08)}
-.game-card:active{transform:translateY(2px);box-shadow:0 3px 0 #0003}
-.game-card.explore{background:linear-gradient(145deg,#176b87,#123b57)}
-.game-card.think{background:linear-gradient(145deg,#8054c7,#50358c)}
-.game-card .card-icon{font-size:65px;margin-bottom:12px}
-.game-card strong{font-size:23px;margin-bottom:12px}
-.game-card span{font-size:14px;line-height:1.6;font-weight:normal}
+.game-card:hover{
+  transform:translateY(-5px);
+  filter:brightness(1.08);
+}
+.game-card:active{
+  transform:translateY(2px);
+  box-shadow:0 3px 0 #0003;
+}
+.game-card.explore{
+  background:linear-gradient(145deg,#176b87,#123b57);
+}
+.game-card.think{
+  background:linear-gradient(145deg,#8054c7,#50358c);
+}
+.game-card .card-icon{
+  font-size:65px;
+  margin-bottom:12px;
+}
+.game-card strong{
+  font-size:23px;
+  margin-bottom:12px;
+}
+.game-card span{
+  font-size:14px;
+  line-height:1.6;
+  font-weight:normal;
+}
 
 .map{
   display:grid;
@@ -189,23 +211,10 @@ h1{
   font-size:12px;
   padding:10px;
 }
-.visual{
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  margin:15px auto;
-  max-width:100%;
-  overflow:hidden;
-}
-.visual svg{
-  max-width:100%;
-  height:auto;
-}
-.visual img{
-  max-width:100%;
-  height:auto;
-  border-radius:12px;
-}
+
+.visual{display:flex;justify-content:center;align-items:center;max-width:100%;margin:14px auto;overflow:hidden}
+.visual svg{display:block;max-width:100%;height:auto}
+.visual img{max-width:100%;height:auto;border-radius:12px}
 @media(max-width:560px){
   .answers{grid-template-columns:1fr}
   .map{grid-template-columns:1fr 1fr}
@@ -272,7 +281,7 @@ h1{
   </div>
 
   <p class="small center" style="margin-top:22px">
-    🔊 Ses efektleri açıktır.
+    🔊 Ses efektleri açıktır. İnternet bağlantısı gerekmez.
   </p>
 
 </section>
@@ -315,7 +324,6 @@ h1{
   <p class="center small" id="questionCount"></p>
 
   <div class="question" id="questionText"></div>
-  <div class="visual" id="questionVisual"></div>
   <div class="answers" id="answerButtons"></div>
   <div id="feedback" class="feedback"></div>
 
@@ -527,10 +535,7 @@ const $=id=>document.getElementById(id);
 
 // EKRAN GÖSTERME
 function show(id){
-  document.querySelectorAll("#app section").forEach(s=>{
-    s.classList.add("hidden");
-  });
-
+  document.querySelectorAll("#app section").forEach(s=>s.classList.add("hidden"));
   $(id).classList.remove("hidden");
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -555,6 +560,7 @@ function tone(freq,duration){
 
     osc.start();
     osc.stop(ctx.currentTime+duration);
+
     osc.onended=()=>ctx.close();
 
   }catch(e){}
@@ -575,121 +581,57 @@ function toggleSound(){
   if(soundOn)goodSound();
 }
 
-// SORU SEÇENEKLERİNİ DÜZENLE
-function prepareQuestion(item,index){
-
-  const options=item.options||item.a||[];
-
-  let correctIndex=-1;
-
-  if(typeof item.c==="number"){
-    correctIndex=item.c;
-  }else if(typeof item.correctAnswer==="number"){
-    correctIndex=item.correctAnswer;
-  }else{
-    const correctText=item.correctAnswer!==undefined
-      ?item.correctAnswer
-      :item.answer;
-
-    if(correctText!==undefined){
-      correctIndex=options.indexOf(correctText);
-    }
-  }
-
-  if(!item.question&&!item.q){
-    throw new Error((index+1)+". sorunun metni eksik.");
-  }
-
-  if(options.length!==4){
-    throw new Error((index+1)+". soruda dört seçenek bulunamadı.");
-  }
-
-  if(correctIndex<0||correctIndex>3){
-    throw new Error((index+1)+". sorunun doğru cevabı hatalı.");
-  }
-
-  const pairs=options.map((option,i)=>({
-    option,
-    correct:i===correctIndex
-  }));
-
-  // Seçenekleri karıştır, doğru cevabın yerini koru
-  for(let i=pairs.length-1;i>0;i--){
-    const j=Math.floor(Math.random()*(i+1));
-    [pairs[i],pairs[j]]=[pairs[j],pairs[i]];
-  }
-
-  return {
-    q:item.question||item.q,
-    v:item.v||item.visual||"",
-    a:pairs.map(x=>x.option),
-    c:pairs.findIndex(x=>x.correct),
-    e:item.explanation||item.d||item.e||""
-  };
-}
-
-// TÜRKİYE'Yİ KEŞFET JSON YÜKLEME
+// JSON SORU HAVUZU YÜKLEME
 async function loadQuestionBank(path){
 
   const response=await fetch(path,{cache:"no-store"});
 
-  if(!response.ok){
+  if(!response.ok)
     throw new Error("Soru dosyası bulunamadı: "+path);
-  }
 
   const data=await response.json();
 
-  if(!Array.isArray(data.questions)||!data.questions.length){
+  if(!Array.isArray(data.questions)||!data.questions.length)
     throw new Error("JSON dosyasında questions dizisi bulunamadı.");
-  }
 
-  return data.questions.map((item,index)=>prepareQuestion(item,index));
-}
+  return data.questions.map((item,index)=>{
 
-// KAŞİFİN FİKİRLERİ JSON YAPISINI OKU
-function getSecondQuestionList(data){
+    const options=item.options||item.a||[];
 
-  let list=[];
+    const correctText=
+      item.correctAnswer!==undefined
+      ?item.correctAnswer
+      :(options[item.c]||"");
 
-  // Yapı 1: sections dizisi
-  if(Array.isArray(data.sections)){
-    data.sections.forEach(section=>{
-      if(Array.isArray(section.questions)){
-        list=list.concat(section.questions);
-      }
-    });
-  }
+    const correctIndex=
+      typeof item.correctAnswer==="number"
+      ?item.correctAnswer
+      :options.indexOf(correctText);
 
-  // Yapı 2: games dizisi
-  else if(Array.isArray(data.games)){
-    data.games.forEach(game=>{
-      if(Array.isArray(game.questions)){
-        list=list.concat(game.questions);
-      }
-    });
-  }
+    if(!item.question&&!item.q)
+      throw new Error((index+1)+". sorunun metni eksik.");
 
-  // Yapı 3: doğrudan questions dizisi
-  else if(Array.isArray(data.questions)){
-    list=data.questions;
-  }
+    if(options.length!==4||correctIndex<0||correctIndex>=options.length)
+      throw new Error((index+1)+". sorunun seçenekleri veya doğru cevabı hatalı.");
 
-  // Yapı 4: JSON doğrudan dizi ise
-  else if(Array.isArray(data)){
-    data.forEach(item=>{
-      if(Array.isArray(item.questions)){
-        list=list.concat(item.questions);
-      }
-    });
-  }
+    const pairs=options.map((option,i)=>({
+      option,
+      correct:i===correctIndex
+    }));
 
-  if(!list.length){
-    throw new Error(
-      "JSON dosyasında sections, games veya questions dizisi bulunamadı."
-    );
-  }
+    for(let i=pairs.length-1;i>0;i--){
+      const j=Math.floor(Math.random()*(i+1));
+      [pairs[i],pairs[j]]=[pairs[j],pairs[i]];
+    }
 
-  return list;
+    return{
+      q:item.question||item.q,
+      a:pairs.map(x=>x.option),
+      c:pairs.findIndex(x=>x.correct),
+      e:item.explanation||item.e||""
+    };
+
+  });
 }
 
 // TÜRKİYE'Yİ KEŞFET BAŞLAT
@@ -703,9 +645,8 @@ async function startGame(){
       "./sosyal/turkiyeyi-kesfet-sorular-guncel.json"
     );
 
-    if(questions.length!==100){
+    if(questions.length!==100)
       console.warn("Türkiye'yi Keşfet soru sayısı 100 değil:",questions.length);
-    }
 
     for(let i=questions.length-1;i>0;i--){
       const j=Math.floor(Math.random()*(i+1));
@@ -738,88 +679,152 @@ function openSecondGame(){
   show("secondIntroScreen");
 }
 
+// JSON İÇİNDEKİ SORULARI KÖK YAPIDAN BAĞIMSIZ BULUR.
+// sections, games, bolumler, doğrudan dizi veya iç içe nesneleri destekler.
+function collectSecondQuestions(data){
+  const found=[];
+  const seen=new Set();
+  const visited=new Set();
+
+  function walk(node){
+    if(!node || typeof node!=="object" || visited.has(node)) return;
+    visited.add(node);
+
+    if(Array.isArray(node)){
+      node.forEach(walk);
+      return;
+    }
+
+    const q=node.q ?? node.question ?? node.soru ?? node.questionText;
+    const opts=node.a ?? node.options ?? node.secenekler ?? node.choices;
+
+    if(typeof q==="string" && Array.isArray(opts) && opts.length===4){
+      if(!seen.has(node)){
+        seen.add(node);
+        found.push(node);
+      }
+      return;
+    }
+
+    Object.values(node).forEach(walk);
+  }
+
+  walk(data);
+  return found;
+}
+
+function normalizeSecondQuestion(item,index){
+  const q=item.q ?? item.question ?? item.soru ?? item.questionText;
+  const options=item.a ?? item.options ?? item.secenekler ?? item.choices;
+
+  if(typeof q!=="string" || !q.trim())
+    throw new Error((index+1)+". sorunun metni eksik.");
+  if(!Array.isArray(options) || options.length!==4)
+    throw new Error((index+1)+". soruda dört seçenek bulunamadı.");
+
+  let correct=item.c;
+  if(correct===undefined) correct=item.correctAnswer;
+  if(correct===undefined) correct=item.correct;
+  if(correct===undefined) correct=item.answer;
+
+  let correctIndex=-1;
+  if(typeof correct==="number" && Number.isInteger(correct)){
+    correctIndex=correct;
+  }else if(typeof correct==="string"){
+    const letter=correct.trim().toUpperCase();
+    if(["A","B","C","D"].includes(letter)) correctIndex=letter.charCodeAt(0)-65;
+    else correctIndex=options.findIndex(x=>String(x).trim()===correct.trim());
+  }
+
+  if(correctIndex<0 || correctIndex>3)
+    throw new Error((index+1)+". sorunun doğru cevabı tanınamadı. c/correctAnswer alanını kontrol et.");
+
+  const pairs=options.map((option,i)=>({option:String(option),correct:i===correctIndex}));
+  for(let i=pairs.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [pairs[i],pairs[j]]=[pairs[j],pairs[i]];
+  }
+
+  return {
+    q,
+    v:item.v ?? item.visual ?? item.image ?? "",
+    a:pairs.map(x=>x.option),
+    c:pairs.findIndex(x=>x.correct),
+    e:item.d ?? item.explanation ?? item.e ?? ""
+  };
+}
+
 // KAŞİFİN FİKİRLERİ BAŞLAT
 async function startSecondGame(){
-
   const button=$("startSecondGameButton");
   button.disabled=true;
   button.textContent="SORULAR YÜKLENİYOR...";
 
   try{
+    const paths=[
+      "./sosyal/kesifleri-degerlendir-sorular.json",
+      "../sosyal/kesifleri-degerlendir-sorular.json",
+      "/ogrenme-macerasi/sosyal/kesifleri-degerlendir-sorular.json"
+    ];
+    let data=null;
+    let lastError=null;
 
-    const response=await fetch(
-      "./sosyal/kesifleri-degerlendir-sorular.json?v=3",
-      {cache:"no-store"}
-    );
-
-    if(!response.ok){
-      throw new Error(
-        "Soru dosyası bulunamadı. Dosya yolu: sosyal/kesifleri-degerlendir-sorular.json"
-      );
+    for(const path of paths){
+      try{
+        const response=await fetch(path+"?v=20261218",{cache:"no-store"});
+        if(!response.ok) throw new Error("HTTP "+response.status+" — "+path);
+        data=await response.json();
+        break;
+      }catch(err){ lastError=err; }
     }
 
-    const data=await response.json();
-    const rawQuestions=getSecondQuestionList(data);
+    if(data===null) throw new Error("JSON dosyası okunamadı. "+(lastError?.message||"Dosya yolu veya yayınlama kontrol edilmeli."));
 
-    secondQuestions=rawQuestions.map((item,index)=>
-      prepareQuestion(item,index)
-    );
+    const raw=collectSecondQuestions(data);
+    if(!raw.length){
+      const keys=data && typeof data==="object" ? Object.keys(data).join(", ") : typeof data;
+      throw new Error("Dosya bulundu ancak soru kayıtları tanınamadı. JSON'un üst düzey alanları: "+keys+". Her soru q/question, a/options ve c/correctAnswer alanlarını içermeli.");
+    }
 
-    // Soruları karıştır
+    secondQuestions=raw.map((item,index)=>normalizeSecondQuestion(item,index));
+
+    // Havuzdaki bütün sorular bu oyunda kullanılacak; 25 soruda kesilmez.
     for(let i=secondQuestions.length-1;i>0;i--){
       const j=Math.floor(Math.random()*(i+1));
-      [secondQuestions[i],secondQuestions[j]]=[
-        secondQuestions[j],secondQuestions[i]
-      ];
+      [secondQuestions[i],secondQuestions[j]]=[secondQuestions[j],secondQuestions[i]];
     }
-
-    // Bir oyun turunda 25 soru
-    secondQuestions=secondQuestions.slice(0,25);
 
     secondIndex=0;
     secondScore=0;
     secondStars=0;
     secondWrong=[];
-
     show("secondQuizScreen");
     renderSecondQuestion();
 
   }catch(error){
-
-    alert(
-      "Kaşifin Fikirleri soru dosyası yüklenemedi.\n\n"+
-      error.message
-    );
-
-    console.error(error);
-
+    alert("Kaşifin Fikirleri soru dosyası yüklenemedi.\n\n"+error.message);
+    console.error("Kaşifin Fikirleri JSON hatası:",error);
   }finally{
-
     button.disabled=false;
     button.textContent="DÜŞÜNMEYE BAŞLA 🚀";
   }
 }
 
-// SORU GÖRSELİNİ GÖSTER
-function renderVisual(containerId,visual){
-
-  const area=$(containerId);
+// SORU GÖRSELİ / SVG GÖSTER
+function renderSecondVisual(value){
+  const area=$("secondQuestionVisual");
   area.innerHTML="";
+  if(!value) return;
 
-  if(!visual)return;
+  if(typeof value==="object" && value.svg) value=value.svg;
+  if(typeof value!=="string") return;
 
-  // SVG kodu
-  if(typeof visual==="string"&&visual.trim().startsWith("<svg")){
-    area.innerHTML=visual;
-    return;
-  }
-
-  // Görsel bağlantısı
-  if(typeof visual==="string"&&
-    (visual.startsWith("http://")||visual.startsWith("https://"))){
-
+  const raw=value.trim();
+  if(raw.startsWith("<svg") || raw.startsWith("<?xml")){
+    area.innerHTML=raw;
+  }else if(/^https?:\/\//i.test(raw)){
     const img=document.createElement("img");
-    img.src=visual;
+    img.src=raw;
     img.alt="Soru görseli";
     area.appendChild(img);
   }
@@ -827,49 +832,31 @@ function renderVisual(containerId,visual){
 
 // İKİNCİ OYUN SORU GÖSTERME
 function renderSecondQuestion(){
-
   secondAnswered=false;
-
   const q=secondQuestions[secondIndex];
 
   $("secondStars").textContent=secondStars;
   $("secondScore").textContent=secondScore;
-
-  $("secondQuestionCount").textContent=
-    (secondIndex+1)+" / "+secondQuestions.length+". Soru";
-
-  $("secondProgressBar").style.width=
-    (secondIndex/secondQuestions.length*100)+"%";
-
+  $("secondQuestionCount").textContent=(secondIndex+1)+" / "+secondQuestions.length+". Soru";
+  $("secondProgressBar").style.width=((secondIndex+1)/secondQuestions.length*100)+"%";
   $("secondQuestionText").textContent=q.q;
-
-  renderVisual("secondQuestionVisual",q.v);
+  renderSecondVisual(q.v);
 
   const area=$("secondAnswerButtons");
   area.innerHTML="";
-
   q.a.forEach((answer,i)=>{
-
     const b=document.createElement("button");
-
     b.className="answer";
     b.textContent=String.fromCharCode(65+i)+") "+answer;
-
     b.onclick=()=>chooseSecondAnswer(i,b);
-
     area.appendChild(b);
   });
 
   const f=$("secondFeedback");
   f.className="feedback";
   f.textContent="";
-
   $("secondNextButton").classList.add("hidden");
-
-  $("secondNextButton").textContent=
-    secondIndex===secondQuestions.length-1
-    ?"Sonuçları gör 🏁"
-    :"Sonraki soru ➜";
+  $("secondNextButton").textContent=secondIndex===secondQuestions.length-1?"Sonuçları gör 🏁":"Sonraki soru ➜";
 }
 
 // İKİNCİ OYUN CEVAP KONTROLÜ
@@ -900,8 +887,7 @@ function chooseSecondAnswer(choice,button){
     goodSound();
 
     f.className="feedback good";
-    f.textContent=
-      "🎉 Harika! Doğru değerlendirme! +10 puan. "+q.e;
+    f.textContent="🎉 Harika! Doğru değerlendirme! +10 puan. "+q.e;
 
   }else{
 
@@ -946,7 +932,7 @@ function finishSecondGame(){
   $("secondFinalScore").textContent=secondScore;
 
   $("secondResultMessage").textContent=
-    secondQuestions.length+" soruda "+
+    "25 soruda "+
     (secondQuestions.length-secondWrong.length)+
     " doğru cevap verdin. "+
     (secondWrong.length
@@ -1039,8 +1025,6 @@ function renderQuestion(){
 
   $("questionText").textContent=q.q;
 
-  renderVisual("questionVisual",q.v);
-
   const area=$("answerButtons");
   area.innerHTML="";
 
@@ -1096,12 +1080,12 @@ function chooseAnswer(choice,button){
     goodSound();
 
     f.className="feedback good";
-    f.textContent=
-      "🎉 Harika! Doğru cevap! +10 puan kazandın. "+q.e;
+    f.textContent="🎉 Harika! Doğru cevap! +10 puan kazandın. "+q.e;
 
   }else{
 
     badSound();
+
     button.classList.add("wrong");
 
     f.className="feedback bad";
@@ -1119,7 +1103,7 @@ function chooseAnswer(choice,button){
   $("nextButton").classList.remove("hidden");
 }
 
-// NORMAL SONRAKİ SORU
+// SONRAKİ SORU
 function nextQuestion(){
 
   if(!answered)return;
@@ -1132,6 +1116,7 @@ function nextQuestion(){
   }else{
 
     completed[currentZone]=true;
+
     goodSound();
 
     if(currentZone===3){
@@ -1147,13 +1132,14 @@ function nextQuestion(){
   }
 }
 
-// TÜRKİYE'Yİ KEŞFET SONUÇ
+// TÜRKİYE'Yİ KEŞFET SONUÇLARI
 function finishGame(){
 
   $("resultName").textContent=
     player+", bütün bölgeleri keşfettin!";
 
   $("finalScore").textContent=score;
+
   $("finalStars").textContent="⭐ "+stars+" yıldız";
 
   $("rank").textContent=
@@ -1170,14 +1156,15 @@ function finishGame(){
 
   const retryButton=$("resultWrongButton");
 
-  retryButton.textContent=wrong.length
-    ?"🔁 Yanlış yaptığım soruları tekrar çöz ("+wrong.length+")"
-    :"🎉 Tebrikler! Yanlış cevabın yok.";
+  retryButton.textContent=
+    wrong.length
+      ?"🔁 Yanlış yaptığım soruları tekrar çöz ("+wrong.length+")"
+      :"🎉 Tebrikler! Yanlış cevabın yok.";
 
   retryButton.disabled=wrong.length===0;
 }
 
-// YANLIŞ SORULARI GÖSTER
+// YANLIŞLARI GÖSTER
 function showWrong(){
 
   const list=$("wrongList");
@@ -1191,8 +1178,11 @@ function showWrong(){
   }else{
 
     const p=document.createElement("p");
+
     p.className="center";
-    p.textContent="Tekrar çalışabileceğin soru sayısı: "+wrong.length;
+    p.textContent=
+      "Tekrar çalışabileceğin soru sayısı: "+wrong.length;
+
     list.appendChild(p);
 
     wrong.forEach(id=>{
@@ -1200,7 +1190,8 @@ function showWrong(){
       const q=questions[id];
       const item=document.createElement("p");
 
-      item.textContent="• "+q.q+" — Doğru cevap: "+q.a[q.c];
+      item.textContent=
+        "• "+q.q+" — Doğru cevap: "+q.a[q.c];
 
       list.appendChild(item);
     });
@@ -1225,7 +1216,7 @@ function startWrongReview(){
   renderReviewQuestion();
 }
 
-// TEKRAR SORUSU GÖSTER
+// TEKRAR SORULARINI GÖSTER
 function renderReviewQuestion(){
 
   answered=false;
@@ -1243,8 +1234,6 @@ function renderReviewQuestion(){
     (questionIndex/reviewQuestions.length*100)+"%";
 
   $("questionText").textContent=q.q;
-
-  renderVisual("questionVisual",q.v);
 
   const area=$("answerButtons");
   area.innerHTML="";
@@ -1310,6 +1299,7 @@ function chooseReview(choice,button){
   }else{
 
     badSound();
+
     button.classList.add("wrong");
 
     f.className="feedback bad";
@@ -1353,6 +1343,7 @@ function nextReview(){
 
 // HARİTAYA DÖN
 function goMap(){
+
   reviewMode=false;
   showMap();
 }
@@ -1371,9 +1362,8 @@ function showCertificate(){
 // YENİDEN BAŞLAT
 function restartGame(){
 
-  if(!confirm("Oyunu baştan başlatmak istiyor musun? Puanların sıfırlanacak?")){
+  if(!confirm("Oyunu baştan başlatmak istiyor musun? Puanların sıfırlanacak."))
     return;
-  }
 
   score=0;
   stars=0;
