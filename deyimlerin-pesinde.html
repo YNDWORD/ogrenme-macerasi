@@ -2,1130 +2,1051 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#512da8">
-<title>Deyimlerin Peşinde | Öğrenme Maceraları</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deyimlerin Peşinde</title>
 
-<style>
-:root {
-  --ink:#252044;
-  --purple:#512da8;
-  --pink:#ff5d9e;
-  --yellow:#ffd45c;
-  --mint:#62dfc2;
-}
+  <style>
+    :root {
+      --primary: #6554c0;
+      --primary-dark: #49369c;
+      --secondary: #ffb84d;
+      --background: #f4f2ff;
+      --card: #ffffff;
+      --text: #292544;
+      --muted: #77738d;
+      --success: #249b68;
+      --danger: #dc5353;
+      --border: #e8e4f5;
+    }
 
-* { box-sizing:border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
-body {
-  margin:0;
-  font-family:system-ui,-apple-system,Segoe UI,sans-serif;
-  color:var(--ink);
-  background:
-    radial-gradient(circle at 10% 10%,#ffe5f0 0,transparent 28%),
-    radial-gradient(circle at 90% 20%,#d9f7ff 0,transparent 30%),
-    linear-gradient(135deg,#f7efff,#fff8dc);
-  min-height:100vh;
-}
+    body {
+      margin: 0;
+      padding: 24px 15px 45px;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, #e8e3ff 0, transparent 35%),
+        linear-gradient(135deg, #f7f5ff, #fff8ed);
+    }
 
-button { font-family:inherit; }
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
 
-.wrap {
-  max-width:980px;
-  margin:auto;
-  padding:18px;
-}
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
 
-.top {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  flex-wrap:wrap;
-}
+    .header .emoji {
+      font-size: 55px;
+      margin-bottom: 8px;
+    }
 
-.brand {
-  font-weight:900;
-  color:var(--purple);
-  letter-spacing:.3px;
-}
+    .header h1 {
+      color: var(--primary-dark);
+      font-size: clamp(27px, 5vw, 40px);
+      margin: 0 0 10px;
+    }
 
-.pill {
-  border:0;
-  border-radius:30px;
-  padding:10px 15px;
-  font-weight:800;
-  cursor:pointer;
-  background:#fff;
-  box-shadow:0 3px 0 #ded4f5;
-  color:var(--purple);
-  text-decoration:none;
-  display:inline-block;
-}
+    .header p {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 0;
+    }
 
-.hero {
-  text-align:center;
-  padding:25px 15px 18px;
-}
+    .game-cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
 
-.hero .badge {
-  display:inline-block;
-  background:var(--yellow);
-  padding:7px 14px;
-  border-radius:20px;
-  font-weight:900;
-}
+    .game-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 23px 18px;
+      text-align: center;
+      box-shadow: 0 7px 22px rgba(63, 48, 120, 0.07);
+    }
 
-.hero h1 {
-  font-size:clamp(2rem,6vw,3.6rem);
-  line-height:1.05;
-  margin:14px 0 8px;
-  color:#48218c;
-  text-shadow:2px 3px #fff;
-}
+    .game-card.active {
+      border-color: #b9aff2;
+    }
 
-.hero p {
-  max-width:680px;
-  margin:0 auto;
-  color:#655a7e;
-  font-size:1.05rem;
-}
+    .game-card .card-emoji {
+      font-size: 43px;
+      margin-bottom: 10px;
+    }
 
-.panel {
-  background:#ffffffdf;
-  border:2px solid #fff;
-  border-radius:26px;
-  padding:22px;
-  box-shadow:0 12px 30px #5941a51a;
-  margin:16px 0;
-}
+    .game-card h2 {
+      color: var(--primary-dark);
+      font-size: 20px;
+      margin: 0 0 10px;
+    }
 
-.primary {
-  border:0;
-  border-radius:15px;
-  padding:13px 20px;
-  background:linear-gradient(135deg,#713bd0,#f052a0);
-  color:white;
-  font-size:1rem;
-  font-weight:900;
-  cursor:pointer;
-  box-shadow:0 5px 0 #43218a;
-}
+    .game-card p {
+      color: var(--muted);
+      line-height: 1.5;
+      font-size: 14px;
+      min-height: 42px;
+      margin: 0 0 15px;
+    }
 
-.primary:disabled {
-  opacity:.45;
-  cursor:not-allowed;
-}
+    .coming-soon {
+      display: inline-block;
+      background: #f0eef5;
+      color: #77738d;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: bold;
+    }
 
-.levels {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:14px;
-}
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: clamp(18px, 4vw, 30px);
+      box-shadow: 0 8px 28px rgba(63, 48, 120, 0.08);
+      margin-bottom: 20px;
+    }
 
-.level {
-  border:0;
-  border-radius:20px;
-  padding:18px;
-  text-align:left;
-  cursor:pointer;
-  color:#30224d;
-  min-height:130px;
-  box-shadow:0 5px 0 #d9d0e8;
-  position:relative;
-}
+    .hidden {
+      display: none !important;
+    }
 
-.level:nth-child(1) { background:#d8f8e9; }
-.level:nth-child(2) { background:#fff0b9; }
-.level:nth-child(3) { background:#dceeff; }
-.level:nth-child(4) { background:#f9dff0; }
+    .section-title {
+      color: var(--primary-dark);
+      text-align: center;
+      font-size: 24px;
+      margin: 0 0 12px;
+    }
 
-.level strong {
-  display:block;
-  font-size:1.1rem;
-  margin:5px 0;
-}
+    .intro {
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.6;
+      margin: 0 auto 22px;
+      max-width: 620px;
+    }
 
-.level span { font-size:2rem; }
-.level small { font-weight:700; }
+    .stage-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
 
-.level.locked {
-  filter:grayscale(.8);
-  opacity:.55;
-  cursor:not-allowed;
-}
+    .stage-card {
+      border: 2px solid var(--border);
+      background: #fff;
+      border-radius: 15px;
+      padding: 15px 10px;
+      cursor: pointer;
+      text-align: center;
+      color: var(--text);
+      transition: 0.2s;
+    }
 
-.level.completed {
-  outline:3px solid #36bd8e;
-}
+    .stage-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
 
-.status {
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  flex-wrap:wrap;
-  font-weight:800;
-  color:#5e4b84;
-}
+    .stage-card.selected {
+      border-color: var(--primary);
+      background: #f1efff;
+      box-shadow: 0 0 0 2px rgba(101, 84, 192, 0.12);
+    }
 
-.bar {
-  height:12px;
-  background:#eee8fa;
-  border-radius:20px;
-  overflow:hidden;
-  margin:12px 0;
-}
+    .stage-card .stage-emoji {
+      font-size: 29px;
+      display: block;
+      margin-bottom: 7px;
+    }
 
-.bar>div {
-  height:100%;
-  width:0;
-  background:linear-gradient(90deg,#55d7b5,#7a4bdd,#ff5d9e);
-  transition:width .3s;
-}
+    .stage-card strong {
+      display: block;
+      font-size: 14px;
+      line-height: 1.4;
+    }
 
-.questionHead {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-  flex-wrap:wrap;
-}
+    .stage-card small {
+      display: block;
+      color: var(--muted);
+      margin-top: 5px;
+    }
 
-.qnum {
-  background:#f1eaff;
-  color:#6534ad;
-  padding:7px 12px;
-  border-radius:20px;
-  font-weight:900;
-}
+    button {
+      font-family: inherit;
+    }
 
-.question {
-  font-size:clamp(1.2rem,3vw,1.7rem);
-  font-weight:900;
-  line-height:1.35;
-  margin:22px 0;
-  white-space:pre-line;
-}
+    .main-button,
+    .secondary-button {
+      border: 0;
+      border-radius: 13px;
+      padding: 14px 22px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
 
-.answers {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
-}
+    .main-button {
+      color: #fff;
+      background: var(--primary);
+      box-shadow: 0 5px 13px rgba(101, 84, 192, 0.22);
+    }
 
-.answer {
-  border:2px solid #e4dcf3;
-  border-radius:17px;
-  background:white;
-  padding:15px;
-  text-align:left;
-  font-size:1rem;
-  font-weight:750;
-  cursor:pointer;
-  min-height:65px;
-  color:#33264e;
-}
+    .main-button:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
 
-.answer:hover {
-  border-color:#9c70e6;
-  transform:translateY(-1px);
-}
+    .main-button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none;
+    }
 
-.answer:disabled { cursor:default; }
+    .secondary-button {
+      background: #efedf8;
+      color: var(--primary-dark);
+    }
 
-.answer.good {
-  background:#d9fae9;
-  border-color:#36bd8e;
-}
+    .secondary-button:hover {
+      background: #e3def7;
+    }
 
-.answer.bad {
-  background:#ffe0e8;
-  border-color:#f06a8b;
-}
+    .button-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
 
-.feedback {
-  padding:14px;
-  border-radius:16px;
-  margin-top:14px;
-  font-weight:700;
-  display:none;
-  line-height:1.5;
-}
+    .status {
+      text-align: center;
+      padding: 12px;
+      border-radius: 12px;
+      background: #f3f1fb;
+      color: var(--muted);
+      line-height: 1.5;
+      margin: 15px 0;
+      font-size: 14px;
+    }
 
-.feedback.show { display:block; }
-.feedback.good { background:#ddf8e9;color:#176c4c; }
-.feedback.bad { background:#fff0d2;color:#805016; }
+    .status.error {
+      color: #a52d2d;
+      background: #fff0f0;
+    }
 
-.bottom {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  margin-top:18px;
-  flex-wrap:wrap;
-}
+    .status.success {
+      color: #176b49;
+      background: #eaf8f1;
+    }
 
-.hidden { display:none!important; }
+    .top-info {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: bold;
+    }
 
-.reward { text-align:center; }
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      border-radius: 20px;
+      background: #eeebf7;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
 
-.bigEmoji { font-size:4rem; }
+    .progress-bar {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #7665d3, #a99be9);
+      border-radius: 20px;
+      transition: width 0.3s;
+    }
 
-.reviewItem {
-  background:#fff;
-  border-radius:15px;
-  padding:13px;
-  margin:10px 0;
-  border-left:5px solid #ff789f;
-  line-height:1.5;
-}
+    .question-text {
+      font-size: clamp(19px, 3vw, 24px);
+      font-weight: bold;
+      line-height: 1.5;
+      text-align: center;
+      margin: 15px 0 25px;
+      color: #302754;
+    }
 
-.certificate {
-  border:8px double #e4b83d;
-  background:#fffdf1;
-  padding:25px;
-  text-align:center;
-  border-radius:12px;
-}
+    .question-emoji {
+      font-size: 42px;
+      text-align: center;
+      margin-bottom: 12px;
+    }
 
-.certificate h2 {
-  color:#6130a6;
-  font-size:2rem;
-}
+    .answers {
+      display: grid;
+      gap: 12px;
+    }
 
-.tiny {
-  font-size:.88rem;
-  color:#75698c;
-}
+    .answer-button {
+      width: 100%;
+      border: 2px solid var(--border);
+      background: #fff;
+      border-radius: 13px;
+      padding: 15px 17px;
+      text-align: left;
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.45;
+      cursor: pointer;
+      transition: 0.18s;
+    }
 
-.footer {
-  text-align:center;
-  color:#8a7da2;
-  font-size:.85rem;
-  padding:20px;
-}
+    .answer-button:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: #f8f6ff;
+    }
 
-.message {
-  padding:15px;
-  border-radius:15px;
-  background:#fff0d2;
-  color:#805016;
-  font-weight:700;
-  line-height:1.5;
-  margin:15px 0;
-}
+    .answer-button:disabled {
+      cursor: default;
+      opacity: 1;
+    }
 
-@media(max-width:650px) {
-  .levels,.answers { grid-template-columns:1fr; }
-  .panel { padding:16px; }
-  .hero { padding-top:16px; }
-  .level { min-height:100px; }
-}
+    .answer-button.correct {
+      border-color: var(--success);
+      background: #eaf8f1;
+      color: #176b49;
+      font-weight: bold;
+    }
 
-@media print {
-  body { background:white; }
-  .top,.hero,.footer,.bottom,.no-print { display:none!important; }
-  .wrap { max-width:100%;padding:0; }
-  .panel { box-shadow:none;border:0; }
-  #finish { display:block!important; }
-  #finish .certificate { border:8px double #c69b25; }
-  #review { display:none!important; }
-}
-</style>
+    .answer-button.wrong {
+      border-color: var(--danger);
+      background: #fff0f0;
+      color: #a52d2d;
+      font-weight: bold;
+    }
+
+    .feedback {
+      border-radius: 14px;
+      padding: 15px;
+      margin-top: 18px;
+      line-height: 1.6;
+      display: none;
+    }
+
+    .feedback.correct {
+      display: block;
+      background: #eaf8f1;
+      color: #176b49;
+    }
+
+    .feedback.wrong {
+      display: block;
+      background: #fff0f0;
+      color: #9d3333;
+    }
+
+    .feedback strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .question-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 20px;
+    }
+
+    .result-score {
+      text-align: center;
+      font-size: 54px;
+      font-weight: bold;
+      color: var(--primary);
+      margin: 15px 0;
+    }
+
+    .result-message {
+      text-align: center;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .review-item {
+      padding: 15px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      margin: 12px 0;
+      line-height: 1.55;
+    }
+
+    .review-item h3 {
+      font-size: 16px;
+      margin: 0 0 9px;
+      color: var(--primary-dark);
+    }
+
+    .review-item p {
+      margin: 6px 0;
+      font-size: 14px;
+    }
+
+    .review-item .your-answer {
+      color: #a52d2d;
+    }
+
+    .review-item .right-answer {
+      color: #176b49;
+      font-weight: bold;
+    }
+
+    .footer {
+      text-align: center;
+      color: #9994ad;
+      font-size: 12px;
+      margin-top: 25px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 15px 10px 30px;
+      }
+
+      .game-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .stage-list {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .game-card p {
+        min-height: 0;
+      }
+
+      .panel {
+        border-radius: 17px;
+      }
+
+      .answer-button {
+        font-size: 15px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .stage-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body>
-<div class="wrap">
+  <main class="container">
 
-  <div class="top">
-    <div class="brand">✨ ÖĞRENME MACERALARI</div>
-    <div>
-      <button class="pill" id="soundBtn">🔊 Ses açık</button>
-      <a class="pill" href="turkce.html">← Türkçe</a>
-    </div>
-  </div>
+    <header class="header">
+      <div class="emoji">📚</div>
+      <h1>Deyimlerin Peşinde</h1>
+      <p>Deyimlerin gizemli dünyasını keşfet, soruları çöz ve hazinenin izini sür!</p>
+    </header>
 
-  <!-- ANA SAYFA -->
-  <section id="home">
-    <div class="hero">
-      <span class="badge">🧭 100 SORULUK MACERA</span>
-      <h1>DEYİMLERİN<br>PEŞİNDE</h1>
-      <p>
-        Kayıp deyimleri bul, gizemli kapıları aç ve Büyük Deyim
-        Hazinesi'ne ulaş! Her bölümde 25 soru seni bekliyor.
+    <section class="game-cards">
+      <article class="game-card active">
+        <div class="card-emoji">🧭</div>
+        <h2>Deyimlerin Peşinde</h2>
+        <p>Deyimlerin anlamlarını keşfet, bölümleri tamamla ve büyük hazineye ulaş!</p>
+        <button class="main-button" id="showGameButton">Maceraya Başla</button>
+      </article>
+
+      <article class="game-card">
+        <div class="card-emoji">🕵️</div>
+        <h2>Deyimlerin Saklandıkları Yerde Yakala</h2>
+        <p>Saklanan deyimleri bulacağın yeni macera çok yakında burada olacak.</p>
+        <span class="coming-soon">Yakında</span>
+      </article>
+    </section>
+
+    <div id="statusMessage" class="status">Sorular yükleniyor...</div>
+
+    <section id="startPanel" class="panel hidden">
+      <h2 class="section-title">🗺️ Macera Haritası</h2>
+      <p class="intro">
+        Önce keşfetmek istediğin bölümü seç. Her bölümde 25 soru seni bekliyor.
+        Sorular ve cevap seçenekleri her yeni oyunda yeniden karıştırılır.
       </p>
-      <div style="margin-top:22px">
-        <button class="primary" id="startBtn">Maceraya Başla 🚀</button>
+
+      <div id="stageList" class="stage-list"></div>
+
+      <div class="button-row">
+        <button class="main-button" id="startButton" disabled>Maceraya Başla 🚀</button>
       </div>
-    </div>
+    </section>
 
-    <div class="panel">
-      <div class="status">
-        <span>🏅 4 bölüm · 100 soru</span>
-        <span>⭐ Her doğru cevap 10 puan</span>
-      </div>
-
-      <div class="levels" id="levelCards"></div>
-
-      <p class="tiny">
-        Bölümler sırayla açılır.
-        Bir bölümü tamamladığında sonraki bölümün kilidi açılır.
-      </p>
-    </div>
-  </section>
-
-  <!-- OYUN EKRANI -->
-  <section id="game" class="hidden">
-    <div class="panel">
-      <div class="status">
-        <span id="stageLabel"></span>
-        <span id="scoreLabel">⭐ 0 puan</span>
+    <section id="quizPanel" class="panel hidden">
+      <div class="top-info">
+        <span id="stageInfo">Bölüm</span>
+        <span id="questionCounter">Soru 1 / 25</span>
+        <span id="scoreInfo">Puan: 0</span>
       </div>
 
-      <div class="bar">
-        <div id="progress"></div>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
       </div>
 
-      <div class="questionHead">
-        <span class="qnum" id="qnum">Soru 1 / 25</span>
-        <span class="tiny" id="stageProgress"></span>
+      <div id="questionEmoji" class="question-emoji">🌳</div>
+      <div id="questionText" class="question-text"></div>
+
+      <div id="answers" class="answers"></div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <div class="question-actions">
+        <button class="main-button hidden" id="nextButton">Sonraki Soru ➜</button>
       </div>
+    </section>
 
-      <div class="question" id="question"></div>
-      <div class="answers" id="answers"></div>
-      <div class="feedback" id="feedback"></div>
+    <section id="resultPanel" class="panel hidden">
+      <h2 class="section-title" id="resultTitle">🎉 Bölüm Tamamlandı!</h2>
+      <div class="result-score" id="resultScore">0 / 25</div>
+      <p class="result-message" id="resultMessage"></p>
 
-      <div class="bottom">
-        <span class="tiny" id="streak">Haydi bakalım! 🌟</span>
-        <button class="primary" id="nextBtn" disabled>
-          Sonraki soru →
-        </button>
+      <div class="button-row">
+        <button class="main-button" id="reviewButton">Yanlışlarımı İncele</button>
+        <button class="secondary-button" id="backToStagesButton">Bölüm Seçimine Dön</button>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- BÖLÜM ÖDÜLÜ -->
-  <section id="reward" class="hidden">
-    <div class="panel reward">
-      <div class="bigEmoji" id="rewardEmoji">🎁</div>
-      <h2 id="rewardTitle">Bölüm tamamlandı!</h2>
-      <p id="rewardText"></p>
-
-      <div class="status" style="justify-content:center">
-        <span id="rewardScore"></span>
-        <span id="rewardStars"></span>
-      </div>
-
-      <button class="primary" id="rewardBtn">Devam et →</button>
-    </div>
-  </section>
-
-  <!-- OYUN SONU -->
-  <section id="finish" class="hidden">
-    <div class="panel">
-      <div class="certificate">
-        <div class="bigEmoji">🏆📜</div>
-        <h2>DEYİM USTASI SERTİFİKASI</h2>
-        <p>Bu sertifika,</p>
-        <h2 id="certName">Başarılı Kaşif</h2>
-        <p>
-          100 soruluk Deyimlerin Peşinde macerasını tamamlayarak
-          deyim hazinesine ulaştığı için verilmiştir.
-        </p>
-        <h3 id="certRank"></h3>
-        <p id="certPoints"></p>
-        <p class="tiny">Öğrenme Maceraları · Türkçe · 5. Sınıf</p>
-      </div>
-
-      <div class="bottom no-print">
-        <button class="pill" id="reviewBtn">Yanlışları incele</button>
-        <button class="primary" id="printBtn">Sertifikayı yazdır 🖨️</button>
-        <button class="pill" id="restartBtn">Yeniden oyna</button>
-      </div>
-    </div>
-
-    <div id="review" class="panel hidden">
-      <h3>🔎 Tekrar bakman gereken sorular</h3>
+    <section id="reviewPanel" class="panel hidden">
+      <h2 class="section-title">🔎 Yanlış Cevapların</h2>
+      <p class="intro">Bu bölümde yanlış cevapladığın soruları ve doğru cevaplarını tekrar görebilirsin.</p>
       <div id="reviewList"></div>
-    </div>
-  </section>
 
-  <div class="footer">
-    🌈 Öğrenerek keşfet, keşfederek öğren!
-  </div>
-</div>
+      <div class="button-row">
+        <button class="main-button" id="reviewBackButton">Sonuç Ekranına Dön</button>
+      </div>
+    </section>
 
-<script>
-"use strict";
+    <footer class="footer">
+      Öğrenme Macerası · Deyimlerin Peşinde
+    </footer>
 
-/* -------------------------------------------------
-   OYUN AYARLARI
-------------------------------------------------- */
+  </main>
 
-const JSON_PATH = "turkce/turkce-sorular.json";
+  <script>
+    "use strict";
 
-const STAGES = [
-  {
-    name:"Kayıp Deyimler Ormanı",
-    emoji:"🌳",
-    difficulty:"Kolay",
-    reward:"🌱 Orman Kaşifi"
-  },
-  {
-    name:"Anlamlar Şatosu",
-    emoji:"🏰",
-    difficulty:"Orta",
-    reward:"🏰 Anlam Ustası"
-  },
-  {
-    name:"Gizemli Mağara",
-    emoji:"🗝️",
-    difficulty:"Zor",
-    reward:"💎 Deyim Dedektifi"
-  },
-  {
-    name:"Büyük Deyim Hazinesi",
-    emoji:"🏆",
-    difficulty:"Çok zor",
-    reward:"👑 Deyim Ustası"
-  }
-];
+    // Soru havuzunun yolu
+    const JSON_PATH = "turkce/turkce-sorular.json";
 
-const $ = id => document.getElementById(id);
-
-let questionBank = [];
-
-let currentStage = 0;
-let questions = [];
-let questionIndex = 0;
-
-let totalScore = 0;
-let stageScore = 0;
-let correctCount = 0;
-
-let maxUnlocked = 0;
-let completedStages = new Set();
-
-let wrongAnswers = [];
-let soundEnabled = true;
-let answered = false;
-let selectedAnswer = null;
-
-/* -------------------------------------------------
-   YARDIMCI FONKSİYONLAR
-------------------------------------------------- */
-
-function shuffle(array) {
-  const result = [...array];
-
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-
-  return result;
-}
-
-function showScreen(screenId) {
-  ["home","game","reward","finish"].forEach(id => {
-    $(id).classList.add("hidden");
-  });
-
-  $(screenId).classList.remove("hidden");
-
-  window.scrollTo({ top:0, behavior:"smooth" });
-}
-
-function playSound(type) {
-  if (!soundEnabled) return;
-
-  try {
-    const AudioContextClass =
-      window.AudioContext || window.webkitAudioContext;
-
-    if (!AudioContextClass) return;
-
-    const context = new AudioContextClass();
-    const oscillator = context.createOscillator();
-    const gain = context.createGain();
-
-    oscillator.connect(gain);
-    gain.connect(context.destination);
-
-    const now = context.currentTime;
-
-    if (type === "good") {
-      oscillator.frequency.setValueAtTime(550,now);
-      oscillator.frequency.setValueAtTime(780,now + .12);
-      oscillator.frequency.setValueAtTime(980,now + .24);
-    } else if (type === "bad") {
-      oscillator.frequency.setValueAtTime(260,now);
-      oscillator.frequency.setValueAtTime(180,now + .18);
-    } else {
-      oscillator.frequency.setValueAtTime(650,now);
-      oscillator.frequency.setValueAtTime(850,now + .15);
-    }
-
-    gain.gain.setValueAtTime(.12,now);
-    gain.gain.exponentialRampToValueAtTime(.001,now + .4);
-
-    oscillator.start(now);
-    oscillator.stop(now + .4);
-
-    oscillator.onended = () => context.close();
-  } catch (error) {
-    console.warn("Ses oynatılamadı:",error);
-  }
-}
-
-/* -------------------------------------------------
-   JSON DOSYASINI YÜKLE VE KONTROL ET
-------------------------------------------------- */
-
-async function loadQuestions() {
-  $("startBtn").disabled = true;
-  $("startBtn").textContent = "Sorular yükleniyor...";
-
-  try {
-    const response = await fetch(JSON_PATH + "?v=" + Date.now(), {
-      cache:"no-store"
-    });
-
-    if (!response.ok) {
-      throw new Error(
-        "Soru dosyası bulunamadı. Dosya yolunu kontrol et: " + JSON_PATH
-      );
-    }
-
-    const data = await response.json();
-
-    if (!Array.isArray(data)) {
-      throw new Error("JSON dosyasının ana yapısı bir soru listesi olmalı.");
-    }
-
-    const requiredFields = [
-      "stage",
-      "difficulty",
-      "emoji",
-      "question",
-      "correct",
-      "wrong",
-      "explanation"
-    ];
-
-    for (let i = 0; i < data.length; i++) {
-      const q = data[i];
-
-      for (const field of requiredFields) {
-        if (!(field in q)) {
-          throw new Error((i + 1) + ". soruda '" + field + "' alanı eksik.");
+    // Bölüm adları
+    // JSON dosyasındaki adlar değiştirilmeden eşleştirilir.
+    const STAGES = [
+      {
+        id: "orman",
+        name: "Kayıp Deyimler Ormanı",
+        emoji: "🌳",
+        match: function(value) {
+          return value.includes("kayip") && value.includes("deyimler");
+        }
+      },
+      {
+        id: "sato",
+        name: "Anlamlar Şatosu",
+        emoji: "🏰",
+        match: function(value) {
+          return value.includes("anlamlar") && value.includes("sat");
+        }
+      },
+      {
+        id: "magara",
+        name: "Gizemli Mağara",
+        emoji: "🗝️",
+        match: function(value) {
+          return value.includes("gizemli") && value.includes("magara");
+        }
+      },
+      {
+        id: "hazine",
+        name: "Büyük Deyim Hazinesi",
+        emoji: "💎",
+        match: function(value) {
+          return value.includes("buyuk") && value.includes("deyim") && value.includes("hazine");
         }
       }
+    ];
 
-      if (
-        typeof q.question !== "string" ||
-        typeof q.correct !== "string" ||
-        !Array.isArray(q.wrong) ||
-        q.wrong.length !== 3 ||
-        typeof q.explanation !== "string"
-      ) {
-        throw new Error((i + 1) + ". sorunun veri yapısı hatalı.");
+    let questionBank = [];
+    let selectedStage = 0;
+    let currentQuestions = [];
+    let currentQuestionIndex = 0;
+    let score = 0;
+    let wrongAnswers = [];
+    let answered = false;
+    let lastResult = null;
+
+    const statusMessage = document.getElementById("statusMessage");
+    const startPanel = document.getElementById("startPanel");
+    const quizPanel = document.getElementById("quizPanel");
+    const resultPanel = document.getElementById("resultPanel");
+    const reviewPanel = document.getElementById("reviewPanel");
+
+    const showGameButton = document.getElementById("showGameButton");
+    const startButton = document.getElementById("startButton");
+    const nextButton = document.getElementById("nextButton");
+
+    function normalizeText(value) {
+      return String(value || "")
+        .toLocaleLowerCase("tr-TR")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/ı/g, "i")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function shuffle(array) {
+      const result = array.slice();
+
+      for (let i = result.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [result[i], result[j]] = [result[j], result[i]];
+      }
+
+      return result;
+    }
+
+    function showOnly(panel) {
+      startPanel.classList.add("hidden");
+      quizPanel.classList.add("hidden");
+      resultPanel.classList.add("hidden");
+      reviewPanel.classList.add("hidden");
+
+      if (panel) {
+        panel.classList.remove("hidden");
       }
     }
 
-    for (const stage of STAGES) {
-      const count = data.filter(q => q.stage === stage.name).length;
+    function setStatus(message, type) {
+      statusMessage.textContent = message;
+      statusMessage.className = "status";
 
-      if (count !== 25) {
-       throw new Error(
-  '"' + stage.name + '" bölümünde 25 soru olmalı. Bulunan soru sayısı: ' + count
-);
+      if (type) {
+        statusMessage.classList.add(type);
       }
     }
 
-    if (data.length !== 100) {
-      throw new Error(
-        "Toplam 100 soru bekleniyor. Dosyada " + data.length + " soru var."
-      );
+    async function loadQuestions() {
+      try {
+        setStatus("Sorular yükleniyor...", "");
+
+        const response = await fetch(JSON_PATH, {
+          cache: "no-store"
+        });
+
+        if (!response.ok) {
+          throw new Error(
+            "Soru dosyası yüklenemedi. HTTP hata kodu: " + response.status
+          );
+        }
+
+        const data = await response.json();
+
+        if (!Array.isArray(data)) {
+          throw new Error("JSON dosyasının ana yapısı bir soru listesi olmalı.");
+        }
+
+        questionBank = data;
+
+        validateQuestionBank();
+        renderStages();
+
+        setStatus(
+          "🎉 " + questionBank.length + " soru başarıyla yüklendi. Maceraya hazırsın!",
+          "success"
+        );
+
+        startButton.disabled = false;
+
+      } catch (error) {
+        console.error("Soru yükleme hatası:", error);
+
+        setStatus(
+          "Sorular yüklenemedi: " + error.message +
+          " JSON dosyasının yolunu ve içeriğini kontrol et.",
+          "error"
+        );
+
+        startButton.disabled = true;
+      }
     }
 
-    questionBank = data;
+    function getQuestionsForStage(stageIndex) {
+      const stage = STAGES[stageIndex];
 
-    $("startBtn").disabled = false;
-    $("startBtn").textContent = "Maceraya Başla 🚀";
-
-    renderStages();
-
-  } catch (error) {
-    console.error(error);
-
-    $("startBtn").disabled = true;
-    $("startBtn").textContent = "Sorular yüklenemedi";
-
-    const errorBox = document.createElement("div");
-    errorBox.className = "message";
-    errorBox.textContent =
-      "Oyun soruları yüklenemedi: " + error.message +
-      " Lütfen JSON dosyasının adını, konumunu ve içeriğini kontrol et.";
-
-    $("home").appendChild(errorBox);
-  }
-}
-
-/* -------------------------------------------------
-   BÖLÜM KARTLARI
-------------------------------------------------- */
-
-function renderStages() {
-  const container = $("levelCards");
-  container.innerHTML = "";
-
-  STAGES.forEach((stage,index) => {
-    const button = document.createElement("button");
-    button.className = "level";
-
-    const locked = index > maxUnlocked;
-    const completed = completedStages.has(index);
-
-    if (locked) button.classList.add("locked");
-    if (completed) button.classList.add("completed");
-
-    let statusText = "🔓 Oynamaya hazır";
-
-    if (locked) {
-      statusText = "🔒 Önceki bölümü tamamla";
-    } else if (completed) {
-      statusText = "🏅 Tamamlandı · Tekrar oynayabilirsin";
+      return questionBank.filter(function(question) {
+        const stageName = normalizeText(question.stage);
+        return stage.match(stageName);
+      });
     }
 
-    button.innerHTML = `
-      <span>${stage.emoji}</span>
-      <strong>${index + 1}. ${stage.name}</strong>
-      <small>${stage.difficulty} · 25 soru</small>
-      <br>
-      <small>${statusText}</small>
-    `;
+    function validateQuestionBank() {
+      if (questionBank.length === 0) {
+        throw new Error("Soru havuzu boş görünüyor.");
+      }
 
-    button.disabled = locked;
+      const requiredFields = [
+        "stage",
+        "question",
+        "correct",
+        "wrong"
+      ];
 
-    button.addEventListener("click",() => {
-      if (!locked) startStage(index);
-    });
+      questionBank.forEach(function(question, index) {
+        requiredFields.forEach(function(field) {
+          if (question[field] === undefined || question[field] === null) {
+            throw new Error(
+              (index + 1) + ". soruda '" + field + "' alanı eksik."
+            );
+          }
+        });
 
-    container.appendChild(button);
-  });
-}
+        if (!Array.isArray(question.wrong) || question.wrong.length !== 3) {
+          throw new Error(
+            (index + 1) + ". soruda 3 yanlış cevap bulunmalı."
+          );
+        }
+      });
 
-/* -------------------------------------------------
-   OYUNU BAŞLAT
-------------------------------------------------- */
+      STAGES.forEach(function(stage, index) {
+        const questions = getQuestionsForStage(index);
 
-function startAdventure() {
-  if (!questionBank.length) return;
-
-  const nextStage = Math.min(maxUnlocked,3);
-  startStage(nextStage);
-}
-
-function startStage(stageIndex) {
-  if (stageIndex > maxUnlocked || stageIndex > 3) return;
-
-  currentStage = stageIndex;
-  questionIndex = 0;
-
-  stageScore = 0;
-  correctCount = 0;
-
-  answered = false;
-  selectedAnswer = null;
-
-  const stageName = STAGES[currentStage].name;
-
-  const stageQuestions = questionBank.filter(
-    q => q.stage === stageName
-  );
-
-  /*
-    Her yeni girişte sorular yeniden karıştırılır.
-    Seçenekler de her soru için ayrı ayrı karıştırılır.
-  */
-
-  questions = shuffle(stageQuestions).map(q => {
-    const options = shuffle([
-      {
-        text:q.correct,
-        correct:true
-      },
-      ...q.wrong.map(text => ({
-        text,
-        correct:false
-      }))
-    ]);
-
-    return {
-      ...q,
-      options
-    };
-  });
-
-  showScreen("game");
-  renderQuestion();
-}
-
-/* -------------------------------------------------
-   SORUYU GÖSTER
-------------------------------------------------- */
-
-function renderQuestion() {
-  const q = questions[questionIndex];
-
-  if (!q) return;
-
-  answered = false;
-  selectedAnswer = null;
-
-  $("stageLabel").textContent =
-    STAGES[currentStage].emoji + " " + STAGES[currentStage].name;
-
-  $("scoreLabel").textContent =
-    "⭐ " + totalScore + " puan";
-
-  $("qnum").textContent =
-    "Soru " + (questionIndex + 1) + " / " + questions.length;
-
-  $("stageProgress").textContent =
-    STAGES[currentStage].difficulty + " seviye";
-
-  $("progress").style.width =
-    ((questionIndex / questions.length) * 100) + "%";
-
-  $("question").textContent =
-    (q.emoji || "💡") + " " + q.question;
-
-  $("answers").innerHTML = "";
-
-  $("feedback").className = "feedback";
-  $("feedback").textContent = "";
-
-  $("nextBtn").disabled = true;
-
-  $("streak").textContent = "Dikkatlice düşün! 🌟";
-
-  q.options.forEach((option,index) => {
-    const button = document.createElement("button");
-
-    button.className = "answer";
-    button.textContent =
-      String.fromCharCode(65 + index) + ") " + option.text;
-
-    button.addEventListener("click",() => {
-      chooseAnswer(index);
-    });
-
-    $("answers").appendChild(button);
-  });
-}
-
-/* -------------------------------------------------
-   CEVABI KONTROL ET
-------------------------------------------------- */
-
-function chooseAnswer(optionIndex) {
-  if (answered) return;
-
-  answered = true;
-  selectedAnswer = optionIndex;
-
-  const q = questions[questionIndex];
-  const selected = q.options[optionIndex];
-
-  const buttons = [...$("answers").children];
-
-  buttons.forEach((button,index) => {
-    button.disabled = true;
-
-    if (q.options[index].correct) {
-      button.classList.add("good");
+        if (questions.length !== 25) {
+          throw new Error(
+            '"' + stage.name + '" bölümünde 25 soru olmalı. Bulunan soru sayısı: ' +
+            questions.length
+          );
+        }
+      });
     }
 
-    if (index === optionIndex && !selected.correct) {
-      button.classList.add("bad");
+    function renderStages() {
+      const stageList = document.getElementById("stageList");
+      stageList.innerHTML = "";
+
+      STAGES.forEach(function(stage, index) {
+        const count = getQuestionsForStage(index).length;
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "stage-card" + (index === selectedStage ? " selected" : "");
+
+        button.innerHTML =
+          '<span class="stage-emoji">' + stage.emoji + '</span>' +
+          '<strong>' + stage.name + '</strong>' +
+          '<small>' + count + ' soru</small>';
+
+        button.addEventListener("click", function() {
+          selectedStage = index;
+
+          document.querySelectorAll(".stage-card").forEach(function(card) {
+            card.classList.remove("selected");
+          });
+
+          button.classList.add("selected");
+        });
+
+        stageList.appendChild(button);
+      });
     }
-  });
 
-  const feedback = $("feedback");
+    showGameButton.addEventListener("click", function() {
+      if (questionBank.length === 0) {
+        setStatus("Sorular henüz yüklenmedi. Lütfen biraz bekle.", "error");
+        return;
+      }
 
-  if (selected.correct) {
-    totalScore += 10;
-    stageScore += 10;
-    correctCount++;
-
-    feedback.className = "feedback show good";
-    feedback.textContent =
-      "🎉 Harika! Doğru cevap. +10 puan. " + q.explanation;
-
-    $("streak").textContent = "🌟 Tebrikler, doğru cevap!";
-
-    playSound("good");
-
-  } else {
-    feedback.className = "feedback show bad";
-    feedback.textContent =
-      "💡 Bu kez olmadı. Doğru cevap: " +
-      q.correct + ". " + q.explanation;
-
-    $("streak").textContent = "Bir sonraki soruda başarabilirsin!";
-
-    wrongAnswers.push({
-      stage:STAGES[currentStage].name,
-      question:q.question,
-      correct:q.correct,
-      selected:selected.text,
-      explanation:q.explanation
+      showOnly(startPanel);
+      startPanel.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
     });
 
-    playSound("bad");
-  }
-
-  $("scoreLabel").textContent =
-    "⭐ " + totalScore + " puan";
-
-  $("progress").style.width =
-    (((questionIndex + 1) / questions.length) * 100) + "%";
-
-  $("nextBtn").disabled = false;
-}
-
-/* -------------------------------------------------
-   SONRAKİ SORU
-------------------------------------------------- */
-
-function nextQuestion() {
-  if (!answered) return;
-
-  questionIndex++;
-
-  if (questionIndex < questions.length) {
-    renderQuestion();
-  } else {
-    completeStage();
-  }
-}
-
-/* -------------------------------------------------
-   BÖLÜMÜ TAMAMLA
-------------------------------------------------- */
-
-function completeStage() {
-  completedStages.add(currentStage);
-
-  if (currentStage < 3) {
-    maxUnlocked = Math.max(maxUnlocked,currentStage + 1);
-  }
-
-  const stage = STAGES[currentStage];
-
-  $("rewardEmoji").textContent = stage.emoji;
-  $("rewardTitle").textContent = "Bölüm tamamlandı! 🎉";
-
-  $("rewardText").textContent =
-    stage.name + " bölümünü başarıyla bitirdin. " +
-    "Yeni bir maceraya hazırsın!";
-
-  $("rewardScore").textContent =
-    "⭐ Bu bölümde " + stageScore + " puan";
-
-  $("rewardStars").textContent =
-    "🌟 " + correctCount + " doğru cevap";
-
-  if (currentStage === 0) {
-    $("rewardEmoji").textContent = "🌳";
-    $("rewardText").textContent =
-      "Kayıp Deyimler Ormanı'nı keşfettin! Anlamlar Şatosu'nun kapısı açıldı.";
-  }
-
-  if (currentStage === 1) {
-    $("rewardEmoji").textContent = "🏰";
-    $("rewardText").textContent =
-      "Anlamlar Şatosu'nu geçtin! Gizemli Mağara seni bekliyor.";
-  }
-
-  if (currentStage === 2) {
-    $("rewardEmoji").textContent = "🗝️";
-    $("rewardText").textContent =
-      "Gizemli Mağara'nın sırlarını çözdün! Büyük Deyim Hazinesi açılıyor.";
-  }
-
-  if (currentStage === 3) {
-    $("rewardEmoji").textContent = "🏆";
-    $("rewardTitle").textContent = "Bütün bölümleri tamamladın!";
-    $("rewardText").textContent =
-      "Tebrikler! 100 soruluk deyim macerasını tamamladın. Sertifikan hazır.";
-  }
-
-  $("rewardBtn").textContent =
-    currentStage === 3 ? "Sertifikamı gör 🏆" : "Devam et →";
-
-  renderStages();
-  showScreen("reward");
-
-  playSound("reward");
-}
-
-/* -------------------------------------------------
-   SERTİFİKA
-------------------------------------------------- */
-
-function showCertificate() {
-  $("certName").textContent = "Başarılı Kaşif";
-
-  $("certPoints").textContent =
-    "Toplam puan: " + totalScore + " / 1000";
-
-  let rank = "🌟 Deyim Kaşifi";
-
-  if (totalScore >= 900) {
-    rank = "👑 Süper Deyim Ustası";
-  } else if (totalScore >= 700) {
-    rank = "🏆 Usta Deyim Avcısı";
-  } else if (totalScore >= 500) {
-    rank = "💎 Başarılı Deyim Kaşifi";
-  }
-
-  $("certRank").textContent = rank;
-
-  showScreen("finish");
-}
-
-/* -------------------------------------------------
-   YANLIŞ CEVAPLARI İNCELE
-------------------------------------------------- */
-
-function showReview() {
-  const review = $("review");
-  const list = $("reviewList");
-
-  list.innerHTML = "";
-
-  if (wrongAnswers.length === 0) {
-    const message = document.createElement("p");
-    message.textContent =
-      "Harika! Hiç yanlış cevabın yok. Bütün soruları doğru cevapladın. 🎉";
-
-    list.appendChild(message);
-
-  } else {
-    wrongAnswers.forEach((item,index) => {
-      const box = document.createElement("div");
-      box.className = "reviewItem";
-
-      const title = document.createElement("strong");
-      title.textContent =
-        (index + 1) + ". " + item.stage;
-
-      const question = document.createElement("p");
-      question.textContent = item.question;
-
-      const selected = document.createElement("p");
-      selected.textContent =
-        "Senin cevabın: " + item.selected;
-
-      const correct = document.createElement("p");
-      correct.textContent =
-        "Doğru cevap: " + item.correct;
-
-      const explanation = document.createElement("p");
-      explanation.textContent =
-        "Açıklama: " + item.explanation;
-
-      box.append(
-        title,
-        question,
-        selected,
-        correct,
-        explanation
-      );
-
-      list.appendChild(box);
+    startButton.addEventListener("click", function() {
+      startGame();
     });
-  }
 
-  review.classList.toggle("hidden");
+    function startGame() {
+      const stageQuestions = getQuestionsForStage(selectedStage);
 
-  if (!review.classList.contains("hidden")) {
-    review.scrollIntoView({ behavior:"smooth" });
-  }
-}
+      if (stageQuestions.length !== 25) {
+        setStatus(
+          "Bu bölümde 25 soru bulunamadı. JSON dosyasını kontrol et.",
+          "error"
+        );
+        return;
+      }
 
-/* -------------------------------------------------
-   OYUNU SIFIRLA
-------------------------------------------------- */
+      // Her yeni oyunda sorular yeniden karıştırılır.
+      currentQuestions = shuffle(stageQuestions);
 
-function resetAdventure() {
-  currentStage = 0;
-  questions = [];
-  questionIndex = 0;
+      currentQuestionIndex = 0;
+      score = 0;
+      wrongAnswers = [];
+      answered = false;
+      lastResult = null;
 
-  totalScore = 0;
-  stageScore = 0;
-  correctCount = 0;
+      showOnly(quizPanel);
+      setStatus("Maceran başladı!", "success");
+      showQuestion();
+    }
 
-  maxUnlocked = 0;
-  completedStages = new Set();
+    function showQuestion() {
+      const question = currentQuestions[currentQuestionIndex];
+      const stage = STAGES[selectedStage];
 
-  wrongAnswers = [];
+      answered = false;
 
-  answered = false;
-  selectedAnswer = null;
+      document.getElementById("stageInfo").textContent =
+        stage.emoji + " " + stage.name;
 
-  $("review").classList.add("hidden");
+      document.getElementById("questionCounter").textContent =
+        "Soru " + (currentQuestionIndex + 1) + " / " + currentQuestions.length;
 
-  renderStages();
-  showScreen("home");
-}
+      document.getElementById("scoreInfo").textContent =
+        "Puan: " + score;
 
-/* -------------------------------------------------
-   BUTONLAR
-------------------------------------------------- */
+      document.getElementById("progressBar").style.width =
+        ((currentQuestionIndex / currentQuestions.length) * 100) + "%";
 
-$("startBtn").addEventListener("click",startAdventure);
+      document.getElementById("questionEmoji").textContent =
+        question.emoji || stage.emoji;
 
-$("nextBtn").addEventListener("click",nextQuestion);
+      document.getElementById("questionText").textContent =
+        question.question;
 
-$("rewardBtn").addEventListener("click",() => {
-  if (currentStage === 3) {
-    showCertificate();
-  } else {
-    showScreen("home");
-  }
-});
+      const answersContainer = document.getElementById("answers");
+      answersContainer.innerHTML = "";
 
-$("reviewBtn").addEventListener("click",showReview);
+      // Doğru ve yanlış cevaplar birleştirilir, sonra karıştırılır.
+      const options = shuffle([
+        {
+          text: question.correct,
+          correct: true
+        },
+        ...question.wrong.map(function(answer) {
+          return {
+            text: answer,
+            correct: false
+          };
+        })
+      ]);
 
-$("printBtn").addEventListener("click",() => {
-  window.print();
-});
+      options.forEach(function(option) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "answer-button";
+        button.textContent = option.text;
 
-$("restartBtn").addEventListener("click",() => {
-  resetAdventure();
-});
+        button.addEventListener("click", function() {
+          selectAnswer(button, option, question);
+        });
 
-$("soundBtn").addEventListener("click",() => {
-  soundEnabled = !soundEnabled;
+        answersContainer.appendChild(button);
+      });
 
-  $("soundBtn").textContent =
-    soundEnabled ? "🔊 Ses açık" : "🔇 Ses kapalı";
+      const feedback = document.getElementById("feedback");
+      feedback.className = "feedback";
+      feedback.textContent = "";
 
-  if (soundEnabled) playSound("reward");
-});
+      nextButton.classList.add("hidden");
 
-/* -------------------------------------------------
-   BAŞLANGIÇ
-------------------------------------------------- */
+      document.getElementById("progressBar").style.width =
+        ((currentQuestionIndex / currentQuestions.length) * 100) + "%";
+    }
 
-loadQuestions();
+    function selectAnswer(selectedButton, selectedOption, question) {
+      if (answered) return;
 
-</script>
+      answered = true;
+
+      const allButtons = document.querySelectorAll(".answer-button");
+
+      allButtons.forEach(function(button) {
+        button.disabled = true;
+      });
+
+      const feedback = document.getElementById("feedback");
+
+      if (selectedOption.correct) {
+        score++;
+        selectedButton.classList.add("correct");
+
+        feedback.className = "feedback correct";
+        feedback.innerHTML =
+          "<strong>🎉 Harika! Doğru cevap!</strong>" +
+          (question.explanation
+            ? question.explanation
+            : "Tebrikler, doğru cevabı buldun!");
+      } else {
+        selectedButton.classList.add("wrong");
+
+        wrongAnswers.push({
+          question: question.question,
+          selected: selectedOption.text,
+          correct: question.correct,
+          explanation: question.explanation || ""
+        });
+
+        allButtons.forEach(function(button) {
+          if (button.textContent === question.correct) {
+            button.classList.add("correct");
+          }
+        });
+
+        feedback.className = "feedback wrong";
+        feedback.innerHTML =
+          "<strong>❗ Bu kez olmadı. Doğru cevap: " +
+          escapeHTML(question.correct) +
+          "</strong>" +
+          (question.explanation
+            ? escapeHTML(question.explanation)
+            : "Doğru cevabı öğrendin. Devam edebilirsin.");
+      }
+
+      document.getElementById("scoreInfo").textContent =
+        "Puan: " + score;
+
+      nextButton.textContent =
+        currentQuestionIndex === currentQuestions.length - 1
+          ? "Sonuçları Gör 🏆"
+          : "Sonraki Soru ➜";
+
+      nextButton.classList.remove("hidden");
+    }
+
+    function escapeHTML(value) {
+      return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    nextButton.addEventListener("click", function() {
+      if (!answered) return;
+
+      currentQuestionIndex++;
+
+      if (currentQuestionIndex < currentQuestions.length) {
+        showQuestion();
+      } else {
+        finishGame();
+      }
+    });
+
+    function finishGame() {
+      showOnly(resultPanel);
+
+      const total = currentQuestions.length;
+      const percentage = Math.round((score / total) * 100);
+
+      document.getElementById("progressBar").style.width = "100%";
+
+      document.getElementById("resultScore").textContent =
+        score + " / " + total;
+
+      document.getElementById("resultTitle").textContent =
+        percentage >= 80
+          ? "🏆 Harika Bir Başarı!"
+          : percentage >= 50
+            ? "🌟 Güzel Bir Çaba!"
+            : "💪 Bir Kez Daha Deneyelim!";
+
+      document.getElementById("resultMessage").textContent =
+        "Bu bölümde " + total + " sorudan " + score +
+        " tanesini doğru cevapladın. Başarı oranı: %" + percentage +
+        ". Yanlış cevap sayın: " + wrongAnswers.length + ".";
+
+      lastResult = {
+        score: score,
+        total: total,
+        wrong: wrongAnswers.slice()
+      };
+
+      const reviewButton = document.getElementById("reviewButton");
+
+      reviewButton.textContent =
+        wrongAnswers.length > 0
+          ? "Yanlışlarımı İncele (" + wrongAnswers.length + ")"
+          : "Yanlış Cevabım Yok! 🎉";
+
+      reviewButton.disabled = wrongAnswers.length === 0;
+    }
+
+    document.getElementById("reviewButton").addEventListener("click", function() {
+      renderReview();
+      showOnly(reviewPanel);
+    });
+
+    function renderReview() {
+      const reviewList = document.getElementById("reviewList");
+      reviewList.innerHTML = "";
+
+      if (wrongAnswers.length === 0) {
+        reviewList.innerHTML =
+          '<div class="status success">🎉 Harika! Hiç yanlış cevabın yok.</div>';
+        return;
+      }
+
+      wrongAnswers.forEach(function(item, index) {
+        const div = document.createElement("article");
+        div.className = "review-item";
+
+        div.innerHTML =
+          "<h3>" + (index + 1) + ". " + escapeHTML(item.question) + "</h3>" +
+          '<p class="your-answer"><strong>Senin cevabın:</strong> ' +
+          escapeHTML(item.selected) + "</p>" +
+          '<p class="right-answer"><strong>Doğru cevap:</strong> ' +
+          escapeHTML(item.correct) + "</p>" +
+          (item.explanation
+            ? "<p><strong>Açıklama:</strong> " +
+              escapeHTML(item.explanation) + "</p>"
+            : "");
+
+        reviewList.appendChild(div);
+      });
+    }
+
+    document.getElementById("backToStagesButton").addEventListener("click", function() {
+      showOnly(startPanel);
+      renderStages();
+    });
+
+    document.getElementById("reviewBackButton").addEventListener("click", function() {
+      showOnly(resultPanel);
+    });
+
+    // Sayfa açıldığında soru havuzunu yükle.
+    loadQuestions();
+  </script>
 </body>
 </html>
