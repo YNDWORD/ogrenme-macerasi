@@ -1,0 +1,906 @@
+
+[
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Etekleri zil çalmak ne anlama gelir?",
+    "correct": "Çok sevinmek",
+    "wrong": ["Çok korkmak", "Çok yorulmak", "Çok şaşırmak"],
+    "explanation": "Bir insan çok mutlu olduğunda etekleri zil çalıyor denir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Göz kulak olmak ne demektir?",
+    "correct": "Birini koruyup gözetmek",
+    "wrong": ["Birini görmezden gelmek", "Dikkatle dinlemek", "Bir şeyi saklamak"],
+    "explanation": "Göz kulak olmak, birinin güvenliğiyle ve ihtiyaçlarıyla ilgilenmektir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Dört gözle beklemek ne anlama gelir?",
+    "correct": "Sabırsızlıkla beklemek",
+    "wrong": ["Bir şeyi dikkatle incelemek", "Uzun süre uyumak", "Bir yere sık sık gitmek"],
+    "explanation": "Bir şeyin olmasını çok istediğimizde dört gözle bekleriz."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Can kulağıyla dinlemek ne demektir?",
+    "correct": "Çok dikkatli dinlemek",
+    "wrong": ["Hiç dinlememek", "Yüksek sesle konuşmak", "Şarkı söylemek"],
+    "explanation": "Can kulağıyla dinlemek, anlatılanları büyük bir dikkatle dinlemektir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Ağzından kaçırmak ne anlama gelir?",
+    "correct": "İstemeden bir sırrı söylemek",
+    "wrong": ["Çok hızlı konuşmak", "Bir şey yemeyi unutmak", "Sessiz kalmak"],
+    "explanation": "Ağzından kaçırmak, saklanması gereken bir sözü farkında olmadan söylemektir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Burnu havada olmak ne demektir?",
+    "correct": "Kibirli davranmak",
+    "wrong": ["Çok üzgün olmak", "Merakla etrafa bakmak", "Neşeli olmak"],
+    "explanation": "Kendini başkalarından üstün gören kişiler için kullanılır."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Kulak kabartmak ne anlama gelir?",
+    "correct": "Gizlice veya dikkatle dinlemeye çalışmak",
+    "wrong": ["Kulaklarını kapatmak", "Yüksek sesle bağırmak", "Müzik açmak"],
+    "explanation": "Kulak kabartmak, çevrede konuşulanları dikkatle dinlemeye çalışmaktır."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Ağzı kulaklarına varmak ne demektir?",
+    "correct": "Çok sevinmek",
+    "wrong": ["Çok acıkmak", "Kızmak", "Utanmak"],
+    "explanation": "Çok mutlu olan kişinin yüzünde geniş bir gülümseme olur."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Göze girmek ne anlama gelir?",
+    "correct": "Davranışlarıyla beğeni ve güven kazanmak",
+    "wrong": ["Bir yere saklanmak", "Gözünü yaralamak", "Dikkat çekmeden uzaklaşmak"],
+    "explanation": "Başarılı ve olumlu davranışlarla birinin takdirini kazanmaktır."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "El ele vermek ne demektir?",
+    "correct": "Birlikte çalışıp yardımlaşmak",
+    "wrong": ["Birbirine kızmak", "Ayrı ayrı hareket etmek", "El sıkışıp ayrılmak"],
+    "explanation": "İnsanların ortak bir amaç için güçlerini birleştirmesidir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Ayak diremek ne anlama gelir?",
+    "correct": "İnatla kararından vazgeçmemek",
+    "wrong": ["Hızlı yürümek", "Yardım istemek", "Yolunu kaybetmek"],
+    "explanation": "Bir konuda ısrar etmek ve geri adım atmamak anlamına gelir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "İçi içine sığmamak ne demektir?",
+    "correct": "Çok heyecanlanmak veya sevinmek",
+    "wrong": ["Çok sakin olmak", "Uykusu gelmek", "Bir şeyden utanmak"],
+    "explanation": "Büyük bir heyecan ya da sevinç yaşayan kişi için söylenir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Ağırdan almak ne anlama gelir?",
+    "correct": "Bir işi yavaş yapmak",
+    "wrong": ["Bir işi hemen bitirmek", "Bir yük taşımak", "Birine yardım etmek"],
+    "explanation": "Bir işi gerektiğinden yavaş veya gecikerek yapmaktır."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Başının etini yemek ne demektir?",
+    "correct": "Birini sürekli konuşarak rahatsız etmek",
+    "wrong": ["Birine yemek hazırlamak", "Birini övmek", "Sessizce beklemek"],
+    "explanation": "Bir kişiyi tekrarlanan sözlerle bunaltmak anlamına gelir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Dili tutulmak ne anlama gelir?",
+    "correct": "Şaşkınlık veya korkudan konuşamamak",
+    "wrong": ["Çok konuşmak", "Yalan söylemek", "Şarkı ezberlemek"],
+    "explanation": "Beklenmedik bir durum karşısında kişi konuşamaz hâle gelebilir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Gözden düşmek ne demektir?",
+    "correct": "Değer ve güven kaybetmek",
+    "wrong": ["Yukarıdan aşağı bakmak", "Birini fark etmek", "Gözlük takmak"],
+    "explanation": "Yanlış davranışlar nedeniyle birinin gözündeki değerini kaybetmektir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Kulağına küpe olmak ne anlama gelir?",
+    "correct": "Yaşanan bir olaydan ders almak",
+    "wrong": ["Küpe satın almak", "Bir sözü unutmak", "Mücevher saklamak"],
+    "explanation": "Unutulmaması gereken bir deneyimden ders çıkarmak anlamında kullanılır."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "El üstünde tutmak ne demektir?",
+    "correct": "Birine çok değer vermek",
+    "wrong": ["Bir şeyi rafta saklamak", "Birini görmezden gelmek", "Ellerini yıkamak"],
+    "explanation": "Bir kişiye sevgi ve saygıyla davranıp onu çok önemsemektir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Pabucu dama atılmak ne anlama gelir?",
+    "correct": "Eski önemini kaybedip gözden düşmek",
+    "wrong": ["Ayakkabısını kaybetmek", "Yeni ayakkabı almak", "Bir yere geç kalmak"],
+    "explanation": "Yerini daha çok beğenilen birinin almasıyla önemini yitirmektir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "İğne atsan yere düşmez ne demektir?",
+    "correct": "Çok kalabalık olmak",
+    "wrong": ["Çok sessiz olmak", "Her yerin temiz olması", "Kimsenin bulunmaması"],
+    "explanation": "Bir ortamda o kadar çok insan vardır ki hareket edecek yer kalmaz."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Burnundan solumak ne anlama gelir?",
+    "correct": "Çok öfkeli olmak",
+    "wrong": ["Derin uyumak", "Soğuk algınlığı geçirmek", "Çok yorulmak"],
+    "explanation": "Öfkesi yüzünden sert davranan kişiler için söylenir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Karnı zil çalmak ne demektir?",
+    "correct": "Çok acıkmak",
+    "wrong": ["Çok susamak", "Dans etmek istemek", "Karnı ağrımak"],
+    "explanation": "Çok acıkan kişinin karnı zil çalıyor diye anlatılır."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Ağzı açık kalmak ne anlama gelir?",
+    "correct": "Çok şaşırmak",
+    "wrong": ["Çok konuşmak", "Acıkmak", "Gülmek"],
+    "explanation": "Beklenmedik bir olay karşısında şaşkınlıktan donup kalmaktır."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Gözden kaybolmak ne demektir?",
+    "correct": "Görünmez olup uzaklaşmak",
+    "wrong": ["Dikkatle bakmak", "Bir şeyi bulmak", "Gözlerini kapatmak"],
+    "explanation": "Bir kişinin ya da nesnenin artık görünmemesidir."
+  },
+  {
+    "stage": "Kayip Deyimler Ormani",
+    "difficulty": "Kolay",
+    "emoji": "🌳",
+    "question": "Elini taşın altına koymak ne anlama gelir?",
+    "correct": "Sorumluluk üstlenmek",
+    "wrong": ["Taş toplamak", "Bir işi başkasına bırakmak", "Dinlenmek"],
+    "explanation": "Zor bir işte sorumluluk alıp gereken çabayı göstermektir."
+  },
+
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "İpe un sermek ne demektir?",
+    "correct": "Bir işi yapmamak için bahaneler bulmak",
+    "wrong": ["Bir işi özenle yapmak", "Birine yardım etmek", "Bir şeyi kolaylaştırmak"],
+    "explanation": "İpe un sermek, işi yapmamak için türlü gerekçeler öne sürmektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Pireyi deve yapmak ne anlama gelir?",
+    "correct": "Küçük bir olayı büyütmek",
+    "wrong": ["Bir sorunu çözmek", "Çok çalışmak", "Bir şeyi küçümsemek"],
+    "explanation": "Önemsiz bir durumu gereğinden fazla büyütmektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Çam devirmek ne demektir?",
+    "correct": "Pot kırmak, düşünmeden uygunsuz söz söylemek",
+    "wrong": ["Ağaç dikmek", "Bir işi başarmak", "Sessizce uzaklaşmak"],
+    "explanation": "Farkında olmadan kırıcı veya yersiz bir söz söylemektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Saman altından su yürütmek ne anlama gelir?",
+    "correct": "Gizlice iş çevirmek",
+    "wrong": ["Açıkça yardım etmek", "Su taşımak", "Bir işi duyurmak"],
+    "explanation": "Bir işi başkalarına belli etmeden, gizli biçimde yürütmektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "İki dirhem bir çekirdek ne demektir?",
+    "correct": "Çok şık ve özenli giyinmiş",
+    "wrong": ["Çok yorgun", "Çok zayıf", "Dalgın ve unutkan"],
+    "explanation": "Kişinin son derece özenli ve güzel giyindiğini anlatır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Ağzına bir parmak bal çalmak ne anlama gelir?",
+    "correct": "Hoş sözlerle birini geçici olarak oyalamak",
+    "wrong": ["Birine gerçekleri anlatmak", "Birine yemek vermek", "Birini cezalandırmak"],
+    "explanation": "Birini güzel sözlerle umutlandırıp asıl isteğini yerine getirmemektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Ekmeğine yağ sürmek ne demektir?",
+    "correct": "Birinin işini kolaylaştırıp çıkarına yardım etmek",
+    "wrong": ["Yemek hazırlamak", "Birinin başarısını engellemek", "Bir işi ertelemek"],
+    "explanation": "Bir kişinin davranışıyla başka birinin işine veya çıkarına istemeden katkıda bulunmaktır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Baltayı taşa vurmak ne anlama gelir?",
+    "correct": "Yanlış bir davranışla güç duruma düşmek",
+    "wrong": ["Bir işi kolayca bitirmek", "Doğru karar vermek", "Bir şeyi tamir etmek"],
+    "explanation": "Uygunsuz bir söz veya davranışla beklenmedik bir sorun yaşamaktır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Çantada keklik görmek ne demektir?",
+    "correct": "Bir işi kesin olacakmış gibi kolay görmek",
+    "wrong": ["Bir şeyi kaybetmek", "Birinden yardım beklemek", "Bir işi zor bulmak"],
+    "explanation": "Henüz gerçekleşmemiş bir işi garanti ve kolay kabul etmektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Göz boyamak ne anlama gelir?",
+    "correct": "Gerçeği gizleyip olduğundan iyi göstermek",
+    "wrong": ["Dikkatle incelemek", "Birini korumak", "Bir şeyi renklendirmek"],
+    "explanation": "Eksikleri saklayarak gösterişli ama yanıltıcı bir izlenim oluşturmaktır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Ateş püskürmek ne demektir?",
+    "correct": "Çok öfkelenmek",
+    "wrong": ["Çok sevinmek", "Heyecanla konuşmak", "Ateş yakmak"],
+    "explanation": "Öfkesini çok sert sözlerle dışa vurmaktır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Kılı kırk yarmak ne anlama gelir?",
+    "correct": "Bir işi aşırı titizlikle incelemek",
+    "wrong": ["Çok hızlı karar vermek", "Bir şeyi parçalamak", "İşi yarım bırakmak"],
+    "explanation": "En küçük ayrıntıları bile dikkatle değerlendirmektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "İğneyle kuyu kazmak ne demektir?",
+    "correct": "Çok zor ve yavaş ilerleyen bir işi sabırla yapmak",
+    "wrong": ["Kolayca para kazanmak", "Bir işi başkasına yaptırmak", "Bir yeri temizlemek"],
+    "explanation": "Az imkânla büyük ve zahmetli bir işi uzun süre uğraşarak yapmaktır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Köprüleri atmak ne anlama gelir?",
+    "correct": "İlişkileri geri dönüşü zor biçimde bitirmek",
+    "wrong": ["Yeni arkadaşlık kurmak", "Bir yol yapmak", "Bir konuda anlaşmak"],
+    "explanation": "Bir kişiyle veya grupla bağları koparmak anlamında kullanılır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Ağzı var dili yok ne demektir?",
+    "correct": "Çok sessiz, kendini ifade etmeyen",
+    "wrong": ["Çok konuşkan", "Sürekli şikâyet eden", "Yüksek sesle konuşan"],
+    "explanation": "Konuşmayan ya da konuşmaya pek yanaşmayan kişiler için söylenir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Tepesi atmak ne anlama gelir?",
+    "correct": "Birden çok sinirlenmek",
+    "wrong": ["Çok yorulmak", "Başarılı olmak", "Şaşırıp kalmak"],
+    "explanation": "Bir olay karşısında aniden öfkelenmektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Sözünü esirgememek ne demektir?",
+    "correct": "Düşündüğünü açıkça söylemek",
+    "wrong": ["Hiç konuşmamak", "Söz vermekten kaçınmak", "Sürekli özür dilemek"],
+    "explanation": "Kişinin düşüncelerini çekinmeden dile getirmesidir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Kulağına kar suyu kaçmak ne anlama gelir?",
+    "correct": "Bir haber veya kuşku nedeniyle tedirgin olmak",
+    "wrong": ["Soğuk algınlığı geçirmek", "Bir şeyi unutmak", "Sevinçten bağırmak"],
+    "explanation": "Duyduğu bir söz ya da haber yüzünden kuşkuya kapılıp huzursuz olmaktır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Dili damağı kurmak ne demektir?",
+    "correct": "Çok susamak",
+    "wrong": ["Çok acıkmak", "Çok konuşmak", "Korkudan kaçmak"],
+    "explanation": "Aşırı susuzluk nedeniyle ağız ve boğazın kurumasıdır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Ağzından bal damlamak ne anlama gelir?",
+    "correct": "Çok tatlı ve güzel konuşmak",
+    "wrong": ["Sürekli yakınmak", "Yalan söylemek", "Sessiz kalmak"],
+    "explanation": "Kişinin hoş, etkileyici ve tatlı sözler söylemesidir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Gözü yükseklerde olmak ne demektir?",
+    "correct": "Büyük hedefler ve yüksek makamlar istemek",
+    "wrong": ["Yüksek yerlere bakmak", "Uykulu olmak", "Bir şeyi aramak"],
+    "explanation": "Kişinin daha büyük başarılar veya konumlar hedeflemesidir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Kendi yağıyla kavrulmak ne anlama gelir?",
+    "correct": "Kendi imkânlarıyla geçinmek",
+    "wrong": ["Başkalarına sürekli yük olmak", "Çok zengin olmak", "Yemek pişirmek"],
+    "explanation": "Birinin başkasından yardım almadan kendi kaynaklarıyla yaşamını sürdürmesidir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "İpe sapa gelmez ne demektir?",
+    "correct": "Tutarsız ve akla yatmayan",
+    "wrong": ["Çok düzenli", "Kolay anlaşılır", "Çok değerli"],
+    "explanation": "Söylenen sözün veya yapılan işin mantıklı ve tutarlı olmadığını anlatır."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Kafasına koymak ne anlama gelir?",
+    "correct": "Bir şeyi yapmaya kesin karar vermek",
+    "wrong": ["Bir şeyi unutmak", "Birinden izin istemek", "Düşünmeden davranmak"],
+    "explanation": "Bir amacı gerçekleştirmeye kesin olarak karar vermektir."
+  },
+  {
+    "stage": "Anlamlar Sat osu",
+    "difficulty": "Orta",
+    "emoji": "🏰",
+    "question": "Ağır aksak ilerlemek ne demektir?",
+    "correct": "Yavaş ve güçlükle ilerlemek",
+    "wrong": ["Çok hızlı ilerlemek", "Düzenli çalışmak", "Bir anda durmak"],
+    "explanation": "Bir işin yavaş, kesintili ve zor biçimde sürmesidir."
+  },
+
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Abayı yakmak ne anlama gelir?",
+    "correct": "Birine gönlünü kaptırmak",
+    "wrong": ["Bir eşyayı yakmak", "Çok çalışmak", "Birinden korkmak"],
+    "explanation": "Abayı yakmak, birine âşık olmak veya ona çok tutulmak anlamına gelir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Püf noktası ne demektir?",
+    "correct": "Bir işin en önemli ve incelikli yanı",
+    "wrong": ["İşin en kolay bölümü", "Bir eşyanın adı", "Sonradan yapılan değişiklik"],
+    "explanation": "Bir işin doğru yapılmasını sağlayan en önemli ayrıntıdır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Dimyat'a pirince giderken evdeki bulgurdan olmak ne anlama gelir?",
+    "correct": "Daha iyisini isterken eldeki imkânı da kaybetmek",
+    "wrong": ["Çok fazla yemek yapmak", "Alışverişten kazançlı çıkmak", "Bir yolculuğa hazırlanmak"],
+    "explanation": "Daha büyük kazanç peşinde koşarken mevcut kazancı yitirmeyi anlatır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Atı alan Üsküdar'ı geçti ne demektir?",
+    "correct": "Fırsat kaçtı, artık yapılacak bir şey kalmadı",
+    "wrong": ["Yolculuk başarıyla tamamlandı", "Bir kişi çok hızlı koştu", "Bir iş zamanında yetişti"],
+    "explanation": "Bir iş için geç kalındığını ve fırsatın kaçtığını anlatır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Hem suçlu hem güçlü olmak ne anlama gelir?",
+    "correct": "Hatalı olduğu hâlde bir de karşısındakine kızmak",
+    "wrong": ["Suçunu kabul edip özür dilemek", "Güçlü birine yardım etmek", "Bir konuda haklı çıkmak"],
+    "explanation": "Yanlış yapan kişinin özür dilemek yerine üste çıkmaya çalışmasıdır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Neye uğradığını şaşırmak ne demektir?",
+    "correct": "Beklenmedik bir olay karşısında büyük şaşkınlık yaşamak",
+    "wrong": ["Bir yere zamanında varmak", "Birini uzun süre beklemek", "Bir şeyi dikkatle ölçmek"],
+    "explanation": "Ani ve beklenmedik bir durum karşısında şaşkına dönmektir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Pabucu dama atılmak ile gözden düşmek arasındaki ortak anlam nedir?",
+    "correct": "Önceki değerini veya önemini kaybetmek",
+    "wrong": ["Çok sevilmek", "Bir işi başarmak", "Yeni bir yere taşınmak"],
+    "explanation": "Her iki deyim de bir kişinin eski önemini yitirmesini anlatır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Burnunun dikine gitmek ne anlama gelir?",
+    "correct": "Uyarıları dinlemeden kendi bildiğini yapmak",
+    "wrong": ["Doğru yolu bulmak", "Birini takip etmek", "Çok hızlı yürümek"],
+    "explanation": "Başkalarının önerilerine kulak asmadan kendi kararında ısrar etmektir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "İçi cız etmek ne demektir?",
+    "correct": "Üzücü bir durum karşısında acıma ve üzüntü duymak",
+    "wrong": ["Çok sevinmek", "Kızgınlıkla bağırmak", "Açlıktan güçsüz düşmek"],
+    "explanation": "Bir olay veya kişi için derin bir üzüntü ya da acıma hissetmektir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Süt dökmüş kediye dönmek ne anlama gelir?",
+    "correct": "Suçunu anlamış gibi sessiz ve mahcup durmak",
+    "wrong": ["Çok neşeli olmak", "Kendini güçlü hissetmek", "Birinden yardım istemek"],
+    "explanation": "Hata yaptıktan sonra utangaç ve sessiz davranan kişi için kullanılır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Kabak başına patlamak ne demektir?",
+    "correct": "Bir işin bütün kötü sonuçlarına tek başına katlanmak",
+    "wrong": ["Bir işi kutlamak", "Birden zengin olmak", "Bir sorunu çözmek"],
+    "explanation": "Bir olayda asıl sorumlu olmadığı hâlde zararı veya cezayı bir kişinin çekmesidir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "İşin içinden çıkamamak ne anlama gelir?",
+    "correct": "Bir sorunu çözememek",
+    "wrong": ["Bir işi hemen bitirmek", "Bir yerden dışarı çıkmak", "Görevini başkasına vermek"],
+    "explanation": "Karmaşık bir durum karşısında çözüm bulamamaktır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Taş çatlasa ne demektir?",
+    "correct": "En fazla, olsa olsa",
+    "wrong": ["Kesinlikle olmaz", "Çok uzun zaman", "Hiç düşünmeden"],
+    "explanation": "Bir durumun ulaşabileceği en yüksek sınırı belirtir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Dostlar alışverişte görsün ne anlama gelir?",
+    "correct": "İş yapıyormuş gibi görünmek",
+    "wrong": ["Arkadaşlarla alışverişe çıkmak", "Birine hediye almak", "Bir işi birlikte tamamlamak"],
+    "explanation": "Gerçekten çalışmadan, yalnızca çalışıyor izlenimi vermek için kullanılır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Kaş yapayım derken göz çıkarmak ne demektir?",
+    "correct": "İyilik yapmaya çalışırken daha büyük zarar vermek",
+    "wrong": ["Bir işi ustalıkla yapmak", "Birinin kusurunu düzeltmek", "Dikkatli davranmak"],
+    "explanation": "Bir sorunu düzeltmek isterken yanlışlıkla daha kötü hâle getirmektir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Suya sabuna dokunmamak ne anlama gelir?",
+    "correct": "Kimseyi rahatsız edecek konulara girmemek",
+    "wrong": ["Temizlik yapmak", "Her konuda açıkça konuşmak", "Bir işi dikkatle yapmak"],
+    "explanation": "Tepki çekmemek için tartışmalı konulardan uzak durmaktır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Kılı kırk yarmak ile ince eleyip sık dokumak hangi anlamda kullanılır?",
+    "correct": "Ayrıntıları büyük titizlikle değerlendirmek",
+    "wrong": ["Bir işi aceleye getirmek", "Önemli ayrıntıları atlamak", "Kararsız kalmak"],
+    "explanation": "Her iki deyim de bir konuyu çok dikkatli ve ayrıntılı incelemeyi anlatır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Elini çabuk tutmak ne demektir?",
+    "correct": "Bir işi hızlı davranarak yapmak",
+    "wrong": ["Bir işi ertelemek", "Yavaşça düşünmek", "Birinden el istemek"],
+    "explanation": "Zaman kaybetmeden hızlı hareket etmektir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "İki arada bir derede kalmak ne anlama gelir?",
+    "correct": "İki seçenek arasında karar verememek",
+    "wrong": ["İki işi aynı anda bitirmek", "Bir yerde saklanmak", "Bir konuda kesin karar vermek"],
+    "explanation": "Birbiriyle çelişen iki durum arasında sıkışıp kalmaktır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Dikiş tutturamamak ne demektir?",
+    "correct": "Bir işte sürekli başarısız olmak veya düzen kuramamak",
+    "wrong": ["Giysi dikmeyi öğrenmek", "Bir işi kolayca başarmak", "Bir yere yerleşmek"],
+    "explanation": "Girişilen işlerde bir türlü başarı ve süreklilik sağlayamamaktır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Yelkenleri suya indirmek ne anlama gelir?",
+    "correct": "Direnmekten vazgeçip geri adım atmak",
+    "wrong": ["Denize açılmak", "Bir işe başlamak", "Çok hızlı hareket etmek"],
+    "explanation": "İnatlaşmayı bırakıp karşı tarafın isteğini kabul etmektir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Çorbada tuzu bulunmak ne demektir?",
+    "correct": "Bir işte az da olsa katkısı olmak",
+    "wrong": ["Yemek yapmayı sevmek", "Bir işi bozmak", "Her şeyi tek başına yapmak"],
+    "explanation": "Bir çalışmaya küçük de olsa yardım veya katkı sağlamaktır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Küplere binmek ne anlama gelir?",
+    "correct": "Çok öfkelenmek",
+    "wrong": ["Çok şaşırmak", "Sevinçten havalara uçmak", "Yorgunluktan uyumak"],
+    "explanation": "Bir olaya çok kızıp öfkelenmektir."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Bir taşla iki kuş vurmak ne demektir?",
+    "correct": "Tek bir işle iki sonuç elde etmek",
+    "wrong": ["İki işi yarım bırakmak", "Bir fırsatı kaçırmak", "Aynı hatayı tekrarlamak"],
+    "explanation": "Bir davranışla aynı anda iki yarar sağlamaktır."
+  },
+  {
+    "stage": "Gizemli Magara",
+    "difficulty": "Zor",
+    "emoji": "🗝️",
+    "question": "Ağzı süt kokmak ne anlama gelir?",
+    "correct": "Çok genç ve deneyimsiz olmak",
+    "wrong": ["Süt içmeyi sevmek", "Çok güzel konuşmak", "Çocuklara bakmak"],
+    "explanation": "Henüz yeterince deneyim kazanmamış, çok genç kişiler için söylenir."
+  },
+
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Abesle iştigal etmek ne demektir?",
+    "correct": "Boş ve yararsız işlerle uğraşmak",
+    "wrong": ["Çok önemli bir görevi üstlenmek", "Bir işi ustalıkla tamamlamak", "Bilimsel araştırma yapmak"],
+    "explanation": "Abesle iştigal etmek, gereksiz ve sonuçsuz işlerle vakit geçirmektir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Açık kapı bırakmak ne anlama gelir?",
+    "correct": "Bir konuda ileride değişiklik veya uzlaşma ihtimalini korumak",
+    "wrong": ["Bir kapıyı kilitlememek", "Bir sırrı herkese anlatmak", "Bir işi kesin olarak reddetmek"],
+    "explanation": "Kesin bir ret vermeyip ileride anlaşma olasılığını açık tutmaktır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Ağzında bakla ıslanmamak ne demektir?",
+    "correct": "Sır saklayamamak",
+    "wrong": ["Çok az konuşmak", "Yemek seçmek", "Düşünerek konuşmak"],
+    "explanation": "Duyduğu bir sırrı başkalarına anlatmadan duramayan kişiler için kullanılır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Aklı bir karış havada olmak ne anlama gelir?",
+    "correct": "Dalgın ve düşüncesiz davranmak",
+    "wrong": ["Çok bilgili olmak", "Bir konuda uzmanlaşmak", "Dikkatle çalışmak"],
+    "explanation": "Kişinin çevresinde olup bitenlere dikkatini veremeyecek kadar dalgın olmasıdır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Aklına karpuz kabuğu düşmek ne demektir?",
+    "correct": "Bir şeyi yapma düşüncesinin aklına gelmesi",
+    "wrong": ["Bir şeyi tamamen unutmak", "Birinden korkmak", "Bir konuda yanılmak"],
+    "explanation": "Bir düşüncenin veya isteğin kişinin aklına aniden gelmesidir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Armut piş ağzıma düş ne anlama gelir?",
+    "correct": "Hiç çaba göstermeden her şeyin hazır olmasını beklemek",
+    "wrong": ["Çok çalışarak başarı kazanmak", "Bir işi zamanında bitirmek", "Yardımlaşmayı önemsemek"],
+    "explanation": "Emek vermeden kolayca kazanç elde etmeyi bekleyen kişiler için söylenir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Ayağını yorganına göre uzat ne demektir?",
+    "correct": "Harcamalarını gelirine göre ayarlamak",
+    "wrong": ["Her zaman çok para harcamak", "Başkalarının eşyasını kullanmak", "İhtiyaçlarını ertelemek"],
+    "explanation": "İnsanların imkânlarını aşmadan hareket etmesi gerektiğini öğütler."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Bindiği dalı kesmek ne anlama gelir?",
+    "correct": "Kendi yararına olan bir duruma zarar vermek",
+    "wrong": ["Bir işi sağlamlaştırmak", "Birine destek olmak", "Yeni bir başlangıç yapmak"],
+    "explanation": "Kişinin kendi dayanağını veya çıkarını kendi davranışıyla ortadan kaldırmasıdır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Bir baltaya sap olamamak ne demektir?",
+    "correct": "Bir meslek veya iş sahibi olup düzen kuramamak",
+    "wrong": ["Ağaç kesmeyi öğrenmek", "Bir konuda çok başarılı olmak", "Bir işi başkasına öğretmek"],
+    "explanation": "Kişinin uzun süre çabalasa da bir işte tutunamaması anlamında kullanılır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Bir kaşık suda boğmak ne anlama gelir?",
+    "correct": "Birine aşırı derecede öfkelenmek",
+    "wrong": ["Birine yardım etmek", "Birini çok sevmek", "Bir sorunu küçümsemek"],
+    "explanation": "Bir kişiye duyulan büyük öfkeyi anlatan abartılı bir deyimdir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Boşa kürek çekmek ne demektir?",
+    "correct": "Sonuç vermeyecek bir çaba harcamak",
+    "wrong": ["Denizde yol almak", "Bir işi başarıyla bitirmek", "Birine yol göstermek"],
+    "explanation": "Emek harcandığı hâlde hiçbir sonuç elde edilemeyen durumlar için kullanılır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Burnu sürtülmek ne anlama gelir?",
+    "correct": "Yaşadığı olumsuzlukla haddini ve gerçeği anlamak",
+    "wrong": ["Bir yere çarpmak", "Kendini beğenmek", "Birini küçümsemek"],
+    "explanation": "Kişinin yaşadığı deneyim sonucunda daha ölçülü davranmayı öğrenmesidir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Çantada keklik sanmak ne demektir?",
+    "correct": "Bir sonucu kesin ve kolay elde edilecek görmek",
+    "wrong": ["Bir işi imkânsız saymak", "Birinden kuşkulanmak", "Bir fırsatı değerlendirmek"],
+    "explanation": "Henüz kazanılmamış bir başarıyı garanti kabul etmektir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Çileden çıkmak ne anlama gelir?",
+    "correct": "Sabrı tükenip çok öfkelenmek",
+    "wrong": ["Bir güçlüğü sabırla aşmak", "Bir işi tamamlamak", "Uzun süre beklemek"],
+    "explanation": "Sürekli yaşanan sıkıntılar nedeniyle artık dayanamaz hâle gelmektir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Damarına basmak ne demektir?",
+    "correct": "Birinin hassas olduğu konuyu açarak onu kızdırmak",
+    "wrong": ["Birine destek olmak", "Bir hastalığı iyileştirmek", "Birinin sırrını öğrenmek"],
+    "explanation": "Kişinin hassas noktasına dokunarak öfkelenmesine yol açmaktır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Diş bilemek ne anlama gelir?",
+    "correct": "Birine karşı öfke ve kin beslemek",
+    "wrong": ["Dişlerini fırçalamak", "Bir konuda kararsız kalmak", "Birini takdir etmek"],
+    "explanation": "Birine karşı öç alma isteğiyle öfke biriktirmektir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Etekleri tutuşmak ne demektir?",
+    "correct": "Telaşlanıp korkuyla acele etmek",
+    "wrong": ["Çok mutlu olmak", "Bir işi ağırdan almak", "Güzel giyinmek"],
+    "explanation": "Acil veya korkutucu bir durum karşısında büyük telaşa kapılmaktır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Foyası meydana çıkmak ne anlama gelir?",
+    "correct": "Gizlediği kusur veya gerçek ortaya çıkmak",
+    "wrong": ["Bir işi gizlice bitirmek", "Birinin başarısını kutlamak", "Bir sırrı öğrenmek"],
+    "explanation": "Bir kişinin sakladığı gerçek niyetin ya da kusurun anlaşılmasıdır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Hapı yutmak ne demektir?",
+    "correct": "Zor ve kötü bir durumla karşı karşıya kalmak",
+    "wrong": ["İlaç kullanmak", "Bir sorunu çözmek", "Bir işi kolayca bitirmek"],
+    "explanation": "Kişinin başına istenmeyen, sıkıntılı bir iş gelmesini anlatır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "İçine kurt düşmek ne anlama gelir?",
+    "correct": "Bir konuda kuşkulanmaya başlamak",
+    "wrong": ["Bir şeyi çok istemek", "Birinden yardım beklemek", "Bir duruma sevinmek"],
+    "explanation": "Bir olay hakkında şüphe duymaya başlamaktır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "İşin püf noktasını bilmek ne demektir?",
+    "correct": "Bir işin en önemli inceliğini bilmek",
+    "wrong": ["Bir işi yarım bırakmak", "Her ayrıntıyı unutmak", "Bir işi rastgele yapmak"],
+    "explanation": "Bir işin başarılı olması için gerekli temel ayrıntıyı kavramaktır."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Kafası kızmak ne anlama gelir?",
+    "correct": "Birden öfkelenmek",
+    "wrong": ["Bir şeyi hatırlamak", "Çok düşünmek", "Bir konuda sevinmek"],
+    "explanation": "Bir olay karşısında aniden sinirlenmektir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Kendi göbeğini kendi kesmek ne demektir?",
+    "correct": "İşini başkasından yardım beklemeden çözmek",
+    "wrong": ["Birinden sürekli yardım istemek", "Bir işi ertelemek", "Başkalarının kararını beklemek"],
+    "explanation": "Kişinin sorununu kendi çabasıyla çözmesidir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Mumla aramak ne anlama gelir?",
+    "correct": "Değerini sonradan anlayıp çok özlemek",
+    "wrong": ["Bir şeyi karanlıkta bulmak", "Birini gizlice izlemek", "Bir eşyayı dikkatle temizlemek"],
+    "explanation": "Bir kişinin veya şeyin yokluğunda kıymetini anlayıp onu çok istemektir."
+  },
+  {
+    "stage": "Buyuk Deyim Hazinesi",
+    "difficulty": "Çok Zor",
+    "emoji": "💎",
+    "question": "Pireyi deve yapmak ile abartmak arasındaki ilişki nedir?",
+    "correct": "Küçük bir durumu olduğundan çok büyük göstermek",
+    "wrong": ["Bir sorunu görmezden gelmek", "Bir olayı olduğu gibi anlatmak", "Bir işi kolaylaştırmak"],
+    "explanation": "Pireyi deve yapmak, küçük bir olayı gereğinden fazla büyütmektir."
+  }
+]
