@@ -638,9 +638,9 @@ async function loadQuestions() {
       const count = data.filter(q => q.stage === stage.name).length;
 
       if (count !== 25) {
-        throw new Error(
-          '"' + stage.name + '" bölümünde 25 soru olmalı. Bulunan soru sayısı: " + count
-        );
+       throw new Error(
+  '"' + stage.name + '" bölümünde 25 soru olmalı. Bulunan soru sayısı: ' + count
+);
       }
     }
 
