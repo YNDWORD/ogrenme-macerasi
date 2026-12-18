@@ -723,21 +723,38 @@ function normalizeSecondQuestion(item,index){
     throw new Error((index+1)+". soruda dört seçenek bulunamadı.");
 
   let correct=item.c;
-  if(correct===undefined) correct=item.correctAnswer;
-  if(correct===undefined) correct=item.correct;
-  if(correct===undefined) correct=item.answer;
+  if(correct===undefined || correct===null || correct==="") correct=item.correctAnswer;
+  if(correct===undefined || correct===null || correct==="") correct=item.correct;
+  if(correct===undefined || correct===null || correct==="") correct=item.answer;
+
+  const clean=value=>String(value)
+    .trim()
+    .toLocaleLowerCase("tr-TR")
+    .replace(/^[a-d1-4][).:\-]\s*/i,"")
+    .replace(/\s+/g," ")
+    .replace(/[.!?;:,]+$/g,"");
 
   let correctIndex=-1;
   if(typeof correct==="number" && Number.isInteger(correct)){
     correctIndex=correct;
   }else if(typeof correct==="string"){
-    const letter=correct.trim().toUpperCase();
-    if(["A","B","C","D"].includes(letter)) correctIndex=letter.charCodeAt(0)-65;
-    else correctIndex=options.findIndex(x=>String(x).trim()===correct.trim());
+    const value=correct.trim();
+    if(/^[0-3]$/.test(value)){
+      correctIndex=Number(value);
+    }else if(/^[a-d](?:[).:\-].*)?$/i.test(value)){
+      correctIndex=value.toUpperCase().charCodeAt(0)-65;
+    }else{
+      correctIndex=options.findIndex(option=>clean(option)===clean(value));
+      if(correctIndex<0){
+        const match=value.match(/^([a-d])\s*[).:\-]/i);
+        if(match) correctIndex=match[1].toUpperCase().charCodeAt(0)-65;
+      }
+    }
   }
 
-  if(correctIndex<0 || correctIndex>3)
-    throw new Error((index+1)+". sorunun doğru cevabı tanınamadı. c/correctAnswer alanını kontrol et.");
+  if(correctIndex<0 || correctIndex>3){
+    throw new Error((index+1)+". sorunun doğru cevabı seçeneklerle eşleşmiyor. JSON'daki c alanını kontrol et.");
+  }
 
   const pairs=options.map((option,i)=>({option:String(option),correct:i===correctIndex}));
   for(let i=pairs.length-1;i>0;i--){
@@ -746,7 +763,7 @@ function normalizeSecondQuestion(item,index){
   }
 
   return {
-    q,
+    q:q.trim(),
     v:item.v ?? item.visual ?? item.image ?? "",
     a:pairs.map(x=>x.option),
     c:pairs.findIndex(x=>x.correct),
