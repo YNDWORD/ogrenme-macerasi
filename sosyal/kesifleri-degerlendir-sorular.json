@@ -1,1 +1,1332 @@
 
+
+{
+  "game": "Keşifleri Değerlendir",
+  "grade": 5,
+  "description": "Türkiye'nin tarihî, doğal ve coğrafi özelliklerini yorumlama, karşılaştırma ve değerlendirme oyunu.",
+  "questionCount": 160,
+  "settings": {
+    "gamesCount": 4,
+    "questionsPerGame": 40,
+    "allGamesUnlocked": true,
+    "shuffleQuestionsOnEveryEntry": true,
+    "shuffleOptionsForEveryQuestion": true,
+    "correctAnswerStoredAsText": true,
+    "showCorrectAnswerAfterWrong": true,
+    "allowRetryWrongQuestions": true
+  },
+  "games": [
+    {
+      "id": 1,
+      "name": "İpuçlarını Çöz",
+      "description": "Tarihî ve kültürel mirasımızı tanı, verilen bilgilerden sonuç çıkar.",
+      "locked": false,
+      "questions": [
+        {
+          "id": 1,
+          "q": "Bir araştırmacı, Şanlıurfa yakınlarında bulunan çok eski bir yerleşim alanında büyük taş sütunlar ve hayvan kabartmaları keşfetmiştir. Bu buluntu, insanların yerleşik hayata geçmeden önce de toplu törenler düzenleyebildiğini düşündürmektedir. Araştırmacının incelediği yer hangi özelliğiyle önemlidir?",
+          "v": "",
+          "a": ["İlk demir yollarından biri olmasıyla", "Tarih öncesi dönemlere ışık tutmasıyla", "Osmanlı sarayı olarak kullanılmasıyla", "Türkiye'nin en büyük limanı olmasıyla"],
+          "c": "Tarih öncesi dönemlere ışık tutmasıyla",
+          "d": "Göbeklitepe, tarih öncesi dönemlere ait önemli bir arkeolojik alandır. Buluntuları, insanların geçmişteki yaşamı ve inançları hakkında bilgi verir."
+        },
+        {
+          "id": 2,
+          "q": "Bir öğrenci, Kapadokya'daki peribacalarının rüzgâr ve yağmurun etkisiyle uzun yıllar içinde şekillendiğini öğrenmiştir. Bu bilgiye göre peribacaları hangi doğal süreç sonucunda oluşmuştur?",
+          "v": "",
+          "a": ["Volkanik kayaçların aşınması", "Deniz dalgalarının biriktirmesi", "Buzulların ilerlemesi", "İnsanların taşları üst üste dizmesi"],
+          "c": "Volkanik kayaçların aşınması",
+          "d": "Peribacalarının bulunduğu bölgede volkanik kayaçlar zamanla yağmur ve rüzgâr etkisiyle aşınmış, farklı şekiller ortaya çıkmıştır."
+        },
+        {
+          "id": 3,
+          "q": "Bir gezi grubu, Pamukkale'de beyaz basamaklara benzeyen doğal oluşumları incelemiştir. Rehber, bu şekillerin mineralli sıcak suların çökelti bırakmasıyla meydana geldiğini anlatmıştır. Bu oluşumlar aşağıdakilerden hangisidir?",
+          "v": "",
+          "a": ["Kanyon", "Traverten", "Delta", "Obruk"],
+          "c": "Traverten",
+          "d": "Pamukkale travertenleri, kalsiyum karbonat bakımından zengin suların çökelti bırakmasıyla oluşur."
+        },
+        {
+          "id": 4,
+          "q": "Bir öğrenci, Safranbolu'daki eski evlerin dar sokaklarda sıralandığını, ahşap ve taş malzemelerle yapıldığını gözlemlemiştir. Bu evlerin korunması neden önemlidir?",
+          "v": "",
+          "a": ["Yeni fabrikalara yer açmak için", "Geçmiş dönemlerin yaşam biçimini gelecek kuşaklara aktarmak için", "Bütün evleri aynı biçimde yapmak için", "Şehirdeki doğal gölleri çoğaltmak için"],
+          "c": "Geçmiş dönemlerin yaşam biçimini gelecek kuşaklara aktarmak için",
+          "d": "Safranbolu evleri geleneksel mimariyi ve geçmişteki yaşam biçimini yansıtan kültürel miras örnekleridir."
+        },
+        {
+          "id": 5,
+          "q": "Bir tarihçi, Hattuşaş'ta bulunan yazılı tabletleri inceleyerek Hititlerin devlet yönetimi, antlaşmaları ve günlük yaşamları hakkında bilgi edinmiştir. Bu örnek, tarih araştırmalarında hangi kaynağın önemini gösterir?",
+          "v": "",
+          "a": ["Yalnızca günümüz fotoğraflarının", "Yazılı tarihî belgelerin", "Hava durumu tahminlerinin", "Modern reklamların"],
+          "c": "Yazılı tarihî belgelerin",
+          "d": "Tabletler gibi yazılı belgeler, geçmiş uygarlıkların yaşamı ve yönetimi hakkında doğrudan bilgi sağlayabilir."
+        },
+        {
+          "id": 6,
+          "q": "Bir öğrenci, Truva'da farklı dönemlere ait yerleşim katmanlarının bulunduğunu öğrenmiştir. Aynı yerde farklı dönemlere ait kalıntıların görülmesi bize neyi gösterir?",
+          "v": "",
+          "a": ["Bölgenin hiç yerleşim görmediğini", "Aynı yerde farklı dönemlerde yaşamın sürdüğünü", "Bütün yapıların aynı yıl yapıldığını", "Bölgenin yalnızca doğal güzellik olduğunu"],
+          "c": "Aynı yerde farklı dönemlerde yaşamın sürdüğünü",
+          "d": "Truva'daki farklı yerleşim katmanları, aynı bölgede farklı dönemlerde insanların yaşadığını ve yeni yerleşimler kurduğunu gösterir."
+        },
+        {
+          "id": 7,
+          "q": "Bir belediye, tarihî bir yapının duvarlarına zarar veren ziyaretçileri uyarmış ve yapının çevresinde koruma alanı oluşturmuştur. Bu uygulamanın temel amacı nedir?",
+          "v": "",
+          "a": ["Ziyaretçi sayısını tamamen sıfırlamak", "Tarihî yapıyı gelecek kuşaklara sağlam ulaştırmak", "Yapının çevresine yeni binalar dikmek", "Yapının geçmişini unutturmak"],
+          "c": "Tarihî yapıyı gelecek kuşaklara sağlam ulaştırmak",
+          "d": "Kültürel mirasın korunması, tarihî yapıların zarar görmesini önleyerek gelecek kuşaklara aktarılmasını sağlar."
+        },
+        {
+          "id": 8,
+          "q": "Bir gezi yazısında, Nemrut Dağı'nın zirvesinde büyük taş heykellerin bulunduğu ve bu heykellerin eski bir krallık döneminden kaldığı anlatılmaktadır. Bu bilgiler hangi alanın araştırılmasıyla daha yakından ilgilidir?",
+          "v": "",
+          "a": ["Arkeoloji ve tarih", "Meteoroloji", "Deniz taşımacılığı", "Modern tarım"],
+          "c": "Arkeoloji ve tarih",
+          "d": "Nemrut Dağı'ndaki heykeller geçmiş uygarlıkların sanatını, inançlarını ve tarihini araştırmak için önemli arkeolojik kalıntılardır."
+        },
+        {
+          "id": 9,
+          "q": "Bir öğrenci, Efes Antik Kenti'nde geniş caddeler, tiyatro ve kütüphane kalıntılarını görmüştür. Bu yapılar geçmişteki şehir yaşamı hakkında hangi çıkarımı destekler?",
+          "v": "",
+          "a": ["Şehirlerde yalnızca tarım yapıldığını", "Şehirlerde kültür, ticaret ve sosyal yaşamın geliştiğini", "İnsanların hiç toplu yaşamadığını", "Bütün yapıların savunma amacıyla yapıldığını"],
+          "c": "Şehirlerde kültür, ticaret ve sosyal yaşamın geliştiğini",
+          "d": "Tiyatro, kütüphane ve caddeler, geçmiş şehirlerde kültürel ve sosyal faaliyetlerin gelişmiş olduğunu gösterir."
+        },
+        {
+          "id": 10,
+          "q": "Bir araştırma ekibi, Zeugma'da mozaiklerle süslenmiş ev kalıntıları bulmuştur. Bu mozaikler geçmişte yaşayan insanlar hakkında hangi konuda bilgi verebilir?",
+          "v": "",
+          "a": ["Evlerin elektrik tüketimi", "Sanat anlayışı ve günlük yaşam", "Günümüzdeki nüfus sayısı", "Modern ulaşım araçları"],
+          "c": "Sanat anlayışı ve günlük yaşam",
+          "d": "Mozaikler, geçmiş toplumların sanat anlayışı, kullandıkları süslemeler ve yaşam biçimleri hakkında ipuçları verir."
+        },
+        {
+          "id": 11,
+          "q": "Bir öğrenci, Divriği Ulu Camii'nin taş işlemelerini incelemiş ve her bölümünde farklı süslemeler görmüştür. Bu yapı hangi kültürel değeri özellikle yansıtır?",
+          "v": "",
+          "a": ["Geleneksel taş işçiliği ve mimari sanat", "Modern fabrika üretimi", "Deniz ticareti", "Tarım makinelerinin gelişimi"],
+          "c": "Geleneksel taş işçiliği ve mimari sanat",
+          "d": "Divriği Ulu Camii, taş işçiliği ve mimarisiyle önemli bir kültürel miras örneğidir."
+        },
+        {
+          "id": 12,
+          "q": "Bir turist, Mevlana Müzesi'nde Mevlana'nın yaşamına ve düşüncelerine ilişkin eserleri incelemiştir. Bu ziyaretin en önemli katkısı aşağıdakilerden hangisidir?",
+          "v": "",
+          "a": ["Bölgenin madenlerini öğrenmek", "Tarihî ve kültürel bir kişiliği tanımak", "Deniz canlılarını incelemek", "Dağların yüksekliğini ölçmek"],
+          "c": "Tarihî ve kültürel bir kişiliği tanımak",
+          "d": "Müzeler, önemli kişilerin yaşamı, düşünceleri ve yaşadıkları dönem hakkında bilgi edinmemizi sağlar."
+        },
+        {
+          "id": 13,
+          "q": "Bir gezi grubu, Ani Harabeleri'nde farklı dinlere ait ibadet yapılarının kalıntılarını görmüştür. Bu durum geçmişte bölgenin hangi özelliğe sahip olduğunu düşündürür?",
+          "v": "",
+          "a": ["Kültürel etkileşime açık olduğunu", "Hiç yerleşim bulunmadığını", "Yalnızca hayvancılık yapıldığını", "Deniz kıyısında olduğunu"],
+          "c": "Kültürel etkileşime açık olduğunu",
+          "d": "Farklı kültürlere ait yapıların bir arada bulunması, bölgenin geçmişte farklı topluluklarla etkileşim içinde olduğunu gösterebilir."
+        },
+        {
+          "id": 14,
+          "q": "Bir öğrenci, İshak Paşa Sarayı'nın dağlık bir alanda kurulduğunu ve büyük bir yapı topluluğu olduğunu öğrenmiştir. Bu yapıyı inceleyen araştırmacılar hangi konuda bilgi edinebilir?",
+          "v": "",
+          "a": ["Geçmişteki mimari ve yönetim anlayışı", "Günümüzdeki trafik yoğunluğu", "Deniz suyu sıcaklığı", "Modern uçak tasarımı"],
+          "c": "Geçmişteki mimari ve yönetim anlayışı",
+          "d": "Saraylar, geçmişteki mimari anlayış, yönetim, günlük yaşam ve toplumsal yapı hakkında bilgi verebilir."
+        },
+        {
+          "id": 15,
+          "q": "Bir öğrenci, Kadeş Antlaşması'nın iki devlet arasında yapılan önemli bir antlaşma olduğunu okumuştur. Antlaşmaların tarih araştırmalarındaki önemi nedir?",
+          "v": "",
+          "a": ["Geçmişteki ilişkiler ve anlaşmazlıklar hakkında bilgi vermeleri", "Doğal afetleri önlemeleri", "Dağların oluşumunu açıklamaları", "Günümüzdeki hava sıcaklığını göstermeleri"],
+          "c": "Geçmişteki ilişkiler ve anlaşmazlıklar hakkında bilgi vermeleri",
+          "d": "Antlaşmalar, devletlerin birbirleriyle ilişkilerini, sorunlarını ve çözüm yollarını anlamamıza yardımcı olur."
+        },
+        {
+          "id": 16,
+          "q": "Bir müzede sergilenen eski paralar üzerinde farklı hükümdarların resimleri ve yazılar vardır. Bu paralar incelenerek hangi bilgiye ulaşılabilir?",
+          "v": "",
+          "a": ["Geçmişteki ekonomik yaşam ve yönetim", "Günümüzdeki internet kullanımı", "Bir bölgenin bitki örtüsü", "Denizlerin derinliği"],
+          "c": "Geçmişteki ekonomik yaşam ve yönetim",
+          "d": "Eski paralar, ticaret, ekonomik yaşam, hükümdarlar ve dönemin sanat anlayışı hakkında bilgi verebilir."
+        },
+        {
+          "id": 17,
+          "q": "Bir köyde yaşayan insanlar, yakınlarındaki tarihî köprüyü onararak ziyaretçilere tanıtmak istemektedir. Bu çalışmanın hem kültürel hem ekonomik açıdan sağlayabileceği katkı hangisidir?",
+          "v": "",
+          "a": ["Tarihî değerin kaybolması", "Kültürel mirasın korunması ve turizmin gelişmesi", "Ulaşımın tamamen durması", "Doğal kaynakların tükenmesi"],
+          "c": "Kültürel mirasın korunması ve turizmin gelişmesi",
+          "d": "Tarihî yapıların korunması kültürel mirasa sahip çıkılmasını sağlar. Ziyaretçiler de bölgedeki esnafa ve turizme katkıda bulunabilir."
+        },
+        {
+          "id": 18,
+          "q": "Bir araştırmacı, Aspendos Tiyatrosu'nun günümüzde de etkinliklerde kullanılabildiğini belirtmiştir. Tarihî yapıların uygun biçimde kullanılması neden önemlidir?",
+          "v": "",
+          "a": ["Yapının tarihî özelliğini yok etmek için", "Geçmiş ile günümüz arasında bağ kurmak için", "Yeni yapıların yapılmasını engellemek için", "Bütün ziyaretçileri uzaklaştırmak için"],
+          "c": "Geçmiş ile günümüz arasında bağ kurmak için",
+          "d": "Tarihî yapılar korunarak kullanıldığında insanlar geçmişin izlerini günümüzde de görebilir."
+        },
+        {
+          "id": 19,
+          "q": "Bir öğrenci, Bergama'da antik döneme ait sağlık merkezi kalıntılarını incelemiştir. Bu buluntular geçmiş toplumların hangi alandaki çalışmalarını anlamaya yardımcı olur?",
+          "v": "",
+          "a": ["Sağlık ve tedavi", "Uzay araştırmaları", "Modern otomotiv", "Bilgisayar yazılımı"],
+          "c": "Sağlık ve tedavi",
+          "d": "Antik sağlık merkezleri, geçmişte insanların hastalıkları nasıl anlamaya ve tedavi etmeye çalıştıklarını gösterir."
+        },
+        {
+          "id": 20,
+          "q": "Bir öğrenci, Harran'daki konik kubbeli geleneksel evleri görmüş ve bu evlerin sıcak iklim koşullarına uygun özellikler taşıdığını öğrenmiştir. Bu örnek hangi ilişkiyi gösterir?",
+          "v": "",
+          "a": ["Mimari ile doğal çevre arasındaki ilişkiyi", "Sanayi ile deniz taşımacılığı arasındaki ilişkiyi", "Nüfus ile uzay araştırmaları arasındaki ilişkiyi", "Tarih ile internet arasındaki ilişkiyi"],
+          "c": "Mimari ile doğal çevre arasındaki ilişkiyi",
+          "d": "İnsanlar yaşadıkları yerin iklim ve çevre koşullarına uygun yapılar geliştirebilir."
+        },
+        {
+          "id": 21,
+          "q": "Bir öğrenci, tarihî bir eserin yalnızca fotoğrafını çekmekle yetinmeyip kitabından ve müze bilgilerinden de yararlanmıştır. Araştırmada birden fazla kaynağa başvurmasının nedeni nedir?",
+          "v": "",
+          "a": ["Bilgileri karşılaştırıp daha güvenilir sonuca ulaşmak", "Araştırmayı gereksiz yere uzatmak", "Farklı bilgileri tamamen yok saymak", "Yalnızca görsellere bakmak"],
+          "c": "Bilgileri karşılaştırıp daha güvenilir sonuca ulaşmak",
+          "d": "Farklı kaynaklardan bilgi edinmek, bilgileri karşılaştırmayı ve daha doğru sonuçlara ulaşmayı kolaylaştırır."
+        },
+        {
+          "id": 22,
+          "q": "Bir tarihî yapı, ziyaretçiler tarafından duvarlarına yazılar yazıldığı için zarar görmektedir. Ziyaretçilerin bu davranıştan vazgeçmesi hangi sorumluluğun gereğidir?",
+          "v": "",
+          "a": ["Ortak kültürel mirası koruma", "Doğal kaynakları tüketme", "Tarihî eserleri değiştirme", "Yapıları kişisel mülk sayma"],
+          "c": "Ortak kültürel mirası koruma",
+          "d": "Tarihî eserler toplumun ortak mirasıdır. Onlara zarar vermemek herkesin sorumluluğudur."
+        },
+        {
+          "id": 23,
+          "q": "Bir öğrenci, Sümela Manastırı'nın sarp kayalıklar üzerine kurulduğunu görünce yapının seçilen konumunu merak etmiştir. Bu konumun geçmişte hangi amaçla tercih edilmiş olması mümkündür?",
+          "v": "",
+          "a": ["Savunma ve güvenlik gibi nedenlerle", "Geniş tarım alanı oluşturmak için", "Liman kurmak için", "Düz ovada fabrika yapmak için"],
+          "c": "Savunma ve güvenlik gibi nedenlerle",
+          "d": "Sarp ve yüksek alanlar bazı tarihî yapılarda güvenlik, korunma ve inançla ilgili nedenlerle tercih edilmiş olabilir."
+        },
+        {
+          "id": 24,
+          "q": "Bir gezi ekibi, Selimiye Camii'nin kubbesini ve minarelerini incelemiştir. Bu inceleme sırasında yapının hangi özelliği ön plana çıkar?",
+          "v": "",
+          "a": ["Osmanlı mimarisinin gelişmiş örneklerinden biri olması", "Doğal bir mağara olması", "Bir antik liman olması", "Volkanik bir dağ olması"],
+          "c": "Osmanlı mimarisinin gelişmiş örneklerinden biri olması",
+          "d": "Selimiye Camii, Osmanlı dönemi mimarisinin önemli eserlerinden biridir."
+        },
+        {
+          "id": 25,
+          "q": "Bir öğrenci, tarihî bir kalenin yüksek bir tepeye yapıldığını ve çevresinin geniş bir alandan görülebildiğini fark etmiştir. Bu yer seçiminin en olası nedeni hangisidir?",
+          "v": "",
+          "a": ["Çevreyi gözlemleme ve savunmayı kolaylaştırma", "Deniz ürünleri yetiştirme", "Toprağın sulanmasını sağlama", "Kış turizmini geliştirme"],
+          "c": "Çevreyi gözlemleme ve savunmayı kolaylaştırma",
+          "d": "Yüksek noktalar çevreyi gözetlemeyi ve olası tehlikeleri önceden fark etmeyi kolaylaştırabilir."
+        },
+        {
+          "id": 26,
+          "q": "Bir müze, ziyaretçilere eski tarım araçları, dokuma tezgâhları ve mutfak eşyaları sergilemektedir. Bu eşyalar hangi konuda bilgi verir?",
+          "v": "",
+          "a": ["Geçmişteki günlük yaşam ve üretim", "Günümüzdeki hava tahmini", "Denizlerin tuzluluk oranı", "Modern uzay teknolojisi"],
+          "c": "Geçmişteki günlük yaşam ve üretim",
+          "d": "Günlük eşyalar ve üretim araçları, geçmişte insanların nasıl yaşadığını ve çalıştığını anlamamıza yardımcı olur."
+        },
+        {
+          "id": 27,
+          "q": "Bir öğrenci, tarihî bir kentin eski ticaret yolları üzerinde kurulduğunu öğrenmiştir. Bu konumun kentin gelişmesine katkısı ne olabilir?",
+          "v": "",
+          "a": ["Alışveriş ve kültürel etkileşimin artması", "Tüm ulaşım yollarının kapanması", "Tarımın tamamen sona ermesi", "Yerleşimin nüfussuz kalması"],
+          "c": "Alışveriş ve kültürel etkileşimin artması",
+          "d": "Ticaret yolları üzerinde bulunan yerleşimlerde tüccarlar ve farklı topluluklar bir araya gelebilir."
+        },
+        {
+          "id": 28,
+          "q": "Bir öğrenci, tarihî bir eserin restorasyonunda özgün taşların korunmasına dikkat edildiğini görmüştür. Restorasyonda özgün malzemenin korunması neden gereklidir?",
+          "v": "",
+          "a": ["Eserin tarihî kimliğini korumak için", "Yapıyı tamamen yeni bir binaya çevirmek için", "Ziyaretçileri azaltmak için", "Yapının geçmişini gizlemek için"],
+          "c": "Eserin tarihî kimliğini korumak için",
+          "d": "Restorasyonun amacı, eserin tarihî özelliklerini mümkün olduğunca koruyarak onarmaktır."
+        },
+        {
+          "id": 29,
+          "q": "Bir gezi rehberi, ziyaretçilere tarihî bir yapının geçmişini anlatırken eski fotoğrafları ve belgeleri de göstermiştir. Bu yöntem ziyaretçilere nasıl katkı sağlar?",
+          "v": "",
+          "a": ["Yapının zaman içindeki değişimini anlamalarını sağlar", "Yapının konumunu değiştirmelerini sağlar", "Doğal afetleri tahmin ettirir", "Yapının bütün özelliklerini unutturur"],
+          "c": "Yapının zaman içindeki değişimini anlamalarını sağlar",
+          "d": "Eski fotoğraflar ve belgeler, tarihî yapıların geçmişteki görünümü ile günümüzdeki durumunu karşılaştırmaya yardımcı olur."
+        },
+        {
+          "id": 30,
+          "q": "Bir öğrenci, tarihî bir kentin müzelerinde farklı uygarlıklara ait eserler bulunduğunu görmüştür. Bu durum hangi sonucu destekler?",
+          "v": "",
+          "a": ["Bölgede farklı uygarlıkların iz bıraktığını", "Bölgede hiçbir insanın yaşamadığını", "Bütün eserlerin aynı dönemde yapıldığını", "Kentin yalnızca doğal güzelliklerden oluştuğunu"],
+          "c": "Bölgede farklı uygarlıkların iz bıraktığını",
+          "d": "Farklı uygarlıklara ait eserler, bir bölgede çeşitli dönemlerde farklı toplulukların yaşadığını gösterebilir."
+        },
+        {
+          "id": 31,
+          "q": "Bir öğrenci, tarihî bir yapının UNESCO Dünya Mirası Listesi'nde yer aldığını öğrenmiştir. Bu tür listelerin temel amaçlarından biri nedir?",
+          "v": "",
+          "a": ["Önemli miras alanlarının korunmasına dikkat çekmek", "Bütün tarihî alanları yıkmak", "Yalnızca yeni binaları tanıtmak", "Doğal alanları yapılaşmaya açmak"],
+          "c": "Önemli miras alanlarının korunmasına dikkat çekmek",
+          "d": "Dünya mirası çalışmaları, insanlık açısından önemli kültürel ve doğal alanların korunmasına katkıda bulunur."
+        },
+        {
+          "id": 32,
+          "q": "Bir öğrenci, eski bir kervansarayın ticaret yolları üzerinde yolcuları ve tüccarları ağırlamak için kullanıldığını öğrenmiştir. Kervansarayların yaygınlaşması hangi ihtiyaca cevap vermiştir?",
+          "v": "",
+          "a": ["Ticaret yapanların konaklama ve güvenlik ihtiyacına", "Uçakların bakım ihtiyacına", "Deniz canlılarının korunmasına", "Madenlerin işlenmesine"],
+          "c": "Ticaret yapanların konaklama ve güvenlik ihtiyacına",
+          "d": "Kervansaraylar, geçmişte yolculuk yapan tüccarların ve kervanların konaklaması ve korunması için yapılmıştır."
+        },
+        {
+          "id": 33,
+          "q": "Bir öğrenci, eski bir köprü sayesinde iki yerleşim yerinin birbirine bağlandığını öğrenmiştir. Köprünün yapılması geçmişte hangi faaliyeti kolaylaştırmış olabilir?",
+          "v": "",
+          "a": ["Ulaşım ve ticareti", "Deniz suyunun tuzlanmasını", "Volkanların oluşmasını", "Yağışların durmasını"],
+          "c": "Ulaşım ve ticareti",
+          "d": "Köprüler, akarsu veya vadiler gibi engellerin aşılmasını sağlayarak ulaşım ve ticareti kolaylaştırır."
+        },
+        {
+          "id": 34,
+          "q": "Bir araştırmacı, eski bir yerleşimde tahıl depoları, öğütme taşları ve tarım araçları bulmuştur. Bu buluntular hangi konuda güçlü kanıt oluşturur?",
+          "v": "",
+          "a": ["Tarım ve besin üretiminin yapıldığı", "Bölgenin liman kenti olduğu", "Uzay araştırmalarının yürütüldüğü", "Modern sanayinin geliştiği"],
+          "c": "Tarım ve besin üretiminin yapıldığı",
+          "d": "Tahıl depoları ve tarım araçları, geçmişte tarımsal üretim ve besin saklama faaliyetlerinin yapıldığını gösterir."
+        },
+        {
+          "id": 35,
+          "q": "Bir öğrenci, tarihî bir çarşıda farklı şehirlerden gelen ürünlerin satıldığını öğrenmiştir. Bu çarşı geçmişte hangi işlevi yerine getirmiş olabilir?",
+          "v": "",
+          "a": ["Ticaret ve toplumsal buluşma alanı olmayı", "Yalnızca askerî eğitim vermeyi", "Doğal yaşam alanı oluşturmayı", "Deniz ulaşımını sağlamayı"],
+          "c": "Ticaret ve toplumsal buluşma alanı olmayı",
+          "d": "Çarşılar, alışverişin yanında insanların buluştuğu ve farklı ürünlerle kültürlerin tanıştığı alanlardır."
+        },
+        {
+          "id": 36,
+          "q": "Bir öğrenci, tarihî bir yapının çevresindeki doğal bitki örtüsünün de korunduğunu görmüştür. Bu yaklaşım neden yararlıdır?",
+          "v": "",
+          "a": ["Kültürel ve doğal çevrenin birlikte korunmasını sağlar", "Tarihî yapının görünmesini engeller", "Bütün ziyaretçileri uzaklaştırır", "Çevredeki canlıların yok olmasına neden olur"],
+          "c": "Kültürel ve doğal çevrenin birlikte korunmasını sağlar",
+          "d": "Tarihî alanların çevresindeki doğal unsurlar da alanın değerini oluşturabilir. Bu nedenle birlikte korunmaları önemlidir."
+        },
+        {
+          "id": 37,
+          "q": "Bir sınıf, yaşadıkları ilçedeki tarihî çeşmenin geçmişini araştırmak için yaşlılarla görüşmüş, eski fotoğrafları incelemiş ve belediye kayıtlarına bakmıştır. Bu araştırmanın güçlü yönü nedir?",
+          "v": "",
+          "a": ["Farklı bilgi kaynaklarını birlikte kullanması", "Yalnızca tahminlere dayanması", "Belgeleri incelememesi", "Araştırma sorusu oluşturmaması"],
+          "c": "Farklı bilgi kaynaklarını birlikte kullanması",
+          "d": "Sözlü tarih, fotoğraflar ve yazılı kayıtlar birlikte değerlendirildiğinde daha kapsamlı bilgi edinilebilir."
+        },
+        {
+          "id": 38,
+          "q": "Bir öğrenci, tarihî bir eserin çevresine çöp atıldığını görmüş ve arkadaşlarıyla temizlik çalışması yapmıştır. Bu davranış hangi düşünceyi yansıtır?",
+          "v": "",
+          "a": ["Ortak mirasa karşı sorumluluk bilincini", "Tarihî eserleri kullanma hakkının sınırsız olduğunu", "Doğal alanların önemsiz olduğunu", "Geçmişin unutulması gerektiğini"],
+          "c": "Ortak mirasa karşı sorumluluk bilincini",
+          "d": "Kültürel mirası korumak yalnızca kurumların değil, bütün bireylerin de sorumluluğudur."
+        },
+        {
+          "id": 39,
+          "q": "Bir tarihî alanın yakınında plansız oteller ve büyük yapılar yapılmaya başlanmıştır. Bu durumun olası sonucu hangisidir?",
+          "v": "",
+          "a": ["Tarihî dokunun ve çevrenin zarar görmesi", "Tarihî eserlerin kendiliğinden çoğalması", "Bölgedeki bütün sorunların çözülmesi", "Doğal kaynakların sınırsız hâle gelmesi"],
+          "c": "Tarihî dokunun ve çevrenin zarar görmesi",
+          "d": "Plansız yapılaşma, tarihî alanların görünümünü ve çevresindeki doğal dokuyu olumsuz etkileyebilir."
+        },
+        {
+          "id": 40,
+          "q": "Bir öğrenci, geçmişten kalan bir yapının yalnızca taşlardan oluşmadığını; insanların inançları, sanatları ve yaşam biçimleri hakkında bilgi verdiğini söylemiştir. Bu düşünce hangi kavramla en iyi açıklanır?",
+          "v": "",
+          "a": ["Kültürel miras", "Hava olayı", "Doğal kaynak tüketimi", "Ulaşım ağı"],
+          "c": "Kültürel miras",
+          "d": "Kültürel miras, geçmişten günümüze ulaşan ve toplumların tarihini, sanatını ve yaşam biçimini yansıtan değerlerdir."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Haritayı Oku",
+      "description": "Türkiye'nin yönlerini, denizlerini, komşularını ve coğrafi konum ilişkilerini yorumla.",
+      "locked": false,
+      "questions": [
+        {
+          "id": 41,
+          "q": "Haritada Türkiye'nin kuzeyinde Karadeniz, güneyinde Akdeniz gösterilmiştir. Buna göre aşağıdaki değerlendirmelerden hangisi doğrudur?",
+          "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\"><rect width=\"420\" height=\"270\" rx=\"12\" fill=\"#eaf5ff\"/><text x=\"210\" y=\"27\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#173b63\">Türkiye ve Çevresindeki Denizler</text><path d=\"M95 105 L135 82 L180 88 L220 76 L265 90 L310 84 L355 110 L330 153 L285 165 L240 157 L195 171 L150 158 L112 145Z\" fill=\"#f2d7a0\" stroke=\"#a77a37\" stroke-width=\"2\"/><text x=\"220\" y=\"128\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#69451d\">TÜRKİYE</text><text x=\"210\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" fill=\"#176da5\">KARADENİZ</text><text x=\"210\" y=\"207\" text-anchor=\"middle\" font-size=\"16\" fill=\"#176da5\">AKDENİZ</text><text x=\"28\" y=\"135\" font-size=\"13\" fill=\"#176da5\">EGE</text><text x=\"370\" y=\"135\" font-size=\"13\" fill=\"#176da5\">MARMARA</text><path d=\"M210 45 L210 30 M204 37 L210 30 L216 37\" stroke=\"#222\" stroke-width=\"2\" fill=\"none\"/><text x=\"210\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" fill=\"#222\">K</text></svg>",
+          "a": ["Türkiye'nin kuzey kıyıları Karadeniz'e uzanır.", "Akdeniz Türkiye'nin kuzeyindedir.", "Karadeniz Türkiye'nin güneyindedir.", "Türkiye'nin bütün kıyıları aynı denize açılır."],
+          "c": "Türkiye'nin kuzey kıyıları Karadeniz'e uzanır.",
+          "d": "Haritada kuzey üst tarafta gösterilmiştir. Karadeniz Türkiye'nin kuzeyinde, Akdeniz güneyindedir."
+        },
+        {
+          "id": 42,
+          "q": "Bir öğrenci haritada Türkiye'nin batısında Yunanistan ve Ege Denizi'ni, doğusunda ise Gürcistan, Ermenistan ve İran'ı görmüştür. Bu öğrenci hangi çıkarıma ulaşabilir?",
+          "v": "",
+          "a": ["Türkiye'nin doğusunda deniz bulunmadığı için kıyısı yoktur.", "Türkiye'nin farklı yönlerde kara ve deniz komşuları vardır.", "Türkiye'nin bütün komşuları batısındadır.", "Türkiye yalnızca ada ülkeleriyle komşudur."],
+          "c": "Türkiye'nin farklı yönlerde kara ve deniz komşuları vardır.",
+          "d": "Türkiye'nin batısında ve doğusunda farklı kara komşuları, çevresinde ise çeşitli denizler bulunur."
+        },
+        {
+          "id": 43,
+          "q": "Bir gemi İstanbul Boğazı'ndan kuzeye doğru ilerleyerek Karadeniz'e çıkacaktır. Bu gemi hangi iki denizi birbirine bağlayan boğazdan geçmektedir?",
+          "v": "",
+          "a": ["Ege Denizi ile Akdeniz", "Karadeniz ile Marmara Denizi", "Akdeniz ile Hint Okyanusu", "Marmara Denizi ile Ege Denizi"],
+          "c": "Karadeniz ile Marmara Denizi",
+          "d": "İstanbul Boğazı, Karadeniz ile Marmara Denizi arasında bağlantı sağlar."
+        },
+        {
+          "id": 44,
+          "q": "Bir yük gemisi Karadeniz'den Ege Denizi'ne ulaşmak istemektedir. Bu geminin izlemesi gereken boğaz sıralaması hangisidir?",
+          "v": "",
+          "a": ["Çanakkale - İstanbul", "İstanbul - Çanakkale", "Cebelitarık - İstanbul", "Süveyş - Çanakkale"],
+          "c": "İstanbul - Çanakkale",
+          "d": "Karadeniz'den Ege Denizi'ne ulaşmak için İstanbul Boğazı, Marmara Denizi ve Çanakkale Boğazı geçilir."
+        },
+        {
+          "id": 45,
+          "q": "Haritada bir öğrencinin bulunduğu yerin kuzeyinde Karadeniz, güneyinde Akdeniz gösterilmiştir. Öğrenci kuzeye doğru yol alırsa hangi denize yaklaşır?",
+          "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\"><rect width=\"400\" height=\"240\" rx=\"12\" fill=\"#eef7ff\"/><text x=\"200\" y=\"27\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#17456b\">Yön Bulma Haritası</text><rect x=\"115\" y=\"48\" width=\"170\" height=\"48\" rx=\"8\" fill=\"#a9dcf7\"/><text x=\"200\" y=\"77\" text-anchor=\"middle\" font-size=\"16\" fill=\"#124b76\">KARADENİZ</text><rect x=\"115\" y=\"151\" width=\"170\" height=\"48\" rx=\"8\" fill=\"#a9dcf7\"/><text x=\"200\" y=\"180\" text-anchor=\"middle\" font-size=\"16\" fill=\"#124b76\">AKDENİZ</text><circle cx=\"200\" cy=\"124\" r=\"13\" fill=\"#e59b3b\"/><text x=\"200\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"white\">A</text><path d=\"M200 110 L200 96 M194 103 L200 96 L206 103\" stroke=\"#222\" stroke-width=\"2\" fill=\"none\"/><text x=\"218\" y=\"110\" font-size=\"11\" fill=\"#222\">Kuzey</text></svg>",
+          "a": ["Akdeniz'e", "Karadeniz'e", "Ege Denizi'ne", "Marmara Denizi'ne"],
+          "c": "Karadeniz'e",
+          "d": "Kuzey yönünde ilerleyen öğrenci haritadaki Karadeniz'e yaklaşır."
+        },
+        {
+          "id": 46,
+          "q": "Bir öğrenci, Türkiye'nin batısındaki bir kıyı kentinden doğuya doğru kara yoluyla ilerlemiştir. Bu yolculukta aşağıdaki ülkelerden hangisine doğru yaklaşması beklenir?",
+          "v": "",
+          "a": ["Yunanistan", "Bulgaristan", "İran", "Gürcistan"],
+          "c": "İran",
+          "d": "Türkiye'nin doğusunda İran bulunur. Batıdan doğuya ilerleyen bir yolculukta İran yönüne yaklaşılır."
+        },
+        {
+          "id": 47,
+          "q": "Bir gezi planında Rize'den Trabzon'a, ardından Samsun'a gidilecektir. Bu yolculukta genel olarak hangi yönde ilerlenir?",
+          "v": "",
+          "a": ["Güneyden kuzeye", "Doğudan batıya", "Batıdan doğuya", "Kuzeyden güneye"],
+          "c": "Doğudan batıya",
+          "d": "Rize, Trabzon'un doğusunda; Samsun ise Trabzon'un batısındadır. Bu nedenle rota genel olarak batıya doğrudur."
+        },
+        {
+          "id": 48,
+          "q": "Bir öğrenci, Türkiye'nin üç tarafının denizlerle çevrili olduğunu söylemiştir. Bu bilgi Türkiye'nin hangi özelliğini açıklar?",
+          "v": "",
+          "a": ["Yarımada üzerinde bulunmasını", "Bir ada devleti olmasını", "Denize kıyısı bulunmamasını", "Tamamının dağlarla kaplı olmasını"],
+          "c": "Yarımada üzerinde bulunmasını",
+          "d": "Türkiye, Asya ve Avrupa kıtaları arasında yer alan, üç tarafı denizlerle çevrili bir yarımada ülkesidir."
+        },
+        {
+          "id": 49,
+          "q": "Bir haritada Türkiye'nin güneydoğusunda Suriye ve Irak gösterilmiştir. Bu iki ülke Türkiye'nin hangi yönündeki komşularıdır?",
+          "v": "",
+          "a": ["Kuzeybatı", "Güney ve güneydoğu", "Kuzeydoğu", "Batı"],
+          "c": "Güney ve güneydoğu",
+          "d": "Suriye Türkiye'nin güneyinde, Irak ise güneydoğusunda yer alan komşu ülkelerdir."
+        },
+        {
+          "id": 50,
+          "q": "Bir öğrenci, Türkiye'nin kuzeydoğusunda Gürcistan'ın, doğusunda Ermenistan ve İran'ın bulunduğunu haritadan görmüştür. Bu bilgi hangi beceriyi kullanarak elde edilmiştir?",
+          "v": "",
+          "a": ["Harita okuma ve yönleri belirleme", "Deney yapma", "Tarihî belge çözümleme", "Bitki sınıflandırma"],
+          "c": "Harita okuma ve yönleri belirleme",
+          "d": "Haritalar, yerlerin birbirlerine göre konumlarını ve yönlerini anlamamızı sağlar."
+        },
+        {
+          "id": 51,
+          "q": "Türkiye'nin batısında Ege Denizi, kuzeybatısında Marmara Denizi bulunmaktadır. Ege Denizi kıyısında yaşayan bir öğrenci deniz yoluyla hangi ülkeye ulaşabilir?",
+          "v": "",
+          "a": ["Yunanistan", "İran", "Ermenistan", "Azerbaycan"],
+          "c": "Yunanistan",
+          "d": "Yunanistan, Ege Denizi'nin karşı kıyısında yer alır. Türkiye ile Yunanistan arasında deniz yoluyla ulaşım mümkündür."
+        },
+        {
+          "id": 52,
+          "q": "Bir öğrenci, Türkiye'nin hem Asya hem Avrupa kıtasında toprakları bulunduğunu öğrenmiştir. Bu durum Türkiye'nin hangi özelliğini güçlendirir?",
+          "v": "",
+          "a": ["Kıtalar arasında geçiş konumunda olmasını", "Yalnızca Avrupa'da bulunmasını", "Bir okyanus ülkesi olmasını", "Bütün komşularının ada olmasını"],
+          "c": "Kıtalar arasında geçiş konumunda olmasını",
+          "d": "Türkiye'nin topraklarının iki kıtada bulunması, Asya ile Avrupa arasında önemli bir geçiş konumunda olmasını sağlar."
+        },
+        {
+          "id": 53,
+          "q": "Bir ticaret gemisi Marmara Denizi'nden Ege Denizi'ne geçmek istemektedir. Hangi boğazdan geçmesi gerekir?",
+          "v": "",
+          "a": ["İstanbul Boğazı", "Çanakkale Boğazı", "Hürmüz Boğazı", "Babülmendep Boğazı"],
+          "c": "Çanakkale Boğazı",
+          "d": "Çanakkale Boğazı, Marmara Denizi ile Ege Denizi arasında bağlantı kurar."
+        },
+        {
+          "id": 54,
+          "q": "Bir haritada Türkiye'nin doğusunda yüksek dağlık alanlar, batısında ise kıyı ovaları işaretlenmiştir. Bu farklılık ulaşımı nasıl etkileyebilir?",
+          "v": "",
+          "a": ["Her yerde ulaşımın aynı kolaylıkta olmasını sağlar.", "Dağlık alanlarda yol yapımını zorlaştırabilir.", "Batıdaki bütün yolları kapatır.", "Doğudaki akarsuların tamamını kurutur."],
+          "c": "Dağlık alanlarda yol yapımını zorlaştırabilir.",
+          "d": "Dağlık ve engebeli arazilerde yol yapmak, düz alanlara göre daha zor ve maliyetli olabilir."
+        },
+        {
+          "id": 55,
+          "q": "Bir öğrenci, Türkiye'nin kuzeyindeki kıyıların Karadeniz'e, batıdaki kıyıların Ege Denizi'ne açıldığını haritada göstermiştir. Bu iki kıyı arasında yolculuk yapan biri hangi coğrafi değişikliği gözlemleyebilir?",
+          "v": "",
+          "a": ["Farklı kıyı şekilleri ve yerleşim özellikleri", "Türkiye'nin ada hâline gelmesini", "Bütün dağların yok olmasını", "Denizlerin aynı yerde birleşmesini"],
+          "c": "Farklı kıyı şekilleri ve yerleşim özellikleri",
+          "d": "Türkiye'nin kıyıları farklı yer şekillerine, iklim özelliklerine ve yerleşim biçimlerine sahip olabilir."
+        },
+        {
+          "id": 56,
+          "q": "Bir öğrenci, Türkiye'nin doğusundaki bir ilden batısındaki bir ile seyahat ederken saat farkı olmadığını öğrenmiştir. Bu durum hangi bilgiyle açıklanır?",
+          "v": "",
+          "a": ["Türkiye'nin ülke genelinde ortak resmî saat kullanmasıyla", "Türkiye'nin yalnızca tek şehirden oluşmasıyla", "Güneşin her yerde aynı saatte doğmasıyla", "Bütün şehirlerin aynı boylamda olmasıyla"],
+          "c": "Türkiye'nin ülke genelinde ortak resmî saat kullanmasıyla",
+          "d": "Türkiye'nin doğusu ve batısı arasında yerel saat farkı oluşabilse de ülke genelinde ortak resmî saat uygulanır."
+        },
+        {
+          "id": 57,
+          "q": "Bir öğrenci, Türkiye'nin kuzeydoğusundaki bir noktadan güneye doğru ilerlediğinde hangi denize yaklaşabileceğini araştırmaktadır. Karadeniz kıyısından güneye ilerleyen bir yolculukta hangi denize ulaşılabilir?",
+          "v": "",
+          "a": ["Akdeniz", "Baltık Denizi", "Kuzey Denizi", "Hazar Denizi"],
+          "c": "Akdeniz",
+          "d": "Türkiye'nin kuzey kıyılarından güneye doğru ilerleyen bir yolculukta ülkenin güney kıyılarındaki Akdeniz'e ulaşılabilir."
+        },
+        {
+          "id": 58,
+          "q": "Bir haritada Türkiye'nin batısında Bulgaristan ve Yunanistan, doğusunda Gürcistan, Ermenistan, Azerbaycan ve İran gösterilmiştir. Bu ülkeler hangi ortak özelliğe sahiptir?",
+          "v": "",
+          "a": ["Türkiye ile kara sınırlarının bulunması", "Hepsinin Akdeniz'e kıyısının olması", "Hepsinin ada ülkesi olması", "Hepsinin Türkiye'nin batısında yer alması"],
+          "c": "Türkiye ile kara sınırlarının bulunması",
+          "d": "Bu ülkeler Türkiye'nin kara komşuları arasında yer alır."
+        },
+        {
+          "id": 59,
+          "q": "Bir öğrenci, Türkiye'nin kuzeybatısındaki bir noktadan güneye doğru ilerleyerek Marmara Denizi'ni geçmiştir. Bu yolculukta hangi boğazdan geçmesi gerekmiş olabilir?",
+          "v": "",
+          "a": ["İstanbul Boğazı", "Çanakkale Boğazı", "Cebelitarık Boğazı", "Hürmüz Boğazı"],
+          "c": "İstanbul Boğazı",
+          "d": "İstanbul Boğazı, Marmara Denizi ile Karadeniz arasında bağlantı kurar. Marmara'ya kuzeyden ulaşan bir yolculukta bu boğaz kullanılabilir."
+        },
+        {
+          "id": 60,
+          "q": "Bir lojistik firması, Türkiye'nin Avrupa ile Asya arasında bulunmasının ticarete katkı sağladığını düşünmektedir. Bu düşüncenin temel nedeni nedir?",
+          "v": "",
+          "a": ["Farklı kıtalar arasında ulaşım ve ticaret bağlantısı kurabilmesi", "Türkiye'nin bütün ülkelerden uzak olması", "Türkiye'de kara yolu bulunmaması", "Ülkenin yalnızca tarım ürünü üretmesi"],
+          "c": "Farklı kıtalar arasında ulaşım ve ticaret bağlantısı kurabilmesi",
+          "d": "Türkiye'nin kıtalar arasındaki konumu, kara, deniz ve hava ulaşımı açısından önemli bağlantılar kurulmasını sağlar."
+        },
+        {
+          "id": 61,
+          "q": "Bir öğrenci, Türkiye'nin güneyinde Akdeniz, batısında Ege Denizi ve kuzeyinde Karadeniz bulunduğunu yazmıştır. Bu denizlerin ortak özelliği nedir?",
+          "v": "",
+          "a": ["Türkiye'nin kıyısının bulunduğu denizler olmaları", "Üçünün de Türkiye'nin doğusunda bulunması", "Hepsinin tatlı su gölü olması", "Hepsinin aynı boğazla birleşmesi"],
+          "c": "Türkiye'nin kıyısının bulunduğu denizler olmaları",
+          "d": "Karadeniz, Ege Denizi ve Akdeniz Türkiye'nin kıyısının bulunduğu denizlerdir."
+        },
+        {
+          "id": 62,
+          "q": "Bir öğrenci, haritada Türkiye'nin batısındaki bir adanın Yunanistan'a ait olduğunu görmüştür. Ege Denizi'nde çok sayıda ada bulunması hangi etkinliklerin gelişmesine katkı sağlayabilir?",
+          "v": "",
+          "a": ["Deniz ulaşımı ve turizm", "Çöl tarımı", "Kutup araştırmaları", "Dağ madenciliği"],
+          "c": "Deniz ulaşımı ve turizm",
+          "d": "Adalar, kıyı yerleşimleri ve deniz ulaşımı Ege Denizi çevresinde turizm ve taşımacılığı destekleyebilir."
+        },
+        {
+          "id": 63,
+          "q": "Bir öğrenci, Türkiye'nin doğusundan batısına uzanan bir kara yolu güzergâhında farklı yükseltilere sahip alanlardan geçmiştir. Bu durumun temel nedeni hangisidir?",
+          "v": "",
+          "a": ["Türkiye'de yer şekillerinin her yerde aynı olmaması", "Türkiye'nin tamamının düz ova olması", "Bütün dağların kıyıda bulunması", "Ülkenin deniz seviyesinde olması"],
+          "c": "Türkiye'de yer şekillerinin her yerde aynı olmaması",
+          "d": "Türkiye'de dağlar, ovalar ve platolar farklı bölgelerde farklı yükselti ve eğim özellikleri gösterir."
+        },
+        {
+          "id": 64,
+          "q": "Bir haritada Türkiye'nin doğusunda Van Gölü, batısında Ege Denizi işaretlenmiştir. Bu iki yer arasındaki temel fark hangisidir?",
+          "v": "",
+          "a": ["Van Gölü bir iç su alanı, Ege Denizi ise denizdir.", "İkisi de okyanustur.", "Ege Denizi tatlı su gölüdür.", "Van Gölü bir boğazdır."],
+          "c": "Van Gölü bir iç su alanı, Ege Denizi ise denizdir.",
+          "d": "Van Gölü Türkiye sınırları içinde bulunan bir göldür. Ege Denizi ise Türkiye'nin batı kıyılarında yer alır."
+        },
+        {
+          "id": 65,
+          "q": "Bir yolcu, Türkiye'den Gürcistan'a kara yoluyla geçmek istemektedir. Haritada hangi yönde ilerlemesi gerekir?",
+          "v": "",
+          "a": ["Kuzeydoğu", "Güneybatı", "Güney", "Batı"],
+          "c": "Kuzeydoğu",
+          "d": "Gürcistan, Türkiye'nin kuzeydoğusunda yer alan kara komşusudur."
+        },
+        {
+          "id": 66,
+          "q": "Bir öğrenci, Türkiye'nin güneyindeki kıyı kentlerinden deniz yoluyla başka ülkelere ulaşım yapılabildiğini öğrenmiştir. Bu durum hangi avantajı gösterir?",
+          "v": "",
+          "a": ["Deniz ulaşımının uluslararası bağlantılara katkısını", "Türkiye'nin kara sınırlarının bulunmadığını", "Bütün kentlerin liman olduğunu", "Dağların deniz seviyesinde olduğunu"],
+          "c": "Deniz ulaşımının uluslararası bağlantılara katkısını",
+          "d": "Deniz kıyısındaki kentler, limanlar aracılığıyla başka ülkelerle ticaret ve ulaşım bağlantısı kurabilir."
+        },
+        {
+          "id": 67,
+          "q": "Bir öğrenci, Türkiye'nin kuzeybatısındaki boğazların dünya deniz ulaşımında önemli olduğunu öğrenmiştir. Bunun temel nedeni hangisidir?",
+          "v": "",
+          "a": ["Karadeniz ile Akdeniz yönündeki deniz yolları arasında geçiş sağlamaları", "Yalnızca balıkçılık yapılması", "Bütün akarsuları birbirine bağlamaları", "Dağların oluşmasını sağlamaları"],
+          "c": "Karadeniz ile Akdeniz yönündeki deniz yolları arasında geçiş sağlamaları",
+          "d": "İstanbul ve Çanakkale boğazları, Karadeniz'i Marmara ve Ege üzerinden Akdeniz yönüne bağlayan önemli su yollarıdır."
+        },
+        {
+          "id": 68,
+          "q": "Bir öğrenci, Türkiye'nin batısındaki bir limandan Karadeniz'e gemi göndermek istemektedir. Gemi hangi güzergâhı izlemelidir?",
+          "v": "",
+          "a": ["Ege Denizi - Çanakkale Boğazı - Marmara Denizi - İstanbul Boğazı", "Akdeniz - Süveyş Kanalı - Hazar Denizi", "Karadeniz - İstanbul Boğazı - Ege Denizi", "Marmara Denizi - Cebelitarık - Karadeniz"],
+          "c": "Ege Denizi - Çanakkale Boğazı - Marmara Denizi - İstanbul Boğazı",
+          "d": "Ege'den Karadeniz'e geçişte Çanakkale Boğazı, Marmara Denizi ve İstanbul Boğazı kullanılır."
+        },
+        {
+          "id": 69,
+          "q": "Bir öğrenci, Türkiye'nin hem kara hem deniz komşularının bulunduğunu belirten bir sunum hazırlamıştır. Bu sunumda hangi örnek doğru bir eşleştirmedir?",
+          "v": "",
+          "a": ["Yunanistan - kara komşusu", "İran - deniz komşusu", "Karadeniz - kara komşusu", "Suriye - ada komşusu"],
+          "c": "Yunanistan - kara komşusu",
+          "d": "Yunanistan, Türkiye'nin kara komşularından biridir. Aynı zamanda Ege Denizi üzerinden deniz komşuluğu da bulunur."
+        },
+        {
+          "id": 70,
+          "q": "Bir öğrenci, Türkiye'nin kuzeyindeki kıyı şeridinde ilerlerken doğudan batıya birçok şehirden geçmiştir. Bu yolculukta yönünü belirlemek için en uygun araç hangisidir?",
+          "v": "",
+          "a": ["Pusula veya yön gösteren harita", "Termometre", "Yağmur ölçer", "Büyüteç"],
+          "c": "Pusula veya yön gösteren harita",
+          "d": "Pusula ve yön işaretleri bulunan haritalar, yolculuk sırasında yön bulmaya yardımcı olur."
+        },
+        {
+          "id": 71,
+          "q": "Bir haritada Türkiye'nin batısında Ege Denizi, doğusunda İran, kuzeyinde Karadeniz ve güneyinde Akdeniz gösterilmiştir. Bu bilgilerden hangisi çıkarılabilir?",
+          "v": "",
+          "a": ["Türkiye'nin göreceli konumu farklı doğal ve beşerî ilişkileri etkiler.", "Türkiye'nin yalnızca kuzeyde komşusu vardır.", "Türkiye'nin doğusunda okyanus bulunur.", "Türkiye'nin bütün sınırları denizdir."],
+          "c": "Türkiye'nin göreceli konumu farklı doğal ve beşerî ilişkileri etkiler.",
+          "d": "Türkiye'nin denizlere, ülkelere ve kıtalara göre konumu ulaşım, ticaret ve kültürel ilişkileri etkiler."
+        },
+        {
+          "id": 72,
+          "q": "Bir öğrenci, Türkiye'nin güneydoğusunda Irak'a komşu olan bir ilde yaşamaktadır. Bu öğrenci batıya doğru uzun bir yolculuk yaparsa hangi ülkeye doğru değil, Türkiye'nin iç kesimlerine ilerlemiş olur?",
+          "v": "",
+          "a": ["Türkiye'nin batı ve iç bölgelerine", "İran'a", "Irak'a", "Azerbaycan'a"],
+          "c": "Türkiye'nin batı ve iç bölgelerine",
+          "d": "Türkiye içinde batıya doğru ilerleyen bir kişi, doğudaki komşu ülkelerden uzaklaşıp ülkenin batı kesimlerine yönelir."
+        },
+        {
+          "id": 73,
+          "q": "Bir öğrenci, Türkiye'nin farklı bölgelerindeki dağların uzanış yönlerinin ulaşım yollarını etkilediğini öğrenmiştir. Bu bilgi hangi ilişkiyi gösterir?",
+          "v": "",
+          "a": ["Yer şekilleri ile ulaşım arasındaki ilişkiyi", "Müzeler ile deniz suyu arasındaki ilişkiyi", "Tarihî eserler ile rüzgâr arasındaki ilişkiyi", "Nüfus ile ayın evreleri arasındaki ilişkiyi"],
+          "c": "Yer şekilleri ile ulaşım arasındaki ilişkiyi",
+          "d": "Dağların uzanışı ve yükseltisi, yolların güzergâhını ve ulaşımın kolaylığını etkileyebilir."
+        },
+        {
+          "id": 74,
+          "q": "Bir gemi, İstanbul Boğazı'ndan geçerken Avrupa ve Asya kıtalarını birbirinden ayıran su yolunu kullanmaktadır. Bu bilgi İstanbul'un hangi özelliğini vurgular?",
+          "v": "",
+          "a": ["İki kıta arasında önemli bir konumda bulunmasını", "Denize kıyısı olmamasını", "Bir ada üzerinde bulunmasını", "Türkiye'nin en yüksek dağında kurulmasını"],
+          "c": "İki kıta arasında önemli bir konumda bulunmasını",
+          "d": "İstanbul, Avrupa ve Asya kıtaları arasında yer alır. İstanbul Boğazı bu iki kıta arasında doğal bir sınır oluşturur."
+        },
+        {
+          "id": 75,
+          "q": "Bir öğrenci, haritada Türkiye'nin kuzeybatısında Bulgaristan, batısında Yunanistan bulunduğunu işaretlemiştir. Bu ülkelerle kara ulaşımının gelişmesi hangi alana katkı sağlar?",
+          "v": "",
+          "a": ["Uluslararası ticaret ve yolcu taşımacılığına", "Volkanik dağların oluşumuna", "Denizlerin tuzluluğuna", "Yağış miktarının artmasına"],
+          "c": "Uluslararası ticaret ve yolcu taşımacılığına",
+          "d": "Kara sınırlarının bulunması, ülkeler arasında kara yolu ile ticaret ve yolcu taşımacılığını mümkün kılar."
+        },
+        {
+          "id": 76,
+          "q": "Bir öğrenci, Türkiye'nin güney kıyılarında Akdeniz ikliminin etkili olduğu yerlerin bulunduğunu harita üzerinde işaretlemiştir. Bu bilgi hangi çalışmada kullanılabilir?",
+          "v": "",
+          "a": ["Bölgelere göre tarım ve turizm planlamasında", "Deprem tarihlerini belirlemede", "Geçmişteki hükümdarları sıralamada", "Müzelerdeki eserleri saymada"],
+          "c": "Bölgelere göre tarım ve turizm planlamasında",
+          "d": "İklim özellikleri, yetiştirilen ürünleri ve turizm faaliyetlerini etkilediği için planlamada önemlidir."
+        },
+        {
+          "id": 77,
+          "q": "Bir öğrenci, Türkiye'nin kuzeyindeki Karadeniz kıyılarında balıkçılığın yaygın olabildiğini öğrenmiştir. Bu etkinliğin gelişmesinde hangi doğal özellik etkilidir?",
+          "v": "",
+          "a": ["Denize kıyısının bulunması", "Çöl ikliminin görülmesi", "Yüksek dağların olmaması", "Akarsuların hiç bulunmaması"],
+          "c": "Denize kıyısının bulunması",
+          "d": "Deniz kıyısında bulunan yerlerde balıkçılık ve denizle ilgili ekonomik faaliyetler gelişebilir."
+        },
+        {
+          "id": 78,
+          "q": "Bir öğrenci, Türkiye'nin farklı yönlerde birçok ülkeyle kara sınırının bulunmasını harita üzerinde göstermiştir. Bu durum aşağıdaki faaliyetlerden hangisini kolaylaştırabilir?",
+          "v": "",
+          "a": ["Komşu ülkelerle kara ticaretini", "Okyanus aşırı deniz canlılarını", "Kutup taşımacılığını", "Bütün sınırların ortadan kalkmasını"],
+          "c": "Komşu ülkelerle kara ticaretini",
+          "d": "Kara sınır kapıları, komşu ülkeler arasında ürün ve yolcu geçişini sağlayabilir."
+        },
+        {
+          "id": 79,
+          "q": "Bir öğrenci, Türkiye'nin haritada Akdeniz, Ege ve Karadeniz'e kıyısı olduğunu göstermiştir. Bu kıyıların farklı özelliklere sahip olması hangi etkinliğin çeşitlenmesine katkı sağlayabilir?",
+          "v": "",
+          "a": ["Kıyı turizmi ve deniz ulaşımının", "Kutup tarımının", "Çöl hayvancılığının", "Buzul madenciliğinin"],
+          "c": "Kıyı turizmi ve deniz ulaşımının",
+          "d": "Farklı kıyı özellikleri, deniz turizmi, balıkçılık ve taşımacılık gibi faaliyetlerin gelişmesine katkı sağlayabilir."
+        },
+        {
+          "id": 80,
+          "q": "Bir öğrenci, harita üzerinde Türkiye'nin Asya ve Avrupa arasındaki konumunu oklarla göstermiştir. Bu harita hangi konuyu anlatmak için en uygundur?",
+          "v": "",
+          "a": ["Türkiye'nin kıtalar arasındaki göreceli konumunu", "Türkiye'deki bütün tarihî eserlerin yaşını", "Türkiye'nin günlük hava sıcaklığını", "Türkiye'deki bitki türlerinin sayısını"],
+          "c": "Türkiye'nin kıtalar arasındaki göreceli konumunu",
+          "d": "Türkiye'nin Asya ve Avrupa arasında bulunması göreceli konumunun önemli özelliklerinden biridir."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Bağlantıları Kur",
+      "description": "Doğal çevre, iklim, yer şekilleri, üretim ve insan yaşamı arasındaki ilişkileri keşfet.",
+      "locked": false,
+      "questions": [
+        {
+          "id": 81,
+          "q": "Bir çiftçi, yaşadığı bölgede yazların sıcak ve kurak, kışların ılık ve yağışlı geçtiğini belirtmiştir. Bahçesinde zeytin ve turunçgil yetiştirmektedir. Bu ürünlerin yetişmesi hangi koşulla ilişkilidir?",
+          "v": "",
+          "a": ["Ilıman kış koşullarıyla", "Yıl boyunca kar yağmasıyla", "Sürekli don olaylarıyla", "Çok kısa yaz mevsimiyle"],
+          "c": "Ilıman kış koşullarıyla",
+          "d": "Zeytin ve turunçgiller, kışların çok sert geçmediği Akdeniz iklimi koşullarında yetiştirilebilir."
+        },
+        {
+          "id": 82,
+          "q": "Bir aile, yaz tatilinde serinlemek için yüksek bir yaylaya çıkmaktadır. Yaylada yaz aylarında bile havanın kıyı kentlerine göre daha serin olması hangi özellikle açıklanabilir?",
+          "v": "",
+          "a": ["Yükseltinin artmasıyla sıcaklığın genellikle azalması", "Deniz suyunun tuzlu olması", "Güneşin hiç doğmaması", "Toprak türünün her yerde aynı olması"],
+          "c": "Yükseltinin artmasıyla sıcaklığın genellikle azalması",
+          "d": "Yükselti arttıkça hava sıcaklığı genellikle azalır. Bu nedenle yüksek yaylalar yazın daha serin olabilir."
+        },
+        {
+          "id": 83,
+          "q": "Bir bölgede geniş ve düz araziler bulunduğu için büyük tarlalar oluşturulmuş, tarım makineleri rahatlıkla kullanılabilmiştir. Bu durum hangi doğal özelliğin ekonomik faaliyeti etkilediğini gösterir?",
+          "v": "",
+          "a": ["Yer şekillerinin tarımı etkilemesini", "Deniz tuzluluğunun sanayiyi etkilemesini", "Tarihî eserlerin balıkçılığı etkilemesini", "Rüzgâr yönünün müzeleri etkilemesini"],
+          "c": "Yer şekillerinin tarımı etkilemesini",
+          "d": "Düz ve geniş ovalar tarım makinelerinin kullanımını kolaylaştırır ve geniş tarım alanları oluşturulmasını sağlar."
+        },
+        {
+          "id": 84,
+          "q": "Bir bölgede dağlar kıyıya paralel uzanmakta ve kıyı ile iç kesimler arasında ulaşım zorlaşmaktadır. Bu durumun olası sonucu hangisidir?",
+          "v": "",
+          "a": ["Kıyı ile iç kesimler arasında ulaşımın bazı geçitlere bağlı kalması", "Bütün yolların düzleşmesi", "Deniz kıyısının ortadan kalkması", "Tarımın her yerde aynı ürünü yetiştirmesi"],
+          "c": "Kıyı ile iç kesimler arasında ulaşımın bazı geçitlere bağlı kalması",
+          "d": "Kıyıya paralel uzanan dağlar, kıyı ile iç kesimler arasındaki ulaşımı zorlaştırabilir."
+        },
+        {
+          "id": 85,
+          "q": "Bir köyde akarsu üzerine küçük bir baraj yapılmış, biriken su tarlaların sulanmasında kullanılmaya başlanmıştır. Bu uygulama hangi ilişkiye örnektir?",
+          "v": "",
+          "a": ["Su kaynaklarının tarımsal üretime katkısına", "Tarihî eserlerin iklimi değiştirmesine", "Dağların deniz seviyesini yükseltmesine", "Ormanların ulaşımı durdurmasına"],
+          "c": "Su kaynaklarının tarımsal üretime katkısına",
+          "d": "Akarsu ve baraj göllerinden sağlanan su, tarım alanlarının sulanmasına katkı sağlayabilir."
+        },
+        {
+          "id": 86,
+          "q": "Bir kasabada geniş orman alanları bulunmaktadır. Kasaba halkı ormanları koruyarak doğa yürüyüşleri ve kamp etkinlikleri düzenlemektedir. Bu yaklaşım hangi ekonomik faaliyeti destekler?",
+          "v": "",
+          "a": ["Doğa turizmini", "Açık deniz balıkçılığını", "Petrol taşımacılığını", "Kutup madenciliğini"],
+          "c": "Doğa turizmini",
+          "d": "Ormanlar, doğal güzellikleriyle yürüyüş, kamp ve gözlem gibi doğa turizmi faaliyetlerine olanak sağlar."
+        },
+        {
+          "id": 87,
+          "q": "Bir kıyı kentinde yaz aylarında denize giren ziyaretçi sayısı artmaktadır. Oteller, restoranlar ve ulaşım işletmeleri bu dönemde daha fazla çalışmaktadır. Bu durum hangi ilişkiyi gösterir?",
+          "v": "",
+          "a": ["Turizmin farklı meslek ve hizmetleri etkilemesini", "Turizmin yalnızca tarımı etkilemesini", "Denizlerin üretimi tamamen durdurmasını", "Kışın bütün ekonomik faaliyetlerin bitmesini"],
+          "c": "Turizmin farklı meslek ve hizmetleri etkilemesini",
+          "d": "Turizm, konaklama, yeme içme, ulaşım ve alışveriş gibi birçok hizmet alanına katkıda bulunur."
+        },
+        {
+          "id": 88,
+          "q": "Bir bölgede kış aylarında yoğun kar yağışı görülmekte ve yüksek dağlarda kayak merkezleri kurulmaktadır. Bu doğal koşul hangi turizm türünü destekler?",
+          "v": "",
+          "a": ["Kış turizmini", "Kıyı turizmini", "Mağara turizmini", "Kongre turizmini"],
+          "c": "Kış turizmini",
+          "d": "Kar yağışı ve uygun eğime sahip dağlık alanlar kayak ve diğer kış sporlarının yapılmasını sağlar."
+        },
+        {
+          "id": 89,
+          "q": "Bir bölgede akarsuların eğimi fazla olduğu için su hızlı akmaktadır. Bu özellik aşağıdaki faaliyetlerden hangisi için avantaj sağlayabilir?",
+          "v": "",
+          "a": ["Hidroelektrik enerji üretimi", "Deniz kıyısında güneşlenme", "Pamuk toplama", "Kum plajı oluşturma"],
+          "c": "Hidroelektrik enerji üretimi",
+          "d": "Eğimi ve akış hızı yüksek akarsular, uygun koşullarda hidroelektrik enerji üretiminde kullanılabilir."
+        },
+        {
+          "id": 90,
+          "q": "Bir çiftçi, yağışın az olduğu bir bölgede damla sulama sistemi kurmuştur. Bu sistemin temel yararı nedir?",
+          "v": "",
+          "a": ["Suyu daha tasarruflu kullanmak", "Toprağı tamamen kurutmak", "Bitkilerin ışık almasını engellemek", "Yağış miktarını artırmak"],
+          "c": "Suyu daha tasarruflu kullanmak",
+          "d": "Damla sulama, suyu bitkinin kök bölgesine kontrollü biçimde ulaştırarak su kaybını azaltır."
+        },
+        {
+          "id": 91,
+          "q": "Bir bölgede verimli topraklar ve yeterli su bulunduğu için sebze ve meyve üretimi gelişmiştir. Bu ürünleri işleyen konserve fabrikalarının da kurulması beklenmektedir. Bu durum hangi ilişkiyi gösterir?",
+          "v": "",
+          "a": ["Tarım ile sanayi arasındaki ilişkiyi", "Turizm ile deprem arasındaki ilişkiyi", "Dağlar ile müzecilik arasındaki ilişkiyi", "Denizler ile tarihî belgeler arasındaki ilişkiyi"],
+          "c": "Tarım ile sanayi arasındaki ilişkiyi",
+          "d": "Tarım ürünleri gıda fabrikalarında işlenerek sanayi üretimine ham madde sağlayabilir."
+        },
+        {
+          "id": 92,
+          "q": "Bir bölgede büyükbaş hayvancılık yapılmaktadır. Çiftçiler hayvanlarını geniş çayırlarda otlatmaktadır. Bu faaliyetin gelişmesinde hangi doğal özellik etkili olabilir?",
+          "v": "",
+          "a": ["Çayır ve otlakların geniş olması", "Deniz suyunun tuzlu olması", "Tarihî yapıların çokluğu", "Boğazların bulunması"],
+          "c": "Çayır ve otlakların geniş olması",
+          "d": "Geniş çayır ve otlaklar, büyükbaş hayvanların beslenmesi için uygun ortam oluşturur."
+        },
+        {
+          "id": 93,
+          "q": "Bir bölgede yazlar sıcak ve kurak, kışlar soğuk geçmektedir. Bu bölgede tahıl tarımı yaygındır. Bu tarım faaliyetinin gelişmesinde hangi koşul etkili olabilir?",
+          "v": "",
+          "a": ["İç kesimlerin iklim koşulları ve geniş ovalar", "Yıl boyunca deniz etkisinin çok güçlü olması", "Her mevsim bol yağış alınması", "Tropikal ormanların bulunması"],
+          "c": "İç kesimlerin iklim koşulları ve geniş ovalar",
+          "d": "Türkiye'nin iç kesimlerinde karasal iklim koşulları ve geniş tarım alanları tahıl üretimini destekleyebilir."
+        },
+        {
+          "id": 94,
+          "q": "Bir balıkçı kasabasında deniz kirliliği artınca balık miktarı azalmıştır. Bu durum hangi sonucu gösterir?",
+          "v": "",
+          "a": ["Çevre kirliliğinin ekonomik faaliyetleri de etkileyebileceğini", "Deniz kirliliğinin yalnızca görüntüyü etkilediğini", "Balıkların kirlilikten hiç etkilenmediğini", "Balıkçılığın denizle ilgisi olmadığını"],
+          "c": "Çevre kirliliğinin ekonomik faaliyetleri de etkileyebileceğini",
+          "d": "Deniz kirliliği canlı yaşamını ve balıkçılık gibi denize bağlı ekonomik faaliyetleri olumsuz etkileyebilir."
+        },
+        {
+          "id": 95,
+          "q": "Bir köyde eğimli arazilerde yağmur sonrası toprak kaymaları yaşanmaktadır. Köylüler ağaçlandırma yapmayı önermiştir. Bu önerinin temel amacı nedir?",
+          "v": "",
+          "a": ["Toprağın bitki kökleriyle tutulmasına yardımcı olmak", "Yağmurun tamamen durmasını sağlamak", "Dağları düzleştirmek", "Akarsuları yok etmek"],
+          "c": "Toprağın bitki kökleriyle tutulmasına yardımcı olmak",
+          "d": "Bitki kökleri toprağı tutarak erozyon ve bazı toprak kayması risklerinin azaltılmasına katkı sağlayabilir."
+        },
+        {
+          "id": 96,
+          "q": "Bir bölgede rüzgâr enerjisi santralleri kurulmuştur. Bu santrallerin kurulmasında hangi doğal özellik etkili olmuştur?",
+          "v": "",
+          "a": ["Rüzgârın düzenli ve güçlü esmesi", "Toprağın çok verimli olması", "Deniz suyunun tatlı olması", "Tarihî yapıların fazla olması"],
+          "c": "Rüzgârın düzenli ve güçlü esmesi",
+          "d": "Rüzgâr enerjisi santralleri, rüzgârın yeterli hızda ve uygun sıklıkta estiği alanlarda kurulabilir."
+        },
+        {
+          "id": 97,
+          "q": "Bir bölgede güneşli gün sayısı fazladır. Evlerin çatılarına güneş panelleri yerleştirilmiştir. Bu uygulama hangi kaynaktan yararlanır?",
+          "v": "",
+          "a": ["Güneş enerjisinden", "Kömür enerjisinden", "Petrol enerjisinden", "Dalga enerjisinden"],
+          "c": "Güneş enerjisinden",
+          "d": "Güneş panelleri güneş ışığını elektrik enerjisine dönüştürür."
+        },
+        {
+          "id": 98,
+          "q": "Bir bölgede yer altından sıcak su çıkmaktadır. Bu su bazı tesislerde ısınma ve sağlık turizmi amacıyla kullanılmaktadır. Bu kaynak hangi tür kaynaktır?",
+          "v": "",
+          "a": ["Jeotermal kaynak", "Rüzgâr kaynağı", "Buzul kaynağı", "Deniz akıntısı"],
+          "c": "Jeotermal kaynak",
+          "d": "Yer altındaki sıcak su ve buhar kaynakları jeotermal kaynak olarak adlandırılır."
+        },
+        {
+          "id": 99,
+          "q": "Bir bölgede ormanların kesilmesiyle yağmur sularının toprağı daha kolay taşıdığı görülmüştür. Bu olay hangi çevre sorununun artmasına neden olabilir?",
+          "v": "",
+          "a": ["Erozyonun", "Buzul oluşumunun", "Deniz seviyesinin düşmesinin", "Güneş ışığının azalmasının"],
+          "c": "Erozyonun",
+          "d": "Bitki örtüsü toprağı korur. Ormanların azalması toprağın su ve rüzgârla taşınmasını kolaylaştırabilir."
+        },
+        {
+          "id": 100,
+          "q": "Bir yerleşim yeri, akarsu kenarında ve verimli tarım arazilerinin yakınında kurulmuştur. Bu yerin seçilmesinde hangi iki ihtiyaç etkili olmuş olabilir?",
+          "v": "",
+          "a": ["Su ve tarım alanlarına ulaşma", "Deniz ve liman kurma", "Kutup ve buzullara ulaşma", "Maden ve uzay araştırması"],
+          "c": "Su ve tarım alanlarına ulaşma",
+          "d": "Su kaynaklarına ve verimli topraklara yakınlık, geçmişten günümüze yerleşim yeri seçiminde etkili olmuştur."
+        },
+        {
+          "id": 101,
+          "q": "Bir bölgede geniş meralar bulunduğu için koyun yetiştiriciliği yaygındır. Bölgede yün işleyen küçük işletmeler de açılmıştır. Bu durum hangi ilişkiyi gösterir?",
+          "v": "",
+          "a": ["Hayvancılık ile sanayi arasındaki ilişkiyi", "Deniz turizmi ile tarih arasındaki ilişkiyi", "Akarsular ile boğazlar arasındaki ilişkiyi", "Müzeler ile madencilik arasındaki ilişkiyi"],
+          "c": "Hayvancılık ile sanayi arasındaki ilişkiyi",
+          "d": "Hayvancılıktan elde edilen yün, tekstil ve dokuma işletmelerinde ham madde olarak kullanılabilir."
+        },
+        {
+          "id": 102,
+          "q": "Bir köyde kışın kar yağışı fazla olduğu için yollar zaman zaman kapanmaktadır. Belediyenin kar küreme araçları bulundurması hangi ihtiyaca yönelik bir önlemdir?",
+          "v": "",
+          "a": ["Ulaşımın devamlılığını sağlamak", "Tarım ürünlerini çoğaltmak", "Deniz taşımacılığını artırmak", "Tarihî eserleri yenilemek"],
+          "c": "Ulaşımın devamlılığını sağlamak",
+          "d": "Kar küreme araçları yolları açık tutarak insanların güvenli ulaşımını destekler."
+        },
+        {
+          "id": 103,
+          "q": "Bir bölgede yazın sıcaklık yüksek, yağış az olduğu için su ihtiyacı artmaktadır. Çiftçiler su tasarrufu yapmak için hangi uygulamayı tercih etmelidir?",
+          "v": "",
+          "a": ["Damla sulama", "Tarlayı sürekli su altında bırakma", "Sulama kanallarını açık bırakma", "Suyu gereksiz yere akıtma"],
+          "c": "Damla sulama",
+          "d": "Damla sulama, suyun doğrudan bitkinin köklerine verilmesini sağlayarak tasarruf sağlar."
+        },
+        {
+          "id": 104,
+          "q": "Bir bölgede doğal güzelliklerin yakınında çok sayıda konaklama tesisi yapılmıştır. Ziyaretçi sayısı artarken doğal alanlarda çöp birikmeye başlamıştır. Bölgenin uzun süre turizmden yararlanabilmesi için ne yapılmalıdır?",
+          "v": "",
+          "a": ["Ziyaretçi yönetimi ve çevre koruma çalışmaları yapılmalı", "Bütün doğal alanlar yapılaşmaya açılmalı", "Atıklar akarsulara bırakılmalı", "Ormanlar tamamen kesilmeli"],
+          "c": "Ziyaretçi yönetimi ve çevre koruma çalışmaları yapılmalı",
+          "d": "Turizmin sürdürülebilmesi için doğal alanların korunması, atıkların yönetilmesi ve ziyaretçi yoğunluğunun planlanması gerekir."
+        },
+        {
+          "id": 105,
+          "q": "Bir bölgede deprem riski yüksek olduğu için yeni binalar sağlam zeminlerde ve yönetmeliklere uygun yapılmaktadır. Bu uygulama hangi amaçla gerçekleştirilir?",
+          "v": "",
+          "a": ["Depremin zararlarını azaltmak", "Depremleri tamamen yok etmek", "Yağış miktarını artırmak", "Dağların yüksekliğini değiştirmek"],
+          "c": "Depremin zararlarını azaltmak",
+          "d": "Deprem doğal bir olaydır. Güvenli yapılaşma ve hazırlık çalışmaları can ve mal kaybını azaltabilir."
+        },
+        {
+          "id": 106,
+          "q": "Bir akarsuyun denize döküldüğü yerde verimli ve üçgen biçimli bir ova oluşmuştur. Bu alanda tarım yapılmaktadır. Akarsuyun taşıdığı malzemeleri biriktirmesiyle oluşan yer şekli hangisidir?",
+          "v": "",
+          "a": ["Delta ovası", "Peribacası", "Kanyon", "Obruk"],
+          "c": "Delta ovası",
+          "d": "Akarsuların taşıdığı alüvyonları deniz kıyısında biriktirmesiyle delta ovaları oluşabilir."
+        },
+        {
+          "id": 107,
+          "q": "Bir öğrenci, Çukurova'da geniş tarım alanlarında pamuk ve çeşitli sebzeler yetiştirildiğini öğrenmiştir. Bu üretimi kolaylaştıran temel özellik hangisidir?",
+          "v": "",
+          "a": ["Geniş ve verimli ova alanlarının bulunması", "Yüksek dağların sürekli karla kaplı olması", "Toprağın tamamen kayalık olması", "Yağışın hiç görülmemesi"],
+          "c": "Geniş ve verimli ova alanlarının bulunması",
+          "d": "Çukurova, verimli toprakları ve geniş düz alanları sayesinde önemli bir tarım bölgesidir."
+        },
+        {
+          "id": 108,
+          "q": "Bir bölgede çok sayıda mağara bulunmaktadır. Yerel yönetim, mağaraların güvenli bölümlerini ziyaretçilere açmıştır. Bu karar hangi faaliyeti geliştirmeyi amaçlar?",
+          "v": "",
+          "a": ["Mağara turizmini", "Açık deniz balıkçılığını", "Kış sporlarını", "Pamuk üretimini"],
+          "c": "Mağara turizmini",
+          "d": "Mağaralar doğal oluşumları ve ilgi çekici yapılarıyla uygun koşullarda turizm amacıyla değerlendirilebilir."
+        },
+        {
+          "id": 109,
+          "q": "Bir bölgede akarsu yatağına çok yakın evler yapılmıştır. Şiddetli yağıştan sonra akarsu taşarak evlere zarar vermiştir. Bu olaydan çıkarılması gereken ders hangisidir?",
+          "v": "",
+          "a": ["Yerleşim yeri seçerken doğal tehlikelerin dikkate alınması", "Akarsuların tamamen kurutulması", "Bütün evlerin dağ zirvesine yapılması", "Yağışların her zaman zararsız olması"],
+          "c": "Yerleşim yeri seçerken doğal tehlikelerin dikkate alınması",
+          "d": "Taşkın riski bulunan alanlarda yapılaşma dikkatle planlanmalı ve gerekli önlemler alınmalıdır."
+        },
+        {
+          "id": 110,
+          "q": "Bir bölgede kıyıya yakın alanlarda balıkçılık, iç kesimlerde ise tahıl tarımı yaygındır. Bu farklılığın temel nedeni hangisi olabilir?",
+          "v": "",
+          "a": ["Doğal çevre ve ekonomik imkânların farklı olması", "İnsanların bütün bölgelerde aynı işi yapması", "Denizlerin tarımı tamamen engellemesi", "İç kesimlerde hiçbir yerleşimin olmaması"],
+          "c": "Doğal çevre ve ekonomik imkânların farklı olması",
+          "d": "Kıyı ve iç kesimlerin doğal koşulları farklı olduğu için ekonomik faaliyetler de değişebilir."
+        },
+        {
+          "id": 111,
+          "q": "Bir bölgede taş ocakları açılmış, çevredeki bazı tarım alanları tozdan etkilenmiştir. Bu sorunu azaltmak için hangi önlem daha uygundur?",
+          "v": "",
+          "a": ["Toz kontrolü ve çevre düzenlemesi yapmak", "Atıkları tarım alanlarına dökmek", "Bütün ağaçları kesmek", "Denizleri kirletmek"],
+          "c": "Toz kontrolü ve çevre düzenlemesi yapmak",
+          "d": "Üretim faaliyetleri sırasında çevreye verilen zararı azaltacak önlemler alınmalıdır."
+        },
+        {
+          "id": 112,
+          "q": "Bir çiftçi, ürünlerini hasat ettikten sonra soğuk hava deposunda saklamaktadır. Bu uygulamanın temel amacı nedir?",
+          "v": "",
+          "a": ["Ürünlerin bozulmasını geciktirmek", "Ürünlerin ağırlığını artırmak", "Yağış miktarını azaltmak", "Toprağın yapısını değiştirmek"],
+          "c": "Ürünlerin bozulmasını geciktirmek",
+          "d": "Soğuk hava depoları, tarım ürünlerinin daha uzun süre taze kalmasına ve pazara güvenli taşınmasına yardımcı olur."
+        },
+        {
+          "id": 113,
+          "q": "Bir bölgede ulaşım yolları geliştikçe ürünler başka şehirlere daha hızlı gönderilmeye başlanmıştır. Ulaşımın gelişmesi hangi alana katkı sağlar?",
+          "v": "",
+          "a": ["Ticaretin gelişmesine", "Dağların oluşmasına", "İklimin değişmesine", "Denizlerin tatlılaşmasına"],
+          "c": "Ticaretin gelişmesine",
+          "d": "Gelişmiş ulaşım ağları ürünlerin pazarlara daha hızlı ve kolay ulaşmasını sağlar."
+        },
+        {
+          "id": 114,
+          "q": "Bir kıyı kasabasında yazın turist sayısı artmakta, kışın ise azalmaktadır. Esnafın gelirinin mevsimlere göre değişmesi hangi durumla ilgilidir?",
+          "v": "",
+          "a": ["Turizmin mevsimsel özellik göstermesiyle", "Kasabanın denizden uzak olmasıyla", "Tarımın bütün yıl aynı ürünle yapılmasıyla", "Dağların yer değiştirmesiyle"],
+          "c": "Turizmin mevsimsel özellik göstermesiyle",
+          "d": "Kıyı turizmi genellikle yaz aylarında yoğunlaşır. Bu nedenle turizme bağlı gelirler mevsimlere göre değişebilir."
+        },
+        {
+          "id": 115,
+          "q": "Bir bölgede orman yangınları sıklaşmıştır. Yangınlardan sonra toprağın korunması ve canlı yaşamının devamı için hangi çalışma önemlidir?",
+          "v": "",
+          "a": ["Yanan alanların doğal yapısına uygun biçimde iyileştirilmesi", "Yeni yangınlar çıkarmak", "Bütün su kaynaklarını kapatmak", "Toprağı betonla kaplamak"],
+          "c": "Yanan alanların doğal yapısına uygun biçimde iyileştirilmesi",
+          "d": "Yangın sonrası alanların korunması, doğal bitki örtüsünün yenilenmesi ve canlıların yaşam alanlarının iyileştirilmesi önemlidir."
+        },
+        {
+          "id": 116,
+          "q": "Bir köyde yaşayanlar, yüksek dağlık alanlarda yazın hayvanlarını otlatmakta, kışın ise daha alçak alanlara inmektedir. Bu yaşam biçimi hangi faaliyetle ilişkilidir?",
+          "v": "",
+          "a": ["Yaylacılık ve hayvancılıkla", "Deniz taşımacılığıyla", "Maden eritmeyle", "Kıyı balıkçılığıyla"],
+          "c": "Yaylacılık ve hayvancılıkla",
+          "d": "Yaylacılık, hayvanların ve insanların mevsimlere göre yüksek ve alçak alanlar arasında hareket etmesiyle ilişkilidir."
+        },
+        {
+          "id": 117,
+          "q": "Bir bölgede kış turizmi gelişmiştir. Otellerin yanında kayak ekipmanı kiralayan işletmeler ve ulaşım hizmetleri de artmıştır. Bu durum turizmin hangi etkisini gösterir?",
+          "v": "",
+          "a": ["Birçok ekonomik faaliyeti desteklemesini", "Yalnızca doğal çevreyi değiştirmesini", "Bütün tarımsal faaliyetleri bitirmesini", "Ulaşımı gereksiz hâle getirmesini"],
+          "c": "Birçok ekonomik faaliyeti desteklemesini",
+          "d": "Turizm, konaklama, ulaşım, alışveriş ve ekipman hizmetleri gibi farklı iş alanlarını destekleyebilir."
+        },
+        {
+          "id": 118,
+          "q": "Bir bölgede yer altı kaynakları çıkarılmaktadır. Madenlerin işlenmesi için yakın çevrede fabrikalar kurulmuştur. Fabrikaların maden çıkarılan yere yakın kurulmasının nedeni ne olabilir?",
+          "v": "",
+          "a": ["Ham maddeye ulaşımın kolaylaşması", "Deniz suyunun azalması", "Tarihî eserlerin çoğalması", "Yağışların durması"],
+          "c": "Ham maddeye ulaşımın kolaylaşması",
+          "d": "Ham maddeye yakın olmak, taşıma maliyetlerini azaltabilir ve üretimi kolaylaştırabilir."
+        },
+        {
+          "id": 119,
+          "q": "Bir bölgede akarsu üzerine kurulan baraj hem elektrik üretmekte hem de sulama suyu sağlamaktadır. Bu örnek barajların hangi yönünü gösterir?",
+          "v": "",
+          "a": ["Birden fazla ihtiyaca hizmet edebilmelerini", "Yalnızca turizm amacıyla kullanılmalarını", "Akarsuları tamamen yok etmelerini", "Deniz suyunu tatlılaştırmalarını"],
+          "c": "Birden fazla ihtiyaca hizmet edebilmelerini",
+          "d": "Barajlar elektrik üretimi, sulama ve bazı durumlarda içme suyu sağlama gibi farklı amaçlarla kullanılabilir."
+        },
+        {
+          "id": 120,
+          "q": "Bir bölgede doğal güzelliklerin korunması için ziyaretçi sayısına sınır getirilmiştir. Bu kararın temel düşüncesi nedir?",
+          "v": "",
+          "a": ["Doğal kaynakları gelecek kuşaklar için korumak", "Turizmi tamamen yok etmek", "Bütün yolları kapatmak", "Yerleşim alanlarını büyütmek"],
+          "c": "Doğal kaynakları gelecek kuşaklar için korumak",
+          "d": "Doğal alanların taşıma kapasitesini aşan ziyaretçi yoğunluğu çevreye zarar verebilir. Koruma önlemleri sürdürülebilir turizme yardımcı olur."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Kararını Ver",
+      "description": "Gerçek yaşam senaryolarını değerlendir, bilgileri birleştir ve doğru çıkarımlara ulaş.",
+      "locked": false,
+      "questions": [
+        {
+          "id": 121,
+          "q": "Bir okul, Türkiye'nin farklı bölgelerini tanıtan bir gezi düzenleyecektir. Öğrenciler hem tarihî yapıları hem doğal güzellikleri görmek istemektedir. Aşağıdaki gezi planlarından hangisi iki amacı birlikte karşılar?",
+          "v": "",
+          "a": ["Yalnızca alışveriş merkezlerini ziyaret etmek", "Bir tarihî kent ve yakınındaki doğal parkı birlikte gezmek", "Bütün geziyi okul binasında geçirmek", "Sadece otoyolları incelemek"],
+          "c": "Bir tarihî kent ve yakınındaki doğal parkı birlikte gezmek",
+          "d": "Tarihî kentler kültürel mirası, doğal parklar ise doğal çevreyi tanımayı sağlar. İkisini birleştiren gezi daha kapsamlı olur."
+        },
+        {
+          "id": 122,
+          "q": "Bir öğrenci, ailesiyle birlikte Kapadokya'ya gitmiştir. Peribacalarını gördükten sonra bölgedeki tarihî yer altı şehirlerini de gezmiştir. Bu gezi öğrenciye hangi konuda fikir verir?",
+          "v": "",
+          "a": ["Doğal çevre ile insanların yaşamı arasındaki ilişki", "Yalnızca deniz taşımacılığı", "Sadece modern sanayi", "Kutup ikliminin özellikleri"],
+          "c": "Doğal çevre ile insanların yaşamı arasındaki ilişki",
+          "d": "Kapadokya'da doğal oluşumlar ile insanların geçmişte oluşturduğu yerleşim alanları bir arada incelenebilir."
+        },
+        {
+          "id": 123,
+          "q": "Bir belediye, göl çevresine yürüyüş yolu yapmayı planlamaktadır. Uzmanlar, kuşların üreme alanlarının korunması gerektiğini belirtmiştir. Belediye hangi kararı vermelidir?",
+          "v": "",
+          "a": ["Yürüyüş yolunu kuşların yaşam alanlarına zarar vermeyecek şekilde planlamak", "Göl çevresindeki bütün sazlıkları yok etmek", "Kuşların üreme alanlarına araç yolu yapmak", "Gölü tamamen doldurmak"],
+          "c": "Yürüyüş yolunu kuşların yaşam alanlarına zarar vermeyecek şekilde planlamak",
+          "d": "Doğal alanlarda turizm ve dinlenme etkinlikleri planlanırken canlıların yaşam alanları korunmalıdır."
+        },
+        {
+          "id": 124,
+          "q": "Bir öğrenci, Türkiye'deki bir antik kenti tanıtmak için sunum hazırlamaktadır. Sunumunda yapının geçmişini anlatmak ve güvenilir bilgi kullanmak istemektedir. Hangi kaynakları birlikte kullanması daha uygundur?",
+          "v": "",
+          "a": ["Müze bilgileri, bilimsel yayınlar ve tarihî belgeler", "Yalnızca arkadaşlarının tahminleri", "Kaynağı bilinmeyen sosyal medya yorumları", "Sadece reklam afişleri"],
+          "c": "Müze bilgileri, bilimsel yayınlar ve tarihî belgeler",
+          "d": "Güvenilir ve farklı kaynakların birlikte kullanılması, araştırmanın doğruluğunu artırır."
+        },
+        {
+          "id": 125,
+          "q": "Bir kasabada turizm hızla gelişmiş ancak su tüketimi de artmıştır. Kasaba yönetimi hem turizmi sürdürmek hem su kaynaklarını korumak istemektedir. En uygun çözüm hangisidir?",
+          "v": "",
+          "a": ["Su tasarrufu uygulamaları geliştirmek ve tüketimi denetlemek", "Bütün su kaynaklarını sınırsız kullanmak", "Atık suları göle boşaltmak", "Su kullanımını ölçmeyi bırakmak"],
+          "c": "Su tasarrufu uygulamaları geliştirmek ve tüketimi denetlemek",
+          "d": "Turizm faaliyetlerinin devamı için doğal kaynakların dikkatli kullanılması gerekir. Tasarruf ve denetim su kaynaklarını korur."
+        },
+        {
+          "id": 126,
+          "q": "Bir çiftçi, ürünlerini pazara götürmekte zorlanmaktadır. Köyün yakınından yeni bir yol geçirilmesi planlanmaktadır. Bu yolun hangi katkıyı sağlaması beklenir?",
+          "v": "",
+          "a": ["Ürünlerin pazara daha kolay ulaşmasını", "Ürünlerin kendiliğinden çoğalmasını", "Yağış miktarının artmasını", "Toprağın türünün değişmesini"],
+          "c": "Ürünlerin pazara daha kolay ulaşmasını",
+          "d": "Ulaşım yolları, tarım ürünlerinin pazarlara taşınmasını kolaylaştırır."
+        },
+        {
+          "id": 127,
+          "q": "Bir grup öğrenci, Türkiye'nin farklı bölgelerindeki doğal güzellikleri tanıtmak için bir afiş hazırlamaktadır. Afişte hem doğal alanların tanıtılması hem korunması gerektiği vurgulanacaktır. Hangi slogan en uygundur?",
+          "v": "",
+          "a": ["Doğayı tanı, koru ve gelecek kuşaklara aktar.", "Ne bulursan al, ne görürsen boz.", "Doğal alanlar sınırsızdır, korumaya gerek yoktur.", "Turizm için bütün ormanları kaldır."],
+          "c": "Doğayı tanı, koru ve gelecek kuşaklara aktar.",
+          "d": "Doğal güzelliklerin tanıtılması kadar korunması da önemlidir. Sürdürülebilir kullanım gelecek kuşakların da bu alanlardan yararlanmasını sağlar."
+        },
+        {
+          "id": 128,
+          "q": "Bir köyde yaşayanlar, kışın yoğun kar yağışı nedeniyle ulaşımda güçlük çekmektedir. Köyün sağlık hizmetlerine ulaşabilmesi için hangi çalışma öncelikli olmalıdır?",
+          "v": "",
+          "a": ["Yolların açık tutulması ve acil ulaşım planı hazırlanması", "Köydeki bütün yolların kapatılması", "Kışın sağlık hizmetlerinin durdurulması", "Ulaşım araçlarının kaldırılması"],
+          "c": "Yolların açık tutulması ve acil ulaşım planı hazırlanması",
+          "d": "Zorlu kış koşullarında sağlık ve güvenlik hizmetlerine erişim için ulaşımın devamlılığı önemlidir."
+        },
+        {
+          "id": 129,
+          "q": "Bir aile, yaz tatilinde hem denize girmek hem tarihî yerleri gezmek istemektedir. Türkiye'de bu iki etkinliği bir arada yapabilecekleri bir bölge seçmeleri hangi özelliği dikkate aldıklarını gösterir?",
+          "v": "",
+          "a": ["Doğal ve kültürel turizm olanaklarının bir arada bulunmasını", "Bölgede hiç yerleşim olmamasını", "Yalnızca sanayi tesislerinin bulunmasını", "Kışın sürekli kar yağmasını"],
+          "c": "Doğal ve kültürel turizm olanaklarının bir arada bulunmasını",
+          "d": "Bazı bölgelerde deniz turizmi ile tarihî ve kültürel alanlar birlikte bulunabilir."
+        },
+        {
+          "id": 130,
+          "q": "Bir öğrenci, Türkiye'de doğal göllerin ve baraj göllerinin bulunduğunu öğrenmiştir. Bir gölün doğal mı yoksa insan yapımı mı olduğunu anlamak için hangi bilgiye bakmalıdır?",
+          "v": "",
+          "a": ["Gölün oluşum biçimine", "Gölün çevresindeki evlerin rengine", "Gölün yakınındaki mağazalara", "Gölün fotoğrafının çekildiği güne"],
+          "c": "Gölün oluşum biçimine",
+          "d": "Doğal göller doğal süreçlerle, baraj gölleri ise insanların akarsu üzerine baraj yapmasıyla oluşur."
+        },
+        {
+          "id": 131,
+          "q": "Bir okul gezisinde öğrenciler, bir akarsuyun kıyısındaki tarihî köprüyü incelemiştir. Rehber, köprünün geçmişte ticaret yapanların geçişini kolaylaştırdığını anlatmıştır. Öğrenciler hangi iki konunun ilişkisini öğrenmiştir?",
+          "v": "",
+          "a": ["Ulaşım ve ticaretin tarihî gelişimini", "Uzay ve deniz canlılarını", "Bitki ve yıldız çeşitlerini", "Hava durumu ve müzik tarihini"],
+          "c": "Ulaşım ve ticaretin tarihî gelişimini",
+          "d": "Köprüler, geçmişte ulaşımın ve ticaret yollarının gelişmesinde önemli rol oynamıştır."
+        },
+        {
+          "id": 132,
+          "q": "Bir bölgede heyelan riski bulunan yamaçlara ev yapılması planlanmaktadır. Uzmanlar bu alanların yapılaşmaya uygun olmadığını belirtmiştir. Bu uyarının dikkate alınması neden önemlidir?",
+          "v": "",
+          "a": ["Can ve mal güvenliğini korumak için", "Evlerin daha yüksek görünmesini sağlamak için", "Tarım ürünlerini çoğaltmak için", "Deniz ulaşımını artırmak için"],
+          "c": "Can ve mal güvenliğini korumak için",
+          "d": "Doğal tehlikelerin bulunduğu alanlarda yerleşim planlaması yapmak, olası can ve mal kayıplarını azaltır."
+        },
+        {
+          "id": 133,
+          "q": "Bir öğrenci, Türkiye'deki farklı bölgelerde yetiştirilen ürünleri karşılaştırmıştır. Fındığın daha çok Karadeniz kıyılarında, zeytinin ise Ege ve Akdeniz çevresinde yetiştirildiğini görmüştür. Bu farklılık hangi etkene bağlıdır?",
+          "v": "",
+          "a": ["İklim ve doğal çevre koşullarına", "Ürünlerin renklerine", "Şehirlerin nüfus adlarına", "Tarihî yapıların yaşına"],
+          "c": "İklim ve doğal çevre koşullarına",
+          "d": "Tarım ürünlerinin yetişmesi sıcaklık, yağış, toprak ve diğer doğal çevre koşullarına bağlıdır."
+        },
+        {
+          "id": 134,
+          "q": "Bir bölgede çok sayıda ziyaretçi gelmeye başlamış, ancak tarihî yapıların çevresinde düzensiz satış tezgâhları kurulmuştur. Bu durumun olumsuz etkisini azaltmak için ne yapılmalıdır?",
+          "v": "",
+          "a": ["Ziyaretçi alanları ve satış noktalarını düzenlemek", "Tarihî yapıları yıkmak", "Bütün ziyaretçileri aynı anda içeri almak", "Yapıların çevresine çöp bırakmak"],
+          "c": "Ziyaretçi alanları ve satış noktalarını düzenlemek",
+          "d": "Düzenli ziyaretçi alanları oluşturmak, tarihî dokuyu korumaya ve ziyaret deneyimini iyileştirmeye yardımcı olur."
+        },
+        {
+          "id": 135,
+          "q": "Bir öğrenci, doğal güzellikleri tanıtırken yalnızca fotoğraf göstermek yerine bu alanların nasıl oluştuğunu ve neden korunması gerektiğini de anlatmıştır. Bu sunumun güçlü yönü nedir?",
+          "v": "",
+          "a": ["Tanıtım ile bilinçlendirmeyi bir araya getirmesi", "Yalnızca görsellere dayanması", "Doğal süreçleri tamamen dışlaması", "Koruma sorumluluğunu önemsiz görmesi"],
+          "c": "Tanıtım ile bilinçlendirmeyi bir araya getirmesi",
+          "d": "Bir doğal alanın oluşumunu ve korunma nedenlerini açıklamak, dinleyicilerin konuyu daha iyi anlamasını sağlar."
+        },
+        {
+          "id": 136,
+          "q": "Bir belediye, tarihi bir çarşıyı yenilerken eski dükkân cephelerini korumaya karar vermiştir. Yeni düzenlemede modern ihtiyaçlar da dikkate alınacaktır. Bu yaklaşım hangi düşünceye uygundur?",
+          "v": "",
+          "a": ["Tarihî dokuyu koruyarak günümüz ihtiyaçlarına uyum sağlamak", "Bütün eski yapıları ortadan kaldırmak", "Çarşıyı yalnızca araç trafiğine açmak", "Geçmişe ait bütün izleri silmek"],
+          "c": "Tarihî dokuyu koruyarak günümüz ihtiyaçlarına uyum sağlamak",
+          "d": "Koruma çalışmaları, tarihî değerleri yaşatırken alanların günümüzde de kullanılmasını sağlayabilir."
+        },
+        {
+          "id": 137,
+          "q": "Bir öğrenci, gezi sırasında bir mağaranın içinde sarkıt ve dikitler görmüştür. Rehber, bu şekillerin damlayan suların uzun sürede bıraktığı minerallerle oluştuğunu anlatmıştır. Öğrenci hangi sonuca ulaşmalıdır?",
+          "v": "",
+          "a": ["Doğal oluşumların uzun zaman içinde meydana gelebileceğine", "Mağaraların yalnızca insanlar tarafından yapıldığına", "Sarkıtların bir günde oluştuğuna", "Bütün mağaraların deniz altında bulunduğuna"],
+          "c": "Doğal oluşumların uzun zaman içinde meydana gelebileceğine",
+          "d": "Sarkıt ve dikitler, mineralli suların bıraktığı çökeltilerin uzun zaman içinde birikmesiyle oluşur."
+        },
+        {
+          "id": 138,
+          "q": "Bir çiftçi, tarlasının yakınından geçen akarsuyun suyunu izinsiz ve aşırı kullanmaktadır. Yaz aylarında akarsuyun aşağı kesimlerinde su azalmıştır. Bu durum hangi sorumluluğu hatırlatır?",
+          "v": "",
+          "a": ["Su kaynaklarını adil ve tasarruflu kullanma sorumluluğunu", "Suyun sınırsız olduğunu", "Akarsuların yalnızca tek kişiye ait olduğunu", "Su kullanımının denetlenmemesi gerektiğini"],
+          "c": "Su kaynaklarını adil ve tasarruflu kullanma sorumluluğunu",
+          "d": "Su kaynakları ortak yaşam için önemlidir. Aşırı ve bilinçsiz kullanım diğer canlıları ve insanları olumsuz etkileyebilir."
+        },
+        {
+          "id": 139,
+          "q": "Bir okul, öğrencilerden yaşadıkları çevredeki doğal ve tarihî değerleri araştırmalarını istemiştir. Bir öğrenci, yakınındaki şelaleyi, eski köprüyü ve geleneksel evleri incelemiştir. Öğrencinin araştırması hangi açıdan kapsamlıdır?",
+          "v": "",
+          "a": ["Hem doğal hem kültürel çevreyi ele alması", "Yalnızca nüfus sayısını araştırması", "Sadece hava sıcaklığını ölçmesi", "Yalnızca ulaşım araçlarını listelemesi"],
+          "c": "Hem doğal hem kültürel çevreyi ele alması",
+          "d": "Şelale doğal çevreye, eski köprü ve geleneksel evler ise kültürel mirasa örnektir."
+        },
+        {
+          "id": 140,
+          "q": "Bir grup öğrenci, Türkiye'nin farklı bölgelerinden gelen ürünlerin bir pazarda satıldığını gözlemlemiştir. Ürünlerin taşınması için yollar ve depolar kullanılmaktadır. Bu örnek hangi faaliyetlerin birlikte çalıştığını gösterir?",
+          "v": "",
+          "a": ["Üretim, ulaşım, depolama ve ticaretin", "Yalnızca eğitim ve sağlık hizmetlerinin", "Sadece tarih ve arkeolojinin", "Yalnızca deniz ve balıkçılığın"],
+          "c": "Üretim, ulaşım, depolama ve ticaretin",
+          "d": "Ürünlerin tüketiciye ulaşması için üretimden sonra taşıma, depolama ve satış gibi aşamalar gerekir."
+        },
+        {
+          "id": 141,
+          "q": "Bir öğrenci, haritada Türkiye'nin kuzeyinde Karadeniz, batısında Ege Denizi ve güneyinde Akdeniz olduğunu göstermiştir. Öğretmeni, bu konumun deniz ulaşımı açısından önemini sormuştur. En uygun yanıt hangisidir?",
+          "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\"><rect width=\"420\" height=\"270\" rx=\"12\" fill=\"#edf7ff\"/><text x=\"210\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#183c5b\">Türkiye'nin Denizlere Göre Konumu</text><path d=\"M100 105 L140 82 L190 88 L235 77 L280 91 L330 84 L365 110 L340 154 L290 166 L245 158 L195 170 L150 158 L112 145Z\" fill=\"#efd29a\" stroke=\"#a77a37\" stroke-width=\"2\"/><text x=\"235\" y=\"128\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#69451d\">TÜRKİYE</text><text x=\"210\" y=\"57\" text-anchor=\"middle\" font-size=\"15\" fill=\"#126da7\">KARADENİZ</text><text x=\"210\" y=\"207\" text-anchor=\"middle\" font-size=\"15\" fill=\"#126da7\">AKDENİZ</text><text x=\"24\" y=\"132\" font-size=\"14\" fill=\"#126da7\">EGE</text><text x=\"350\" y=\"132\" font-size=\"12\" fill=\"#126da7\">MARMARA</text><text x=\"25\" y=\"245\" font-size=\"11\" fill=\"#555\">Kuzey üst taraftadır.</text></svg>",
+          "a": ["Farklı denizlere kıyısı olması deniz ulaşımı ve ticaret bağlantılarını çeşitlendirebilir.", "Türkiye'nin denizlerle hiçbir bağlantısı yoktur.", "Bütün gemiler yalnızca aynı limana uğrayabilir.", "Denizlerin konumu ulaşım üzerinde etkili değildir."],
+          "c": "Farklı denizlere kıyısı olması deniz ulaşımı ve ticaret bağlantılarını çeşitlendirebilir.",
+          "d": "Türkiye'nin üç farklı denize kıyısı olması, deniz ulaşımı ve kıyı ticareti açısından çeşitli olanaklar sunar."
+        },
+        {
+          "id": 142,
+          "q": "Bir aile, kışın kayak yapmak için yüksek bir dağlık alana gitmiştir. Aynı aile yazın serinlemek için yaylaya çıkmaktadır. Bu iki etkinliğin ortak nedeni hangisidir?",
+          "v": "",
+          "a": ["Yükselti ve iklim koşullarının insan etkinliklerini etkilemesi", "Denizlerin bütün bölgelerde aynı olması", "Tarihî yapıların sıcaklığı artırması", "Ovaların her mevsim karla kaplı olması"],
+          "c": "Yükselti ve iklim koşullarının insan etkinliklerini etkilemesi",
+          "d": "Yüksek alanların sıcaklık ve kar koşulları, kış turizmi ve yazın yayla etkinlikleri için uygun ortam oluşturabilir."
+        },
+        {
+          "id": 143,
+          "q": "Bir ilçede eski bir han, tarihî cami ve geleneksel çarşı bulunmaktadır. İlçe yönetimi bu alanları tanıtarak ziyaretçi çekmek istemektedir. Bu çalışmaların yerel halka sağlayabileceği katkı hangisidir?",
+          "v": "",
+          "a": ["Esnaf ve turizm gelirlerinin artması", "Tarihî eserlerin yok olması", "Ulaşımın tamamen durması", "Doğal kaynakların kendiliğinden tükenmesi"],
+          "c": "Esnaf ve turizm gelirlerinin artması",
+          "d": "Kültürel mirasın tanıtılması ziyaretçi sayısını artırabilir ve yerel esnafın ekonomik faaliyetlerini destekleyebilir."
+        },
+        {
+          "id": 144,
+          "q": "Bir bölgede kuraklık yaşandığı için çiftçiler daha az su isteyen ürünleri yetiştirmeye başlamıştır. Bu karar hangi düşünceye dayanır?",
+          "v": "",
+          "a": ["Tarımı doğal koşullara uygun planlamaya", "Doğal koşulları tamamen yok saymaya", "Su tüketimini artırmaya", "Bütün ürünleri aynı yerde yetiştirmeye"],
+          "c": "Tarımı doğal koşullara uygun planlamaya",
+          "d": "Ürün seçimini yağış ve su kaynaklarına göre yapmak, tarımsal üretimin sürdürülebilmesine yardımcı olur."
+        },
+        {
+          "id": 145,
+          "q": "Bir bölgede çok sayıda tarihî eser bulunmasına rağmen ziyaretçi sayısı düşüktür. Ulaşım yolları yetersiz ve tanıtım çalışmaları azdır. Ziyaretçi sayısını artırmak için hangi çalışma birlikte yapılmalıdır?",
+          "v": "",
+          "a": ["Ulaşımı geliştirmek ve doğru tanıtım yapmak", "Tarihî eserleri kapatmak ve yolları bozmak", "Çevreyi kirletmek ve tabelaları kaldırmak", "Bütün ziyaret alanlarını yapılaşmaya açmak"],
+          "c": "Ulaşımı geliştirmek ve doğru tanıtım yapmak",
+          "d": "Tarihî alanlara erişimin kolay olması ve güvenilir tanıtım yapılması ziyaretleri artırabilir."
+        },
+        {
+          "id": 146,
+          "q": "Bir öğrenci, Türkiye'de bulunan büyük göllerin çevresinde tarım, balıkçılık ve turizm faaliyetlerinin yapılabildiğini araştırmıştır. Bu örnek hangi sonucu destekler?",
+          "v": "",
+          "a": ["Göllerin çevresindeki ekonomik faaliyetleri etkileyebildiğini", "Göllerin yalnızca içme suyu için kullanıldığını", "Göllerin insan yaşamına hiçbir katkısı olmadığını", "Bütün göllerin aynı özellikte olduğunu"],
+          "c": "Göllerin çevresindeki ekonomik faaliyetleri etkileyebildiğini",
+          "d": "Göller, çevresindeki doğal koşullara bağlı olarak balıkçılık, turizm, sulama ve başka faaliyetlere katkı sağlayabilir."
+        },
+        {
+          "id": 147,
+          "q": "Bir kasabada eski taş evler, dar sokaklar ve geleneksel el sanatları korunmaktadır. Yeni yapılacak binaların da bu dokuya uygun olması istenmektedir. Bu kararın amacı nedir?",
+          "v": "",
+          "a": ["Kasabanın kültürel kimliğini korumak", "Bütün yapıları birbirinden farklılaştırmak", "Tarihî değerleri ortadan kaldırmak", "Kasabada yaşamı tamamen durdurmak"],
+          "c": "Kasabanın kültürel kimliğini korumak",
+          "d": "Geleneksel mimari ve el sanatları, yerleşim yerinin kültürel kimliğinin önemli parçalarıdır."
+        },
+        {
+          "id": 148,
+          "q": "Bir öğrenci, doğal güzellikleri ziyaret ederken belirlenmiş yürüyüş yollarından ayrılmamış ve çöplerini yanında taşımıştır. Bu davranışların ortak amacı nedir?",
+          "v": "",
+          "a": ["Doğal alanların zarar görmesini önlemek", "Doğal alanlarda yapılaşmayı artırmak", "Yaban hayvanlarını rahatsız etmek", "Bitki örtüsünü azaltmak"],
+          "c": "Doğal alanların zarar görmesini önlemek",
+          "d": "Belirlenmiş güzergâhları kullanmak ve atıkları doğaya bırakmamak doğal alanların korunmasına yardımcı olur."
+        },
+        {
+          "id": 149,
+          "q": "Bir bölgede sanayi tesisleri kurulmuş, iş olanakları artmış ve çevre illerden insanlar buraya taşınmaya başlamıştır. Bu durum hangi sonucu doğurabilir?",
+          "v": "",
+          "a": ["Nüfusun ve yerleşim alanlarının artmasını", "Bütün yolların ortadan kalkmasını", "Tarımın her yerde sona ermesini", "Deniz seviyesinin yükselmesini"],
+          "c": "Nüfusun ve yerleşim alanlarının artmasını",
+          "d": "İş olanaklarının artması başka yerlerden göç alınmasına ve nüfusun büyümesine neden olabilir."
+        },
+        {
+          "id": 150,
+          "q": "Bir öğrenci, bir bölgenin doğal güzelliklerini tanıtırken o bölgedeki yerel halkın geleneklerini de anlatmıştır. Bu yaklaşım neden önemlidir?",
+          "v": "",
+          "a": ["Doğal ve kültürel değerleri birlikte tanıtmaya yardımcı olur", "Yalnızca nüfus sayısını artırır", "Doğal çevrenin önemini ortadan kaldırır", "Tarihî bilgileri gereksiz hâle getirir"],
+          "c": "Doğal ve kültürel değerleri birlikte tanıtmaya yardımcı olur",
+          "d": "Bir bölgenin tanıtımında doğal güzellikler kadar gelenekler, yemekler, el sanatları ve tarihî değerler de önemlidir."
+        },
+        {
+          "id": 151,
+          "q": "Bir bölgede taşkın tehlikesi bulunan akarsu kıyısına yeni yerleşim alanı yapılması planlanmaktadır. Uzmanlar, önce taşkın risk haritasının incelenmesini önermiştir. Bu önerinin nedeni nedir?",
+          "v": "",
+          "a": ["Yerleşim kararlarını bilimsel bilgilere göre vermek", "Akarsuyun yönünü tahminle değiştirmek", "Bütün evleri su yatağına yapmak", "Taşkınları önemsiz kabul etmek"],
+          "c": "Yerleşim kararlarını bilimsel bilgilere göre vermek",
+          "d": "Risk haritaları, tehlikeli alanları belirlemeye ve güvenli yerleşim kararları almaya yardımcı olur."
+        },
+        {
+          "id": 152,
+          "q": "Bir bölgede tarım ürünleri yetişmekte, yakındaki fabrikalarda işlenmekte ve kara yoluyla başka şehirlere gönderilmektedir. Bu örnek ekonomik faaliyetlerin hangi özelliğini gösterir?",
+          "v": "",
+          "a": ["Birbirini tamamlayan faaliyetler olmasını", "Birbirinden tamamen bağımsız olmasını", "Yalnızca doğal olaylardan oluşmasını", "Hiçbir insan emeği gerektirmemesini"],
+          "c": "Birbirini tamamlayan faaliyetler olmasını",
+          "d": "Üretim, sanayi ve ulaşım birbirini destekler. Birindeki gelişme diğerlerini de etkileyebilir."
+        },
+        {
+          "id": 153,
+          "q": "Bir köyde yaşayanlar, yakınlarındaki ormanı hem yakacak odun hem de turizm amacıyla kullanmak istemektedir. Ormanın uzun yıllar varlığını sürdürmesi için hangi yaklaşım doğrudur?",
+          "v": "",
+          "a": ["Ormanı planlı ve sürdürülebilir biçimde kullanmak", "Ağaçları kontrolsüzce kesmek", "Yangın riskini önemsememek", "Orman alanını tamamen yapılaşmaya açmak"],
+          "c": "Ormanı planlı ve sürdürülebilir biçimde kullanmak",
+          "d": "Orman kaynaklarından yararlanırken yenilenme kapasitesini ve doğal yaşamı korumak gerekir."
+        },
+        {
+          "id": 154,
+          "q": "Bir gezi ekibi, bir bölgede hem kanyon hem de tarihî köprü görmüştür. Kanyonun doğal, köprünün ise insan yapımı olduğunu belirlemiştir. Bu ayrım hangi kavramları doğru kullanmayı gösterir?",
+          "v": "",
+          "a": ["Doğal unsur ve beşerî unsur", "Kara ve deniz komşuluğu", "Yaz ve kış mevsimi", "Üretim ve tüketim"],
+          "c": "Doğal unsur ve beşerî unsur",
+          "d": "Kanyon doğada kendiliğinden oluşan bir yer şeklidir. Köprü ise insanlar tarafından yapılmış beşerî bir unsurdur."
+        },
+        {
+          "id": 155,
+          "q": "Bir öğrenci, Türkiye'nin farklı bölgelerindeki yaşam biçimlerini araştırmıştır. Dağlık alanlarda hayvancılık, ovalarda tarım, kıyılarda balıkçılık ve turizmin öne çıktığını görmüştür. Bu farklılık hangi düşünceyi destekler?",
+          "v": "",
+          "a": ["İnsanların ekonomik faaliyetlerini çevre koşullarına göre şekillendirdiğini", "Bütün bölgelerde aynı ekonomik faaliyetin yapıldığını", "Doğal çevrenin insan yaşamını etkilemediğini", "Ekonomik faaliyetlerin yalnızca nüfusa bağlı olduğunu"],
+          "c": "İnsanların ekonomik faaliyetlerini çevre koşullarına göre şekillendirdiğini",
+          "d": "Yer şekilleri, iklim, su kaynakları ve bitki örtüsü insanların yaptığı ekonomik faaliyetleri etkileyebilir."
+        },
+        {
+          "id": 156,
+          "q": "Bir bölgede doğal kaynakların aşırı kullanılması nedeniyle su miktarı azalmış, tarımsal üretim düşmüştür. Bu sorunun uzun vadede çözümü için hangi yaklaşım gereklidir?",
+          "v": "",
+          "a": ["Kaynakları tasarruflu kullanmak ve koruma planı hazırlamak", "Su kullanımını sınırsız artırmak", "Doğal alanları tamamen kapatmak", "Üretim sırasında çevreyi dikkate almamak"],
+          "c": "Kaynakları tasarruflu kullanmak ve koruma planı hazırlamak",
+          "d": "Doğal kaynakların sürdürülebilir kullanımı hem bugünkü ihtiyaçları karşılar hem gelecek kuşakların haklarını korur."
+        },
+        {
+          "id": 157,
+          "q": "Bir öğrenci, bir bölgenin turizm potansiyelini araştırırken ulaşım, konaklama, doğal güzellikler ve tarihî eserleri birlikte incelemiştir. Bu araştırma neden daha doğru sonuç verebilir?",
+          "v": "",
+          "a": ["Turizmi etkileyen farklı unsurları birlikte değerlendirdiği için", "Yalnızca tek bir fotoğraf kullandığı için", "İnsan ihtiyaçlarını dikkate almadığı için", "Bölgenin konumunu tamamen unuttuğu için"],
+          "c": "Turizmi etkileyen farklı unsurları birlikte değerlendirdiği için",
+          "d": "Turizm yalnızca doğal güzelliklere bağlı değildir. Ulaşım, konaklama, kültürel değerler ve hizmetler de önemlidir."
+        },
+        {
+          "id": 158,
+          "q": "Bir öğrenci, bir akarsuyun kaynağından denize döküldüğü yere kadar geçtiği alanları araştırmıştır. Akarsuyun geçtiği bölgelerde tarım, enerji üretimi ve ulaşımın farklı biçimlerde geliştiğini görmüştür. Bu gözlem hangi sonucu destekler?",
+          "v": "",
+          "a": ["Akarsuların çevresindeki doğal ve ekonomik yaşamı etkileyebildiğini", "Akarsuların yalnızca sınır çizmek için kullanıldığını", "Akarsuların bütün bölgelerde aynı özellikte olduğunu", "Akarsuların insan yaşamına katkı sağlamadığını"],
+          "c": "Akarsuların çevresindeki doğal ve ekonomik yaşamı etkileyebildiğini",
+          "d": "Akarsular su, enerji, sulama ve bazı ulaşım faaliyetlerine katkı sağlayabilir. Çevresindeki yerleşim ve ekonomik yaşamı etkiler."
+        },
+        {
+          "id": 159,
+          "q": "Bir okul, öğrencilerle birlikte çevredeki doğal alanları ve tarihî yapıları ziyaret etmiş, gezi sonunda koruma önerileri hazırlamıştır. Bu etkinlik öğrencilerin hangi becerilerini birlikte geliştirir?",
+          "v": "",
+          "a": ["Gözlem yapma, değerlendirme ve sorumluluk alma", "Yalnızca ezber yapma", "Sadece hızlı okuma", "Tahminleri kanıt kabul etme"],
+          "c": "Gözlem yapma, değerlendirme ve sorumluluk alma",
+          "d": "Saha gezileri öğrencilerin çevreyi gözlemlemesini, bilgileri değerlendirmesini ve koruma sorumluluğu geliştirmesini sağlar."
+        },
+        {
+          "id": 160,
+          "q": "Bir öğrenci, Türkiye'nin doğal ve tarihî zenginliklerini araştırdıktan sonra şu sonuca ulaşmıştır: Bu değerler yalnızca ziyaret edilmek için değil, korunarak gelecek kuşaklara aktarılmak için de önemlidir. Bu sonuç hangi düşünceyi en iyi ifade eder?",
+          "v": "",
+          "a": ["Ortak doğal ve kültürel mirasa karşı sorumluluk", "Doğal kaynakları sınırsız tüketme", "Tarihî eserleri yalnızca ticari ürün görme", "Çevreyi insan yaşamından bağımsız kabul etme"],
+          "c": "Ortak doğal ve kültürel mirasa karşı sorumluluk",
+          "d": "Türkiye'nin doğal ve kültürel zenginlikleri ortak mirasımızdır. Bunları korumak ve gelecek kuşaklara aktarmak hepimizin sorumluluğudur."
+        }
+      ]
+    }
+  ]
+}
