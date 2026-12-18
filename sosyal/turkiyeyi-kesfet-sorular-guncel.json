@@ -1,0 +1,1214 @@
+{
+  "game": "Türkiye'yi Keşfet",
+  "grade": 5,
+  "description": "Tekrarlayan soruları ayıklanmış ve yeni sorularla güncellenmiş Büyük Coğrafya Macerası soru havuzu",
+  "questionCount": 100,
+  "settings": {
+    "questionsPerGame": 25,
+    "shuffleQuestionsOnEveryEntry": true,
+    "shuffleOptionsForEveryQuestion": true,
+    "correctAnswerStoredAsText": true
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Göbeklitepe hangi ilimizdedir?",
+      "options": [
+        "Gaziantep",
+        "Şanlıurfa",
+        "Adıyaman",
+        "Diyarbakır"
+      ],
+      "correctAnswer": "Şanlıurfa",
+      "explanation": "Göbeklitepe, Şanlıurfa'da bulunan çok eski bir arkeolojik alandır."
+    },
+    {
+      "id": 2,
+      "question": "Sümela Manastırı hangi ilimizdedir?",
+      "options": [
+        "Trabzon",
+        "Rize",
+        "Artvin",
+        "Giresun"
+      ],
+      "correctAnswer": "Trabzon",
+      "explanation": "Sümela Manastırı, Trabzon'un Maçka ilçesindedir."
+    },
+    {
+      "id": 3,
+      "question": "Ayasofya hangi şehrimizdedir?",
+      "options": [
+        "Ankara",
+        "İzmir",
+        "İstanbul",
+        "Bursa"
+      ],
+      "correctAnswer": "İstanbul",
+      "explanation": "Ayasofya, İstanbul'un tarihî yapılarındandır."
+    },
+    {
+      "id": 4,
+      "question": "Efes Antik Kenti hangi ilimizdedir?",
+      "options": [
+        "Aydın",
+        "İzmir",
+        "Muğla",
+        "Manisa"
+      ],
+      "correctAnswer": "İzmir",
+      "explanation": "Efes Antik Kenti, İzmir'in Selçuk ilçesindedir."
+    },
+    {
+      "id": 5,
+      "question": "Hierapolis Antik Kenti hangi ilimizdedir?",
+      "options": [
+        "Denizli",
+        "Antalya",
+        "Isparta",
+        "Aydın"
+      ],
+      "correctAnswer": "Denizli",
+      "explanation": "Hierapolis, Pamukkale yakınlarında Denizli'dedir."
+    },
+    {
+      "id": 6,
+      "question": "Peribacalarıyla ünlü Kapadokya en çok hangi ilimizle tanınır?",
+      "options": [
+        "Kayseri",
+        "Aksaray",
+        "Nevşehir",
+        "Niğde"
+      ],
+      "correctAnswer": "Nevşehir",
+      "explanation": "Kapadokya'nın simgelerinden peribacaları Nevşehir ile özdeşleşmiştir."
+    },
+    {
+      "id": 7,
+      "question": "Hattuşaş hangi uygarlığın başkentiydi?",
+      "options": [
+        "Frigler",
+        "Hititler",
+        "Urartular",
+        "Lidyalılar"
+      ],
+      "correctAnswer": "Hititler",
+      "explanation": "Hattuşaş, Hititlerin başkentiydi ve Çorum'dadır."
+    },
+    {
+      "id": 8,
+      "question": "Nemrut Dağı'ndaki dev heykeller hangi ilimizdedir?",
+      "options": [
+        "Bitlis",
+        "Malatya",
+        "Adıyaman",
+        "Elazığ"
+      ],
+      "correctAnswer": "Adıyaman",
+      "explanation": "Kommagene Krallığı'ndan kalan heykeller Adıyaman'daki Nemrut Dağı'ndadır."
+    },
+    {
+      "id": 9,
+      "question": "Truva Antik Kenti hangi ilimizdedir?",
+      "options": [
+        "Çanakkale",
+        "Balıkesir",
+        "İzmir",
+        "Edirne"
+      ],
+      "correctAnswer": "Çanakkale",
+      "explanation": "Truva Antik Kenti, Çanakkale'dedir."
+    },
+    {
+      "id": 10,
+      "question": "Aspendos Antik Tiyatrosu hangi ilimizdedir?",
+      "options": [
+        "Mersin",
+        "Antalya",
+        "Muğla",
+        "Hatay"
+      ],
+      "correctAnswer": "Antalya",
+      "explanation": "Aspendos Antik Tiyatrosu Antalya'nın Serik ilçesindedir."
+    },
+    {
+      "id": 11,
+      "question": "İshak Paşa Sarayı hangi ilimizdedir?",
+      "options": [
+        "Kars",
+        "Van",
+        "Erzurum",
+        "Ağrı"
+      ],
+      "correctAnswer": "Ağrı",
+      "explanation": "İshak Paşa Sarayı, Ağrı'nın Doğubayazıt ilçesindedir."
+    },
+    {
+      "id": 12,
+      "question": "Selimiye Camii hangi ilimizdedir?",
+      "options": [
+        "Edirne",
+        "Bursa",
+        "İstanbul",
+        "Tekirdağ"
+      ],
+      "correctAnswer": "Edirne",
+      "explanation": "Selimiye Camii, Edirne'nin önemli tarihî eseridir."
+    },
+    {
+      "id": 13,
+      "question": "Mevlana Müzesi hangi ilimizdedir?",
+      "options": [
+        "Eskişehir",
+        "Konya",
+        "Kayseri",
+        "Sivas"
+      ],
+      "correctAnswer": "Konya",
+      "explanation": "Mevlana Müzesi Konya'dadır."
+    },
+    {
+      "id": 14,
+      "question": "Tarihî Safranbolu evleri hangi ilimizdedir?",
+      "options": [
+        "Kastamonu",
+        "Bolu",
+        "Karabük",
+        "Zonguldak"
+      ],
+      "correctAnswer": "Karabük",
+      "explanation": "Safranbolu, Karabük ilimizin tarihî ilçesidir."
+    },
+    {
+      "id": 15,
+      "question": "Zeugma Mozaik Müzesi hangi ilimizdedir?",
+      "options": [
+        "Şanlıurfa",
+        "Hatay",
+        "Adıyaman",
+        "Gaziantep"
+      ],
+      "correctAnswer": "Gaziantep",
+      "explanation": "Zeugma mozaikleri Gaziantep'te sergilenir."
+    },
+    {
+      "id": 16,
+      "question": "Ani Harabeleri hangi ilimizdedir?",
+      "options": [
+        "Kars",
+        "Ardahan",
+        "Erzurum",
+        "Ağrı"
+      ],
+      "correctAnswer": "Kars",
+      "explanation": "Ani Harabeleri, Kars'ın doğusunda yer alır."
+    },
+    {
+      "id": 17,
+      "question": "Divriği Ulu Camii hangi ilimizdedir?",
+      "options": [
+        "Tokat",
+        "Sivas",
+        "Erzincan",
+        "Malatya"
+      ],
+      "correctAnswer": "Sivas",
+      "explanation": "Divriği Ulu Camii ve Darüşşifası Sivas'tadır."
+    },
+    {
+      "id": 18,
+      "question": "Bergama Antik Kenti hangi ilimizdedir?",
+      "options": [
+        "Aydın",
+        "Manisa",
+        "İzmir",
+        "Denizli"
+      ],
+      "correctAnswer": "İzmir",
+      "explanation": "Bergama, İzmir ilimizin tarihî ilçelerindendir."
+    },
+    {
+      "id": 19,
+      "question": "Tarihî Harran evleri hangi ilimizdedir?",
+      "options": [
+        "Mardin",
+        "Diyarbakır",
+        "Gaziantep",
+        "Şanlıurfa"
+      ],
+      "correctAnswer": "Şanlıurfa",
+      "explanation": "Harran evleri Şanlıurfa'nın Harran ilçesindedir."
+    },
+    {
+      "id": 20,
+      "question": "Göbeklitepe neden önemlidir?",
+      "options": [
+        "Çok eski bir tapınak alanı olduğu için",
+        "Türkiye'nin en yüksek dağı olduğu için",
+        "Bir göl olduğu için",
+        "Bir liman olduğu için"
+      ],
+      "correctAnswer": "Çok eski bir tapınak alanı olduğu için",
+      "explanation": "Göbeklitepe, insanlık tarihinin bilinen en eski anıtsal inanç merkezlerinden biridir."
+    },
+    {
+      "id": 21,
+      "question": "Kadeş Antlaşması hangi iki uygarlık arasında imzalanmıştır?",
+      "options": [
+        "Hititler ve Mısırlılar",
+        "Frigler ve Lidyalılar",
+        "Urartular ve Asurlular",
+        "Sümerler ve Babiller"
+      ],
+      "correctAnswer": "Hititler ve Mısırlılar",
+      "explanation": "Kadeş Antlaşması, Hititler ile Mısırlılar arasında imzalanan önemli bir barış antlaşmasıdır."
+    },
+    {
+      "id": 22,
+      "question": "Aspendos en çok hangi yapısıyla ünlüdür?",
+      "options": [
+        "Köprüsü",
+        "Kalesi",
+        "Antik tiyatrosu",
+        "Camisi"
+      ],
+      "correctAnswer": "Antik tiyatrosu",
+      "explanation": "Aspendos'un Roma döneminden kalma tiyatrosu çok ünlüdür."
+    },
+    {
+      "id": 23,
+      "question": "Mevlana'nın öğütlerini ve düşüncelerini içeren ünlü eserinin adı nedir?",
+      "options": [
+        "Divanü Lügati't-Türk",
+        "Mesnevi",
+        "Kutadgu Bilig",
+        "Seyahatname"
+      ],
+      "correctAnswer": "Mesnevi",
+      "explanation": "Mesnevi, Mevlana'nın düşüncelerini ve öğütlerini içeren tanınmış eseridir."
+    },
+    {
+      "id": 24,
+      "question": "Safranbolu evleri hangi özellikleriyle tanınır?",
+      "options": [
+        "Geleneksel Osmanlı evleri olmalarıyla",
+        "Peribacalarıyla",
+        "Sahil evleri olmalarıyla",
+        "Buzullarıyla"
+      ],
+      "correctAnswer": "Geleneksel Osmanlı evleri olmalarıyla",
+      "explanation": "Safranbolu, geleneksel Osmanlı dönemi evleriyle ünlüdür."
+    },
+    {
+      "id": 25,
+      "question": "Nemrut heykelleri ile Nemrut Krater Gölü aynı yerde midir?",
+      "options": [
+        "Evet, ikisi de Bitlis'tedir",
+        "Evet, ikisi de Adıyaman'dadır",
+        "Hayır, heykeller Adıyaman'da, krater gölü Bitlis'tedir",
+        "İkisi de Ağrı'dadır"
+      ],
+      "correctAnswer": "Hayır, heykeller Adıyaman'da, krater gölü Bitlis'tedir",
+      "explanation": "İsimleri benzer ama farklı yerlerdir: heykeller Adıyaman'da, krater gölü Bitlis'tedir."
+    },
+    {
+      "id": 26,
+      "question": "Pamukkale travertenleri hangi ilimizdedir?",
+      "options": [
+        "Denizli",
+        "Aydın",
+        "Muğla",
+        "Antalya"
+      ],
+      "correctAnswer": "Denizli",
+      "explanation": "Pamukkale'nin beyaz travertenleri Denizli'dedir."
+    },
+    {
+      "id": 27,
+      "question": "Uzungöl hangi ilimizdedir?",
+      "options": [
+        "Rize",
+        "Trabzon",
+        "Artvin",
+        "Giresun"
+      ],
+      "correctAnswer": "Trabzon",
+      "explanation": "Uzungöl, Trabzon'un Çaykara ilçesindedir."
+    },
+    {
+      "id": 28,
+      "question": "Düden Şelalesi hangi ilimizdedir?",
+      "options": [
+        "Mersin",
+        "Muğla",
+        "Antalya",
+        "İzmir"
+      ],
+      "correctAnswer": "Antalya",
+      "explanation": "Düden Şelalesi Antalya'dadır."
+    },
+    {
+      "id": 29,
+      "question": "Ölüdeniz hangi ilimizdedir?",
+      "options": [
+        "Antalya",
+        "Aydın",
+        "İzmir",
+        "Muğla"
+      ],
+      "correctAnswer": "Muğla",
+      "explanation": "Ölüdeniz, Muğla'nın Fethiye ilçesindedir."
+    },
+    {
+      "id": 30,
+      "question": "Abant Gölü hangi ilimizdedir?",
+      "options": [
+        "Bolu",
+        "Bursa",
+        "Kocaeli",
+        "Sakarya"
+      ],
+      "correctAnswer": "Bolu",
+      "explanation": "Abant Gölü Bolu'da bulunur."
+    },
+    {
+      "id": 31,
+      "question": "Uludağ hangi ilimizdedir?",
+      "options": [
+        "Balıkesir",
+        "Bursa",
+        "Kütahya",
+        "Eskişehir"
+      ],
+      "correctAnswer": "Bursa",
+      "explanation": "Uludağ, Bursa'nın önemli doğal güzelliklerinden biridir."
+    },
+    {
+      "id": 32,
+      "question": "Ihlara Vadisi hangi ilimizdedir?",
+      "options": [
+        "Nevşehir",
+        "Niğde",
+        "Aksaray",
+        "Kayseri"
+      ],
+      "correctAnswer": "Aksaray",
+      "explanation": "Ihlara Vadisi Aksaray'dadır."
+    },
+    {
+      "id": 33,
+      "question": "Salda Gölü hangi ilimizdedir?",
+      "options": [
+        "Denizli",
+        "Antalya",
+        "Muğla",
+        "Burdur"
+      ],
+      "correctAnswer": "Burdur",
+      "explanation": "Salda Gölü Burdur'dadır."
+    },
+    {
+      "id": 34,
+      "question": "Manyas Kuş Cenneti hangi ilimizdedir?",
+      "options": [
+        "Balıkesir",
+        "Çanakkale",
+        "Bursa",
+        "İzmir"
+      ],
+      "correctAnswer": "Balıkesir",
+      "explanation": "Manyas Kuş Cenneti Balıkesir'dedir."
+    },
+    {
+      "id": 35,
+      "question": "Ayder Yaylası hangi ilimizdedir?",
+      "options": [
+        "Artvin",
+        "Rize",
+        "Trabzon",
+        "Gümüşhane"
+      ],
+      "correctAnswer": "Rize",
+      "explanation": "Ayder Yaylası Rize'nin Çamlıhemşin ilçesindedir."
+    },
+    {
+      "id": 36,
+      "question": "Erciyes Dağı hangi ilimizdedir?",
+      "options": [
+        "Nevşehir",
+        "Niğde",
+        "Kayseri",
+        "Aksaray"
+      ],
+      "correctAnswer": "Kayseri",
+      "explanation": "Erciyes Dağı Kayseri'nin simgelerindendir."
+    },
+    {
+      "id": 37,
+      "question": "Ağrı Dağı hangi bölgemizdedir?",
+      "options": [
+        "Marmara",
+        "Ege",
+        "Akdeniz",
+        "Doğu Anadolu"
+      ],
+      "correctAnswer": "Doğu Anadolu",
+      "explanation": "Ağrı Dağı Doğu Anadolu Bölgesi'ndedir."
+    },
+    {
+      "id": 38,
+      "question": "Damlataş Mağarası hangi ilimizdedir?",
+      "options": [
+        "Antalya",
+        "Mersin",
+        "Muğla",
+        "Adana"
+      ],
+      "correctAnswer": "Antalya",
+      "explanation": "Damlataş Mağarası Antalya'nın Alanya ilçesindedir."
+    },
+    {
+      "id": 39,
+      "question": "Cennet-Cehennem obrukları hangi ilimizdedir?",
+      "options": [
+        "Adana",
+        "Mersin",
+        "Hatay",
+        "Antalya"
+      ],
+      "correctAnswer": "Mersin",
+      "explanation": "Cennet-Cehennem obrukları Mersin'dedir."
+    },
+    {
+      "id": 40,
+      "question": "Kelebekler Vadisi hangi ilimizdedir?",
+      "options": [
+        "Antalya",
+        "İzmir",
+        "Muğla",
+        "Aydın"
+      ],
+      "correctAnswer": "Muğla",
+      "explanation": "Kelebekler Vadisi Muğla'nın Fethiye ilçesindedir."
+    },
+    {
+      "id": 41,
+      "question": "Saklıkent Kanyonu hangi iki ilimizin sınırına yakın konumdadır?",
+      "options": [
+        "Bursa-Balıkesir",
+        "İzmir-Manisa",
+        "Rize-Artvin",
+        "Muğla-Antalya"
+      ],
+      "correctAnswer": "Muğla-Antalya",
+      "explanation": "Saklıkent Kanyonu Muğla-Antalya sınırına yakın konumdadır."
+    },
+    {
+      "id": 42,
+      "question": "Kaz Dağları hangi iki ilimiz arasında uzanır?",
+      "options": [
+        "Balıkesir-Çanakkale",
+        "İzmir-Aydın",
+        "Bursa-Kocaeli",
+        "Manisa-Uşak"
+      ],
+      "correctAnswer": "Balıkesir-Çanakkale",
+      "explanation": "Kaz Dağları Balıkesir ve Çanakkale çevresinde uzanır."
+    },
+    {
+      "id": 43,
+      "question": "Hasan Dağı hangi illerimizin yakınındadır?",
+      "options": [
+        "Bolu-Düzce",
+        "Aksaray-Niğde",
+        "Rize-Artvin",
+        "İzmir-Manisa"
+      ],
+      "correctAnswer": "Aksaray-Niğde",
+      "explanation": "Hasan Dağı Aksaray ve Niğde çevresindedir."
+    },
+    {
+      "id": 44,
+      "question": "Yedigöller Millî Parkı hangi ilimizdedir?",
+      "options": [
+        "Sakarya",
+        "Düzce",
+        "Bolu",
+        "Bursa"
+      ],
+      "correctAnswer": "Bolu",
+      "explanation": "Yedigöller Millî Parkı Bolu'dadır."
+    },
+    {
+      "id": 45,
+      "question": "Manavgat Şelalesi hangi ilimizdedir?",
+      "options": [
+        "Muğla",
+        "Mersin",
+        "Aydın",
+        "Antalya"
+      ],
+      "correctAnswer": "Antalya",
+      "explanation": "Manavgat Şelalesi Antalya'nın Manavgat ilçesindedir."
+    },
+    {
+      "id": 46,
+      "question": "Balıklıgöl hangi ilimizdedir?",
+      "options": [
+        "Şanlıurfa",
+        "Mardin",
+        "Diyarbakır",
+        "Gaziantep"
+      ],
+      "correctAnswer": "Şanlıurfa",
+      "explanation": "Balıklıgöl, Şanlıurfa'nın tanınmış yerlerindendir."
+    },
+    {
+      "id": 47,
+      "question": "Peribacaları nasıl oluşmuştur?",
+      "options": [
+        "Deniz dalgalarıyla",
+        "Rüzgâr ve suyun aşındırmasıyla",
+        "Depremle tek seferde",
+        "Buzulların hareketiyle"
+      ],
+      "correctAnswer": "Rüzgâr ve suyun aşındırmasıyla",
+      "explanation": "Peribacaları, volkanik kayaçların uzun süre rüzgâr ve suyla aşınmasıyla oluşmuştur."
+    },
+    {
+      "id": 48,
+      "question": "Pamukkale travertenlerinin beyaz olmasının nedeni nedir?",
+      "options": [
+        "Kar yağması",
+        "Buz tutması",
+        "Kireçli suların birikmesi",
+        "Tuz madeni olması"
+      ],
+      "correctAnswer": "Kireçli suların birikmesi",
+      "explanation": "Kalsiyum bakımından zengin sıcak suların bıraktığı birikintiler beyaz travertenleri oluşturur."
+    },
+    {
+      "id": 49,
+      "question": "Uzungöl hangi doğal oluşum türüne örnektir?",
+      "options": [
+        "Çöl",
+        "Volkan",
+        "Mağara",
+        "Göl"
+      ],
+      "correctAnswer": "Göl",
+      "explanation": "Uzungöl, Trabzon'da bulunan doğal güzellikleriyle ünlü bir göldür."
+    },
+    {
+      "id": 50,
+      "question": "Aşağıdakilerden hangisi doğal güzelliğimizdir?",
+      "options": [
+        "Ölüdeniz",
+        "Selimiye Camii",
+        "Hattuşaş",
+        "Zeugma Müzesi"
+      ],
+      "correctAnswer": "Ölüdeniz",
+      "explanation": "Ölüdeniz, Muğla'da bulunan doğal bir koy ve lagündür."
+    },
+    {
+      "id": 51,
+      "question": "Türkiye'nin en büyük doğal gölü hangisidir?",
+      "options": [
+        "Tuz Gölü",
+        "Van Gölü",
+        "Beyşehir Gölü",
+        "Eğirdir Gölü"
+      ],
+      "correctAnswer": "Van Gölü",
+      "explanation": "Türkiye'nin yüz ölçümü bakımından en büyük doğal gölü Van Gölü'dür."
+    },
+    {
+      "id": 52,
+      "question": "Türkiye'nin en yüksek dağı hangisidir?",
+      "options": [
+        "Erciyes",
+        "Süphan",
+        "Ağrı Dağı",
+        "Kaçkar"
+      ],
+      "correctAnswer": "Ağrı Dağı",
+      "explanation": "Ağrı Dağı, Türkiye'nin en yüksek dağıdır."
+    },
+    {
+      "id": 53,
+      "question": "Tamamı Türkiye sınırları içinde akan en uzun akarsu hangisidir?",
+      "options": [
+        "Fırat",
+        "Dicle",
+        "Sakarya",
+        "Kızılırmak"
+      ],
+      "correctAnswer": "Kızılırmak",
+      "explanation": "Kızılırmak, tamamı Türkiye'de akan en uzun akarsudur."
+    },
+    {
+      "id": 54,
+      "question": "Türkiye'nin en büyük adası hangisidir?",
+      "options": [
+        "Gökçeada",
+        "Bozcaada",
+        "Marmara Adası",
+        "Büyükada"
+      ],
+      "correctAnswer": "Gökçeada",
+      "explanation": "Gökçeada, Türkiye'nin en büyük adasıdır."
+    },
+    {
+      "id": 55,
+      "question": "Türkiye'nin en büyük baraj gölü hangisidir?",
+      "options": [
+        "Keban Baraj Gölü",
+        "Atatürk Baraj Gölü",
+        "Hirfanlı Baraj Gölü",
+        "Oymapınar Baraj Gölü"
+      ],
+      "correctAnswer": "Atatürk Baraj Gölü",
+      "explanation": "Atatürk Baraj Gölü, Türkiye'nin en büyük yapay göllerindendir."
+    },
+    {
+      "id": 56,
+      "question": "Tuz Gölü hangi özelliğiyle tanınır?",
+      "options": [
+        "Çok derin olmasıyla",
+        "Balıkçılığıyla",
+        "Tuz üretimiyle",
+        "Ormanlarıyla"
+      ],
+      "correctAnswer": "Tuz üretimiyle",
+      "explanation": "Tuz Gölü, tuz üretimi ve tuzlu yapısıyla tanınır."
+    },
+    {
+      "id": 57,
+      "question": "Çukurova hangi coğrafi oluşuma örnektir?",
+      "options": [
+        "Dağ",
+        "Plato",
+        "Göl",
+        "Delta ovası"
+      ],
+      "correctAnswer": "Delta ovası",
+      "explanation": "Çukurova, akarsuların taşıdığı malzemelerle oluşmuş verimli bir delta ovasıdır."
+    },
+    {
+      "id": 58,
+      "question": "Konya Ovası hangi özelliğiyle bilinir?",
+      "options": [
+        "Geniş tarım alanlarıyla",
+        "Buzullarıyla",
+        "Ormanlarıyla",
+        "Adalarıyla"
+      ],
+      "correctAnswer": "Geniş tarım alanlarıyla",
+      "explanation": "Konya Ovası geniş ve düz tarım alanlarıyla tanınır."
+    },
+    {
+      "id": 59,
+      "question": "Palandöken Dağı hangi ilimizde bulunur?",
+      "options": [
+        "Erzurum",
+        "Kars",
+        "Erzincan",
+        "Van"
+      ],
+      "correctAnswer": "Erzurum",
+      "explanation": "Palandöken Dağı, Erzurum'dadır ve kış turizmiyle tanınır."
+    },
+    {
+      "id": 60,
+      "question": "Kızılırmak hangi denize dökülür?",
+      "options": [
+        "Ege Denizi",
+        "Akdeniz",
+        "Karadeniz",
+        "Marmara Denizi"
+      ],
+      "correctAnswer": "Karadeniz",
+      "explanation": "Kızılırmak, Karadeniz'e dökülür."
+    },
+    {
+      "id": 61,
+      "question": "Dicle Nehri hangi körfeze dökülür?",
+      "options": [
+        "Basra Körfezi",
+        "İskenderun Körfezi",
+        "Gökova Körfezi",
+        "Edremit Körfezi"
+      ],
+      "correctAnswer": "Basra Körfezi",
+      "explanation": "Dicle Nehri, Fırat Nehri ile birleşerek Şattülarap üzerinden Basra Körfezi'ne ulaşır."
+    },
+    {
+      "id": 62,
+      "question": "Türkiye'de geniş düzlüklerin bulunduğu yerlere ne ad verilir?",
+      "options": [
+        "Ova",
+        "Boğaz",
+        "Koy",
+        "Yarımada"
+      ],
+      "correctAnswer": "Ova",
+      "explanation": "Geniş ve düz tarım alanlarına ova denir."
+    },
+    {
+      "id": 63,
+      "question": "Çevresine göre yüksek ve geniş düzlük alanlara ne denir?",
+      "options": [
+        "Delta",
+        "Plato",
+        "Körfez",
+        "Vadi"
+      ],
+      "correctAnswer": "Plato",
+      "explanation": "Akarsular tarafından yarılmış yüksek düzlük alanlara plato denir."
+    },
+    {
+      "id": 64,
+      "question": "Bir akarsuyun denize döküldüğü yerde oluşturduğu üçgen biçimli ovaya ne denir?",
+      "options": [
+        "Plato",
+        "Dağ",
+        "Delta ovası",
+        "Yayla"
+      ],
+      "correctAnswer": "Delta ovası",
+      "explanation": "Akarsuların taşıdığı alüvyonlarla deniz kıyısında delta ovaları oluşabilir."
+    },
+    {
+      "id": 65,
+      "question": "Tuz Gölü hangi üç ilimizin sınırlarının kesiştiği bölgede yer alır?",
+      "options": [
+        "Ankara, Konya ve Aksaray",
+        "İzmir, Manisa ve Aydın",
+        "Bolu, Düzce ve Sakarya",
+        "Kayseri, Sivas ve Yozgat"
+      ],
+      "correctAnswer": "Ankara, Konya ve Aksaray",
+      "explanation": "Tuz Gölü, Ankara, Konya ve Aksaray illerinin kesiştiği bölgede bulunur."
+    },
+    {
+      "id": 66,
+      "question": "Gökçeada hangi denizimizdedir?",
+      "options": [
+        "Ege Denizi",
+        "Karadeniz",
+        "Akdeniz",
+        "Marmara Denizi"
+      ],
+      "correctAnswer": "Ege Denizi",
+      "explanation": "Gökçeada, Ege Denizi'nin kuzeyinde yer alır."
+    },
+    {
+      "id": 67,
+      "question": "Türkiye'nin yüz ölçümü bakımından en büyük bölgesi hangisidir?",
+      "options": [
+        "İç Anadolu",
+        "Doğu Anadolu",
+        "Marmara",
+        "Ege"
+      ],
+      "correctAnswer": "Doğu Anadolu",
+      "explanation": "Yüz ölçümü bakımından en büyük bölgemiz Doğu Anadolu'dur."
+    },
+    {
+      "id": 68,
+      "question": "Türkiye'nin yüz ölçümü bakımından en küçük coğrafi bölgesi hangisidir?",
+      "options": [
+        "Ege",
+        "Karadeniz",
+        "Güneydoğu Anadolu",
+        "Marmara"
+      ],
+      "correctAnswer": "Güneydoğu Anadolu",
+      "explanation": "Yüz ölçümü bakımından en küçük bölgemiz Güneydoğu Anadolu'dur."
+    },
+    {
+      "id": 69,
+      "question": "Karadeniz Bölgesi'nde kıyıya paralel uzanan dağlar hangileridir?",
+      "options": [
+        "Toroslar",
+        "Ağrı Dağları",
+        "Tauruslar",
+        "Kuzey Anadolu Dağları"
+      ],
+      "correctAnswer": "Kuzey Anadolu Dağları",
+      "explanation": "Karadeniz kıyısına paralel uzanan dağ sıraları Kuzey Anadolu Dağları'dır."
+    },
+    {
+      "id": 70,
+      "question": "Akdeniz kıyılarında uzanan önemli dağ sırası hangisidir?",
+      "options": [
+        "Toros Dağları",
+        "Kuzey Anadolu Dağları",
+        "Yıldız Dağları",
+        "Kaz Dağları"
+      ],
+      "correctAnswer": "Toros Dağları",
+      "explanation": "Toros Dağları, Akdeniz kıyılarına paralel uzanır."
+    },
+    {
+      "id": 71,
+      "question": "Türkiye'nin başkenti hangi şehrimizdir?",
+      "options": [
+        "İstanbul",
+        "Ankara",
+        "İzmir",
+        "Bursa"
+      ],
+      "correctAnswer": "Ankara",
+      "explanation": "Türkiye'nin başkenti Ankara'dır."
+    },
+    {
+      "id": 72,
+      "question": "Türkiye'nin en kalabalık şehri hangisidir?",
+      "options": [
+        "Ankara",
+        "İzmir",
+        "İstanbul",
+        "Bursa"
+      ],
+      "correctAnswer": "İstanbul",
+      "explanation": "Türkiye'nin nüfusu en fazla olan şehri İstanbul'dur."
+    },
+    {
+      "id": 73,
+      "question": "Bir yerin çevresindeki yerlere göre konumuna ne denir?",
+      "options": [
+        "Mutlak konum",
+        "Yükselti",
+        "İklim",
+        "Göreceli konum"
+      ],
+      "correctAnswer": "Göreceli konum",
+      "explanation": "Bir yerin çevresindeki yerlere göre konumuna göreceli konum denir."
+    },
+    {
+      "id": 74,
+      "question": "Bir ilin göreceli konumunu anlatırken hangisinden yararlanabiliriz?",
+      "options": [
+        "Komşu illerinden",
+        "Sadece nüfusundan",
+        "Sadece plaka kodundan",
+        "Sadece telefon kodundan"
+      ],
+      "correctAnswer": "Komşu illerinden",
+      "explanation": "Komşu iller, denizler, dağlar, akarsular ve tarihî yerler göreceli konumu anlatır."
+    },
+    {
+      "id": 75,
+      "question": "Bir şehrin denize kıyısı olması hangi özelliğiyle ilgilidir?",
+      "options": [
+        "Nüfusuyla",
+        "Göreceli konumuyla",
+        "Plaka koduyla",
+        "Telefon alan koduyla"
+      ],
+      "correctAnswer": "Göreceli konumuyla",
+      "explanation": "Denizlere göre konumu, bir şehrin göreceli konum özelliklerindendir."
+    },
+    {
+      "id": 76,
+      "question": "Türkiye'nin kuzeyinde hangi deniz bulunur?",
+      "options": [
+        "Akdeniz",
+        "Ege Denizi",
+        "Karadeniz",
+        "Marmara Denizi"
+      ],
+      "correctAnswer": "Karadeniz",
+      "explanation": "Türkiye'nin kuzeyinde Karadeniz bulunur."
+    },
+    {
+      "id": 77,
+      "question": "Türkiye'nin güneyinde hangi deniz bulunur?",
+      "options": [
+        "Karadeniz",
+        "Marmara Denizi",
+        "Ege Denizi",
+        "Akdeniz"
+      ],
+      "correctAnswer": "Akdeniz",
+      "explanation": "Türkiye'nin güneyinde Akdeniz bulunur."
+    },
+    {
+      "id": 78,
+      "question": "Türkiye'nin batısında hangi deniz bulunur?",
+      "options": [
+        "Ege Denizi",
+        "Karadeniz",
+        "Akdeniz",
+        "Hazar Denizi"
+      ],
+      "correctAnswer": "Ege Denizi",
+      "explanation": "Türkiye'nin batısında Ege Denizi bulunur."
+    },
+    {
+      "id": 79,
+      "question": "Marmara Denizi hangi iki boğaz arasında yer alır?",
+      "options": [
+        "İstanbul ve Süveyş",
+        "İstanbul ve Çanakkale",
+        "Cebelitarık ve Çanakkale",
+        "Hürmüz ve İstanbul"
+      ],
+      "correctAnswer": "İstanbul ve Çanakkale",
+      "explanation": "Marmara Denizi, İstanbul Boğazı ile Çanakkale Boğazı arasındadır."
+    },
+    {
+      "id": 80,
+      "question": "İstanbul Boğazı hangi iki denizi birbirine bağlar?",
+      "options": [
+        "Karadeniz ve Marmara Denizi",
+        "Ege Denizi ve Akdeniz",
+        "Marmara Denizi ve Ege Denizi",
+        "Karadeniz ve Akdeniz"
+      ],
+      "correctAnswer": "Karadeniz ve Marmara Denizi",
+      "explanation": "İstanbul Boğazı, Karadeniz'i Marmara Denizi'ne bağlar."
+    },
+    {
+      "id": 81,
+      "question": "Türkiye'nin batısında kara komşumuz olan ülkeler hangileridir?",
+      "options": [
+        "İran ve Irak",
+        "Suriye ve Gürcistan",
+        "Ermenistan ve İran",
+        "Yunanistan ve Bulgaristan"
+      ],
+      "correctAnswer": "Yunanistan ve Bulgaristan",
+      "explanation": "Türkiye'nin batısında Yunanistan ve Bulgaristan bulunur."
+    },
+    {
+      "id": 82,
+      "question": "Türkiye'nin güneyinde kara komşularımız hangileridir?",
+      "options": [
+        "Suriye ve Irak",
+        "Yunanistan ve Bulgaristan",
+        "Gürcistan ve Ermenistan",
+        "İran ve Gürcistan"
+      ],
+      "correctAnswer": "Suriye ve Irak",
+      "explanation": "Türkiye'nin güneyinde Suriye ve Irak ile kara sınırımız vardır."
+    },
+    {
+      "id": 83,
+      "question": "Türkiye'nin doğusunda bulunan komşularımızdan biri hangisidir?",
+      "options": [
+        "Yunanistan",
+        "İran",
+        "Bulgaristan",
+        "Mısır"
+      ],
+      "correctAnswer": "İran",
+      "explanation": "İran, Türkiye'nin doğu komşularındandır."
+    },
+    {
+      "id": 84,
+      "question": "Türkiye'nin kuzeydoğusunda hangi komşu ülke bulunur?",
+      "options": [
+        "Irak",
+        "Suriye",
+        "Gürcistan",
+        "Yunanistan"
+      ],
+      "correctAnswer": "Gürcistan",
+      "explanation": "Gürcistan, Türkiye'nin kuzeydoğu komşularındandır."
+    },
+    {
+      "id": 85,
+      "question": "Türkiye ile Azerbaycan arasındaki kara bağlantısı hangi bölge üzerinden sağlanır?",
+      "options": [
+        "Kıbrıs",
+        "Trakya",
+        "Hatay",
+        "Nahçıvan"
+      ],
+      "correctAnswer": "Nahçıvan",
+      "explanation": "Türkiye ile Azerbaycan arasında Nahçıvan üzerinden kısa bir kara sınırı bulunur."
+    },
+    {
+      "id": 86,
+      "question": "Marmara Denizi kıyısında bulunan şehirlerimizden biri hangisidir?",
+      "options": [
+        "Bursa",
+        "Konya",
+        "Erzurum",
+        "Nevşehir"
+      ],
+      "correctAnswer": "Bursa",
+      "explanation": "Bursa, Marmara Denizi'ne kıyısı bulunan illerimiz arasındadır."
+    },
+    {
+      "id": 87,
+      "question": "İstanbul hangi iki kıta üzerinde yer alır?",
+      "options": [
+        "Avrupa ve Afrika",
+        "Asya ve Avrupa",
+        "Asya ve Afrika",
+        "Avrupa ve Amerika"
+      ],
+      "correctAnswer": "Asya ve Avrupa",
+      "explanation": "İstanbul, Asya ve Avrupa kıtaları üzerinde yer alır."
+    },
+    {
+      "id": 88,
+      "question": "Türkiye hangi iki kıta arasında köprü konumundadır?",
+      "options": [
+        "Afrika ve Amerika",
+        "Avrupa ve Amerika",
+        "Asya ve Avrupa",
+        "Asya ve Afrika"
+      ],
+      "correctAnswer": "Asya ve Avrupa",
+      "explanation": "Türkiye, Asya ile Avrupa arasında önemli bir geçiş konumundadır."
+    },
+    {
+      "id": 89,
+      "question": "Türkiye'nin üç tarafının denizlerle çevrili olması hangi özelliğini artırır?",
+      "options": [
+        "Çöl alanlarını",
+        "Buzul sayısını",
+        "Volkan sayısını",
+        "Deniz ulaşımı ve kıyı faaliyetlerini"
+      ],
+      "correctAnswer": "Deniz ulaşımı ve kıyı faaliyetlerini",
+      "explanation": "Denizlerle çevrili olmak ulaşım, balıkçılık ve turizm gibi faaliyetleri etkiler."
+    },
+    {
+      "id": 90,
+      "question": "Türkiye'nin en uzun kara sınırı hangi komşu ülkeyledir?",
+      "options": [
+        "Suriye",
+        "Yunanistan",
+        "Gürcistan",
+        "İran"
+      ],
+      "correctAnswer": "Suriye",
+      "explanation": "Türkiye'nin en uzun kara sınırı Suriye iledir."
+    },
+    {
+      "id": 91,
+      "question": "Türkiye ile Yunanistan arasında doğal sınır oluşturan akarsuyun adı nedir?",
+      "options": [
+        "Meriç Nehri",
+        "Kızılırmak",
+        "Sakarya Nehri",
+        "Gediz Nehri"
+      ],
+      "correctAnswer": "Meriç Nehri",
+      "explanation": "Meriç Nehri, Türkiye ile Yunanistan arasındaki sınırın bir bölümünü oluşturur."
+    },
+    {
+      "id": 92,
+      "question": "Türkiye'nin doğusunda bulunan komşu ülkelerden biri hangisidir?",
+      "options": [
+        "Yunanistan",
+        "Bulgaristan",
+        "Ermenistan",
+        "Mısır"
+      ],
+      "correctAnswer": "Ermenistan",
+      "explanation": "Ermenistan, Türkiye'nin doğu komşularındandır."
+    },
+    {
+      "id": 93,
+      "question": "Karadeniz kıyısında bulunan şehirlerimizden biri hangisidir?",
+      "options": [
+        "Antalya",
+        "Muğla",
+        "Mersin",
+        "Trabzon"
+      ],
+      "correctAnswer": "Trabzon",
+      "explanation": "Trabzon, Karadeniz kıyısında yer alır."
+    },
+    {
+      "id": 94,
+      "question": "Ege Denizi kıyısında bulunan şehrimiz hangisidir?",
+      "options": [
+        "İzmir",
+        "Samsun",
+        "Rize",
+        "Trabzon"
+      ],
+      "correctAnswer": "İzmir",
+      "explanation": "İzmir, Ege Denizi kıyısındaki önemli şehirlerimizdendir."
+    },
+    {
+      "id": 95,
+      "question": "Akdeniz kıyısında bulunan şehrimiz hangisidir?",
+      "options": [
+        "Bolu",
+        "Antalya",
+        "Kars",
+        "Sivas"
+      ],
+      "correctAnswer": "Antalya",
+      "explanation": "Antalya, Akdeniz kıyısında bulunur."
+    },
+    {
+      "id": 96,
+      "question": "Türkiye'nin en doğusunda yer alan illerimizden biri hangisidir?",
+      "options": [
+        "Iğdır",
+        "Edirne",
+        "Çanakkale",
+        "Tekirdağ"
+      ],
+      "correctAnswer": "Iğdır",
+      "explanation": "Iğdır, Türkiye'nin doğusunda, Ermenistan, Azerbaycan'a bağlı Nahçıvan ve İran sınırlarına yakın konumdadır."
+    },
+    {
+      "id": 97,
+      "question": "Türkiye'nin en batıdaki kara noktası hangi ilimizdedir?",
+      "options": [
+        "Çanakkale",
+        "Hakkâri",
+        "Artvin",
+        "Şanlıurfa"
+      ],
+      "correctAnswer": "Çanakkale",
+      "explanation": "Türkiye'nin Avrupa yakasındaki en batı noktası Gökçeada çevresinde, Çanakkale il sınırları içindedir."
+    },
+    {
+      "id": 98,
+      "question": "Türkiye'nin çevresindeki denizleri bilmek neden önemlidir?",
+      "options": [
+        "Göreceli konumunu anlamamıza yardımcı olur",
+        "Ülkenin plaka kodunu buldurur",
+        "Nüfusu doğrudan gösterir",
+        "Dağların yaşını belirler"
+      ],
+      "correctAnswer": "Göreceli konumunu anlamamıza yardımcı olur",
+      "explanation": "Denizlerin yönünü ve konumunu bilmek Türkiye'nin göreceli konumunu anlamayı sağlar."
+    },
+    {
+      "id": 99,
+      "question": "Bir şehrin limana sahip olması hangi faaliyetleri geliştirebilir?",
+      "options": [
+        "Kayak ve kış sporlarını",
+        "Deniz ticareti ve ulaşımını",
+        "Çöl tarımını",
+        "Buzul turizmini"
+      ],
+      "correctAnswer": "Deniz ticareti ve ulaşımını",
+      "explanation": "Limanlar deniz ticaretini ve ulaşımı kolaylaştırır."
+    },
+    {
+      "id": 100,
+      "question": "Bir yerin çevresindeki dağ, ova, deniz ve komşu illerini bilmek neyi anlatır?",
+      "options": [
+        "Sadece hava durumunu",
+        "Sadece nüfusunu",
+        "Göreceli konumunu",
+        "Sadece plaka kodunu"
+      ],
+      "correctAnswer": "Göreceli konumunu",
+      "explanation": "Çevresindeki doğal ve beşerî özellikler bir yerin göreceli konumunu açıklar."
+    }
+  ]
+}
