@@ -2,26 +2,382 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#087f72">
 <title>Fen Bilimleri | Öğrenme Maceraları</title>
+
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#edfff7;color:#30334a}
-header{background:linear-gradient(135deg,#38b982,#168568);color:white;text-align:center;padding:42px 15px;border-radius:0 0 30px 30px}
-.icon{font-size:55px}h1{margin:8px;font-size:34px}main{max-width:850px;margin:25px auto;padding:0 16px}
-.back{display:inline-block;background:white;padding:12px 18px;border-radius:12px;color:#168568;text-decoration:none;font-weight:bold}
-h2{text-align:center;margin:30px 0 8px}.sub{text-align:center;color:#777}
-.card{background:white;padding:22px;border-radius:18px;margin:17px 0;box-shadow:0 5px 15px #0000000c;border-left:6px solid #32ad7c}
-.card h3{margin:0 0 8px}.soon{display:inline-block;background:#e2f8ed;color:#168568;padding:7px 12px;border-radius:20px;font-size:13px}
-footer{text-align:center;color:#888;padding:25px}
-</style></head>
+*{box-sizing:border-box}
+
+:root{
+ --green:#087f72;
+ --dark:#07594f;
+ --light:#eafff7;
+ --text:#273b45;
+}
+
+body{
+ margin:0;
+ font-family:Arial,Helvetica,sans-serif;
+ background:linear-gradient(180deg,#e9fff5,#f5fbff);
+ color:var(--text);
+ min-height:100vh;
+}
+
+header{
+ position:relative;
+ overflow:hidden;
+ background:linear-gradient(135deg,#10a989,#087367);
+ color:white;
+ text-align:center;
+ padding:48px 15px 55px;
+ border-radius:0 0 35px 35px;
+}
+
+header:before,header:after{
+ content:"";
+ position:absolute;
+ border:2px solid #ffffff20;
+ border-radius:50%;
+}
+
+header:before{
+ width:230px;height:230px;
+ top:-130px;left:-60px;
+}
+
+header:after{
+ width:280px;height:280px;
+ bottom:-210px;right:-50px;
+}
+
+.header-content{position:relative;z-index:1}
+
+.icon{
+ font-size:62px;
+ margin-bottom:8px;
+}
+
+h1{
+ margin:5px 0 10px;
+ font-size:clamp(25px,5vw,38px);
+}
+
+header p{
+ margin:0;
+ font-size:16px;
+ opacity:.95;
+}
+
+main{
+ max-width:1050px;
+ margin:25px auto 45px;
+ padding:0 18px;
+}
+
+.back{
+ display:inline-flex;
+ align-items:center;
+ gap:8px;
+ background:white;
+ padding:12px 18px;
+ border-radius:13px;
+ color:var(--green);
+ text-decoration:none;
+ font-weight:bold;
+ box-shadow:0 3px 12px #0000000b;
+ transition:.2s;
+}
+
+.back:hover{transform:translateX(-3px)}
+
+.intro{
+ text-align:center;
+ margin:35px 0 28px;
+}
+
+.intro h2{
+ font-size:27px;
+ margin:0 0 10px;
+ color:#145b53;
+}
+
+.intro p{
+ color:#71818a;
+ margin:0;
+ line-height:1.6;
+}
+
+.cards{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:22px;
+}
+
+.card{
+ --accent:#12a88a;
+ --soft:#e4fff4;
+ position:relative;
+ display:flex;
+ flex-direction:column;
+ background:white;
+ border-radius:23px;
+ overflow:hidden;
+ text-decoration:none;
+ color:inherit;
+ box-shadow:0 7px 24px #164b4210;
+ border:1px solid #e8f2ef;
+ transition:transform .25s,box-shadow .25s;
+ min-width:0;
+}
+
+.card:nth-child(2){
+ --accent:#e99b28;
+ --soft:#fff4df;
+}
+
+.card:nth-child(3){
+ --accent:#8061d8;
+ --soft:#f0eaff;
+}
+
+.card:hover{
+ transform:translateY(-7px);
+ box-shadow:0 14px 30px #164b4220;
+}
+
+.card-top{
+ height:145px;
+ background:var(--soft);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ position:relative;
+ overflow:hidden;
+}
+
+.card-top:before,.card-top:after{
+ content:"";
+ position:absolute;
+ border:2px solid var(--accent);
+ opacity:.12;
+ border-radius:50%;
+}
+
+.card-top:before{
+ width:180px;height:180px;
+}
+
+.card-top:after{
+ width:230px;height:230px;
+}
+
+.illustration{
+ font-size:76px;
+ position:relative;
+ z-index:1;
+ filter:drop-shadow(0 5px 5px #00000012);
+}
+
+.card-content{
+ padding:22px;
+ display:flex;
+ flex-direction:column;
+ flex:1;
+}
+
+.number{
+ color:var(--accent);
+ font-size:12px;
+ font-weight:bold;
+ letter-spacing:1px;
+ margin-bottom:9px;
+}
+
+.card h3{
+ margin:0 0 10px;
+ font-size:20px;
+ line-height:1.3;
+}
+
+.card p{
+ color:#71818a;
+ line-height:1.6;
+ font-size:14px;
+ margin:0 0 18px;
+ flex:1;
+}
+
+.unit{
+ display:inline-block;
+ align-self:flex-start;
+ background:var(--soft);
+ color:var(--accent);
+ padding:7px 11px;
+ border-radius:20px;
+ font-size:12px;
+ font-weight:bold;
+ margin-bottom:18px;
+}
+
+.start{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:var(--accent);
+ color:white;
+ padding:12px 15px;
+ border-radius:12px;
+ font-weight:bold;
+ font-size:14px;
+}
+
+.arrow{font-size:20px;transition:.2s}
+.card:hover .arrow{transform:translateX(5px)}
+
+.bottom-note{
+ background:white;
+ border:1px solid #e6f0ed;
+ border-radius:18px;
+ padding:20px;
+ margin-top:30px;
+ text-align:center;
+ color:#71818a;
+ line-height:1.6;
+ font-size:14px;
+}
+
+.bottom-note strong{color:var(--green)}
+
+footer{
+ text-align:center;
+ color:#8a9a9d;
+ padding:25px 15px;
+ font-size:13px;
+}
+
+@media(max-width:800px){
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:540px){
+ header{padding:35px 15px 42px}
+ .icon{font-size:52px}
+ main{padding:0 13px}
+ .intro{margin:28px 0 22px}
+ .intro h2{font-size:23px}
+ .cards{grid-template-columns:1fr;gap:17px}
+ .card{
+  display:grid;
+  grid-template-columns:105px minmax(0,1fr);
+  min-height:175px;
+ }
+ .card-top{height:100%;min-height:175px}
+ .illustration{font-size:53px}
+ .card-content{padding:16px 14px}
+ .card h3{font-size:17px}
+ .card p{font-size:13px;margin-bottom:12px}
+ .unit{margin-bottom:12px}
+ .start{padding:10px 12px;font-size:13px}
+}
+</style>
+</head>
+
 <body>
-<header><div class="icon">🔬</div><h1>Fen Bilimleri Laboratuvarı</h1><p>Merak et, araştır, keşfet!</p></header>
+
+<header>
+ <div class="header-content">
+  <div class="icon">🔬</div>
+  <h1>Fen Bilimleri Laboratuvarı</h1>
+  <p>Merak et, araştır, keşfet ve öğren!</p>
+ </div>
+</header>
+
 <main>
+
 <a class="back" href="index.html">← Ana Sayfaya Dön</a>
-<h2>🧪 Bilim Maceraları</h2><p class="sub">5. sınıf fen bilimleri etkinlikleri</p>
-<div class="card"><h3>🌍 Güneş, Dünya ve Ay</h3><p>Uzayı ve gök cisimlerini keşfet!</p><span class="soon">Yeni oyun yakında!</span></div>
-<div class="card"><h3>💧 Maddenin Doğası</h3><p>Maddeleri ve özelliklerini öğren!</p><span class="soon">Yeni oyun yakında!</span></div>
-<div class="card"><h3>⚡ Işık ve Ses</h3><p>Işığın ve sesin gizemlerini araştır!</p><span class="soon">Yeni oyun yakında!</span></div>
-<div class="card"><h3>🌱 Canlılar Dünyası</h3><p>Canlıları ve yaşam alanlarını tanı!</p><span class="soon">Yeni oyun yakında!</span></div>
-</main><footer>Öğrenme Maceraları • Fen Bilimleri</footer>
-</body></html>
+
+<section class="intro">
+ <h2>🧪 Bilim Maceraları</h2>
+ <p>Bilimin gizemli dünyasına yolculuk başlıyor!<br>
+ 5. sınıf fen bilimleri konularını maceralarla keşfet.</p>
+</section>
+
+<section class="cards">
+
+<!-- MACERA 1 -->
+<a class="card"
+ href="fen/gokyuzunun-pesinde.html"
+ data-json="fen/gokyuzunun-pesinde.json">
+
+ <div class="card-top">
+  <div class="illustration">🌍</div>
+ </div>
+
+ <div class="card-content">
+  <div class="number">MACERA 01</div>
+  <h3>Gökyüzünün Peşinde</h3>
+  <p>Güneş, Dünya ve Ay'ın sırlarını keşfet. Uzayın büyüleyici dünyasına yolculuk yap!</p>
+  <span class="unit">Gökyüzündeki Komşularımız ve Biz</span>
+  <div class="start">
+   Maceraya Başla <span class="arrow">➜</span>
+  </div>
+ </div>
+</a>
+
+<!-- MACERA 2 -->
+<a class="card"
+ href="fen/kuvvetin-gizemli-dunyasi.html"
+ data-json="fen/kuvvetin-gizemli-dunyasi.json">
+
+ <div class="card-top">
+  <div class="illustration">🧲</div>
+ </div>
+
+ <div class="card-content">
+  <div class="number">MACERA 02</div>
+  <h3>Kuvvetin Gizemli Dünyası</h3>
+  <p>İtme, çekme, sürtünme ve kuvvetin etkilerini keşfet. Bilimin gücünü öğren!</p>
+  <span class="unit">Kuvveti Tanıyalım</span>
+  <div class="start">
+   Maceraya Başla <span class="arrow">➜</span>
+  </div>
+ </div>
+</a>
+
+<!-- MACERA 3 -->
+<a class="card"
+ href="fen/hucrenin-derinliklerinde.html"
+ data-json="fen/hucrenin-derinliklerinde.json">
+
+ <div class="card-top">
+  <div class="illustration">🔬</div>
+ </div>
+
+ <div class="card-content">
+  <div class="number">MACERA 03</div>
+  <h3>Hücrenin Derinliklerinde</h3>
+  <p>Canlıların yapı taşlarını tanı. Hücrelerin ve canlıların gizemli dünyasına gir!</p>
+  <span class="unit">Canlıların Yapısına Yolculuk</span>
+  <div class="start">
+   Maceraya Başla <span class="arrow">➜</span>
+  </div>
+ </div>
+</a>
+
+</section>
+
+<div class="bottom-note">
+ <strong>🌟 Her macera yeni bir keşif!</strong><br>
+ Bilgini kullan, soruları çöz ve bilim yolculuğunda ilerle.
+</div>
+
+</main>
+
+<footer>
+ Öğrenme Maceraları • Fen Bilimleri
+</footer>
+
+</body>
+</html>
