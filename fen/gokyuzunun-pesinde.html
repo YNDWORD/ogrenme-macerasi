@@ -1,1 +1,279 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087f67">
+<title>Gökyüzünün Peşinde | Fen Bilimleri Macerası</title>
+<style>
+:root{--green:#087f67;--deep:#075b50;--mint:#e8f8f2;--yellow:#ffd166;--ink:#173b38;--muted:#617b77;--paper:#fff;--line:#dcebe6;--red:#c94b55;--shadow:0 14px 40px rgba(14,77,65,.12)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:radial-gradient(circle at 8% 8%,#d9f6eb 0,transparent 28%),linear-gradient(145deg,#f2fbf7,#edf5ff);padding:22px 14px 40px}
+button{font:inherit;cursor:pointer;border:0}button:focus-visible,a:focus-visible{outline:3px solid #f2a900;outline-offset:3px}
+.wrap{width:min(780px,100%);margin:auto}.back{display:inline-flex;align-items:center;gap:7px;color:var(--deep);text-decoration:none;font-weight:750;margin:2px 0 14px}
+.brand{display:flex;align-items:center;gap:13px;margin-bottom:16px}.brand-icon{width:54px;height:54px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#0c9b7b,#075b50);font-size:29px;box-shadow:0 8px 20px #087f6733}.brand small{display:block;color:var(--muted);font-weight:700;letter-spacing:.08em;text-transform:uppercase}.brand h1{font-size:clamp(23px,5vw,34px);line-height:1.1;margin:3px 0 0;color:var(--deep)}
+.panel{background:var(--paper);border:1px solid #e4f0eb;border-radius:25px;padding:clamp(20px,5vw,34px);box-shadow:var(--shadow)}.hidden{display:none!important}
+.hero{position:relative;overflow:hidden;text-align:center;padding:25px 18px 23px;border-radius:21px;background:linear-gradient(130deg,#087f67,#0b9c82 62%,#55c7a1);color:white;margin-bottom:22px}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff30;border-radius:50%;width:170px;height:170px}.hero:before{left:-80px;top:-100px}.hero:after{right:-85px;bottom:-120px}.hero .planet{font-size:48px;line-height:1.2;filter:drop-shadow(0 5px 5px #064c3d55)}.hero h2{margin:8px 0 7px;font-size:clamp(24px,5vw,32px)}.hero p{margin:0 auto;max-width:520px;line-height:1.55;color:#e8fff7}
+.info-row{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:17px 0}.chip{background:#eff9f5;color:#176b5c;border:1px solid #d9eee6;padding:8px 12px;border-radius:999px;font-size:13px;font-weight:750}
+.primary,.secondary,.gold,.danger{width:100%;padding:15px 18px;border-radius:14px;font-weight:800;transition:transform .15s,filter .15s}.primary{background:var(--green);color:white;box-shadow:0 7px 16px #087f6730}.primary:hover,.gold:hover,.secondary:hover,.danger:hover{filter:brightness(.97);transform:translateY(-1px)}.secondary{background:#eef6f3;color:var(--deep);margin-top:10px}.gold{background:var(--yellow);color:#5c4210;margin-top:10px}.danger{background:#fff0f0;color:#a5333d;margin-top:10px}
+.note{font-size:13px;color:var(--muted);text-align:center;line-height:1.55;margin:15px 0 0}
+.topline{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:15px}.stat{background:#eff8f4;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:800;color:var(--deep)}
+.progress{height:10px;border-radius:20px;background:#e8f0ed;overflow:hidden;margin:8px 0 7px}.progress>div{height:100%;width:0;background:linear-gradient(90deg,#0a9679,#75d5a7);border-radius:20px;transition:width .25s}
+.count{text-align:center;color:var(--muted);font-size:13px;font-weight:750;margin:11px 0 18px}.question{font-size:clamp(19px,3.5vw,24px);font-weight:800;line-height:1.45;margin:0 0 17px;white-space:pre-wrap}.visual{margin:0 auto 17px;padding:12px;background:#f7fbf9;border:1px solid var(--line);border-radius:15px;text-align:center;overflow:auto}.visual svg{max-width:100%;height:auto;max-height:280px}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:11px}.answer{display:flex;align-items:flex-start;gap:11px;text-align:left;min-height:66px;padding:13px;border:2px solid #e3eee9;border-radius:15px;background:white;color:var(--ink);font-weight:700;line-height:1.4}.answer:hover:not(:disabled){border-color:#71bda7;background:#f5fcf8}.letter{flex:0 0 30px;height:30px;border-radius:10px;display:grid;place-items:center;background:#eaf6f1;color:var(--deep);font-weight:900}.answer.correct{border-color:#2aab79;background:#edfbf4}.answer.wrong{border-color:#e27b82;background:#fff3f3}.answer:disabled{cursor:default}
+.feedback{margin-top:15px;padding:14px 16px;border-radius:14px;line-height:1.5;background:#f0f8f4;border:1px solid #d9eee4}.feedback.bad{background:#fff5f4;border-color:#f2d7d5}.feedback strong{display:block;margin-bottom:4px}
+.quiz-actions{display:flex;gap:10px;margin-top:16px}.quiz-actions button{flex:1}
+.score{font-size:clamp(52px,12vw,76px);font-weight:900;text-align:center;color:var(--green);line-height:1.1;margin:12px 0 2px}.center{text-align:center}.subtle{color:var(--muted);line-height:1.55}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.result-cell{background:#f0f8f4;border-radius:14px;padding:13px 8px;text-align:center}.result-cell b{display:block;font-size:23px;color:var(--deep)}.result-cell span{font-size:12px;color:var(--muted);font-weight:700}
+.wrong-item{padding:16px 0;border-bottom:1px solid var(--line)}.wrong-item:last-child{border:0}.wrong-q{font-weight:800;line-height:1.45}.wrong-answer{margin-top:8px;color:#16724f;font-weight:750}.wrong-exp{margin-top:5px;color:var(--muted);line-height:1.5;font-size:14px}
+.status{padding:12px 14px;border-radius:13px;background:#f1f8f5;color:#32685c;font-size:13px;line-height:1.5;margin:14px 0}
+footer{text-align:center;color:#829792;font-size:12px;margin:18px 0 0}
+@media(max-width:540px){body{padding:13px 10px 28px}.panel{border-radius:20px;padding:18px 15px}.answers{grid-template-columns:1fr}.answer{min-height:56px}.quiz-actions{flex-direction:column}.quiz-actions button{width:100%}.brand-icon{width:47px;height:47px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../fen-bilimleri.html">← Fen Bilimleri maceralarına dön</a>
+  <div class="brand"><div class="brand-icon">🔭</div><div><small>5. Sınıf · Fen Bilimleri</small><h1>Gökyüzünün Peşinde</h1></div></div>
 
+  <main>
+    <section id="introScreen" class="panel">
+      <div class="hero"><div class="planet">🌞 🌍 🌙</div><h2>Gökyüzünü keşfetmeye hazır mısın?</h2><p>Güneş’in, Dünya’nın ve Ay’ın sırlarını çöz. Bilgini kullan, gözlem yap ve uzay kaşifi ol!</p></div>
+      <div class="info-row"><span class="chip">🚀 Her macerada 20 soru</span><span class="chip">⭐ Puan ve başarı</span><span class="chip">🧠 Farklı soru türleri</span></div>
+      <p class="center subtle">Her yeni macerada soru havuzundan daha önce çözmediğin sorular seçilir. Yanlışlarını macera sonunda inceleyebilirsin.</p>
+      <div id="loadStatus" class="status">Soru hazinesi hazırlanıyor…</div>
+      <button id="startButton" class="primary" disabled>MACERAYA BAŞLA 🚀</button>
+      <p class="note" id="poolStatus">Soru havuzu yükleniyor.</p>
+    </section>
+
+    <section id="quizScreen" class="panel hidden">
+      <div class="topline"><span class="stat">🌌 Gökyüzünün Peşinde</span><span class="stat">⭐ <b id="scoreNow">0</b> puan</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="count" id="questionCount">1 / 20. Soru</div>
+      <div id="questionText" class="question"></div>
+      <div id="visualBox" class="visual hidden"></div>
+      <div id="answerButtons" class="answers"></div>
+      <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+      <div class="quiz-actions"><button id="exitButton" class="secondary">Macera menüsüne dön</button><button id="nextButton" class="gold hidden">Sonraki soru →</button></div>
+    </section>
+
+    <section id="resultScreen" class="panel hidden">
+      <div class="hero"><div class="planet">🏆✨</div><h2>Macera tamamlandı!</h2><p id="resultMessage">Harika bir keşif yaptın.</p></div>
+      <div class="score" id="finalScore">0</div><div class="center subtle">TOPLAM PUAN</div>
+      <div class="result-grid"><div class="result-cell"><b id="correctCount">0</b><span>Doğru</span></div><div class="result-cell"><b id="wrongCount">0</b><span>Yanlış</span></div><div class="result-cell"><b id="successRate">%0</b><span>Başarı</span></div></div>
+      <div id="remainingNote" class="status"></div>
+      <button id="reviewButton" class="primary">Yanlışlarıma dön 🔎</button>
+      <button id="newAdventureButton" class="gold">Yeni maceraya başla 🚀</button>
+      <button id="homeButton" class="secondary">Fen Bilimleri maceralarına dön</button>
+    </section>
+
+    <section id="reviewScreen" class="panel hidden">
+      <div class="hero"><div class="planet">🔎📘</div><h2>Yanlışlarını öğren!</h2><p>Her sorunun doğru cevabını ve açıklamasını incele.</p></div>
+      <div id="wrongList"></div>
+      <button id="backResultButton" class="primary">Sonuç ekranına dön</button>
+      <button id="reviewNewButton" class="gold">Yeni maceraya başla 🚀</button>
+    </section>
+  </main>
+  <footer>Öğrenme Maceraları · Merak et, keşfet, öğren! 🌠</footer>
+</div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const TOTAL_PER_GAME = 20;
+const STORAGE_KEY = "ogrenmeMacerasi_fen_gokyuzunun_pesinde_used_v1";
+let bank = [];
+let usedIds = new Set();
+let gameQuestions = [];
+let wrongQuestions = [];
+let questionIndex = 0;
+let score = 0;
+let answered = false;
+let correctCount = 0;
+
+function showScreen(id) {
+  ["introScreen","quizScreen","resultScreen","reviewScreen"].forEach(screen => $(screen).classList.toggle("hidden", screen !== id));
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function shuffle(items) {
+  const a = [...items];
+  for (let i=a.length-1;i>0;i--) { const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+function loadUsedIds() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    usedIds = new Set(Array.isArray(saved) ? saved : []);
+  } catch (_) { usedIds = new Set(); }
+}
+function saveUsedIds() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...usedIds])); }
+  catch (_) { $("poolStatus").textContent = "Tarayıcı bu cihazda ilerlemeyi kaydedemedi. Bu oturumda tekrarları önlemeye devam edeceğiz."; }
+}
+function normalizeQuestion(q) {
+  if (!q || typeof q.id !== "string" || typeof q.q !== "string" || !Array.isArray(q.a) || q.a.length !== 4 || !Number.isInteger(q.c) || q.c<0 || q.c>3) return false;
+  return q.a.every(x => typeof x === "string") && typeof q.d === "string";
+}
+async function loadBank() {
+  try {
+    const response = await fetch("./gokyuzunun-pesinde.json", {cache:"no-store"});
+    if (!response.ok) throw new Error("JSON dosyası yüklenemedi (HTTP " + response.status + ").");
+    const data = await response.json();
+    if (!data || !Array.isArray(data.questions)) throw new Error("JSON içinde questions listesi bulunamadı.");
+    const valid = data.questions.filter(normalizeQuestion);
+    const ids = new Set(valid.map(q=>q.id));
+    bank = valid.filter((q,i)=>valid.findIndex(x=>x.id===q.id)===i);
+    if (bank.length < TOTAL_PER_GAME) throw new Error("Geçerli soru sayısı 20'den az.");
+    loadUsedIds();
+    // Havuz sürümü değişmişse artık bulunmayan kimlikleri temizle.
+    const bankIds = new Set(bank.map(q=>q.id));
+    usedIds = new Set([...usedIds].filter(id=>bankIds.has(id)));
+    saveUsedIds();
+    $("loadStatus").textContent = "✨ " + bank.length + " soruluk soru hazinesi hazır!";
+    $("loadStatus").style.background = "#eaf8f0";
+    updatePoolStatus();
+    $("startButton").disabled = false;
+  } catch (error) {
+    $("loadStatus").textContent = "Soru dosyası açılamadı: " + error.message + " HTML ve JSON dosyalarının aynı klasörde olduğundan emin ol.";
+    $("loadStatus").style.background = "#fff1ef";
+    $("poolStatus").textContent = "Dosyaları GitHub Pages üzerinden veya yerel bir web sunucusunda açmalısın. file:// üzerinden fetch çalışmayabilir.";
+  }
+}
+function updatePoolStatus() {
+  const remaining = bank.length - usedIds.size;
+  $("poolStatus").textContent = remaining
+    ? "Henüz çözmediğin " + remaining + " farklı soru var. Sorular tekrar etmeden sırayla karşına çıkar."
+    : "Tebrikler! 1000 sorunun tamamını çözdün. Yeni turda havuz yeniden karıştırılacak.";
+}
+function startAdventure() {
+  if (!bank.length) return;
+  let available = bank.filter(q=>!usedIds.has(q.id));
+  if (available.length < TOTAL_PER_GAME) {
+    // Havuzun son bölümünde kalan soruların tamamını bitir; ancak 20'den az kalmışsa yeni turu başlat.
+    if (available.length === 0) {
+      usedIds.clear();
+      saveUsedIds();
+      available = [...bank];
+    } else if (available.length < TOTAL_PER_GAME) {
+      // Son kısımda önce kalan soruların tamamı kullanılır; aynı macerada soru tekrarı yapılmaz.
+    }
+  }
+  gameQuestions = shuffle(available).slice(0, Math.min(TOTAL_PER_GAME, available.length)).map(q=>({...q}));
+  questionIndex = 0; score = 0; correctCount = 0; wrongQuestions = [];
+  $("scoreNow").textContent = "0";
+  showScreen("quizScreen");
+  renderQuestion();
+}
+function renderQuestion() {
+  const q = gameQuestions[questionIndex];
+  answered = false;
+  $("questionCount").textContent = (questionIndex+1) + " / " + gameQuestions.length + ". Soru";
+  $("progressBar").style.width = ((questionIndex)/gameQuestions.length*100) + "%";
+  $("questionText").textContent = q.q;
+  $("feedback").classList.add("hidden");
+  $("nextButton").classList.add("hidden");
+  const visual = $("visualBox");
+  visual.innerHTML = "";
+  if (q.v && typeof q.v === "string" && q.v.trim().startsWith("<svg")) {
+    visual.innerHTML = q.v;
+    visual.classList.remove("hidden");
+  } else visual.classList.add("hidden");
+  // Doğru yanıtın konumu her testte A-D arasında eşit sayıda dağıtılır.
+  const targetPositions = shuffle(Array.from({length:gameQuestions.length},(_,i)=>i%4));
+  const target = targetPositions[questionIndex];
+  const options = q.a.map((text,index)=>({text,correct:index===q.c}));
+  const correct = options.find(o=>o.correct);
+  const distractors = shuffle(options.filter(o=>!o.correct));
+  distractors.splice(target,0,correct);
+  const container = $("answerButtons");
+  container.innerHTML = "";
+  distractors.forEach((option,index)=>{
+    const button = document.createElement("button");
+    button.className = "answer";
+    const letter = document.createElement("span"); letter.className="letter"; letter.textContent=String.fromCharCode(65+index);
+    const label = document.createElement("span"); label.textContent=option.text;
+    button.append(letter,label);
+    button.addEventListener("click",()=>chooseAnswer(button,option,distractors));
+    container.appendChild(button);
+  });
+}
+function chooseAnswer(button, selected, options) {
+  if (answered) return;
+  answered = true;
+  const q = gameQuestions[questionIndex];
+  usedIds.add(q.id);
+  saveUsedIds();
+  const buttons = [...$("answerButtons").querySelectorAll("button")];
+  const correctOption = options.find(o=>o.correct);
+  buttons.forEach((b,i)=>{
+    b.disabled=true;
+    if (options[i].correct) b.classList.add("correct");
+  });
+  if (selected.correct) {
+    score += 5; correctCount++;
+    button.classList.add("correct");
+    $("feedback").className="feedback";
+    $("feedback").innerHTML="<strong>Harika! Doğru cevap. ⭐</strong>"+escapeHtml(q.d);
+  } else {
+    button.classList.add("wrong");
+    $("feedback").className="feedback bad";
+    $("feedback").innerHTML="<strong>Bu kez olmadı. Doğru cevabı birlikte öğrenelim.</strong><b>Doğru cevap: "+escapeHtml(correctOption.text)+"</b><div>"+escapeHtml(q.d)+"</div>";
+    wrongQuestions.push(q);
+  }
+  $("feedback").classList.remove("hidden");
+  $("scoreNow").textContent=String(score);
+  $("nextButton").textContent=questionIndex===gameQuestions.length-1?"Sonuçları gör 🏆":"Sonraki soru →";
+  $("nextButton").classList.remove("hidden");
+}
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+}
+function nextQuestion() {
+  if (!answered) return;
+  questionIndex++;
+  if (questionIndex<gameQuestions.length) renderQuestion();
+  else showResult();
+}
+function showResult() {
+  const total=gameQuestions.length;
+  const percent=Math.round(correctCount/total*100);
+  $("progressBar").style.width="100%";
+  $("finalScore").textContent=score;
+  $("correctCount").textContent=correctCount;
+  $("wrongCount").textContent=wrongQuestions.length;
+  $("successRate").textContent="%"+percent;
+  $("resultMessage").textContent=percent>=90?"Muhteşem! Gerçek bir gökyüzü kaşifisin! 🌟":percent>=70?"Çok güzel ilerliyorsun. Keşfetmeye devam! 🚀":percent>=50?"Güzel bir başlangıç! Yanlışlarını inceleyerek güçlenebilirsin.":"Her deneme yeni bir öğrenme fırsatı. Pes etme, kaşif!";
+  const remaining=bank.length-usedIds.size;
+  $("remainingNote").textContent=remaining>0
+    ? "Sırada "+remaining+" farklı soru daha var. Yeni maceranda bu testte çözdüklerin tekrar gelmeyecek."
+    : "Bu soru havuzundaki bütün soruları tamamladın. Bir sonraki macerada yeni tur başlayacak.";
+  $("reviewButton").textContent=wrongQuestions.length?"Yanlışlarıma dön ("+wrongQuestions.length+") 🔎":"Hepsi doğru! Cevaplarını gözden geçir";
+  showScreen("resultScreen");
+}
+function showReview() {
+  const list=$("wrongList"); list.innerHTML="";
+  if (!wrongQuestions.length) {
+    const p=document.createElement("p"); p.className="center subtle"; p.textContent="Harika! Bu macerada bütün soruları doğru cevapladın. 🎉"; list.appendChild(p);
+  } else {
+    wrongQuestions.forEach((q,index)=>{
+      const item=document.createElement("article"); item.className="wrong-item";
+      const title=document.createElement("div"); title.className="wrong-q"; title.textContent=(index+1)+". "+q.q;
+      const answer=document.createElement("div"); answer.className="wrong-answer"; answer.textContent="Doğru cevap: "+q.a[q.c];
+      const exp=document.createElement("div"); exp.className="wrong-exp"; exp.textContent=q.d;
+      item.append(title,answer,exp);
+      if(q.v && q.v.trim().startsWith("<svg")){const v=document.createElement("div");v.className="visual";v.innerHTML=q.v;item.appendChild(v);}
+      list.appendChild(item);
+    });
+  }
+  showScreen("reviewScreen");
+}
+$("startButton").addEventListener("click",startAdventure);
+$("nextButton").addEventListener("click",nextQuestion);
+$("reviewButton").addEventListener("click",showReview);
+$("backResultButton").addEventListener("click",()=>showScreen("resultScreen"));
+$("newAdventureButton").addEventListener("click",startAdventure);
+$("reviewNewButton").addEventListener("click",startAdventure);
+$("homeButton").addEventListener("click",()=>location.href="../fen-bilimleri.html");
+$("exitButton").addEventListener("click",()=>{updatePoolStatus();showScreen("introScreen");});
+loadBank();
+</script>
+</body>
+</html>
