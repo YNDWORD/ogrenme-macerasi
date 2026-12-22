@@ -4,7 +4,523 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Orion ile Galaksi Macerası</title>
-  <link rel="stylesheet" href="orion-style.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at bottom, #1e1b4b 0%, #090d16 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #stars-bg {
+      position: fixed;
+      inset: 0;
+      background-image: 
+        radial-gradient(2px 2px at 20px 30px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 80px 120px, #facc15, rgba(0,0,0,0)),
+        radial-gradient(3px 3px at 160px 90px, #38bdf8, rgba(0,0,0,0));
+      background-size: 200px 200px;
+      z-index: -1;
+      opacity: 0.75;
+    }
+
+    .screen {
+      display: none;
+      width: 100%;
+      max-width: 1080px;
+      padding: 16px;
+    }
+
+    .screen.active {
+      display: block;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: rgba(30, 41, 59, 0.9);
+      border: 2px solid #38bdf8;
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(8px);
+    }
+
+    .intro-card {
+      max-width: 560px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .intro-card h1 {
+      color: #facc15;
+      margin: 14px 0;
+      font-size: 1.9rem;
+    }
+
+    .intro-card p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #cbd5e1;
+      margin-bottom: 22px;
+    }
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    input[type="text"] {
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 2px solid #64748b;
+      background: #0f172a;
+      color: #fff;
+      font-size: 1.1rem;
+      text-align: center;
+      outline: none;
+    }
+
+    input[type="text"]:focus {
+      border-color: #4ade80;
+    }
+
+    .back-link {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+
+    .back-link:hover {
+      color: #fff;
+    }
+
+    .btn {
+      padding: 14px 24px;
+      border: none;
+      border-radius: 14px;
+      font-size: 1.05rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .primary-btn {
+      background: linear-gradient(135deg, #4ade80, #22c55e);
+      color: #052e16;
+      box-shadow: 0 6px 20px rgba(74, 222, 128, 0.4);
+    }
+
+    .secondary-btn {
+      background: linear-gradient(135deg, #38bdf8, #0284c7);
+      color: #fff;
+      width: 100%;
+      margin-top: 16px;
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .status-pill {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid #475569;
+      padding: 8px 14px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .top-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      background: #334155;
+      border: none;
+      color: white;
+      font-size: 1.1rem;
+      padding: 8px 12px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .route-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 18px;
+      padding: 10px 18px;
+      margin-bottom: 18px;
+    }
+
+    .route-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 1.3rem;
+      opacity: 0.45;
+      transition: all 0.3s ease;
+    }
+
+    .route-step span {
+      font-size: 0.75rem;
+      font-weight: bold;
+      margin-top: 3px;
+    }
+
+    .route-step.active {
+      opacity: 1;
+      transform: scale(1.15);
+      color: #facc15;
+    }
+
+    .route-step.done {
+      opacity: 0.95;
+      color: #4ade80;
+    }
+
+    .route-line {
+      flex: 1;
+      height: 4px;
+      background: #334155;
+      margin: 0 8px;
+      border-radius: 4px;
+      transition: background 0.5s ease;
+    }
+
+    .route-line.done {
+      background: #4ade80;
+    }
+
+    .game-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.45fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .game-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .stage-panel {
+      background: rgba(15, 23, 42, 0.85);
+      border: 2px solid #475569;
+      border-radius: 24px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .planet-backdrop {
+      position: absolute;
+      bottom: -25px;
+      right: -15px;
+      font-size: 7rem;
+      opacity: 0.22;
+      pointer-events: none;
+      transition: all 0.6s ease;
+    }
+
+    .hazard-banner {
+      background: #ef4444;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 0.88rem;
+      animation: shake 0.4s infinite;
+      margin-bottom: 8px;
+      z-index: 2;
+      text-align: center;
+    }
+
+    .flight-banner {
+      background: #0284c7;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 0.88rem;
+      margin-bottom: 8px;
+      z-index: 2;
+    }
+
+    .rocket-container {
+      position: relative;
+      height: 270px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .rocket-part {
+      opacity: 0;
+      transform: translateY(-70px) scale(0.5);
+      transition: all 0.75s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .rocket-part.installed {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .rocket-part.damaged {
+      filter: drop-shadow(0 0 10px #ef4444);
+      opacity: 0.55;
+    }
+
+    .rocket-fly-transition {
+      animation: flyUpAndReturn 2.2s ease-in-out;
+    }
+
+    @keyframes flyUpAndReturn {
+      0% { transform: translateY(0); }
+      40% { transform: translateY(-320px); opacity: 0; }
+      55% { transform: translateY(250px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    .rocket-final-launch {
+      animation: finalLaunch 1.6s ease-in forwards;
+    }
+
+    @keyframes finalLaunch {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-450px); opacity: 0; }
+    }
+
+    .sparks, .smoke {
+      position: absolute;
+      font-size: 2.6rem;
+      pointer-events: none;
+      animation: popEffect 0.9s ease-out;
+    }
+
+    @keyframes popEffect {
+      0% { transform: scale(0.3); opacity: 1; }
+      100% { transform: scale(1.8); opacity: 0; }
+    }
+
+    .bounce {
+      animation: bounceAnim 2.5s infinite ease-in-out;
+    }
+
+    @keyframes bounceAnim {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+
+    .scene-shake {
+      animation: shake 0.45s ease-in-out 2;
+    }
+
+    .progress-box {
+      width: 100%;
+      margin-top: 12px;
+      z-index: 2;
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 15px;
+      background: #0f172a;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #475569;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #facc15, #4ade80);
+      transition: width 0.6s ease;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      background: #334155;
+      color: #38bdf8;
+      margin-bottom: 12px;
+    }
+
+    .badge.timer {
+      background: #ef4444;
+      color: white;
+    }
+
+    .info-box h2 {
+      color: #facc15;
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+    }
+
+    .info-box p {
+      line-height: 1.65;
+      font-size: 1.05rem;
+      color: #e2e8f0;
+    }
+
+    .question-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .question-box h3 {
+      font-size: 1.18rem;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .options-grid {
+      display: grid;
+      gap: 11px;
+    }
+
+    .option-btn {
+      background: #0f172a;
+      border: 2px solid #475569;
+      color: #f8fafc;
+      padding: 13px 16px;
+      border-radius: 14px;
+      text-align: left;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: #38bdf8;
+      background: #1e293b;
+    }
+
+    .option-btn.correct {
+      background: #14532d;
+      border-color: #4ade80;
+    }
+
+    .option-btn.wrong {
+      background: #7f1d1d;
+      border-color: #ef4444;
+    }
+
+    .feedback {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 12px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .certificate-card {
+      background: linear-gradient(135deg, #fefce8, #fef08a);
+      color: #1e293b;
+      padding: 16px;
+      border-radius: 24px;
+      max-width: 720px;
+      margin: 0 auto;
+      box-shadow: 0 20px 50px rgba(250, 204, 21, 0.3);
+    }
+
+    .cert-border {
+      border: 4px dashed #ca8a04;
+      border-radius: 18px;
+      padding: 32px 22px;
+      text-align: center;
+    }
+
+    .cert-stars {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .cert-border h2 {
+      font-size: 1.9rem;
+      color: #854d0e;
+      margin-bottom: 14px;
+    }
+
+    .cert-name {
+      font-size: 2.1rem;
+      font-weight: 900;
+      color: #0369a1;
+      margin: 14px 0;
+      text-transform: uppercase;
+      border-bottom: 3px solid #ca8a04;
+      display: inline-block;
+      padding: 0 20px;
+    }
+
+    .cert-desc {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .cert-footer {
+      display: flex;
+      justify-content: space-around;
+      font-size: 1rem;
+      margin-top: 18px;
+    }
+  </style>
 </head>
 <body>
   <div id="stars-bg"></div>
@@ -66,39 +582,32 @@
     </div>
 
     <div class="game-layout">
-      <!-- SOL PANEL: ROKET MONTAJ VE UZAY SAHNESİ -->
+      <!-- SOL PANEL -->
       <div class="stage-panel" id="stage-scene">
         <div id="hazard-alert" class="hazard-banner hidden">⚠️ DİKKAT: Meteor Yağmuru! Gemi Hasar Aldı!</div>
         <div id="flight-status" class="flight-banner hidden">🚀 Roket Ateşlendi! Hedefe Uçuluyor...</div>
 
-        <!-- Gezegen Yüzeyi / Arka Plan Görseli -->
         <div class="planet-backdrop" id="planet-visual">🌍</div>
 
-        <!-- Parça Parça Monte Edilen Roket SVG -->
         <div class="rocket-container" id="rocket-wrapper">
           <svg id="rocket-svg" viewBox="0 0 240 320" width="200" height="260">
-            <!-- İskelet Kılavuz -->
             <path d="M120 30 C90 80 85 150 85 220 L155 220 C155 150 150 80 120 30 Z" fill="none" stroke="rgba(255,255,255,0.25)" stroke-dasharray="6,6" stroke-width="3"/>
             
-            <!-- Parça 1: Roket Motoru -->
             <g id="part-engine" class="rocket-part">
               <polygon points="95,220 145,220 155,245 85,245" fill="#475569"/>
               <rect x="100" y="245" width="40" height="10" fill="#94a3b8"/>
             </g>
 
-            <!-- Parça 2: Yan Kanatlar -->
             <g id="part-wings" class="rocket-part">
               <polygon points="85,160 50,225 85,215" fill="#ef4444"/>
               <polygon points="155,160 190,225 155,215" fill="#ef4444"/>
             </g>
 
-            <!-- Parça 3: Ana Gövde ve Burun -->
             <g id="part-body" class="rocket-part">
               <path d="M120 30 C90 80 85 150 85 220 L155 220 C155 150 150 80 120 30 Z" fill="#f8fafc"/>
               <path d="M120 30 C105 55 98 75 95 90 L145 90 C142 75 135 55 120 30 Z" fill="#ef4444"/>
             </g>
 
-            <!-- Parça 4: Kokpit Camı ve Orion -->
             <g id="part-cockpit" class="rocket-part">
               <circle cx="120" cy="135" r="24" fill="#38bdf8" stroke="#cbd5e1" stroke-width="5"/>
               <circle cx="120" cy="140" r="14" fill="#4ade80"/>
@@ -106,12 +615,10 @@
               <circle cx="125" cy="136" r="3" fill="#0f172a"/>
             </g>
 
-            <!-- Parça 5: Enerji Kalkanı -->
             <g id="part-shield" class="rocket-part">
               <ellipse cx="120" cy="145" rx="85" ry="125" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="10,5"/>
             </g>
 
-            <!-- Fırlatma Alevi -->
             <g id="rocket-flame" class="hidden">
               <polygon points="98,255 142,255 120,315" fill="#f97316"/>
               <polygon points="108,255 132,255 120,295" fill="#facc15"/>
@@ -121,7 +628,6 @@
           <div id="damage-smoke" class="smoke hidden">💥💨🔥</div>
         </div>
 
-        <!-- Yakıt ve Tamir Çubuğu -->
         <div class="progress-box">
           <div class="progress-label">
             <span id="bar-title">Gemi Tamiri & Yakıt Dolumu</span>
@@ -133,9 +639,8 @@
         </div>
       </div>
 
-      <!-- SAĞ PANEL: BİLGİ KARTI VE SORU ALANI -->
+      <!-- SAĞ PANEL -->
       <div class="quiz-panel">
-        <!-- Gezegen / Gök Cismi Bilgi Kartı -->
         <div id="info-card" class="card info-box">
           <div class="badge" id="topic-badge">🔭 Keşif & Görev Kartı</div>
           <h2 id="info-title">Dünya'da Zorunlu İniş!</h2>
@@ -143,11 +648,10 @@
           <button id="ready-btn" class="btn secondary-btn">Göreve Başla, İlk Soruyu Getir! ➡️</button>
         </div>
 
-        <!-- Soru Alanı -->
         <div id="question-card" class="card question-box hidden">
           <div class="question-header">
             <span class="badge difficulty" id="difficulty-badge">Aşama 1</span>
-            <span id="timer-badge" class="badge timer hidden">⏱️ 20 sn</span>
+            <span id="timer-badge" class="badge timer hidden">⏱️ 25 sn</span>
           </div>
           <h3 id="question-text">Soru metni burada görünecek...</h3>
           <div id="options-container" class="options-grid"></div>
@@ -157,7 +661,7 @@
     </div>
   </div>
 
-  <!-- SERTİFİKA (FİNAL) EKRANI -->
+  <!-- SERTİFİKA EKRANI -->
   <div id="certificate-screen" class="screen">
     <div class="certificate-card">
       <div class="cert-border">
@@ -178,6 +682,431 @@
     </div>
   </div>
 
-  <script src="orion-game.js"></script>
+  <script>
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function playTone(freq, type, duration) {
+      try {
+        if (!soundEnabled) return;
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) audioCtx = new AudioContextClass();
+        }
+        if (!audioCtx) return;
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(0.14, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (err) {
+        // Ses engellense bile oyun devam etsin
+      }
+    }
+
+    const sounds = {
+      correct: () => { playTone(523, 'sine', 0.14); setTimeout(() => playTone(659, 'sine', 0.22), 110); },
+      wrong: () => { playTone(190, 'sawtooth', 0.3); },
+      hazard: () => { playTone(110, 'square', 0.35); setTimeout(() => playTone(85, 'square', 0.4), 180); },
+      launch: () => { playTone(140, 'sawtooth', 0.9); setTimeout(() => playTone(220, 'sawtooth', 0.7), 300); },
+      win: () => { [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => playTone(f, 'triangle', 0.3), i * 140)); }
+    };
+
+    const missionSteps = [
+      {
+        routeIndex: 0,
+        planetEmoji: "🌍",
+        location: "Dünya Üssü • Parça 1/5 (Motor)",
+        badge: "🔧 Tamir Aşaması 1 • Uzay Tarihi",
+        partId: "part-engine",
+        infoTitle: "1. Adım: Roket Motorunu Monte Edelim!",
+        infoText: "Gemimizin yerden havalanabilmesi için önce güçlü roket motorunu takmalıyız. İnsanlık tarihinde uzaya çıkan ilk insan Rus kozmonot Yuri Gagarin'dir (1961).",
+        question: "Tarihte uzaya çıkan ilk insan kimdir?",
+        options: ["Neil Armstrong", "Yuri Gagarin", "Alper Gezeravcı", "Galileo Galilei"],
+        correct: 1
+      },
+      {
+        routeIndex: 0,
+        planetEmoji: "🌍",
+        location: "Dünya Üssü • Parça 2/5 (Kanatlar)",
+        badge: "🔧 Tamir Aşaması 2 • Ay Yolculuğu",
+        partId: "part-wings",
+        infoTitle: "2. Adım: Denge Kanatlarını Takalım!",
+        infoText: "Motor hazır! Şimdi uzayda yönümüzü koruyacak kanatları monte edeceğiz. Ay'a ilk ayak basan insan ise 1969 yılında Apollo 11 göreviyle Neil Armstrong olmuştur.",
+        question: "Ay'a ilk ayak basan astronot kimdir?",
+        options: ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "Ali Kuşçu"],
+        correct: 0
+      },
+      {
+        routeIndex: 0,
+        planetEmoji: "🌍",
+        location: "Dünya Üssü • Parça 3/5 (Ana Gövde)",
+        badge: "🔧 Tamir Aşaması 3 • Milli Gururumuz",
+        partId: "part-body",
+        infoTitle: "3. Adım: Çelik Gövdeyi Birleştirelim!",
+        infoText: "Kanatlar kilitlendi! Türkiye'nin uzaya giden ilk astronotu Alper Gezeravcı, Uluslararası Uzay İstasyonu'nda 13 farklı bilimsel deney gerçekleştirmiştir.",
+        question: "Türkiye'nin uzaya giden ilk astronotu kimdir?",
+        options: ["Uluğ Bey", "Alper Gezeravcı", "Cahit Arf", "Aziz Sancar"],
+        correct: 1
+      },
+      {
+        routeIndex: 0,
+        planetEmoji: "🌍",
+        location: "Dünya Üssü • Parça 4/5 (Kokpit)",
+        badge: "🔧 Tamir Aşaması 4 • Tutulmalar",
+        partId: "part-cockpit",
+        infoTitle: "4. Adım: Orion'un Kokpit Camını Takalım!",
+        infoText: "Gövde tamamlandı! Şimdi benim oturacağım kokpit camını takalım. Unutma: Ay, Dünya ile Güneş arasına girdiğinde Güneş ışığını engeller ve 'Güneş Tutulması' yaşanır.",
+        question: "Ay'ın, Dünya ile Güneş arasına girmesiyle hangi doğa olayı gerçekleşir?",
+        options: ["Ay Tutulması", "Güneş Tutulması", "Mevsim Değişimi", "Gelgit"],
+        correct: 1
+      },
+      {
+        routeIndex: 0,
+        planetEmoji: "🌍",
+        location: "Dünya Üssü • Parça 5/5 (Kalkan & Fırlatma)",
+        badge: "🚀 Fırlatma Hazırlığı • Kalkan Aktivasyonu",
+        partId: "part-shield",
+        launchAfter: true,
+        infoTitle: "5. Adım: Enerji Kalkanı ve Fırlatma!",
+        infoText: "Son parça olan enerji kalkanını da taktığımızda yakıt %100 olacak ve Ay'a doğru ateşleneceğiz! Dünya'nın Güneş etrafındaki bir tam dolanımı 365 gün 6 saat sürer.",
+        question: "Dünya'nın Güneş etrafındaki bir tam dolanımı ne kadar sürer?",
+        options: ["24 saat", "30 gün", "365 gün 6 saat", "12 saat"],
+        correct: 2
+      },
+      {
+        routeIndex: 1,
+        planetEmoji: "🌕",
+        location: "Ay Yüzeyi • İkmal İstasyonu",
+        badge: "🌕 Durak 1: Ay Keşfi",
+        infoTitle: "Ay'a İniş Yaptık! İkmal Zamanı",
+        infoText: "Harika bir fırlatmayla Ay'a indik! Ay, Dünya'nın tek doğal uydusudur ve atmosferi yok denecek kadar azdır. Bu yüzden Ay'da rüzgar esmez ve astronotların ayak izleri milyonlarca yıl bozulmadan kalır.",
+        question: "Ay yüzeyindeki ayak izlerinin bozulmadan kalmasının temel sebebi nedir?",
+        options: ["Çok soğuk olması", "Atmosferinin ve hava olaylarının olmaması", "Sürekli yağmur yağması", "Toprağının demirden olması"],
+        correct: 1,
+        triggerHazardAfter: {
+          msg: "☄️ DİKKAT METEOR YAĞMURU! Mars'a geçerken kanat hasar aldı!",
+          damagedPart: "part-wings",
+          shieldLoss: 35
+        }
+      },
+      {
+        routeIndex: 2,
+        planetEmoji: "🔴",
+        location: "Mars Yörüngesi • Acil Tamir",
+        badge: "🛠️ Acil Onarım • Meteor Hasarı",
+        repairPart: "part-wings",
+        infoTitle: "Meteor Yağmurundan Hasar Aldık!",
+        infoText: "Mars'a yaklaşırken meteor taşları kanadımıza çarptı! Yola devam etmek için kanadı onarmalıyız. Mars, yüzeyindeki demir oksit (pas) nedeniyle 'Kızıl Gezegen' olarak bilinir ve Phobos ile Deimos adında iki uydusu vardır.",
+        question: "Kızıl Gezegen Mars'ın kaç tane doğal uydusu vardır?",
+        options: ["Hiç uydusu yoktur", "2 uydusu (Phobos ve Deimos)", "1 uydusu (Ay)", "79 uydusu"],
+        correct: 1
+      },
+      {
+        routeIndex: 2,
+        planetEmoji: "☄️",
+        location: "Asteroit Kuşağı Geçişi",
+        badge: "🪨 Derin Uzay • Asteroitler & Kara Delikler",
+        infoTitle: "Asteroit Kuşağı ve Kara Delikler",
+        infoText: "Mars ile Jüpiter arasındaki Asteroit Kuşağı'ndan geçiyoruz! Uzayda çekim gücü o kadar yüksek olan gök cisimleri vardır ki ışık bile onlardan kaçamaz; bunlara 'Kara Delik' denir.",
+        question: "Çekim gücü ışığın bile kaçamayacağı kadar yüksek olan gizemli gök cismi hangisidir?",
+        options: ["Kuyruklu Yıldız", "Kara Delik", "Meteor", "Bulutsu"],
+        correct: 1,
+        triggerHazardAfter: {
+          msg: "☀️ GÜNEŞ PATLAMASI! Radyasyon dalgası kalkanı zayıflattı!",
+          damagedPart: "part-shield",
+          shieldLoss: 30
+        }
+      },
+      {
+        routeIndex: 3,
+        planetEmoji: "🔵",
+        location: "Neptün • Buz Devi İnişi",
+        badge: "🔵 Durak 3: Neptün Gezegeni",
+        repairPart: "part-shield",
+        infoTitle: "Neptün'e İndik! Burada Neler Var?",
+        infoText: "Güneş Sistemi'nin en uzak gezegeni Neptün'deyiz! Atmosferindeki metan gazı nedeniyle masmavi görünür. Neptün'de saatte 2.000 km hıza ulaşan dev fırtınalar eser ve etrafında ince halkalar ile 14'ten fazla uydu bulunur.",
+        question: "Neptün'ün masmavi görünmesini sağlayan ve atmosferinde bolca bulunan gaz hangisidir?",
+        options: ["Oksijen", "Metan gazı", "Azot", "Su buharı"],
+        correct: 1
+      },
+      {
+        routeIndex: 4,
+        planetEmoji: "✨",
+        location: "Orion Takımyıldızı • Eve Varış",
+        badge: "⏱️ Final Bonus Turu • Yıldızlar & Gök Cisimleri",
+        isTimed: true,
+        infoTitle: "Son Durak: Yıldızlar ve Orion Takımyıldızı!",
+        infoText: "Evime çok yaklaştık! Gökyüzünde bir arada duruyormuş gibi görünen yıldız gruplarına 'Takımyıldız' denir (Orion ve Büyük Ayı gibi). Daima kuzeyi gösteren yıldıza ise 'Kutup Yıldızı (Polaris)' adı verilir.",
+        question: "Gece gökyüzünde yön bulmamızı sağlayan ve daima kuzeyi gösteren yıldız hangisidir?",
+        options: ["Sirius", "Kutup Yıldızı (Polaris)", "Halley", "Güneş"],
+        correct: 1
+      }
+    ];
+
+    let playerName = "Kaşif";
+    let currentStep = 0;
+    let shield = 100;
+    let timerInterval = null;
+    let isTransitioning = false;
+
+    const startScreen = document.getElementById("start-screen");
+    const gameScreen = document.getElementById("game-screen");
+    const certScreen = document.getElementById("certificate-screen");
+    const nameInput = document.getElementById("player-name-input");
+    const startBtn = document.getElementById("start-btn");
+    const readyBtn = document.getElementById("ready-btn");
+    const infoCard = document.getElementById("info-card");
+    const questionCard = document.getElementById("question-card");
+
+    document.getElementById("sound-toggle").addEventListener("click", (e) => {
+      soundEnabled = !soundEnabled;
+      e.target.textContent = soundEnabled ? "🔊" : "🔇";
+    });
+
+    startBtn.addEventListener("click", () => {
+      const val = nameInput.value.trim();
+      if (val) playerName = val;
+      document.getElementById("display-name").textContent = playerName;
+      startScreen.classList.remove("active");
+      gameScreen.classList.add("active");
+      loadStep(0);
+    });
+
+    function updateRouteBar(routeIdx) {
+      for (let i = 0; i <= 4; i++) {
+        const stepEl = document.getElementById("route-" + i);
+        if (stepEl) {
+          stepEl.classList.remove("active", "done");
+          if (i < routeIdx) stepEl.classList.add("done");
+          if (i === routeIdx) stepEl.classList.add("active");
+        }
+        if (i < 4) {
+          const lineEl = document.getElementById("line-" + i);
+          if (lineEl) {
+            if (i < routeIdx) lineEl.classList.add("done");
+            else lineEl.classList.remove("done");
+          }
+        }
+      }
+    }
+
+    function loadStep(index) {
+      isTransitioning = false;
+      clearInterval(timerInterval);
+      const step = missionSteps[index];
+      
+      updateRouteBar(step.routeIndex);
+      document.getElementById("planet-visual").textContent = step.planetEmoji;
+      document.getElementById("current-location-name").textContent = step.location;
+      document.getElementById("topic-badge").textContent = step.badge;
+      document.getElementById("info-title").textContent = playerName + ", " + step.infoTitle;
+      document.getElementById("info-text").textContent = step.infoText;
+      
+      infoCard.classList.remove("hidden");
+      questionCard.classList.add("hidden");
+      document.getElementById("feedback-msg").classList.add("hidden");
+    }
+
+    readyBtn.addEventListener("click", () => {
+      const step = missionSteps[currentStep];
+      infoCard.classList.add("hidden");
+      questionCard.classList.remove("hidden");
+      
+      document.getElementById("difficulty-badge").textContent = "Aşama " + (currentStep + 1) + " / " + missionSteps.length;
+      document.getElementById("question-text").textContent = playerName + ", " + step.question;
+      
+      const optionsContainer = document.getElementById("options-container");
+      optionsContainer.innerHTML = "";
+      
+      step.options.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "option-btn";
+        btn.textContent = opt;
+        btn.addEventListener("click", () => checkAnswer(idx, btn));
+        optionsContainer.appendChild(btn);
+      });
+
+      const timerBadge = document.getElementById("timer-badge");
+      if (step.isTimed) {
+        let timeLeft = 25;
+        timerBadge.classList.remove("hidden");
+        timerBadge.textContent = "⏱️ " + timeLeft + " sn";
+        timerInterval = setInterval(() => {
+          timeLeft--;
+          timerBadge.textContent = "⏱️ " + timeLeft + " sn";
+          if (timeLeft <= 0) {
+            clearInterval(timerInterval);
+            triggerFeedback(false, "Süre doldu! Tekrar dene kaşif!");
+          }
+        }, 1000);
+      } else {
+        timerBadge.classList.add("hidden");
+      }
+    });
+
+    function checkAnswer(selectedIndex, btnElement) {
+      if (isTransitioning) return;
+      const step = missionSteps[currentStep];
+      const allBtns = document.querySelectorAll(".option-btn");
+      
+      if (selectedIndex === step.correct) {
+        isTransitioning = true;
+        clearInterval(timerInterval);
+        allBtns.forEach(b => b.disabled = true);
+        btnElement.classList.add("correct");
+        sounds.correct();
+        
+        if (step.partId) {
+          const partEl = document.getElementById(step.partId);
+          if (partEl) partEl.classList.add("installed");
+          showSparks();
+        }
+
+        if (step.repairPart) {
+          const repEl = document.getElementById(step.repairPart);
+          if (repEl) repEl.classList.remove("damaged");
+          shield = 100;
+          document.getElementById("shield-count").textContent = shield;
+          showSparks();
+        }
+
+        const progress = Math.round(((currentStep + 1) / missionSteps.length) * 100);
+        document.getElementById("fuel-bar").style.width = progress + "%";
+        document.getElementById("fuel-text").textContent = progress + "%";
+
+        if (step.launchAfter) {
+          triggerFeedback(true, "Tüm parçalar tamam " + playerName + "! Roket Ay'a doğru ateşleniyor! 🚀");
+          setTimeout(() => {
+            triggerFlightAnimation("🚀 Dünya'dan Fırlatıldı! Ay'a Uçuluyor...", () => {
+              currentStep++;
+              loadStep(currentStep);
+            });
+          }, 1200);
+          return;
+        }
+
+        if (step.triggerHazardAfter) {
+          triggerFeedback(true, "Harikasın " + playerName + "! Yola çıkıyoruz...");
+          setTimeout(() => {
+            sounds.hazard();
+            const hz = step.triggerHazardAfter;
+            shield = Math.max(35, shield - hz.shieldLoss);
+            document.getElementById("shield-count").textContent = shield;
+            
+            if (hz.damagedPart) {
+              const dmgEl = document.getElementById(hz.damagedPart);
+              if (dmgEl) dmgEl.classList.add("damaged");
+            }
+
+            const scene = document.getElementById("stage-scene");
+            const smoke = document.getElementById("damage-smoke");
+            const banner = document.getElementById("hazard-alert");
+            
+            if (scene) scene.classList.add("scene-shake");
+            if (smoke) smoke.classList.remove("hidden");
+            if (banner) {
+              banner.textContent = hz.msg;
+              banner.classList.remove("hidden");
+            }
+
+            setTimeout(() => {
+              if (scene) scene.classList.remove("scene-shake");
+              if (smoke) smoke.classList.add("hidden");
+              if (banner) banner.classList.add("hidden");
+              currentStep++;
+              loadStep(currentStep);
+            }, 3000);
+          }, 1200);
+          return;
+        }
+
+        triggerFeedback(true, "Tebrikler " + playerName + "! Görev başarılı! ✨");
+        setTimeout(() => {
+          currentStep++;
+          if (currentStep < missionSteps.length) {
+            if (step.routeIndex === 0) {
+              loadStep(currentStep);
+            } else {
+              triggerFlightAnimation("🚀 Sonraki Durağa Uçuluyor...", () => {
+                loadStep(currentStep);
+              });
+            }
+          } else {
+            finishGame();
+          }
+        }, 1300);
+
+      } else {
+        btnElement.classList.add("wrong");
+        btnElement.disabled = true;
+        sounds.wrong();
+        shield = Math.max(15, shield - 10);
+        document.getElementById("shield-count").textContent = shield;
+        triggerFeedback(false, "Dikkat " + playerName + ", bilgi kartını hatırlayıp tekrar dene!");
+      }
+    }
+
+    function showSparks() {
+      const spark = document.getElementById("spark-effect");
+      if (spark) {
+        spark.classList.remove("hidden");
+        setTimeout(() => spark.classList.add("hidden"), 850);
+      }
+    }
+
+    function triggerFlightAnimation(bannerText, callback) {
+      sounds.launch();
+      const flame = document.getElementById("rocket-flame");
+      const rocket = document.getElementById("rocket-svg");
+      const flightBanner = document.getElementById("flight-status");
+
+      if (flightBanner) {
+        flightBanner.textContent = bannerText;
+        flightBanner.classList.remove("hidden");
+      }
+      if (flame) flame.classList.remove("hidden");
+      if (rocket) rocket.classList.add("rocket-fly-transition");
+
+      setTimeout(() => {
+        if (flame) flame.classList.add("hidden");
+        if (rocket) rocket.classList.remove("rocket-fly-transition");
+        if (flightBanner) flightBanner.classList.add("hidden");
+        callback();
+      }, 2200);
+    }
+
+    function triggerFeedback(isSuccess, text) {
+      const fb = document.getElementById("feedback-msg");
+      if (fb) {
+        fb.textContent = text;
+        fb.style.background = isSuccess ? "rgba(74, 222, 128, 0.22)" : "rgba(239, 68, 68, 0.22)";
+        fb.style.color = isSuccess ? "#4ade80" : "#fca5a5";
+        fb.classList.remove("hidden");
+      }
+    }
+
+    function finishGame() {
+      const flame = document.getElementById("rocket-flame");
+      const rocket = document.getElementById("rocket-svg");
+      if (flame) flame.classList.remove("hidden");
+      if (rocket) rocket.classList.add("rocket-final-launch");
+      sounds.launch();
+
+      setTimeout(() => {
+        sounds.win();
+        gameScreen.classList.remove("active");
+        certScreen.classList.add("active");
+        document.getElementById("cert-player-name").textContent = playerName;
+        document.getElementById("cert-date").textContent = new Date().toLocaleDateString("tr-TR");
+      }, 1600);
+    }
+  </script>
 </body>
 </html>
