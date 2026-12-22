@@ -12,13 +12,13 @@
   <!-- GİRİŞ EKRANI -->
   <div id="start-screen" class="screen active">
     <div class="card intro-card">
-      <svg class="orion-avatar bounce" viewBox="0 0 200 200" width="140" height="140">
+      <svg class="orion-avatar bounce" viewBox="0 0 200 200" width="130" height="130">
         <circle cx="100" cy="110" r="65" fill="#4ade80" />
         <ellipse cx="100" cy="125" rx="45" ry="30" fill="#86efac" />
         <line x1="70" y1="52" x2="55" y2="25" stroke="#4ade80" stroke-width="6" stroke-linecap="round"/>
-        <circle cx="55" cy="22" r="8" fill="#facc15" class="antenna-glow"/>
+        <circle cx="55" cy="22" r="8" fill="#facc15" />
         <line x1="130" y1="52" x2="145" y2="25" stroke="#4ade80" stroke-width="6" stroke-linecap="round"/>
-        <circle cx="145" cy="22" r="8" fill="#facc15" class="antenna-glow"/>
+        <circle cx="145" cy="22" r="8" fill="#facc15" />
         <circle cx="75" cy="95" r="16" fill="#ffffff" />
         <circle cx="78" cy="95" r="8" fill="#1e293b" />
         <circle cx="80" cy="92" r="3" fill="#ffffff" />
@@ -30,11 +30,12 @@
       </svg>
 
       <h1>Orion ile Galaksi Macerası</h1>
-      <p>Merhaba Dünya'lı dostum! Ben <strong>Orion</strong>. Uzay gemim arızalandı ve evime, Orion Takımyıldızı'na dönmek için bilgine ihtiyacım var!</p>
+      <p>Merhaba Dünya'lı dostum! Ben <strong>Orion</strong>. Uzay gemim arızalandı ve Dünya'ya zorunlu iniş yaptım. Önce gemimi tamir etmeli, sonra Ay ve gezegenlere uğrayarak evime dönmeliyim. Bana yardım eder misin?</p>
       
       <div class="input-group">
         <input type="text" id="player-name-input" placeholder="Adını buraya yaz kaşif..." maxlength="20">
-        <button id="start-btn" class="btn primary-btn">Maceraya Başla 🚀</button>
+        <button id="start-btn" class="btn primary-btn">Tamire ve Maceraya Başla 🚀</button>
+        <a href="../index.html" class="back-link">🏠 Ana Sayfaya Dön</a>
       </div>
     </div>
   </div>
@@ -43,34 +44,61 @@
   <div id="game-screen" class="screen">
     <header class="top-bar">
       <div class="status-pill">👨‍🚀 Kaşif: <span id="display-name">Kaşif</span></div>
-      <div class="status-pill">📍 Durak: <span id="current-stage-name">Dünya Üssü</span></div>
-      <div class="status-pill">🛡️ Kalkan: <span id="shield-count">100</span>%</div>
-      <button id="sound-toggle" class="icon-btn" title="Sesi Aç/Kapat">🔊</button>
+      <div class="status-pill">📍 Konum: <span id="current-location-name">Dünya Üssü (Tamir)</span></div>
+      <div class="status-pill">🛡️ Gemi Sağlığı: <span id="shield-count">100</span>%</div>
+      <div class="top-actions">
+        <button id="sound-toggle" class="icon-btn" title="Sesi Aç/Kapat">🔊</button>
+        <a href="../index.html" class="icon-btn" title="Ana Sayfa" style="text-decoration:none;">🏠</a>
+      </div>
     </header>
 
+    <!-- GALAKSİ ROTA İLERLEME ÇUBUĞU -->
+    <div class="route-bar">
+      <div class="route-step active" id="route-0">🌍<span>Dünya</span></div>
+      <div class="route-line" id="line-0"></div>
+      <div class="route-step" id="route-1">🌕<span>Ay</span></div>
+      <div class="route-line" id="line-1"></div>
+      <div class="route-step" id="route-2">☄️<span>Mars</span></div>
+      <div class="route-line" id="line-2"></div>
+      <div class="route-step" id="route-3">🔵<span>Neptün</span></div>
+      <div class="route-line" id="line-3"></div>
+      <div class="route-step" id="route-4">✨<span>Orion Evi</span></div>
+    </div>
+
     <div class="game-layout">
-      <div class="stage-panel">
+      <!-- SOL PANEL: ROKET MONTAJ VE UZAY SAHNESİ -->
+      <div class="stage-panel" id="stage-scene">
         <div id="hazard-alert" class="hazard-banner hidden">⚠️ DİKKAT: Meteor Yağmuru! Gemi Hasar Aldı!</div>
-        
+        <div id="flight-status" class="flight-banner hidden">🚀 Roket Ateşlendi! Hedefe Uçuluyor...</div>
+
+        <!-- Gezegen Yüzeyi / Arka Plan Görseli -->
+        <div class="planet-backdrop" id="planet-visual">🌍</div>
+
+        <!-- Parça Parça Monte Edilen Roket SVG -->
         <div class="rocket-container" id="rocket-wrapper">
-          <svg id="rocket-svg" viewBox="0 0 240 320" width="220" height="290">
-            <path d="M120 30 C90 80 85 150 85 220 L155 220 C155 150 150 80 120 30 Z" fill="none" stroke="rgba(255,255,255,0.2)" stroke-dasharray="6,6" stroke-width="3"/>
+          <svg id="rocket-svg" viewBox="0 0 240 320" width="200" height="260">
+            <!-- İskelet Kılavuz -->
+            <path d="M120 30 C90 80 85 150 85 220 L155 220 C155 150 150 80 120 30 Z" fill="none" stroke="rgba(255,255,255,0.25)" stroke-dasharray="6,6" stroke-width="3"/>
             
+            <!-- Parça 1: Roket Motoru -->
             <g id="part-engine" class="rocket-part">
               <polygon points="95,220 145,220 155,245 85,245" fill="#475569"/>
               <rect x="100" y="245" width="40" height="10" fill="#94a3b8"/>
             </g>
 
+            <!-- Parça 2: Yan Kanatlar -->
             <g id="part-wings" class="rocket-part">
               <polygon points="85,160 50,225 85,215" fill="#ef4444"/>
               <polygon points="155,160 190,225 155,215" fill="#ef4444"/>
             </g>
 
+            <!-- Parça 3: Ana Gövde ve Burun -->
             <g id="part-body" class="rocket-part">
               <path d="M120 30 C90 80 85 150 85 220 L155 220 C155 150 150 80 120 30 Z" fill="#f8fafc"/>
               <path d="M120 30 C105 55 98 75 95 90 L145 90 C142 75 135 55 120 30 Z" fill="#ef4444"/>
             </g>
 
+            <!-- Parça 4: Kokpit Camı ve Orion -->
             <g id="part-cockpit" class="rocket-part">
               <circle cx="120" cy="135" r="24" fill="#38bdf8" stroke="#cbd5e1" stroke-width="5"/>
               <circle cx="120" cy="140" r="14" fill="#4ade80"/>
@@ -78,21 +106,25 @@
               <circle cx="125" cy="136" r="3" fill="#0f172a"/>
             </g>
 
+            <!-- Parça 5: Enerji Kalkanı -->
             <g id="part-shield" class="rocket-part">
-              <ellipse cx="120" cy="145" rx="85" ry="125" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="10,5" class="spin-slow"/>
+              <ellipse cx="120" cy="145" rx="85" ry="125" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="10,5"/>
             </g>
 
+            <!-- Fırlatma Alevi -->
             <g id="rocket-flame" class="hidden">
-              <polygon points="98,255 142,255 120,310" fill="#f97316"/>
-              <polygon points="108,255 132,255 120,290" fill="#facc15"/>
+              <polygon points="98,255 142,255 120,315" fill="#f97316"/>
+              <polygon points="108,255 132,255 120,295" fill="#facc15"/>
             </g>
           </svg>
           <div id="spark-effect" class="sparks hidden">✨🔧✨</div>
+          <div id="damage-smoke" class="smoke hidden">💥💨🔥</div>
         </div>
 
+        <!-- Yakıt ve Tamir Çubuğu -->
         <div class="progress-box">
           <div class="progress-label">
-            <span>Gemi Tamiri & Yakıt</span>
+            <span id="bar-title">Gemi Tamiri & Yakıt Dolumu</span>
             <span id="fuel-text">0%</span>
           </div>
           <div class="progress-track">
@@ -101,18 +133,21 @@
         </div>
       </div>
 
+      <!-- SAĞ PANEL: BİLGİ KARTI VE SORU ALANI -->
       <div class="quiz-panel">
+        <!-- Gezegen / Gök Cismi Bilgi Kartı -->
         <div id="info-card" class="card info-box">
-          <div class="badge" id="topic-badge">🔭 Uzay Keşif Kartı</div>
-          <h2 id="info-title">Dünya'dan Kalkış Hazırlığı</h2>
-          <p id="info-text">Roketimizin parçalarını birleştirmek için temel uzay sorularını çözmeliyiz!</p>
-          <button id="ready-btn" class="btn secondary-btn">Bilgiyi Okudum, Soruyu Getir! ➡️</button>
+          <div class="badge" id="topic-badge">🔭 Keşif & Görev Kartı</div>
+          <h2 id="info-title">Dünya'da Zorunlu İniş!</h2>
+          <p id="info-text">Gemimizin 5 ana parçasını (Motor, Kanatlar, Gövde, Kokpit ve Kalkan) tek tek monte edip yakıt doldurmalıyız!</p>
+          <button id="ready-btn" class="btn secondary-btn">Göreve Başla, İlk Soruyu Getir! ➡️</button>
         </div>
 
+        <!-- Soru Alanı -->
         <div id="question-card" class="card question-box hidden">
           <div class="question-header">
-            <span class="badge difficulty" id="difficulty-badge">Seviye 1</span>
-            <span id="timer-badge" class="badge timer hidden">⏱️ 15 sn</span>
+            <span class="badge difficulty" id="difficulty-badge">Aşama 1</span>
+            <span id="timer-badge" class="badge timer hidden">⏱️ 20 sn</span>
           </div>
           <h3 id="question-text">Soru metni burada görünecek...</h3>
           <div id="options-container" class="options-grid"></div>
@@ -122,20 +157,23 @@
     </div>
   </div>
 
-  <!-- SERTİFİKA EKRANI -->
+  <!-- SERTİFİKA (FİNAL) EKRANI -->
   <div id="certificate-screen" class="screen">
     <div class="certificate-card">
       <div class="cert-border">
         <div class="cert-stars">🌟 ✨ 🚀 ✨ 🌟</div>
         <h2>GALAKSİ KAŞİFİ SERTİFİKASI</h2>
-        <p class="cert-subtitle">Bu üstün başarı belgesi, uzaylı Orion'un gemisini tamir edip evine ulaştıran</p>
+        <p class="cert-subtitle">Bu üstün başarı belgesi, uzaylı Orion'un gemisini tamir edip Ay, Mars, Neptün ve derin uzay duraklarından geçirerek evine ulaştıran</p>
         <div class="cert-name" id="cert-player-name">KAŞİF ADI</div>
-        <p class="cert-desc">isimli cesur uzay kaşifine; gezegenler, yıldızlar ve gök cisimleri hakkındaki üstün bilgisinden dolayı takdim edilmiştir.</p>
+        <p class="cert-desc">isimli cesur uzay kaşifine; gezegenler, tutulmalar, yıldızlar ve gök cisimleri hakkındaki üstün bilgisinden dolayı takdim edilmiştir.</p>
         <div class="cert-footer">
           <div>📅 Tarih: <span id="cert-date"></span></div>
           <div class="cert-sign">İmza: <strong>Uzaylı Orion 👽</strong></div>
         </div>
-        <button onclick="location.reload()" class="btn primary-btn" style="margin-top: 20px;">Yeni Maceraya Başla 🔄</button>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:22px;">
+          <button onclick="location.reload()" class="btn primary-btn">Tekrar Oyna 🔄</button>
+          <a href="../index.html" class="btn secondary-btn" style="width:auto; margin-top:0; text-decoration:none;">🏠 Ana Sayfaya Dön</a>
+        </div>
       </div>
     </div>
   </div>
