@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -18,9 +17,26 @@ body {
   font-family: Arial, sans-serif;
   background: #f3f4ff;
   color: #26304a;
+  position: relative;
+  overflow-x: hidden;
 }
 
-/* ÜST BANNER */
+/* ARKA PLAN ZARİF SÜSLEMELER */
+
+.bg-ornament {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.14;
+  font-size: 38px;
+}
+
+.orn-1 { top: 42%; left: 2%; transform: rotate(-15deg); }
+.orn-2 { top: 62%; right: 2%; transform: rotate(15deg); }
+.orn-3 { bottom: 14%; left: 3%; transform: rotate(10deg); }
+.orn-4 { bottom: 20%; right: 3%; transform: rotate(-12deg); }
+
+/* ÜST BANNER (ORİJİNAL HALİ KORUNDU) */
 
 header {
   width: 100%;
@@ -29,6 +45,8 @@ header {
   background: #2475c9;
   overflow: hidden;
   border-radius: 0 0 30px 30px;
+  position: relative;
+  z-index: 1;
 }
 
 header img {
@@ -43,6 +61,8 @@ main {
   max-width: 1050px;
   margin: -25px auto 35px;
   padding: 0 16px;
+  position: relative;
+  z-index: 1;
 }
 
 /* GİRİŞ BAŞLIĞI */
@@ -60,7 +80,105 @@ main {
   line-height: 1.5;
 }
 
-/* DERS KARTLARI */
+/* AÇILIR-KAPANIR PANELLER */
+
+.panel-box {
+  border-radius: 24px;
+  margin-bottom: 22px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px #20264b18;
+  border: 2px solid transparent;
+}
+
+/* 5. Sınıf Paneli (Canlı Lacivert-Turkuaz Ton) */
+.panel-sinif5 {
+  background: #e9edff;
+  border-color: #c5d0ff;
+}
+
+.panel-sinif5 .panel-head {
+  background: linear-gradient(135deg, #2b4c9b, #3b6fd8);
+  color: white;
+}
+
+/* Özel Macera Oyunları Paneli (Canlı Zümrüt-Galaksi Ton - Kartlarla Karışmaz) */
+.panel-macera {
+  background: #e6f7f2;
+  border-color: #b7eadc;
+}
+
+.panel-macera .panel-head {
+  background: linear-gradient(135deg, #136f63, #209e8d);
+  color: white;
+}
+
+.panel-head {
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  gap: 12px;
+}
+
+.panel-head-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.panel-badge-icon {
+  font-size: 28px;
+  background: rgba(255, 255, 255, 0.2);
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.panel-head-left h3 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.panel-head-left span {
+  display: block;
+  font-size: 13px;
+  opacity: 0.92;
+  margin-top: 3px;
+}
+
+.panel-arrow {
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.22);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.panel-box.open .panel-arrow {
+  transform: rotate(180deg);
+}
+
+.panel-content {
+  display: none;
+  padding: 22px;
+}
+
+.panel-box.open .panel-content {
+  display: block;
+}
+
+/* DERS KARTLARI (ORİJİNAL HALİ KORUNDU) */
 
 .grid {
   display: grid;
@@ -77,6 +195,7 @@ main {
   text-align: center;
   box-shadow: 0 7px 18px #20264b20;
   transition: .2s;
+  position: relative;
 }
 
 .card:hover {
@@ -99,7 +218,7 @@ main {
   opacity: .95;
 }
 
-/* KART RENKLERİ */
+/* KART RENKLERİ (ORİJİNAL HALİ KORUNDU) */
 
 .blue {
   background: linear-gradient(135deg,#258bd5,#2460b9);
@@ -125,15 +244,41 @@ main {
   background: linear-gradient(135deg,#e9b94d,#b47b22);
 }
 
-/* ALT BİLGİ ALANI */
+/* Orion Kartı İçin Galaksi Tonu */
+.space-galaxy {
+  background: linear-gradient(135deg, #3a47a8, #6d3fb5);
+}
+
+.new-tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #ffdf5d;
+  color: #3d2c00;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 9px;
+  border-radius: 12px;
+}
+
+/* ALT SÜSLEME VE BİLGİ ALANI */
+
+.bottom-ornament {
+  text-align: center;
+  font-size: 22px;
+  letter-spacing: 12px;
+  margin-top: 26px;
+  opacity: 0.65;
+}
 
 .note {
   background: white;
   border-radius: 20px;
   text-align: center;
   padding: 25px;
-  margin-top: 28px;
+  margin-top: 16px;
   color: #525c78;
+  box-shadow: 0 5px 15px #20264b10;
 }
 
 /* FOOTER */
@@ -179,6 +324,18 @@ footer {
     margin-top: -15px;
   }
 
+  .panel-head {
+    padding: 15px 16px;
+  }
+
+  .panel-head-left h3 {
+    font-size: 18px;
+  }
+
+  .panel-content {
+    padding: 15px;
+  }
+
   .grid {
     grid-template-columns: 1fr;
     gap: 15px;
@@ -216,7 +373,13 @@ footer {
 
 <body>
 
-<!-- ÜST BANNER -->
+<!-- ZARİF ARKA PLAN SÜSLEMELERİ -->
+<div class="bg-ornament orn-1">🪐</div>
+<div class="bg-ornament orn-2">✨</div>
+<div class="bg-ornament orn-3">🚀</div>
+<div class="bg-ornament orn-4">🌟</div>
+
+<!-- ÜST BANNER (ORİJİNAL HALİ KORUNDU) -->
 
 <header>
   <img src="banner.png"
@@ -232,49 +395,92 @@ footer {
     <p>Bir ders seç, oyunlara katıl ve bilgilerini keşfet.</p>
   </div>
 
-  <!-- DERS KARTLARI -->
+  <!-- 1. PANEL (ÜSTTE): 5. SINIF -->
+  <div class="panel-box panel-sinif5 open" id="panel-5">
+    <div class="panel-head" onclick="togglePanel('panel-5')">
+      <div class="panel-head-left">
+        <div class="panel-badge-icon">📘</div>
+        <div>
+          <h3>5. Sınıf</h3>
+          <span>Ders oyunları ve konu etkinlikleri</span>
+        </div>
+      </div>
+      <div class="panel-arrow">▼</div>
+    </div>
 
-  <div class="grid">
+    <div class="panel-content">
+      <!-- DERS KARTLARI (ORİJİNAL RENK VE LİNKLERİYLE KORUNDU) -->
+      <div class="grid">
 
-    <a class="card blue" href="sosyal-bilgiler.html">
-      <div class="emoji">🌍</div>
-      <h3>Sosyal Bilgiler</h3>
-      <p>Ülkemizi ve dünyayı keşfet!</p>
-    </a>
+        <a class="card blue" href="sosyal-bilgiler.html">
+          <div class="emoji">🌍</div>
+          <h3>Sosyal Bilgiler</h3>
+          <p>Ülkemizi ve dünyayı keşfet!</p>
+        </a>
 
-    <a class="card pink" href="turkce.html">
-      <div class="emoji">📚</div>
-      <h3>Türkçe</h3>
-      <p>Kelimelerin gizemli dünyası!</p>
-    </a>
+        <a class="card pink" href="turkce.html">
+          <div class="emoji">📚</div>
+          <h3>Türkçe</h3>
+          <p>Kelimelerin gizemli dünyası!</p>
+        </a>
 
-    <a class="card orange" href="matematik.html">
-      <div class="emoji">🔢</div>
-      <h3>Matematik</h3>
-      <p>Sayılarla maceraya çık!</p>
-    </a>
+        <a class="card orange" href="matematik.html">
+          <div class="emoji">🔢</div>
+          <h3>Matematik</h3>
+          <p>Sayılarla maceraya çık!</p>
+        </a>
 
-    <a class="card green" href="fen-bilimleri.html">
-      <div class="emoji">🔬</div>
-      <h3>Fen Bilimleri</h3>
-      <p>Bilimin sırlarını keşfet!</p>
-    </a>
+        <a class="card green" href="fen-bilimleri.html">
+          <div class="emoji">🔬</div>
+          <h3>Fen Bilimleri</h3>
+          <p>Bilimin sırlarını keşfet!</p>
+        </a>
 
-    <a class="card purple" href="ingilizce.html">
-      <div class="emoji">🇬🇧</div>
-      <h3>İngilizce</h3>
-      <p>Yeni kelimeler öğren!</p>
-    </a>
+        <a class="card purple" href="ingilizce.html">
+          <div class="emoji">🇬🇧</div>
+          <h3>İngilizce</h3>
+          <p>Yeni kelimeler öğren!</p>
+        </a>
 
-    <a class="card gold" href="din-kulturu.html">
-      <div class="emoji">🌙</div>
-      <h3>Din Kültürü ve Ahlak Bilgisi</h3>
-      <p>Değerleri ve bilgileri keşfet!</p>
-    </a>
+        <a class="card gold" href="din-kulturu.html">
+          <div class="emoji">🌙</div>
+          <h3>Din Kültürü ve Ahlak Bilgisi</h3>
+          <p>Değerleri ve bilgileri keşfet!</p>
+        </a>
 
+      </div>
+    </div>
   </div>
 
-  <!-- ALT MESAJ -->
+  <!-- 2. PANEL (ALTTA): ÖZEL MACERA OYUNLARI -->
+  <div class="panel-box panel-macera open" id="panel-macera">
+    <div class="panel-head" onclick="togglePanel('panel-macera')">
+      <div class="panel-head-left">
+        <div class="panel-badge-icon">🚀</div>
+        <div>
+          <h3>Özel Macera Oyunları</h3>
+          <span>Hikayeli keşif yolculukları ve uzay görevleri</span>
+        </div>
+      </div>
+      <div class="panel-arrow">▼</div>
+    </div>
+
+    <div class="panel-content">
+      <div class="grid">
+
+        <a class="card space-galaxy" href="uzay/orion-oyun.html">
+          <span class="new-tag">✨ YENİ</span>
+          <div class="emoji">👽</div>
+          <h3>Orion ile Galaksi Macerası</h3>
+          <p>Uzay gemisini tamir et, gezegenleri keşfet ve Orion'u evine ulaştır!</p>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ALT SÜSLEME VE MESAJ -->
+  <div class="bottom-ornament">🚀 ✨ 🪐 🌟 🔭</div>
 
   <div class="note">
     <h3>⭐ Bu macera birlikte büyüyecek!</h3>
@@ -289,6 +495,12 @@ footer {
   © 2026 Öğrenme Maceraları •
   Öğrenmek hiç bu kadar eğlenceli olmamıştı!
 </footer>
+
+<script>
+  function togglePanel(panelId) {
+    document.getElementById(panelId).classList.toggle('open');
+  }
+</script>
 
 </body>
 </html>
