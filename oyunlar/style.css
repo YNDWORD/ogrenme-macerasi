@@ -23,6 +23,13 @@ body {
   padding: 10px;
 }
 
+#konfeti-canvas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1000;
+}
+
 .ekran {
   display: none;
   width: 100%;
@@ -32,43 +39,48 @@ body {
 .ekran.aktif {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
+}
+
+/* --- ANA PROJEYE DÖNÜŞ BUTONU --- */
+.ust-geri-bar {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+
+.btn-geri-ana {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #e3f2fd;
+  color: #0d47a1;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding: 8px 14px;
+  border-radius: 12px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-geri-ana:hover {
+  background: #bbdefb;
+  transform: translateY(-1px);
 }
 
 /* --- KARŞILAMA EKRANI --- */
 .karsilama-karti, .sonuc-karti {
   background: var(--kart-bg);
   border-radius: 28px;
-  padding: 24px;
+  padding: 26px 24px;
   text-align: center;
   box-shadow: 0 14px 35px rgba(0,0,0,0.15);
   animation: popIn 0.4s ease-out;
 }
 
-.ust-navigasyon {
-  display: flex;
-  justify-content: flex-start;
-  margin-bottom: 8px;
-}
-
-.ana-site-donus {
-  text-decoration: none;
-  background: #e1f5fe;
-  color: #0277bd;
-  padding: 6px 14px;
-  border-radius: 12px;
-  font-size: 0.9rem;
-  font-weight: bold;
-  transition: background 0.2s;
-}
-
-.ana-site-donus:hover {
-  background: #b3e5fc;
-}
-
 .rozet-ikon {
-  font-size: 3.5rem;
-  margin-bottom: 8px;
+  font-size: 3.4rem;
+  margin-bottom: 6px;
   animation: ziplama 2s infinite ease-in-out;
 }
 
@@ -81,7 +93,7 @@ body {
 .alt-baslik {
   color: #455a64;
   font-size: 1.05rem;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .kural-kutusu {
@@ -92,7 +104,7 @@ body {
   background: #f1f8e9;
   padding: 12px;
   border-radius: 16px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   font-size: 0.9rem;
   color: #33691e;
 }
@@ -105,7 +117,7 @@ body {
   border-radius: 14px;
   font-size: 1rem;
   text-align: center;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   outline: none;
 }
 
@@ -150,10 +162,6 @@ body {
   color: #37474f;
   font-weight: bold;
   cursor: pointer;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
 }
 
 /* --- ÜST BAR --- */
@@ -180,12 +188,12 @@ body {
 .puan-degeri { color: var(--turuncu); }
 .toplam-skor { color: var(--yesil); margin-right: 8px; }
 
-/* --- BOŞ SINIR ÇİZGİLİ TÜRKİYE HARİTASI --- */
+/* --- BOŞ SINIR ÇİZGİLİ TÜRKİYE HARİTASI (TR-adm1-compressed.svg UYUMLU) --- */
 .harita-alani {
   background: #e1f5fe;
   border: 3px solid #ffffff;
   border-radius: 20px;
-  padding: 10px;
+  padding: 8px;
   box-shadow: 0 6px 18px rgba(0,0,0,0.1);
 }
 
@@ -194,31 +202,40 @@ body {
   max-height: 240px;
   height: auto;
   display: block;
+  background-color: transparent !important;
 }
 
+/* Oyun başında içi boş, sadece sınır çizgileri görünen iller */
+.harita-alani svg g#features > g path,
 .harita-alani svg path {
-  fill: rgba(255, 255, 255, 0.45);
-  stroke: #546e7a;
-  stroke-width: 1.4;
-  transition: fill 0.5s ease, transform 0.5s ease;
+  fill: rgba(255, 255, 255, 0.6) !important;
+  stroke: #546e7a !important;
+  stroke-width: 1.5px !important;
+  transition: fill 0.5s ease;
 }
 
+/* Doğru bilinen il haritada yeşil renklenir */
+.harita-alani svg g.yerlesti path,
 .harita-alani svg path.yerlesti {
   fill: #4caf50 !important;
-  stroke: #1b5e20;
-  stroke-width: 1.8;
+  stroke: #1b5e20 !important;
+  stroke-width: 2px !important;
 }
 
+/* Son ipucunda da bilemediği il gri-mavi tonda işaretlenir */
+.harita-alani svg g.bilinemedi path,
 .harita-alani svg path.bilinemedi {
   fill: #90a4ae !important;
-  stroke: #455a64;
-  stroke-width: 1.6;
+  stroke: #455a64 !important;
+  stroke-width: 1.6px !important;
 }
 
+/* Soru kartından haritaya uçan klon parça animasyonu */
 .ucan-sehir-klon {
   position: fixed;
   z-index: 999;
   pointer-events: none;
+  background-color: transparent !important;
   transition: all 0.85s cubic-bezier(0.22, 1, 0.36, 1);
   filter: drop-shadow(0 8px 15px rgba(0,0,0,0.35));
 }
@@ -227,7 +244,7 @@ body {
 .soru-paneli {
   background: white;
   border-radius: 22px;
-  padding: 18px;
+  padding: 16px;
   box-shadow: 0 8px 22px rgba(0,0,0,0.1);
 }
 
@@ -240,7 +257,7 @@ body {
   margin-bottom: 12px;
 }
 
-.soru-ust h2 { color: var(--ana-mavi); font-size: 1.25rem; }
+.soru-ust h2 { color: var(--ana-mavi); font-size: 1.2rem; }
 
 .btn-ipucu {
   background: #fff8e1;
@@ -257,60 +274,71 @@ body {
   cursor: not-allowed;
 }
 
-.tarihi-yer-kutusu {
+.soru-govde {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 14px;
+  align-items: start;
+  margin-bottom: 14px;
+}
+
+.ipuclari-listesi {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ipucu-satir {
+  background: #f5f9ff;
+  border-left: 5px solid var(--ana-mavi);
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 0.94rem;
+  color: #263238;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Fotoğraflı İpucu Kutusu */
+.ipucu-gorsel-kutusu {
   display: flex;
   flex-direction: column;
   align-items: center;
   background: #fff3e0;
   padding: 10px;
   border-radius: 14px;
-  margin-bottom: 12px;
+  border: 2px solid #ffe0b2;
   animation: popIn 0.35s ease;
 }
 
-.tarihi-yer-kutusu.gizli { display: none; }
-
-.tarihi-yer-kutusu img {
+.ipucu-gorsel-kutusu img {
   width: 100%;
   max-width: 280px;
   height: 155px;
   object-fit: cover;
-  border-radius: 12px;
-  border: 3px solid white;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border-radius: 10px;
+  border: 2px solid white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
 }
 
 .yer-adi-etiket {
-  margin-top: 6px;
+  margin-top: 7px;
   font-weight: bold;
   color: #bf360c;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  text-align: center;
 }
 
-.ipuclari-listesi {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-bottom: 14px;
-}
-
-.ipucu-satir {
-  background: #f5f9ff;
-  border-left: 5px solid var(--ana-mavi);
-  padding: 9px 14px;
-  border-radius: 10px;
-  font-size: 0.96rem;
-  color: #263238;
-  animation: fadeIn 0.3s ease;
-}
-
+/* 6 Şıklı Cevap Alanı (PC'de 3x2, Mobil/Tablet'te 2x3) */
 .siklar-alani {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 720px) {
+  .soru-govde {
+    grid-template-columns: 1fr;
+  }
   .siklar-alani {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -321,9 +349,9 @@ body {
   background: #e3f2fd;
   border: 2px solid #90caf9;
   color: #0d47a1;
-  padding: 12px 8px;
+  padding: 11px 8px;
   border-radius: 14px;
-  font-size: 1rem;
+  font-size: 0.98rem;
   font-weight: bold;
   cursor: pointer;
   transition: all 0.2s;
@@ -382,16 +410,10 @@ body {
 
 .sonuc-butonlar {
   display: flex;
-  gap: 12px;
-  justify-content: center;
   flex-wrap: wrap;
-}
-
-#konfeti-canvas {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 
 @keyframes ziplama { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
