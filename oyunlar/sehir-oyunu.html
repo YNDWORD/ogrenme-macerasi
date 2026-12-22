@@ -1,1 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ben Kimim? Neredeyim? - Türkiye İlleri Oyunu</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
 
+  <!-- 1. RENKLİ KARŞILAMA EKRANI -->
+  <section id="karsilama-ekrani" class="ekran aktif">
+    <div class="karsilama-karti">
+      <div class="ust-navigasyon">
+        <a href="../index.html" class="ana-site-donus">⬅️ Ana Sayfaya Dön</a>
+      </div>
+
+      <div class="rozet-ikon">🧭🇹🇷</div>
+      <h1>Ben Kimim? Neredeyim?</h1>
+      <p class="alt-baslik">İpuçlarını takip et, şehri tahmin et ve Türkiye haritasını parçalarıyla tamamla!</p>
+      
+      <div class="kural-kutusu">
+        <span>💡 1. İpucu: <strong>10 Puan</strong></span>
+        <span>💡 2. İpucu: <strong>8 Puan</strong></span>
+        <span>💡 3. İpucu: <strong>6 Puan</strong></span>
+        <span>📸 4. İpucu: <strong>4 Puan</strong></span>
+      </div>
+
+      <div class="oyuncu-giris">
+        <input type="text" id="oyuncu-adi" placeholder="Kaşif Adını Yaz (Örn: Ali)" maxlength="18">
+      </div>
+
+      <div class="mod-butonlari">
+        <button id="btn-hizli-oyun" class="btn-ana btn-turuncu">
+          ⚡ Hızlı Oyun <small>(10 Rastgele İl)</small>
+        </button>
+        <button id="btn-tam-oyun" class="btn-ana btn-yesil">
+          🗺️ Tam Harita <small>(Tüm İller)</small>
+        </button>
+      </div>
+
+      <button id="btn-gecmis-skorlar" class="btn-ikincil">🏆 Puan Tablosunu Gör</button>
+    </div>
+  </section>
+
+  <!-- 2. ANA OYUN EKRANI -->
+  <section id="oyun-ekrani" class="ekran">
+    <!-- Üst Bilgi Çubuğu -->
+    <header class="ust-bar">
+      <div class="sol-bilgi">
+        <button id="btn-ana-menu" class="ikon-btn" title="Oyun Menüsü">🏠</button>
+        <span class="ilerleme-etiket">Soru: <strong id="soru-sayac">1/10</strong></span>
+      </div>
+      <div class="orta-bilgi">
+        <span class="puan-degeri">💎 Kazanılacak: <strong id="soru-puani">10</strong> Puan</span>
+      </div>
+      <div class="sag-bilgi">
+        <span class="toplam-skor">⭐ Toplam: <strong id="toplam-skor">0</strong></span>
+        <button id="btn-ses-ac-kapa" class="ikon-btn" title="Ses Efektleri">🔊</button>
+      </div>
+    </header>
+
+    <!-- Üstte Sabit Boş Sınır Çizgili Türkiye Haritası -->
+    <div class="harita-alani" id="harita-alani">
+      <!-- SVG harita JS ile buraya yerleşecek -->
+    </div>
+
+    <!-- Soru ve İpuçları Kartı -->
+    <div class="soru-paneli">
+      <div class="soru-ust">
+        <h2>🤔 Ben Kimim? Neredeyim?</h2>
+        <button id="btn-ipucu-iste" class="btn-ipucu">💡 Yeni İpucu Al (-2 Puan)</button>
+      </div>
+
+      <!-- Her İpucunun Görseli ve Altında Adı -->
+      <div id="ipucu-gorsel-kutusu" class="tarihi-yer-kutusu">
+        <img id="ipucu-resim" src="" alt="İpucu Görseli">
+        <span id="ipucu-etiket" class="yer-adi-etiket"></span>
+      </div>
+
+      <!-- Açılan İpuçları Listesi -->
+      <div id="ipuclari-listesi" class="ipuclari-listesi"></div>
+
+      <!-- 6 Şıklı Cevap Butonları -->
+      <div id="siklar-alani" class="siklar-alani"></div>
+    </div>
+  </section>
+
+  <!-- 3. OYUN SONU VE PUAN TABLOSU EKRANI -->
+  <section id="sonuc-ekrani" class="ekran">
+    <div class="sonuc-karti">
+      <h2>🎉 Tebrikler <span id="sonuc-oyuncu-adi">Kaşif</span>!</h2>
+      <div class="unvan-rozeti" id="unvan-rozeti">Usta Coğrafyacı</div>
+      <p class="final-skor-metni">Toplam Puanın: <strong id="final-skor">0</strong></p>
+
+      <h3>🏆 Kaşifler Puan Tablosu</h3>
+      <div class="tablo-kapsayici">
+        <table class="puan-tablosu">
+          <thead>
+            <tr>
+              <th>Sıra</th>
+              <th>Kaşif</th>
+              <th>Mod</th>
+              <th>Puan</th>
+            </tr>
+          </thead>
+          <tbody id="puan-tablosu-govde"></tbody>
+        </table>
+      </div>
+
+      <div class="sonuc-butonlar">
+        <button id="btn-tekrar-oyna" class="btn-ana btn-turuncu">🔄 Yeniden Oyna (Karışık)</button>
+        <button id="btn-sonuc-menu" class="btn-ikincil">🏠 Oyun Menüsü</button>
+        <a href="../index.html" class="btn-ikincil ana-site-link">⬅️ Ana Sayfa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Konfeti Efekti İçin Kanvas -->
+  <canvas id="konfeti-canvas"></canvas>
+
+  <script src="./app.js"></script>
+</body>
+</html>
