@@ -1,11 +1,11 @@
 
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kuvvetin Gizemli Dünyası</title>
+
 <style>
 :root {
   --primary:#3454d1;
@@ -13,9 +13,9 @@
   --light:#eef3ff;
   --green:#168653;
   --red:#d63c4b;
-  --yellow:#ffca55;
 }
 *{box-sizing:border-box}
+
 body{
   margin:0;
   font-family:Arial,Helvetica,sans-serif;
@@ -24,6 +24,7 @@ body{
   padding:18px;
   color:#172554;
 }
+
 .container{
   max-width:850px;
   margin:20px auto;
@@ -32,90 +33,205 @@ body{
   padding:25px;
   box-shadow:0 15px 45px #07143c66;
 }
+
 header{text-align:center;margin-bottom:22px}
 .logo{font-size:48px}
-h1{margin:8px 0;color:#243b83;font-size:clamp(24px,5vw,36px)}
+h1{
+  margin:8px 0;
+  color:#243b83;
+  font-size:clamp(24px,5vw,36px);
+}
 .subtitle{color:#64748b;line-height:1.5}
+
 .info{
-  display:flex;justify-content:space-between;gap:10px;
-  flex-wrap:wrap;margin:18px 0;
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:18px 0;
 }
 .info span{
-  background:#eef3ff;padding:10px 14px;border-radius:12px;
-  font-weight:bold;font-size:14px;
+  background:#eef3ff;
+  padding:10px 14px;
+  border-radius:12px;
+  font-weight:bold;
+  font-size:14px;
 }
+
 .progress{
-  height:10px;background:#e5eaf5;border-radius:20px;
-  overflow:hidden;margin:15px 0 22px;
+  height:10px;
+  background:#e5eaf5;
+  border-radius:20px;
+  overflow:hidden;
+  margin:15px 0 22px;
 }
 .progress-bar{
-  height:100%;width:0;background:linear-gradient(90deg,#4f73ed,#23b5a5);
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#4f73ed,#23b5a5);
   transition:width .3s;
 }
+
 .question-box{
-  background:#f5f7ff;border:2px solid #e2e8ff;
-  border-radius:18px;padding:22px;margin:15px 0;
+  background:#f5f7ff;
+  border:2px solid #e2e8ff;
+  border-radius:18px;
+  padding:22px;
+  margin:15px 0;
 }
-.question-number{color:#5268c5;font-weight:bold;margin-bottom:12px}
-.question{font-size:20px;line-height:1.55;font-weight:bold;color:#172554}
-.options{display:grid;gap:12px;margin-top:20px}
+.question-number{
+  color:#5268c5;
+  font-weight:bold;
+  margin-bottom:12px;
+}
+.question{
+  font-size:20px;
+  line-height:1.55;
+  font-weight:bold;
+  color:#172554;
+  white-space:pre-wrap;
+}
+.options{
+  display:grid;
+  gap:12px;
+  margin-top:20px;
+}
 .option{
-  border:2px solid #dce4f7;background:white;
-  border-radius:14px;padding:15px;text-align:left;
-  font-size:16px;line-height:1.4;cursor:pointer;
-  color:#26345d;transition:.2s;
+  border:2px solid #dce4f7;
+  background:white;
+  border-radius:14px;
+  padding:15px;
+  text-align:left;
+  font-size:16px;
+  line-height:1.5;
+  cursor:pointer;
+  color:#26345d;
+  transition:.2s;
 }
-.option:hover:not(:disabled){border-color:#526ee5;background:#f2f5ff}
-.option:disabled{cursor:default;opacity:1}
-.option.correct{background:#e4f8ed;border-color:#168653;color:#12643f}
-.option.wrong{background:#ffebed;border-color:#d63c4b;color:#a92735}
+.option:hover:not(:disabled){
+  border-color:#526ee5;
+  background:#f2f5ff;
+}
+.option:disabled{
+  cursor:default;
+  opacity:1;
+}
+.option.correct{
+  background:#e4f8ed;
+  border-color:#168653;
+  color:#12643f;
+}
+.option.wrong{
+  background:#ffebed;
+  border-color:#d63c4b;
+  color:#a92735;
+}
 .option-letter{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:29px;height:29px;border-radius:50%;
-  background:#e9edff;color:#3454d1;font-weight:bold;
-  margin-right:9px;flex-shrink:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:29px;
+  height:29px;
+  border-radius:50%;
+  background:#e9edff;
+  color:#3454d1;
+  font-weight:bold;
+  margin-right:9px;
 }
-.option-content{display:inline}
 .feedback{
-  margin-top:16px;padding:15px;border-radius:12px;
-  line-height:1.5;display:none;
+  margin-top:16px;
+  padding:15px;
+  border-radius:12px;
+  line-height:1.6;
+  display:none;
 }
-.feedback.good{display:block;background:#e4f8ed;color:#12643f}
-.feedback.bad{display:block;background:#ffebed;color:#a92735}
-.explanation{margin-top:8px;color:#334155}
+.feedback.good{
+  display:block;
+  background:#e4f8ed;
+  color:#12643f;
+}
+.feedback.bad{
+  display:block;
+  background:#ffebed;
+  color:#a92735;
+}
+.explanation{
+  margin-top:8px;
+  color:#334155;
+}
 button{
-  border:0;border-radius:13px;padding:14px 20px;
-  font-size:16px;font-weight:bold;cursor:pointer;
+  border:0;
+  border-radius:13px;
+  padding:14px 20px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
   transition:.2s;
 }
 button:hover{transform:translateY(-1px)}
-button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+button:disabled{
+  opacity:.45;
+  cursor:not-allowed;
+  transform:none;
+}
 .primary{background:#3454d1;color:white}
 .secondary{background:#e9edff;color:#2946ad}
 .success{background:#168653;color:white}
-.danger{background:#d63c4b;color:white}
-.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.actions{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:22px;
+}
 .center{text-align:center}
 .hidden{display:none!important}
+
 .result-score{
-  font-size:55px;font-weight:bold;color:#3454d1;margin:15px 0;
+  font-size:55px;
+  font-weight:bold;
+  color:#3454d1;
+  margin:15px 0;
 }
 .result-card{
-  background:#f3f6ff;padding:20px;border-radius:16px;margin:15px 0;
+  background:#f3f6ff;
+  padding:20px;
+  border-radius:16px;
+  margin:15px 0;
 }
 .review-item{
-  border:1px solid #e0e6f3;border-radius:14px;
-  padding:16px;margin:12px 0;text-align:left;
+  border:1px solid #e0e6f3;
+  border-radius:14px;
+  padding:16px;
+  margin:12px 0;
+  text-align:left;
 }
-.review-item h3{font-size:16px;line-height:1.5}
+.review-item h3{
+  font-size:16px;
+  line-height:1.5;
+}
 .review-item p{line-height:1.5;margin:8px 0}
 .review-correct{color:#168653;font-weight:bold}
 .review-wrong{color:#d63c4b;font-weight:bold}
 .small{font-size:13px;color:#64748b}
 .loading{padding:35px;text-align:center;font-size:18px}
+.error-box{
+  background:#fff0f0;
+  border:1px solid #efb5b5;
+  padding:15px;
+  border-radius:12px;
+  color:#9b2525;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+
 @media(max-width:600px){
   body{padding:8px}
-  .container{padding:17px;margin:8px auto;border-radius:18px}
+  .container{
+    padding:17px;
+    margin:8px auto;
+    border-radius:18px;
+  }
   .question-box{padding:16px}
   .question{font-size:18px}
   .option{font-size:15px;padding:13px}
@@ -125,89 +241,132 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 }
 </style>
 </head>
+
 <body>
 
 <div class="container">
-  <header>
-    <div class="logo">🧲⚡</div>
-    <h1>Kuvvetin Gizemli Dünyası</h1>
-    <div class="subtitle">
-      Kuvvetleri keşfet, deneyleri çöz, bilimsel düşün!
-    </div>
-  </header>
 
-  <section id="loading" class="loading">
-    🔍 Soru havuzu hazırlanıyor...
-  </section>
+<header>
+  <div class="logo">🧲⚡</div>
+  <h1>Kuvvetin Gizemli Dünyası</h1>
+  <div class="subtitle">
+    Kuvvetleri keşfet, deneyleri çöz, bilimsel düşün!
+  </div>
+</header>
 
-  <section id="game" class="hidden">
-    <div class="info">
-      <span id="questionCounter">Soru 1 / 20</span>
-      <span id="scoreInfo">⭐ Puan: 0</span>
-      <span id="topicInfo">🔬 Fen Bilimleri</span>
-    </div>
+<section id="loading" class="loading">
+  🔍 1.000 soruluk soru havuzu hazırlanıyor...
+</section>
 
-    <div class="progress">
-      <div class="progress-bar" id="progressBar"></div>
-    </div>
+<section id="game" class="hidden">
 
-    <div class="question-box">
-      <div class="question-number" id="questionNumber"></div>
-      <div class="question" id="questionText"></div>
-      <div class="options" id="options"></div>
-      <div class="feedback" id="feedback"></div>
-    </div>
+  <div class="info">
+    <span id="questionCounter">Soru 1 / 20</span>
+    <span id="scoreInfo">⭐ Puan: 0</span>
+    <span id="topicInfo">🔬 Fen Bilimleri</span>
+  </div>
 
-    <div class="actions">
-      <button class="primary" id="nextButton" disabled>
-        Sonraki Soru ➜
-      </button>
-    </div>
-  </section>
+  <div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
 
-  <section id="result" class="hidden center">
-    <div class="logo">🏆</div>
-    <h1>Macera Tamamlandı!</h1>
-    <p>Bilim yolculuğunda gösterdiğin çaba için tebrikler.</p>
-    <div class="result-score" id="finalScore">0</div>
-    <div class="result-card">
-      <h2 id="resultMessage"></h2>
-      <p id="resultDetails"></p>
-    </div>
-    <div class="actions">
-      <button class="secondary" id="reviewButton">📖 Yanlışları İncele</button>
-      <button class="success" id="restartButton">🚀 Yeni Maceraya Başla</button>
-    </div>
-  </section>
+  <div class="question-box">
 
-  <section id="review" class="hidden">
-    <div class="center">
-      <div class="logo">📚</div>
-      <h1>Yanlışlarını İncele</h1>
-      <p>Bu soruların doğru cevaplarını öğrenerek kendini geliştirebilirsin.</p>
-    </div>
-    <div id="reviewList"></div>
-    <div class="actions">
-      <button class="success" id="restartFromReview">🚀 Yeni Maceraya Başla</button>
-    </div>
-  </section>
+    <div class="question-number" id="questionNumber"></div>
 
-  <section id="error" class="hidden center">
-    <div class="logo">⚠️</div>
-    <h2>Soru havuzu yüklenemedi.</h2>
-    <p id="errorText"></p>
-    <p class="small">
-      JSON dosyasının adını ve HTML ile aynı klasörde olduğunu kontrol et.
-    </p>
-  </section>
+    <div class="question" id="questionText"></div>
+
+    <div class="options" id="options"></div>
+
+    <div class="feedback" id="feedback"></div>
+
+  </div>
+
+  <div class="actions">
+    <button class="primary" id="nextButton" disabled>
+      Sonraki Soru ➜
+    </button>
+  </div>
+
+</section>
+
+<section id="result" class="hidden center">
+
+  <div class="logo">🏆</div>
+  <h1>Macera Tamamlandı!</h1>
+
+  <p>Bilim yolculuğunda gösterdiğin çaba için tebrikler.</p>
+
+  <div class="result-score" id="finalScore">0</div>
+
+  <div class="result-card">
+    <h2 id="resultMessage"></h2>
+    <p id="resultDetails"></p>
+  </div>
+
+  <div class="actions">
+    <button class="secondary" id="reviewButton">
+      📖 Yanlışları İncele
+    </button>
+
+    <button class="success" id="restartButton">
+      🚀 Yeni Maceraya Başla
+    </button>
+  </div>
+
+</section>
+
+<section id="review" class="hidden">
+
+  <div class="center">
+    <div class="logo">📚</div>
+    <h1>Yanlışlarını İncele</h1>
+    <p>Doğru cevapları ve açıklamaları inceleyebilirsin.</p>
+  </div>
+
+  <div id="reviewList"></div>
+
+  <div class="actions">
+    <button class="success" id="restartFromReview">
+      🚀 Yeni Maceraya Başla
+    </button>
+  </div>
+
+</section>
+
+<section id="error" class="hidden center">
+
+  <div class="logo">⚠️</div>
+  <h2>Soru havuzu yüklenemedi!</h2>
+
+  <div class="error-box" id="errorText"></div>
+
+  <p class="small">
+    JSON dosyasının adını, konumunu ve içeriğini kontrol et.
+  </p>
+
+  <div class="actions">
+    <button class="primary" id="retryButton">
+      Tekrar Dene
+    </button>
+  </div>
+
+</section>
+
 </div>
 
 <script>
 "use strict";
 
-const JSON_FILE = "kuvvetin-gizemli-dunyasi.json";
+/* DOSYA VE TEST AYARLARI */
+
+const JSON_FILE = "./kuvvetin-gizemli-dunyasi.json";
 const TEST_SIZE = 20;
-const STORAGE_KEY = "kuvvetGizemliDunya_cozulenSorular_v1";
+
+const STORAGE_KEY =
+  "kuvvetGizemliDunya_cozulenSorular_v2";
+
+/* OYUN DEĞİŞKENLERİ */
 
 let questionPool = [];
 let testQuestions = [];
@@ -219,98 +378,230 @@ let usedIds = new Set();
 
 const $ = id => document.getElementById(id);
 
+/* KARIŞTIRMA */
+
 function shuffle(array) {
   const result = [...array];
+
   for (let i = result.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
+
+    [result[i], result[j]] =
+      [result[j], result[i]];
   }
+
   return result;
 }
 
+/* EKRANLAR */
+
 function showSection(section) {
-  ["loading","game","result","review","error"].forEach(id => {
+
+  const sections = [
+    "loading",
+    "game",
+    "result",
+    "review",
+    "error"
+  ];
+
+  sections.forEach(id => {
     $(id).classList.toggle("hidden", id !== section);
   });
 }
 
+/* ÇÖZÜLEN SORULARI SAKLAMA */
+
 function loadUsedIds() {
+
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-    usedIds = new Set(Array.isArray(saved) ? saved.map(String) : []);
-  } catch {
+
+    const saved = JSON.parse(
+      localStorage.getItem(STORAGE_KEY) || "[]"
+    );
+
+    usedIds = new Set(
+      Array.isArray(saved) ? saved.map(String) : []
+    );
+
+  } catch (error) {
+
+    console.warn("Soru geçmişi okunamadı.", error);
     usedIds = new Set();
+
   }
 }
 
 function saveUsedIds() {
+
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify([...usedIds]));
-  } catch (e) {
-    console.warn("Soru geçmişi kaydedilemedi:", e);
+
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify([...usedIds])
+    );
+
+  } catch (error) {
+
+    console.warn("Soru geçmişi kaydedilemedi.", error);
+
   }
 }
 
+/* SORU KONTROLÜ */
+
 function validateQuestion(q) {
-  return q &&
+
+  return (
+    q &&
     q.id !== undefined &&
     typeof q.q === "string" &&
+    q.q.trim().length > 0 &&
     Array.isArray(q.a) &&
     q.a.length === 4 &&
-    q.a.every(x => typeof x === "string") &&
+    q.a.every(option => typeof option === "string") &&
     Number.isInteger(q.c) &&
-    q.c >= 0 && q.c < 4;
+    q.c >= 0 &&
+    q.c < 4
+  );
+
 }
 
+/* JSON DOSYASINI YÜKLE */
+
 async function loadQuestions() {
+
+  showSection("loading");
+
   try {
-    const response = await fetch(JSON_FILE, {cache:"no-store"});
+
+    const response = await fetch(
+      JSON_FILE + "?v=" + Date.now(),
+      {cache:"no-store"}
+    );
+
     if (!response.ok) {
-      throw new Error("JSON dosyası bulunamadı. HTTP: " + response.status);
+
+      throw new Error(
+        "JSON dosyasına ulaşılamadı. HTTP hata kodu: " +
+        response.status
+      );
+
     }
 
     const data = await response.json();
-    if (!Array.isArray(data)) {
-      throw new Error("JSON dosyasının en üst düzeyi bir soru listesi olmalı.");
+
+    /*
+      JSON DOSYAMIZIN GERÇEK YAPISI:
+
+      {
+        "title": "...",
+        "grade": 5,
+        "questions": [...]
+      }
+
+      Bu nedenle data.questions kullanılır.
+      Eski biçimdeki doğrudan soru listesi de desteklenir.
+    */
+
+    let questions;
+
+    if (Array.isArray(data)) {
+
+      questions = data;
+
+    } else if (
+      data &&
+      typeof data === "object" &&
+      Array.isArray(data.questions)
+    ) {
+
+      questions = data.questions;
+
+    } else {
+
+      throw new Error(
+        "JSON dosyasında questions adlı soru listesi bulunamadı."
+      );
+
     }
 
-    questionPool = data.filter(validateQuestion);
+    questionPool = questions.filter(validateQuestion);
 
     if (questionPool.length < TEST_SIZE) {
-      throw new Error("Soru havuzunda en az 20 geçerli soru bulunmalı.");
+
+      throw new Error(
+        "Geçerli soru sayısı 20'den az. Bulunan soru: " +
+        questionPool.length
+      );
+
+    }
+
+    // Aynı kimlikli kayıtların tekrarlanmasını engelle.
+    const uniqueQuestions = new Map();
+
+    questionPool.forEach(q => {
+      uniqueQuestions.set(String(q.id), q);
+    });
+
+    questionPool = [...uniqueQuestions.values()];
+
+    if (questionPool.length < TEST_SIZE) {
+
+      throw new Error(
+        "Benzersiz soru sayısı 20'den az."
+      );
+
     }
 
     loadUsedIds();
+
+    $("loading").textContent =
+      "✅ " + questionPool.length +
+      " soru başarıyla yüklendi. Macera başlıyor!";
+
     startNewTest();
-  } catch (err) {
-    console.error(err);
-    $("errorText").textContent = err.message;
+
+  } catch (error) {
+
+    console.error("Soru yükleme hatası:", error);
+
+    $("errorText").textContent = error.message;
+
     showSection("error");
+
   }
+
 }
 
+/* YENİ TEST BAŞLAT */
+
 function startNewTest() {
-  if (questionPool.length < TEST_SIZE) return;
 
-  // Daha önce çözülmemiş sorular arasından seçim yap.
-  let available = questionPool.filter(q => !usedIds.has(String(q.id)));
-
-  // Havuzda 20 yeni soru kalmadıysa yeni tur başlat.
-  if (available.length < TEST_SIZE) {
-    usedIds.clear();
-    saveUsedIds();
-    available = [...questionPool];
+  if (questionPool.length < TEST_SIZE) {
+    return;
   }
 
+  // Daha önce çözülmemiş soruları bul.
+  let available = questionPool.filter(
+    q => !usedIds.has(String(q.id))
+  );
+
+  // Yeni soru kalmadığında yeni tur başlat.
+  if (available.length < TEST_SIZE) {
+
+    usedIds.clear();
+    saveUsedIds();
+
+    available = [...questionPool];
+
+  }
+
+  // Rastgele 20 soru seç.
   testQuestions = shuffle(available).slice(0, TEST_SIZE);
 
-  // Seçilen soruları çözülmüş olarak işaretle.
-  testQuestions.forEach(q => usedIds.add(String(q.id)));
-  saveUsedIds();
-
-  // Doğru cevapların A/B/C/D konumları her testte
-  // 5'er kez kullanılacak şekilde karıştırılır.
-  const positions = shuffle([
+  // Doğru cevap konumlarını her testte dengeli dağıt.
+  const correctPositions = shuffle([
     ...Array(5).fill(0),
     ...Array(5).fill(1),
     ...Array(5).fill(2),
@@ -318,19 +609,31 @@ function startNewTest() {
   ]);
 
   testQuestions = testQuestions.map((q, index) => {
-    const correctText = q.a[q.c];
-    const wrongOptions = q.a.filter((_, i) => i !== q.c);
-    const shuffledWrong = shuffle(wrongOptions);
-    const correctPosition = positions[index];
 
-    const newOptions = [...shuffledWrong];
-    newOptions.splice(correctPosition, 0, correctText);
+    const correctText = q.a[q.c];
+
+    const wrongOptions = q.a.filter(
+      (_, i) => i !== q.c
+    );
+
+    const shuffledWrong = shuffle(wrongOptions);
+
+    const correctPosition = correctPositions[index];
+
+    const displayOptions = [...shuffledWrong];
+
+    displayOptions.splice(
+      correctPosition,
+      0,
+      correctText
+    );
 
     return {
       ...q,
-      displayOptions: newOptions,
+      displayOptions,
       correctPosition
     };
+
   });
 
   currentIndex = 0;
@@ -339,171 +642,327 @@ function startNewTest() {
   answered = false;
 
   showSection("game");
+
   renderQuestion();
+
 }
 
+/* SORUYU GÖSTER */
+
 function renderQuestion() {
+
   const q = testQuestions[currentIndex];
+
   answered = false;
 
   $("questionCounter").textContent =
     `Soru ${currentIndex + 1} / ${TEST_SIZE}`;
 
-  $("scoreInfo").textContent = `⭐ Puan: ${score}`;
-  $("topicInfo").textContent = q.k ? "🔬 " + q.k : "🔬 Fen Bilimleri";
-  $("questionNumber").textContent = `SORU ${currentIndex + 1}`;
+  $("scoreInfo").textContent =
+    `⭐ Puan: ${score}`;
+
+  $("topicInfo").textContent =
+    q.k ? "🔬 " + q.k : "🔬 Fen Bilimleri";
+
+  $("questionNumber").textContent =
+    `SORU ${currentIndex + 1}`;
+
   $("questionText").textContent = q.q;
+
   $("progressBar").style.width =
-    ((currentIndex) / TEST_SIZE * 100) + "%";
+    (currentIndex / TEST_SIZE * 100) + "%";
 
   $("feedback").className = "feedback";
   $("feedback").textContent = "";
+
   $("options").innerHTML = "";
 
   const letters = ["A","B","C","D"];
 
   q.displayOptions.forEach((option, index) => {
+
     const button = document.createElement("button");
+
     button.className = "option";
     button.type = "button";
 
     const letter = document.createElement("span");
+
     letter.className = "option-letter";
     letter.textContent = letters[index];
 
     const content = document.createElement("span");
-    content.className = "option-content";
+
     content.textContent = option;
 
     button.append(letter, content);
-    button.addEventListener("click", () => selectAnswer(index));
+
+    button.addEventListener("click", () => {
+      selectAnswer(index);
+    });
+
     $("options").appendChild(button);
+
   });
 
   $("nextButton").disabled = true;
+
   $("nextButton").textContent =
-    currentIndex === TEST_SIZE - 1 ? "Testi Bitir 🏁" : "Sonraki Soru ➜";
+    currentIndex === TEST_SIZE - 1
+      ? "Testi Bitir 🏁"
+      : "Sonraki Soru ➜";
+
 }
 
+/* CEVAP KONTROLÜ */
+
 function selectAnswer(selectedIndex) {
+
   if (answered) return;
+
   answered = true;
 
   const q = testQuestions[currentIndex];
-  const correct = selectedIndex === q.correctPosition;
-  const buttons = [...$("options").querySelectorAll("button")];
+
+  const correct =
+    selectedIndex === q.correctPosition;
+
+  const buttons = [
+    ...$("options").querySelectorAll("button")
+  ];
 
   buttons.forEach((button, index) => {
+
     button.disabled = true;
+
     if (index === q.correctPosition) {
+
       button.classList.add("correct");
+
     } else if (index === selectedIndex && !correct) {
+
       button.classList.add("wrong");
+
     }
+
   });
 
   const feedback = $("feedback");
 
   if (correct) {
+
     score += 5;
+
     feedback.className = "feedback good";
-    feedback.textContent = "🎉 Harika! Doğru cevap.";
+
+    feedback.textContent =
+      "🎉 Harika! Doğru cevap.";
+
   } else {
+
     feedback.className = "feedback bad";
-    feedback.textContent = "💡 Bu kez olmadı. Doğru cevabı incele.";
+
+    feedback.textContent =
+      "💡 Bu kez olmadı. Doğru cevabı incele.";
 
     wrongAnswers.push({
+
       question: q.q,
+
       selected: q.displayOptions[selectedIndex],
+
       correct: q.displayOptions[q.correctPosition],
-      explanation: q.d || "Bu sorunun açıklaması soru havuzunda bulunmuyor."
+
+      explanation: q.d ||
+        "Bu sorunun açıklaması bulunmuyor."
+
     });
+
   }
 
   const explanation = document.createElement("div");
+
   explanation.className = "explanation";
-  explanation.textContent = q.d
-    ? "Açıklama: " + q.d
-    : "Doğru cevabı öğrendin. Bir sonraki soruya geçebilirsin.";
+
+  explanation.textContent =
+    q.d
+      ? "Açıklama: " + q.d
+      : "Doğru cevabı öğrendin.";
 
   feedback.appendChild(explanation);
-  $("scoreInfo").textContent = `⭐ Puan: ${score}`;
+
+  $("scoreInfo").textContent =
+    `⭐ Puan: ${score}`;
+
   $("nextButton").disabled = false;
+
 }
 
+/* SONRAKİ SORU */
+
 function nextQuestion() {
+
   if (!answered) return;
 
   if (currentIndex < TEST_SIZE - 1) {
+
     currentIndex++;
+
     renderQuestion();
+
   } else {
+
     finishTest();
+
   }
+
 }
 
-function finishTest() {
-  showSection("result");
-  $("progressBar").style.width = "100%";
-  $("finalScore").textContent = score + " / 100";
+/* TEST SONU */
 
-  const correctCount = TEST_SIZE - wrongAnswers.length;
+function finishTest() {
+
+  // Soruları yalnızca test tamamlandığında çözülmüş say.
+  testQuestions.forEach(q => {
+    usedIds.add(String(q.id));
+  });
+
+  saveUsedIds();
+
+  showSection("result");
+
+  $("progressBar").style.width = "100%";
+
+  $("finalScore").textContent =
+    score + " / 100";
+
+  const correctCount =
+    TEST_SIZE - wrongAnswers.length;
 
   $("resultDetails").textContent =
     `${correctCount} doğru, ${wrongAnswers.length} yanlış cevap verdin.`;
 
   if (correctCount === 20) {
-    $("resultMessage").textContent = "Mükemmel! Bir kuvvet uzmanısın! 🌟";
+
+    $("resultMessage").textContent =
+      "Mükemmel! Bir kuvvet uzmanısın! 🌟";
+
   } else if (correctCount >= 16) {
-    $("resultMessage").textContent = "Çok başarılı! Bilim yolunda ilerliyorsun! 🚀";
+
+    $("resultMessage").textContent =
+      "Çok başarılı! Bilim yolunda ilerliyorsun! 🚀";
+
   } else if (correctCount >= 12) {
-    $("resultMessage").textContent = "Güzel iş! Biraz daha çalışmayla daha iyisi gelecek! 💪";
+
+    $("resultMessage").textContent =
+      "Güzel iş! Biraz daha çalışmayla daha iyisi gelecek! 💪";
+
   } else {
-    $("resultMessage").textContent = "Her macera yeni bir öğrenme fırsatı! 📚";
+
+    $("resultMessage").textContent =
+      "Her macera yeni bir öğrenme fırsatı! 📚";
+
   }
 
-  $("reviewButton").classList.toggle("hidden", wrongAnswers.length === 0);
+  $("reviewButton").classList.toggle(
+    "hidden",
+    wrongAnswers.length === 0
+  );
+
 }
 
+/* YANLIŞLARI İNCELE */
+
 function reviewWrongAnswers() {
+
   const list = $("reviewList");
+
   list.innerHTML = "";
 
   if (wrongAnswers.length === 0) {
-    list.textContent = "Tebrikler! Yanlış cevabın yok.";
+
+    list.textContent =
+      "Tebrikler! Yanlış cevabın yok.";
+
   }
 
   wrongAnswers.forEach((item, index) => {
+
     const card = document.createElement("div");
+
     card.className = "review-item";
 
     const title = document.createElement("h3");
-    title.textContent = `${index + 1}. ${item.question}`;
+
+    title.textContent =
+      `${index + 1}. ${item.question}`;
 
     const selected = document.createElement("p");
+
     selected.className = "review-wrong";
-    selected.textContent = "Senin cevabın: " + item.selected;
+
+    selected.textContent =
+      "Senin cevabın: " + item.selected;
 
     const correct = document.createElement("p");
+
     correct.className = "review-correct";
-    correct.textContent = "Doğru cevap: " + item.correct;
+
+    correct.textContent =
+      "Doğru cevap: " + item.correct;
 
     const explanation = document.createElement("p");
-    explanation.textContent = "Açıklama: " + item.explanation;
 
-    card.append(title, selected, correct, explanation);
+    explanation.textContent =
+      "Açıklama: " + item.explanation;
+
+    card.append(
+      title,
+      selected,
+      correct,
+      explanation
+    );
+
     list.appendChild(card);
+
   });
 
   showSection("review");
+
 }
 
-$("nextButton").addEventListener("click", nextQuestion);
-$("restartButton").addEventListener("click", startNewTest);
-$("restartFromReview").addEventListener("click", startNewTest);
-$("reviewButton").addEventListener("click", reviewWrongAnswers);
+/* BUTONLAR */
+
+$("nextButton").addEventListener(
+  "click",
+  nextQuestion
+);
+
+$("restartButton").addEventListener(
+  "click",
+  startNewTest
+);
+
+$("restartFromReview").addEventListener(
+  "click",
+  startNewTest
+);
+
+$("reviewButton").addEventListener(
+  "click",
+  reviewWrongAnswers
+);
+
+$("retryButton").addEventListener(
+  "click",
+  loadQuestions
+);
+
+/* OYUNU BAŞLAT */
 
 loadQuestions();
+
 </script>
+
 </body>
 </html>
