@@ -95,6 +95,52 @@ function yerTutucuGorselUret(etiketMetni) {
   return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgMetni);
 }
 
+// Türkçe karakterli id ile İngilizce karakterli id eşleştirme yardımcısı
+function metinNormalleştir(str) {
+  return (str || '')
+    .toLocaleLowerCase('tr-TR')
+    .replace(/ğ/g, 'g')
+    .replace(/ü/g, 'u')
+    .replace(/ş/g, 's')
+    .replace(/ı/g, 'i')
+    .replace(/ö/g, 'o')
+    .replace(/ç/g, 'c')
+    .replace(/[^a-z0-9]/g, '');
+}
+
+// TR-adm1-compressed.svg içindeki <g id="adana" title="Adana"> yapısını doğrudan bulur
+function haritadaIliBul(sehir) {
+  const arananId = metinNormalleştir(sehir.id);
+  const arananAd = metinNormalleştir(sehir.ad);
+  const tumElemanlar = document.querySelectorAll('#harita-alani svg g#features > g, #harita-alani svg [id], #harita-alani svg [title]');
+
+  for (const el of tumElemanlar) {
+    if (el.id === 'TR' || el.id === 'features') continue;
+    const etiketler = [
+      el.id,
+      el.getAttribute('title'),
+      el.getAttribute('data-iladi'),
+      el.getAttribute('data-name')
+    ];
+    for (const etiket of etiketler) {
+      const norm = metinNormalleştir(etiket);
+      if (norm && (norm === arananId || norm === arananAd)) {
+        return el;
+      }
+    }
+  }
+  return null;
+}
+
+// Seçilen il grubunu veya path'ini boyar
+function haritaElemaniniBoya(el, sinifAdi) {
+  if (!el) return;
+  el.classList.add(sinifAdi);
+  if (el.tagName.toLowerCase() !== 'path') {
+    el.querySelectorAll('path').forEach(p => p.classList.add(sinifAdi));
+  }
+}
+
 // Fisher-Yates Karıştırma Algoritması
 function diziyiKaristir(dizi) {
   const kopya = [...dizi];
@@ -111,12 +157,33 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 async function verileriYukle() {
-  const [jsonYanit, svgYanit] = await Promise.all([
-    fetch('./data/iller.json'),
-    fetch('./assets/turkiye.svg')
-  ]);
-  tumIller = await jsonYanit.json();
-  document.getElementById('harita-alani').innerHTML = await svgYanit.text();
+  try {
+    const jsonYanit = await fetch('./data/iller.json');
+    if (!jsonYanit.ok) throw new Error('data/iller.json dosyası bulunamadı!');
+    tumIller = await jsonYanit.json();
+  } catch (hata) {
+    alert('Hata: ' + hata.message + '\nLütfen oyunlar/data/iller.json yolunu kontrol edin.');
+    return;
+  }
+
+  try {
+    const svgYanit = await fetch('./assets/turkiye.svg');
+    if (svgYanit.ok) {
+      document.getElementById('harita-alani').innerHTML = await svgYanit.text();
+      const svgEl = document.querySelector('#harita-alani svg');
+      if (svgEl) {
+        svgEl.style.backgroundColor = 'transparent';
+        const featuresG = svgEl.querySelector('g#features');
+        if (featuresG) featuresG.removeAttribute('fill');
+      }
+    } else {
+      document.getElementById('harita-alani').innerHTML =
+        '<p style="text-align:center; padding:18px; color:#0277bd; font-weight:bold;">🗺️ Harita dosyası (assets/turkiye.svg) bekleniyor...</p>';
+    }
+  } catch (e) {
+    document.getElementById('harita-alani').innerHTML =
+      '<p style="text-align:center; padding:18px; color:#0277bd; font-weight:bold;">🗺️ Harita dosyası (assets/turkiye.svg) bekleniyor...</p>';
+  }
 }
 
 function ekranGoster(ekranId) {
@@ -161,9 +228,8 @@ function oyunuBaslat(modTipi) {
   const girilenAd = document.getElementById('oyuncu-adi').value.trim();
   oyuncuAdi = girilenAd || 'Genç Kaşif';
 
-  document.querySelectorAll('#harita-alani svg path').forEach(p => {
-    p.classList.remove('yerlesti', 'bilinemedi');
-    p.style.fill = '';
+  document.querySelectorAll('#harita-alani svg path, #harita-alani svg g').forEach(el => {
+    el.classList.remove('yerlesti', 'bilinemedi');
   });
 
   const karisikIller = diziyiKaristir(tumIller);
@@ -254,7 +320,7 @@ function cevabiKontrolEt(buton, secilenAd, dogruSehir) {
 
     konfetiPatlat();
 
-    sehriHaritayaUcur(dogruSehir.id, () => {
+    sehriHaritayaUcur(dogruSehir, () => {
       sonrakiSoruyaGec();
     });
 
@@ -278,10 +344,8 @@ function cevabiKontrolEt(buton, secilenAd, dogruSehir) {
         }
       });
 
-      const hedefPath = document.querySelector(`#harita-alani svg path#${dogruSehir.id}`);
-      if (hedefPath) {
-        hedefPath.classList.add('bilinemedi');
-      }
+      const hedefEl = haritadaIliBul(dogruSehir);
+      haritaElemaniniBoya(hedefEl, 'bilinemedi');
 
       setTimeout(() => {
         sonrakiSoruyaGec();
@@ -299,24 +363,33 @@ function sonrakiSoruyaGec() {
   }
 }
 
-function sehriHaritayaUcur(sehirId, tamamlandiCallback) {
-  const hedefPath = document.querySelector(`#harita-alani svg path#${sehirId}`);
-  if (!hedefPath) {
+function sehriHaritayaUcur(dogruSehir, tamamlandiCallback) {
+  const hedefEl = haritadaIliBul(dogruSehir);
+  if (!hedefEl) {
     setTimeout(tamamlandiCallback, 800);
     return;
   }
 
   const svgAna = document.querySelector('#harita-alani svg');
+  const viewBox = svgAna.getAttribute('viewBox') || '1 0 1436 629';
 
   const klonSvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  klonSvg.setAttribute('viewBox', svgAna.getAttribute('viewBox'));
+  klonSvg.setAttribute('viewBox', viewBox);
   klonSvg.classList.add('ucan-sehir-klon');
 
-  const klonPath = hedefPath.cloneNode(true);
-  klonPath.style.fill = '#ff9800';
-  klonPath.style.stroke = '#e65100';
-  klonPath.style.strokeWidth = '3';
-  klonSvg.appendChild(klonPath);
+  const klonParca = hedefEl.cloneNode(true);
+  if (klonParca.tagName.toLowerCase() === 'path') {
+    klonParca.style.fill = '#ff9800';
+    klonParca.style.stroke = '#e65100';
+    klonParca.style.strokeWidth = '3px';
+  } else {
+    klonParca.querySelectorAll('path').forEach(p => {
+      p.style.fill = '#ff9800';
+      p.style.stroke = '#e65100';
+      p.style.strokeWidth = '3px';
+    });
+  }
+  klonSvg.appendChild(klonParca);
 
   const svgRect = svgAna.getBoundingClientRect();
   klonSvg.style.width = `${svgRect.width}px`;
@@ -334,7 +407,7 @@ function sehriHaritayaUcur(sehirId, tamamlandiCallback) {
 
   setTimeout(() => {
     klonSvg.remove();
-    hedefPath.classList.add('yerlesti');
+    haritaElemaniniBoya(hedefEl, 'yerlesti');
     tamamlandiCallback();
   }, 900);
 }
