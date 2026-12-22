@@ -1,400 +1,294 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Öğrenme Maceraları</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    body {
-      background: linear-gradient(180deg, #f0f9ff 0%, #f8fafc 50%, #f3e8ff 100%);
-      color: #1e293b;
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
+<title>Öğrenme Maceraları</title>
 
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 20px 16px;
-    }
+<style>
 
-    /* Üst Banner (Olduğu gibi korundu) */
-    .banner-wrapper {
-      width: 100%;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
-      background: #ffffff;
-      margin-bottom: 28px;
-    }
+* {
+  box-sizing: border-box;
+}
 
-    .banner-wrapper img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4ff;
+  color: #26304a;
+}
 
-    /* Başlık Alanı */
-    .hero-text {
-      text-align: center;
-      margin-bottom: 28px;
-    }
+/* ÜST BANNER */
 
-    .hero-text h2 {
-      font-size: 2rem;
-      color: #0f172a;
-      margin-bottom: 8px;
-    }
+header {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #2475c9;
+  overflow: hidden;
+  border-radius: 0 0 30px 30px;
+}
 
-    .hero-text p {
-      font-size: 1.05rem;
-      color: #475569;
-    }
+header img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 
-    /* Açılır-Kapanır Paneller */
-    .drawer-panel {
-      border-radius: 22px;
-      margin-bottom: 24px;
-      overflow: hidden;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
-      border: 2px solid transparent;
-      transition: all 0.3s ease;
-    }
+/* ANA ALAN */
 
-    /* ÜST PANEL: 5. SINIF (Canlı Mavi-İndigo Tema) */
-    .panel-grade5 {
-      border-color: #93c5fd;
-      background: rgba(239, 246, 255, 0.8);
-    }
+main {
+  max-width: 1050px;
+  margin: -25px auto 35px;
+  padding: 0 16px;
+}
 
-    .panel-grade5 .drawer-header {
-      background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
-      color: #ffffff;
-    }
+/* GİRİŞ BAŞLIĞI */
 
-    /* ALT PANEL: ÖZEL MACERA OYUNLARI (Galaksi Mor-Fuşya Tema) */
-    .panel-adventure {
-      border-color: #d8b4fe;
-      background: rgba(250, 245, 255, 0.8);
-    }
+.intro {
+  text-align: center;
+  margin: 35px 0 25px;
+}
 
-    .panel-adventure .drawer-header {
-      background: linear-gradient(135deg, #7e22ce 0%, #c026d3 100%);
-      color: #ffffff;
-    }
+.intro h2 {
+  font-size: 27px;
+}
 
-    .drawer-header {
-      padding: 20px 26px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      cursor: pointer;
-      user-select: none;
-      gap: 12px;
-    }
+.intro p {
+  line-height: 1.5;
+}
 
-    .drawer-title-area {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
+/* DERS KARTLARI */
 
-    .drawer-icon {
-      font-size: 1.8rem;
-      background: rgba(255, 255, 255, 0.22);
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
 
-    .drawer-title-area h3 {
-      font-size: 1.4rem;
-      font-weight: 700;
-    }
+.card {
+  display: block;
+  text-decoration: none;
+  color: white;
+  padding: 27px 18px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 7px 18px #20264b20;
+  transition: .2s;
+}
 
-    .drawer-title-area span {
-      display: block;
-      font-size: 0.9rem;
-      opacity: 0.92;
-      margin-top: 2px;
-    }
+.card:hover {
+  transform: translateY(-5px);
+  filter: brightness(1.05);
+}
 
-    .drawer-arrow {
-      font-size: 1.2rem;
-      background: rgba(255, 255, 255, 0.22);
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      transition: transform 0.3s ease;
-    }
+.emoji {
+  font-size: 48px;
+}
 
-    .drawer-panel.open .drawer-arrow {
-      transform: rotate(180deg);
-    }
+.card h3 {
+  font-size: 22px;
+  margin: 12px 0 7px;
+}
 
-    .drawer-body {
-      display: none;
-      padding: 24px;
-    }
+.card p {
+  margin: 0;
+  font-size: 14px;
+  opacity: .95;
+}
 
-    .drawer-panel.open .drawer-body {
-      display: block;
-      animation: fadeSlide 0.35s ease;
-    }
+/* KART RENKLERİ */
 
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(-8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+.blue {
+  background: linear-gradient(135deg,#258bd5,#2460b9);
+}
 
-    /* Bilgisayar, Tablet ve Telefon Uyumlu Kart Izgarası */
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
+.pink {
+  background: linear-gradient(135deg,#f16b9c,#c83e82);
+}
 
-    @media (max-width: 900px) {
-      .cards-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
+.orange {
+  background: linear-gradient(135deg,#ffad42,#ed762b);
+}
 
-    @media (max-width: 600px) {
-      .cards-grid {
-        grid-template-columns: 1fr;
-      }
-      .drawer-header {
-        padding: 16px 18px;
-      }
-      .drawer-title-area h3 {
-        font-size: 1.2rem;
-      }
-      .drawer-body {
-        padding: 16px;
-      }
-    }
+.green {
+  background: linear-gradient(135deg,#38b982,#168568);
+}
 
-    /* Ders Kartları (Orijinal Temiz Görünüm ve Renkli Vurgular) */
-    .lesson-card {
-      background: #ffffff;
-      border-radius: 18px;
-      padding: 26px 20px;
-      text-align: center;
-      text-decoration: none;
-      color: #1e293b;
-      border: 2px solid #e2e8f0;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
+.purple {
+  background: linear-gradient(135deg,#9470e8,#6345bd);
+}
 
-    .lesson-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
-    }
+.gold {
+  background: linear-gradient(135deg,#e9b94d,#b47b22);
+}
 
-    .card-sosyal { border-top: 6px solid #10b981; }
-    .card-sosyal:hover { border-color: #10b981; }
+/* ALT BİLGİ ALANI */
 
-    .card-turkce { border-top: 6px solid #ef4444; }
-    .card-turkce:hover { border-color: #ef4444; }
+.note {
+  background: white;
+  border-radius: 20px;
+  text-align: center;
+  padding: 25px;
+  margin-top: 28px;
+  color: #525c78;
+}
 
-    .card-matematik { border-top: 6px solid #3b82f6; }
-    .card-matematik:hover { border-color: #3b82f6; }
+/* FOOTER */
 
-    .card-fen { border-top: 6px solid #8b5cf6; }
-    .card-fen:hover { border-color: #8b5cf6; }
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #77809a;
+  font-size: 13px;
+}
 
-    .card-ingilizce { border-top: 6px solid #f59e0b; }
-    .card-ingilizce:hover { border-color: #f59e0b; }
+/* TABLET */
 
-    .card-din { border-top: 6px solid #06b6d4; }
-    .card-din:hover { border-color: #06b6d4; }
+@media (max-width: 750px) {
 
-    .card-orion { border-top: 6px solid #c026d3; }
-    .card-orion:hover { border-color: #c026d3; }
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-    .card-emoji {
-      font-size: 3rem;
-      margin-bottom: 14px;
-    }
+  .intro h2 {
+    font-size: 25px;
+  }
 
-    .lesson-card h3 {
-      font-size: 1.25rem;
-      color: #0f172a;
-      margin-bottom: 8px;
-    }
+}
 
-    .lesson-card p {
-      font-size: 0.95rem;
-      color: #64748b;
-      line-height: 1.5;
-    }
+/* TELEFON */
 
-    .badge-new {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      background: #facc15;
-      color: #713f12;
-      font-size: 0.75rem;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 20px;
-    }
+@media (max-width: 480px) {
 
-    /* Alt Süsleme ve Duyuru Alanı */
-    .bottom-decor {
-      text-align: center;
-      font-size: 1.4rem;
-      letter-spacing: 12px;
-      margin: 28px 0 14px;
-      opacity: 0.7;
-    }
+  header {
+    border-radius: 0 0 20px 20px;
+  }
 
-    .growth-box {
-      background: #ffffff;
-      border: 2px dashed #cbd5e1;
-      border-radius: 20px;
-      padding: 24px 18px;
-      text-align: center;
-      margin-bottom: 20px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
-    }
+  header img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: center;
+  }
 
-    .growth-box h3 {
-      font-size: 1.2rem;
-      color: #1e293b;
-      margin-bottom: 6px;
-    }
+  main {
+    padding: 0 12px;
+    margin-top: -15px;
+  }
 
-    .growth-box p {
-      color: #64748b;
-      font-size: 0.95rem;
-    }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
 
-    footer {
-      text-align: center;
-      padding: 16px 10px 24px;
-      color: #64748b;
-      font-size: 0.9rem;
-    }
-  </style>
+  .card {
+    padding: 22px;
+  }
+
+  .emoji {
+    font-size: 43px;
+  }
+
+  .intro {
+    margin-top: 30px;
+  }
+
+  .intro h2 {
+    font-size: 23px;
+  }
+
+  .note {
+    padding: 20px 12px;
+  }
+
+  footer {
+    padding: 20px 12px;
+    line-height: 1.6;
+  }
+
+}
+
+</style>
 </head>
+
 <body>
 
-  <div class="container">
-    <!-- ÜST BANNER (Dokunulmadı) -->
-    <div class="banner-wrapper">
-      <img src="banner.png" alt="Öğrenme Maceraları - Öğren, Keşfet, Başar">
-    </div>
+<!-- ÜST BANNER -->
 
-    <!-- BAŞLIK -->
-    <div class="hero-text">
-      <h2>🎯 Maceranı Seç!</h2>
-      <p>Bir ders seç, oyunlara katıl ve bilgilerini keşfet.</p>
-    </div>
+<header>
+  <img src="banner.png"
+       alt="Öğrenme Maceraları - Öğren, Keşfet, Başar">
+</header>
 
-    <!-- 1. PANEL (ÜSTTE): 5. SINIF -->
-    <div class="drawer-panel panel-grade5 open" id="panel-sinif5">
-      <div class="drawer-header" onclick="togglePanel('panel-sinif5')">
-        <div class="drawer-title-area">
-          <div class="drawer-icon">📘</div>
-          <div>
-            <h3>5. Sınıf</h3>
-            <span>Ders oyunları ve konu etkinlikleri</span>
-          </div>
-        </div>
-        <div class="drawer-arrow">▼</div>
-      </div>
+<!-- ANA SAYFA -->
 
-      <div class="drawer-body">
-        <div class="cards-grid">
-          <a href="#" class="lesson-card card-sosyal">
-            <div class="card-emoji">🌍</div>
-            <h3>Sosyal Bilgiler</h3>
-            <p>Ülkemizi ve dünyayı keşfet!</p>
-          </a>
+<main>
 
-          <a href="#" class="lesson-card card-turkce">
-            <div class="card-emoji">📚</div>
-            <h3>Türkçe</h3>
-            <p>Kelimelerin gizemli dünyası!</p>
-          </a>
+  <div class="intro">
+    <h2>🎯 Maceranı Seç!</h2>
+    <p>Bir ders seç, oyunlara katıl ve bilgilerini keşfet.</p>
+  </div>
 
-          <a href="#" class="lesson-card card-matematik">
-            <div class="card-emoji">🔢</div>
-            <h3>Matematik</h3>
-            <p>Sayılarla maceraya çık!</p>
-          </a>
+  <!-- DERS KARTLARI -->
 
-          <a href="#" class="lesson-card card-fen">
-            <div class="card-emoji">🔬</div>
-            <h3>Fen Bilimleri</h3>
-            <p>Bilimin sırlarını keşfet!</p>
-          </a>
+  <div class="grid">
 
-          <a href="#" class="lesson-card card-ingilizce">
-            <div class="card-emoji">🇬🇧</div>
-            <h3>İngilizce</h3>
-            <p>Yeni kelimeler öğren!</p>
-          </a>
+    <a class="card blue" href="sosyal-bilgiler.html">
+      <div class="emoji">🌍</div>
+      <h3>Sosyal Bilgiler</h3>
+      <p>Ülkemizi ve dünyayı keşfet!</p>
+    </a>
 
-          <a href="#" class="lesson-card card-din">
-            <div class="card-emoji">🌙</div>
-            <h3>Din Kültürü ve Ahlak Bilgisi</h3>
-            <p>Değerleri ve bilgileri keşfet!</p>
-          </a>
-        </div>
-      </div>
-    </div>
+    <a class="card pink" href="turkce.html">
+      <div class="emoji">📚</div>
+      <h3>Türkçe</h3>
+      <p>Kelimelerin gizemli dünyası!</p>
+    </a>
 
-    <!-- 2. PANEL (ALTTA): ÖZEL MACERA OYUNLARI -->
-    <div class="drawer-panel panel-adventure open" id="panel-macera">
-      <div class="drawer-header" onclick="togglePanel('panel-macera')">
-        <div class="drawer-title-area">
-          <div class="drawer-icon">🚀</div>
-          <div>
-            <h3>Özel Macera Oyunları</h3>
-            <span>Hikayeli keşif yolculukları ve uzay görevleri</span>
-          </div>
-        </div>
-        <div class="drawer-arrow">▼</div>
-      </div>
+    <a class="card orange" href="matematik.html">
+      <div class="emoji">🔢</div>
+      <h3>Matematik</h3>
+      <p>Sayılarla maceraya çık!</p>
+    </a>
 
-      <div class="drawer-body">
-        <div class="cards-grid">
-          <!-- Orion Oyunu Kartı (uzay klasörüne bağlı) -->
-          <a href="uzay/orion-oyun.html" class="lesson-card card-orion">
-            <span class="badge-new">✨ YENİ</span>
-            <div class="card-emoji">👽</div>
-            <h3>Orion ile Galaksi Macerası</h3>
-            <p>Uzay gemisini tamir et, gezegenleri keşfet ve Orion'u evine ulaştır!</p>
-          </a>
-        </div>
-      </div>
-    </div>
+    <a class="card green" href="fen-bilimleri.html">
+      <div class="emoji">🔬</div>
+      <h3>Fen Bilimleri</h3>
+      <p>Bilimin sırlarını keşfet!</p>
+    </a>
 
-    <!-- ALT SÜSLEME VE DUYURU -->
-    <div class="bottom-decor">🚀 ✨ 🪐 🌟 🔭</div>
+    <a class="card purple" href="ingilizce.html">
+      <div class="emoji">🇬🇧</div>
+      <h3>İngilizce</h3>
+      <p>Yeni kelimeler öğren!</p>
+    </a>
 
+    <a class="card gold" href="din-kulturu.html">
+      <div class="emoji">🌙</div>
+      <h3>Din Kültürü ve Ahlak Bilgisi</h3>
+      <p>Değerleri ve bilgileri keşfet!</p>
+    </a>
+
+  </div>
+
+  <!-- ALT MESAJ -->
+
+  <div class="note">
+    <h3>⭐ Bu macera birlikte büyüyecek!</h3>
+    <p>Yeni oyunlar ve etkinlikler zamanla eklenecek.</p>
+  </div>
+
+</main>
+
+<!-- ALT BİLGİ -->
+
+<footer>
+  © 2026 Öğrenme Maceraları •
+  Öğrenmek hiç bu kadar eğlenceli olmamıştı!
+</footer>
+
+</body>
+</html>
