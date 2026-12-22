@@ -1,0 +1,282 @@
+[
+  {
+    "id": "adana",
+    "ad": "Adana",
+    "bolge": "Akdeniz Bölgesi",
+    "yakin_iller": ["Mersin", "Osmaniye", "Hatay", "Niğde", "Kayseri", "Kahramanmaraş"],
+    "ipuclari": [
+      {
+        "metin": "Akdeniz Bölgesi'ndedir. Batısında Mersin, doğusunda Osmaniye yer alır.",
+        "gorsel": "./assets/places/cukurova-harita.jpg",
+        "etiket": "Akdeniz Bölgesi / Çukurova"
+      },
+      {
+        "metin": "Seyhan ve Ceyhan nehirlerinin suladığı verimli Çukurova'nın kalbidir.",
+        "gorsel": "./assets/places/seyhan-nehri.jpg",
+        "etiket": "Seyhan Nehri ve Baraj Gölü"
+      },
+      {
+        "metin": "Ülkemizde pamuk, narenciye ve mısır üretiminin önde gelen merkezlerindendir.",
+        "gorsel": "./assets/places/pamuk-narenciye.jpg",
+        "etiket": "Pamuk ve Narenciye Tarımı"
+      },
+      {
+        "metin": "Dünyanın hala kullanılan en eski köprülerinden biri burada yer alır.",
+        "gorsel": "./assets/places/taskopru.jpg",
+        "etiket": "Taşköprü"
+      }
+    ]
+  },
+  {
+    "id": "yozgat",
+    "ad": "Yozgat",
+    "bolge": "İç Anadolu Bölgesi",
+    "yakin_iller": ["Çorum", "Amasya", "Tokat", "Sivas", "Kayseri", "Nevşehir", "Kırşehir", "Kırıkkale"],
+    "ipuclari": [
+      {
+        "metin": "İç Anadolu Bölgesi'nin orta kısmındadır. Kuzeyinde Çorum ve Amasya, doğusunda Sivas bulunur.",
+        "gorsel": "./assets/places/ic-anadolu.jpg",
+        "etiket": "İç Anadolu Bölgesi"
+      },
+      {
+        "metin": "Türkiye'nin ilk milli parkı olan Çamlık Milli Parkı bu ilimizdedir.",
+        "gorsel": "./assets/places/camlik-milli-parki.jpg",
+        "etiket": "Yozgat Çamlığı Milli Parkı"
+      },
+      {
+        "metin": "Tarım ve hayvancılık gelişmiştir; yeşil mercimek ve şeker pancarı üretimi önemlidir.",
+        "gorsel": "./assets/places/yesil-mercimek.jpg",
+        "etiket": "Yeşil Mercimek ve Tahıl Üretimi"
+      },
+      {
+        "metin": "Roma döneminden kalma antik termal yapısıyla ünlü tarihi hamamı buradadır.",
+        "gorsel": "./assets/places/sarikaya-hamami.jpg",
+        "etiket": "Sarıkaya Roma Hamamı"
+      }
+    ]
+  },
+  {
+    "id": "trabzon",
+    "ad": "Trabzon",
+    "bolge": "Karadeniz Bölgesi",
+    "yakin_iller": ["Giresun", "Gümüşhane", "Bayburt", "Rize", "Artvin", "Ordu"],
+    "ipuclari": [
+      {
+        "metin": "Doğu Karadeniz'de yer alır. Batısında Giresun, doğusunda Rize vardır ve Karadeniz'e kıyısı bulunur.",
+        "gorsel": "./assets/places/dogu-karadeniz.jpg",
+        "etiket": "Doğu Karadeniz Kıyısı"
+      },
+      {
+        "metin": "Heyelan set gölü olan meşhur Uzungöl bu ilimizin sınırları içindedir.",
+        "gorsel": "./assets/places/uzungol.jpg",
+        "etiket": "Uzungöl"
+      },
+      {
+        "metin": "Ülkemizde fındık ve çay üretiminin önemli merkezlerindendir; hamsisi meşhurdur.",
+        "gorsel": "./assets/places/findik-cay.jpg",
+        "etiket": "Fındık ve Çay Bahçeleri"
+      },
+      {
+        "metin": "Sarp bir kayalığın yamacına inşa edilmiş tarihi manastırı dünyaca ünlüdür.",
+        "gorsel": "./assets/places/sumela.jpg",
+        "etiket": "Sümela Manastırı"
+      }
+    ]
+  },
+  {
+    "id": "osmaniye",
+    "ad": "Osmaniye",
+    "bolge": "Akdeniz Bölgesi",
+    "yakin_iller": ["Adana", "Hatay", "Gaziantep", "Kahramanmaraş", "Mersin", "Kilis"],
+    "ipuclari": [
+      {
+        "metin": "Akdeniz Bölgesi'nin doğusunda, Çukurova'nın doğu ucunda yer alır. Batısında Adana, güneyinde Hatay vardır.",
+        "gorsel": "./assets/places/dogu-akdeniz.jpg",
+        "etiket": "Doğu Akdeniz"
+      },
+      {
+        "metin": "Amanos (Nur) Dağları'nın eteklerinde kurulmuştur; Ceyhan Nehri topraklarından geçer.",
+        "gorsel": "./assets/places/amanos-daglari.jpg",
+        "etiket": "Amanos Dağları"
+      },
+      {
+        "metin": "Türkiye'deki yer fıstığı üretiminin çok büyük bir bölümü bu şehrimizde yapılır.",
+        "gorsel": "./assets/places/yer-fistigi.jpg",
+        "etiket": "Meşhur Yer Fıstığı"
+      },
+      {
+        "metin": "Hitit dönemine ait kabartmalarıyla ünlü açık hava müzesi buradadır.",
+        "gorsel": "./assets/places/karatepe.jpg",
+        "etiket": "Karatepe-Aslantaş Açık Hava Müzesi"
+      }
+    ]
+  },
+  {
+    "id": "ankara",
+    "ad": "Ankara",
+    "bolge": "İç Anadolu Bölgesi",
+    "yakin_iller": ["Eskişehir", "Bolu", "Çankırı", "Kırıkkale", "Kırşehir", "Aksaray", "Konya"],
+    "ipuclari": [
+      {
+        "metin": "İç Anadolu Bölgesi'ndedir. Batısında Eskişehir, güneyinde Konya yer alır; denize kıyısı yoktur.",
+        "gorsel": "./assets/places/ic-anadolu-merkez.jpg",
+        "etiket": "İç Anadolu'nun Kalbi"
+      },
+      {
+        "metin": "Tuz Gölü'nün kuzey kıyısı ile Mogan ve Eymir gölleri bu ilimizdedir.",
+        "gorsel": "./assets/places/mogan-golu.jpg",
+        "etiket": "Mogan ve Eymir Gölleri"
+      },
+      {
+        "metin": "Tiftik keçisi, armudu ve tahıl üretimi ile bilinir; ülkemizin yönetim merkezidir.",
+        "gorsel": "./assets/places/ankara-kecisi.jpg",
+        "etiket": "Ankara Tiftik Keçisi"
+      },
+      {
+        "metin": "Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ün anıt mezarı buradadır.",
+        "gorsel": "./assets/places/anitkabir.jpg",
+        "etiket": "Anıtkabir"
+      }
+    ]
+  },
+  {
+    "id": "nevsehir",
+    "ad": "Nevşehir",
+    "bolge": "İç Anadolu Bölgesi",
+    "yakin_iller": ["Kırşehir", "Yozgat", "Kayseri", "Niğde", "Aksaray", "Konya"],
+    "ipuclari": [
+      {
+        "metin": "İç Anadolu Bölgesi'ndedir. Doğusunda Kayseri, batısında Aksaray ve Kırşehir bulunur.",
+        "gorsel": "./assets/places/kapadokya-bolge.jpg",
+        "etiket": "Kapadokya Bölgesi"
+      },
+      {
+        "metin": "Kızılırmak nehri topraklarından geçer; volkanik tüf kayaların aşınmasıyla oluşan vadileri ünlüdür.",
+        "gorsel": "./assets/places/ihlara-kizilirmak.jpg",
+        "etiket": "Kızılırmak ve Volkanik Vadiler"
+      },
+      {
+        "metin": "Patates ve kabak çekirdeği üretimi ile sıcak hava balonu turizmi çok gelişmiştir.",
+        "gorsel": "./assets/places/sicak-hava-balonu.jpg",
+        "etiket": "Sıcak Hava Balonları ve Tarım"
+      },
+      {
+        "metin": "Peri bacaları ve kayalara oyulmuş tarihi kiliseleriyle ünlü açık hava müzesi buradadır.",
+        "gorsel": "./assets/places/goreme.jpg",
+        "etiket": "Göreme Açık Hava Müzesi"
+      }
+    ]
+  },
+  {
+    "id": "izmir",
+    "ad": "İzmir",
+    "bolge": "Ege Bölgesi",
+    "yakin_iller": ["Balıkesir", "Manisa", "Aydın", "Muğla", "Denizli", "Çanakkale"],
+    "ipuclari": [
+      {
+        "metin": "Ege Bölgesi'nin batısında yer alır. Kuzeyinde Balıkesir, doğusunda Manisa, güneyinde Aydın bulunur.",
+        "gorsel": "./assets/places/ege-kiyisi.jpg",
+        "etiket": "Ege Denizi Kıyısı"
+      },
+      {
+        "metin": "Ege Denizi'ne kıyısı vardır; Gediz ve Küçük Menderes nehirleri buradan denize dökülür.",
+        "gorsel": "./assets/places/izmir-korfezi.jpg",
+        "etiket": "İzmir Körfezi ve Gediz Deltası"
+      },
+      {
+        "metin": "Üzüm, incir, zeytin ve pamuk tarımı oldukça gelişmiştir; önemli bir liman kentidir.",
+        "gorsel": "./assets/places/uzum-incir.jpg",
+        "etiket": "Üzüm, İncir ve Zeytin"
+      },
+      {
+        "metin": "Antik çağın en önemli liman kentlerinden biri olan tarihi tiyatro ve kütüphanesiyle ünlü yer buradadır.",
+        "gorsel": "./assets/places/efes.jpg",
+        "etiket": "Efes Antik Kenti"
+      }
+    ]
+  },
+  {
+    "id": "van",
+    "ad": "Van",
+    "bolge": "Doğu Anadolu Bölgesi",
+    "yakin_iller": ["Ağrı", "Bitlis", "Siirt", "Şırnak", "Hakkari", "Muş"],
+    "ipuclari": [
+      {
+        "metin": "Doğu Anadolu Bölgesi'nin en doğusunda yer alır; İran ile sınır komşusudur.",
+        "gorsel": "./assets/places/dogu-anadolu.jpg",
+        "etiket": "Doğu Anadolu Sınırı"
+      },
+      {
+        "metin": "Türkiye'nin en büyük gölü kendi adını taşır ve sodalı suyu ile bilinir.",
+        "gorsel": "./assets/places/van-golu.jpg",
+        "etiket": "Van Gölü"
+      },
+      {
+        "metin": "Küçükbaş hayvancılık ve otlu peynir üretimi ekonomisinde önemli yer tutar.",
+        "gorsel": "./assets/places/otlu-peynir.jpg",
+        "etiket": "Otlu Peynir ve Hayvancılık"
+      },
+      {
+        "metin": "Gölün içindeki bir adada yer alan tarihi taş kilisesiyle ünlüdür.",
+        "gorsel": "./assets/places/akdamar.jpg",
+        "etiket": "Akdamar Kilisesi"
+      }
+    ]
+  },
+  {
+    "id": "sanliurfa",
+    "ad": "Şanlıurfa",
+    "bolge": "Güneydoğu Anadolu Bölgesi",
+    "yakin_iller": ["Gaziantep", "Adıyaman", "Diyarbakır", "Mardin", "Kahramanmaraş", "Malatya"],
+    "ipuclari": [
+      {
+        "metin": "Güneydoğu Anadolu Bölgesi'ndedir. Batısında Gaziantep, doğusunda Mardin, güneyinde Suriye sınırı vardır.",
+        "gorsel": "./assets/places/guneydogu-anadolu.jpg",
+        "etiket": "Güneydoğu Anadolu Bölgesi"
+      },
+      {
+        "metin": "Fırat Nehri ve Atatürk Barajı bu ilimizin sınırları içindedir.",
+        "gorsel": "./assets/places/ataturk-baraji.jpg",
+        "etiket": "Fırat Nehri ve Atatürk Barajı"
+      },
+      {
+        "metin": "GAP projesiyle birlikte pamuk, kırmızı mercimek ve buğday üretimi çok artmıştır.",
+        "gorsel": "./assets/places/gap-tarim.jpg",
+        "etiket": "GAP Ovası Tarımı"
+      },
+      {
+        "metin": "Tarihin sıfır noktası olarak bilinen dünyanın en eski tapınak alanı buradadır.",
+        "gorsel": "./assets/places/gobeklitepe.jpg",
+        "etiket": "Göbeklitepe"
+      }
+    ]
+  },
+  {
+    "id": "zonguldak",
+    "ad": "Zonguldak",
+    "bolge": "Karadeniz Bölgesi",
+    "yakin_iller": ["Düzce", "Bolu", "Karabük", "Bartın", "Kastamonu", "Sakarya"],
+    "ipuclari": [
+      {
+        "metin": "Batı Karadeniz'de yer alır. Batısında Düzce, güneyinde Bolu ve Karabük, kuzeyinde Karadeniz vardır.",
+        "gorsel": "./assets/places/bati-karadeniz.jpg",
+        "etiket": "Batı Karadeniz Kıyısı"
+      },
+      {
+        "metin": "Filyos Çayı bu ilimizden Karadeniz'e dökülür; mağaraları ve ormanlarıyla bilinir.",
+        "gorsel": "./assets/places/filyos-cayi.jpg",
+        "etiket": "Filyos Çayı ve Ormanlar"
+      },
+      {
+        "metin": "Ülkemizde taş kömürü madeninin çıkarıldığı ve demir-çelik sanayisinin geliştiği şehirdir.",
+        "gorsel": "./assets/places/taskomuru.jpg",
+        "etiket": "Taş Kömürü Madenleri"
+      },
+      {
+        "metin": "İçinden yeraltı nehri geçen ve sarkıtlarıyla ünlü mağarası buradadır.",
+        "gorsel": "./assets/places/gokgol.jpg",
+        "etiket": "Gökgöl Mağarası"
+      }
+    ]
+  }
+]
