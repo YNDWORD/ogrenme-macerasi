@@ -8,11 +8,14 @@
 </head>
 <body>
 
+  <!-- Konfeti Efekti İçin Yerel Canvas -->
+  <canvas id="konfeti-canvas"></canvas>
+
   <!-- 1. RENKLİ KARŞILAMA EKRANI -->
   <section id="karsilama-ekrani" class="ekran aktif">
     <div class="karsilama-karti">
-      <div class="ust-navigasyon">
-        <a href="../index.html" class="ana-site-donus">⬅️ Ana Sayfaya Dön</a>
+      <div class="ust-geri-bar">
+        <a href="../index.html" class="btn-geri-ana">⬅️ Ana Sayfaya Dön</a>
       </div>
 
       <div class="rozet-ikon">🧭🇹🇷</div>
@@ -72,14 +75,16 @@
         <button id="btn-ipucu-iste" class="btn-ipucu">💡 Yeni İpucu Al (-2 Puan)</button>
       </div>
 
-      <!-- Her İpucunun Görseli ve Altında Adı -->
-      <div id="ipucu-gorsel-kutusu" class="tarihi-yer-kutusu">
-        <img id="ipucu-resim" src="" alt="İpucu Görseli">
-        <span id="ipucu-etiket" class="yer-adi-etiket"></span>
-      </div>
+      <div class="soru-govde">
+        <!-- Açılan İpuçları Listesi -->
+        <div id="ipuclari-listesi" class="ipuclari-listesi"></div>
 
-      <!-- Açılan İpuçları Listesi -->
-      <div id="ipuclari-listesi" class="ipuclari-listesi"></div>
+        <!-- Her İpucunda Güncellenen Fotoğraf ve Yer Adı Kutusu -->
+        <div id="ipucu-gorsel-kutusu" class="ipucu-gorsel-kutusu">
+          <img id="ipucu-resim" src="" alt="İpucu Görseli">
+          <span id="ipucu-etiket" class="yer-adi-etiket"></span>
+        </div>
+      </div>
 
       <!-- 6 Şıklı Cevap Butonları -->
       <div id="siklar-alani" class="siklar-alani"></div>
@@ -109,15 +114,12 @@
       </div>
 
       <div class="sonuc-butonlar">
-        <button id="btn-tekrar-oyna" class="btn-ana btn-turuncu">🔄 Yeniden Oyna (Karışık)</button>
-        <button id="btn-sonuc-menu" class="btn-ikincil">🏠 Oyun Menüsü</button>
-        <a href="../index.html" class="btn-ikincil ana-site-link">⬅️ Ana Sayfa</a>
+        <button id="btn-tekrar-oyna" class="btn-ana btn-turuncu">🔄 Yeniden Oyna</button>
+        <button id="btn-sonuc-menu" class="btn-ikincil">🎮 Oyun Menüsü</button>
+        <a href="../index.html" class="btn-geri-ana">⬅️ Ana Sayfa</a>
       </div>
     </div>
   </section>
-
-  <!-- Konfeti Efekti İçin Kanvas -->
-  <canvas id="konfeti-canvas"></canvas>
 
   <script src="./app.js"></script>
 </body>
