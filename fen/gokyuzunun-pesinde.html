@@ -79,10 +79,11 @@ footer{text-align:center;color:#829792;font-size:12px;margin:18px 0 0}
 "use strict";
 const $ = id => document.getElementById(id);
 const TOTAL_PER_GAME = 20;
-const STORAGE_KEY = "ogrenmeMacerasi_fen_gokyuzunun_pesinde_used_v1";
+const STORAGE_KEY = "ogrenmeMacerasi_fen_gokyuzunun_pesinde_used_v2";
 let bank = [];
 let usedIds = new Set();
 let gameQuestions = [];
+let targetPositions = [];
 let wrongQuestions = [];
 let questionIndex = 0;
 let score = 0;
@@ -141,22 +142,30 @@ function updatePoolStatus() {
   const remaining = bank.length - usedIds.size;
   $("poolStatus").textContent = remaining
     ? "Henüz çözmediğin " + remaining + " farklı soru var. Sorular tekrar etmeden sırayla karşına çıkar."
-    : "Tebrikler! 1000 sorunun tamamını çözdün. Yeni turda havuz yeniden karıştırılacak.";
+    : "Tebrikler! " + bank.length + " sorunun tamamını çözdün. Yeni turda havuz yeniden karıştırılacak.";
+}
+// Aynı testte aynı bilgiyi ve aynı görseli tekrar sormamaya çalışır.
+function pickQuestions(list, count) {
+  const picked = [], rest = [], groups = new Set(), visuals = new Set();
+  for (const q of shuffle(list)) {
+    const g = q.g || q.id;
+    if (picked.length < count && !groups.has(g) && !(q.v && visuals.has(q.v))) {
+      picked.push(q); groups.add(g); if (q.v) visuals.add(q.v);
+    } else rest.push(q);
+  }
+  return shuffle(picked.concat(rest.slice(0, count - picked.length))).map(q=>({...q}));
 }
 function startAdventure() {
   if (!bank.length) return;
   let available = bank.filter(q=>!usedIds.has(q.id));
-  if (available.length < TOTAL_PER_GAME) {
-    // Havuzun son bölümünde kalan soruların tamamını bitir; ancak 20'den az kalmışsa yeni turu başlat.
-    if (available.length === 0) {
-      usedIds.clear();
-      saveUsedIds();
-      available = [...bank];
-    } else if (available.length < TOTAL_PER_GAME) {
-      // Son kısımda önce kalan soruların tamamı kullanılır; aynı macerada soru tekrarı yapılmaz.
-    }
+  // Havuzdaki tüm sorular çözüldüyse yeni tur başlar.
+  if (available.length === 0) {
+    usedIds.clear();
+    saveUsedIds();
+    available = [...bank];
   }
-  gameQuestions = shuffle(available).slice(0, Math.min(TOTAL_PER_GAME, available.length)).map(q=>({...q}));
+  gameQuestions = pickQuestions(available, Math.min(TOTAL_PER_GAME, available.length));
+  targetPositions = shuffle(Array.from({length:gameQuestions.length},(_,i)=>i%4));
   questionIndex = 0; score = 0; correctCount = 0; wrongQuestions = [];
   $("scoreNow").textContent = "0";
   showScreen("quizScreen");
@@ -177,7 +186,6 @@ function renderQuestion() {
     visual.classList.remove("hidden");
   } else visual.classList.add("hidden");
   // Doğru yanıtın konumu her testte A-D arasında eşit sayıda dağıtılır.
-  const targetPositions = shuffle(Array.from({length:gameQuestions.length},(_,i)=>i%4));
   const target = targetPositions[questionIndex];
   const options = q.a.map((text,index)=>({text,correct:index===q.c}));
   const correct = options.find(o=>o.correct);
