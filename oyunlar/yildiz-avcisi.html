@@ -60,13 +60,13 @@ function step(d){
   if(party>180){lv=2;items=[];parts=[];h2=vy=0;gap=60;s.textContent='Zıplamak için boşluk tuşu veya dokun. 30 yıldızda Mars!'}return}
  if(lv==2&&score>=30){lv=2.5;land=0;items=[];s.textContent='Sırada Mars!';return}
  if(lv==2.5){land+=d;if(Math.floor(land/20)!=Math.floor((land-d)/20))spark(60+Math.random()*280,80+Math.random()*200);
-  if(land>210){lv=3;lives=5;total+=score;score=0;py=300;pv=0;cols=[];items=[];parts=[];gap=40;safe=0;s.textContent='Mars! Yükselmek için basılı tut, bırakınca alçalırsın'}return}
+  if(land>210){lv=3;lives=5;total+=score;score=0;cp=3;cpTotal=total;py=300;pv=0;cols=[];items=[];parts=[];gap=40;safe=0;s.textContent='Mars! Yükselmek için basılı tut, bırakınca alçalırsın'}return}
  if(lv==3){const v=3.5+score*.05;scroll+=v*d;safe-=d;
   pv=Math.max(-6,Math.min(6,pv+(held?-.45:.35)*d));py=Math.max(60,Math.min(500,py+pv*d));if(py==60||py==500)pv=0;
   gap-=v*d;if(gap<=0){gap=270;const m=180+Math.random()*220;cols.push({x:430,m});items.push({x:455,y:m})}
   cols=cols.filter(o=>{o.x-=v*d;if(safe<=0&&o.x<115&&o.x+50>65&&Math.abs(py-10-o.m)>75){lives--;safe=60;boom(90,py-10)}return o.x>-60});
   items=items.filter(i=>{i.x-=v*d;if(Math.hypot(i.x-90,i.y-py+10)<45){score++;spark(i.x,i.y);return false}return i.x>-30});return}
- if(lv==1.5){land+=d;if(land>150){lv=1.7;party=0;lives=4;total+=score;score=0;s.textContent='Bravo! Ay’a indin, 4 canın var'}return}
+ if(lv==1.5){land+=d;if(land>150){lv=1.7;party=0;lives=4;total+=score;score=0;cp=2;cpTotal=total;s.textContent='Bravo! Ay’a indin, 4 canın var'}return}
  const v=7+score*.1;scroll+=v*d;
  h2+=vy*d;vy-=.65*d;if(h2<=0){h2=0;vy=0}
  gap-=d;if(gap<=0){gap=50+Math.random()*30;const bad=Math.random()<.65;items.push({x:430,y:bad?500:360+Math.random()*90,bad})}
@@ -99,13 +99,22 @@ function loop(now){
  draw();fx(d);
  if(lv!=4){if(lives<pl&&lives>0)say(`Dikkat, ${who}!`);else if(score>ps&&score%5==0)say(`Harikasın, ${who}!`)}ps=score;pl=lives;
  if(popT>0){popT-=d;if(lv==1||lv==2||lv==3)text(pop,110,28)}
- if(lv==4&&ct>=750){on=false;best=Math.max(best,total+score);try{localStorage.setItem('yildizAvcisi.rekor',best)}catch(e){}
+ if(lv==4&&ct>=750){on=false;cp=1;best=Math.max(best,total+score);try{localStorage.setItem('yildizAvcisi.rekor',best)}catch(e){}
   s.textContent=`Görev tamam! Yıldız: ${total+score}, rekor: ${best}`;b.textContent='Tekrar oyna';b.hidden=false;n.hidden=false;return}
  if(lives<=0&&hit<=0){parts=[];draw();on=false;best=Math.max(best,total+score);try{localStorage.setItem('yildizAvcisi.rekor',best)}catch(e){}
-  s.textContent=`Oyun bitti! Yıldız: ${total+score}, rekor: ${best}`;b.textContent='Tekrar oyna';b.hidden=false;n.hidden=false;return}
+  s.textContent=`Oyun bitti! Yıldız: ${total+score}, rekor: ${best}`;b.textContent=cp==1?'Tekrar oyna':cp==2?'Ay’dan devam et':'Mars’tan devam et';b.hidden=false;n.hidden=false;again.hidden=cp==1;return}
  requestAnimationFrame(loop)}
 b.onclick=()=>{who=n.value.trim()||'Kaşif';try{localStorage.setItem('yildizAvcisi.ad',n.value.trim())}catch(e){}n.hidden=true;n.blur();popT=0;ps=0;pl=3;total=0;held=false;cols=[];lv=1;h2=vy=0;hit=0;parts=[];items=[];score=0;lives=3;x=200;t=0;on=true;b.hidden=true;s.textContent='Ok tuşları veya parmağınla hareket et';last=performance.now();requestAnimationFrame(loop)};
 onkeydown=e=>{if(e.target==n)return;keys[e.key]=1;if(e.key==' '||e.key=='ArrowUp'){held=true;if(lv==3)e.preventDefault();if(lv==2){e.preventDefault();jump()}}if(e.key.startsWith('Arrow'))e.preventDefault()};onkeyup=e=>{keys[e.key]=0;if(e.key==' '||e.key=='ArrowUp')held=false};onpointerup=onpointercancel=()=>held=false;
+// Bölüm kayıt noktası
+let cp=1,cpTotal=0;
+const fresh=b.onclick,again=document.createElement('button');
+again.textContent='Baştan başla';again.hidden=true;b.after(again);
+b.onclick=()=>{fresh();again.hidden=true;if(cp==1)return;
+ total=cpTotal;lv=cp;lives=pl=cp==2?4:5;
+ if(cp==3){py=300;pv=0;cols=[];gap=40;safe=0;parts=[]}
+ s.textContent=cp==2?'Ay bölümü: zıplamak için boşluk tuşu veya dokun':'Mars bölümü: yükselmek için basılı tut'};
+again.onclick=()=>{cp=1;b.onclick()};
 const move=e=>{const r=c.getBoundingClientRect();if(on)x=Math.max(45,Math.min(355,(e.clientX-r.left)*400/r.width))};
 c.onpointerdown=e=>{held=true;move(e);jump()};c.onpointermove=move;
 draw();
