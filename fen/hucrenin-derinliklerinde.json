@@ -1,1 +1,1220 @@
 
+{
+  "title": "Hücrenin Derinliklerinde",
+  "grade": 5,
+  "subject": "Fen Bilimleri",
+  "unit": "Canlıların Yapısına Yolculuk",
+  "source": "MEB 5. Sınıf Fen Bilimleri Ders Kitabı 1. Kitap ve 5. sınıf kazanımları",
+  "questionCount": 120,
+  "questions": [
+    {
+      "id": "hd001",
+      "q": "Canlıların canlılık özelliği gösteren en küçük yapı birimi hangisidir?",
+      "a": ["Hücre", "Doku", "Organ", "Sistem"],
+      "c": 0,
+      "d": "Hücre, canlıların canlılık özelliği gösteren en küçük yapı birimidir.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Hücre"
+    },
+    {
+      "id": "hd002",
+      "q": "Hücreleri ayrıntılı incelemek isteyen bir öğrenci hangi aracı kullanmalıdır?",
+      "a": ["Termometre", "Mikroskop", "Dinamometre", "Barometre"],
+      "c": 1,
+      "d": "Mikroskop küçük yapıların büyütülerek incelenmesini sağlar.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd003",
+      "q": "Mantar kesitini inceleyerek gördüğü bölmelere hücre adını veren bilim insanı kimdir?",
+      "a": ["Isaac Newton", "Galileo Galilei", "Robert Hooke", "Albert Einstein"],
+      "c": 2,
+      "d": "Robert Hooke mantar kesitinde gördüğü küçük bölmelere hücre adını vermiştir.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Hücrenin keşfi"
+    },
+    {
+      "id": "hd004",
+      "q": "Geliştirdiği mikroskoplarla canlı hücreleri ve küçük canlıları inceleyen bilim insanı hangisidir?",
+      "a": ["Thomas Edison", "Robert Hooke", "Louis Pasteur", "Antonie van Leeuwenhoek"],
+      "c": 3,
+      "d": "Leeuwenhoek geliştirdiği mikroskoplarla canlı hücreleri incelemiştir.",
+      "l": 2,
+      "t": "bilgi",
+      "k": "Hücrenin keşfi"
+    },
+    {
+      "id": "hd005",
+      "q": "Elif bir yaprağı önce çıplak gözle, ardından büyüteçle inceliyor. Yaprağı oluşturan hücreleri ayrıntılı görmek için hangi aracı seçmelidir?",
+      "a": ["Mikroskop", "Büyüteç", "Dürbün", "Cetvel"],
+      "c": 0,
+      "d": "Hücrelerin ayrıntılı incelenmesi için mikroskop kullanılmalıdır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd006",
+      "q": "I. Hücre canlıların temel yapı birimidir. II. Bütün hücreler aynı şekildedir. III. Hücreler yaşamsal faaliyetler gerçekleştirebilir. Hangileri doğrudur?",
+      "a": ["Yalnız I", "I ve III", "II ve III", "I, II ve III"],
+      "c": 1,
+      "d": "Hücreler farklı şekillerde olabilir. I ve III doğrudur.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Hücre"
+    },
+    {
+      "id": "hd007",
+      "q": "Mikroskopta incelenecek örneğin üzerine yerleştirildiği cam malzeme hangisidir?",
+      "a": ["Lamel", "Beherglas", "Lam", "Deney tüpü"],
+      "c": 2,
+      "d": "Örnek lam üzerine yerleştirilir.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd008",
+      "q": "Mikroskopta incelenecek örneğin üzerine kapatılan ince cam parçasının adı nedir?",
+      "a": ["Lam", "Objektif", "Oküler", "Lamel"],
+      "c": 3,
+      "d": "Lamel, lam üzerindeki örneğin üzerine kapatılır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd009",
+      "q": "Mikroskop teknolojisinin gelişmesi hücrelerle ilgili bilgilerin artmasını sağlamıştır. Bu durum aşağıdakilerden hangisine örnektir?",
+      "a": ["Teknolojinin bilimsel araştırmaları desteklemesine", "Bütün bilimsel bilgilerin değişmez olmasına", "Hücrelerin zamanla büyümesine", "Canlıların yapısının değişmesine"],
+      "c": 0,
+      "d": "Teknolojik gelişmeler daha ayrıntılı gözlemler yapılmasını sağlamıştır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücrenin keşfi"
+    },
+    {
+      "id": "hd010",
+      "q": "Bir öğrenci mikroskobun büyütme oranını artırıyor. Bu işlem sonucunda aşağıdakilerden hangisi gerçekleşir?",
+      "a": ["Hücrenin gerçek boyutu artar.", "Hücrenin görüntüsü büyür.", "Hücre sayısı artar.", "Hücre başka bir canlıya dönüşür."],
+      "c": 1,
+      "d": "Mikroskop hücrenin görüntüsünü büyütür, gerçek boyutunu değiştirmez.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd011",
+      "q": "Bir araştırmacı mikroskopta soğan zarı ve ağız içi epitel örneklerini inceliyor. Araştırmacının amacı ne olabilir?",
+      "a": ["Kuvveti ölçmek", "Sıcaklığı belirlemek", "Bitki ve hayvan hücrelerini karşılaştırmak", "Işığın hızını hesaplamak"],
+      "c": 2,
+      "d": "Soğan zarı bitki, ağız içi epitel ise hayvan hücresine örnektir.",
+      "l": 2,
+      "t": "deney",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd012",
+      "q": "I. Soğan zarı incelemesi II. Ağız içi epitel hücresi incelemesi III. Çivinin uzunluğunu ölçme. Hangilerinde mikroskop kullanılması uygundur?",
+      "a": ["Yalnız I", "Yalnız III", "II ve III", "I ve II"],
+      "c": 3,
+      "d": "Hücre örnekleri mikroskopla, çivinin uzunluğu cetvelle incelenebilir.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd013",
+      "q": "Bir öğrenci mikroskopta incelediği örneğin çok kalın olduğunu fark ediyor. Bu durum hangi soruna neden olabilir?",
+      "a": ["Hücrelerin net görülememesine", "Hücrelerin organlara dönüşmesine", "Hücrelerin gerçek boyutunun büyümesine", "Hücrelerin hayvan hücresi olmasına"],
+      "c": 0,
+      "d": "Kalın örneklerde hücreler üst üste gelebilir ve görüntü netliği azalabilir.",
+      "l": 2,
+      "t": "deney",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd014",
+      "q": "Hücrelerin tamamının aynı büyüklükte olmaması aşağıdakilerden hangisini gösterir?",
+      "a": ["Bütün hücrelerin cansız olduğunu", "Hücrelerin farklı büyüklüklerde olabileceğini", "Mikroskopların çalışmadığını", "Hücrelerin yalnızca bitkilerde bulunduğunu"],
+      "c": 1,
+      "d": "Hücreler görevlerine ve canlı türüne bağlı olarak farklı büyüklüklerde olabilir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre"
+    },
+    {
+      "id": "hd015",
+      "q": "Bir öğrenci mikroskopla incelediği hücrenin görüntüsünü çiziyor. Daha sonra farklı büyütme oranlarında tekrar gözlem yapıyor. Hücrenin değişmeyen özelliği hangisidir?",
+      "a": ["Görüntüsünün büyüklüğü", "Görüş alanındaki görüntüsü", "Gerçek büyüklüğü", "Mikroskoptaki görünümü"],
+      "c": 2,
+      "d": "Büyütme oranı değişse de hücrenin gerçek büyüklüğü değişmez.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd016",
+      "q": "Hücreyi bir fabrika olarak düşünen öğrenci, hücrenin içindeki farklı yapıların ayrı görevleri olduğunu öğreniyor. Bu yapılara ne ad verilir?",
+      "a": ["Dokular", "Organlar", "Sistemler", "Organeller"],
+      "c": 3,
+      "d": "Hücre içinde belirli görevleri yerine getiren yapılara organel denir.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd017",
+      "q": "Hücrenin yönetiminden sorumlu temel kısım hangisidir?",
+      "a": ["Çekirdek", "Sitoplazma", "Hücre zarı", "Hücre duvarı"],
+      "c": 0,
+      "d": "Çekirdek hücrede gerçekleşen olayların yönetiminde görev alır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Çekirdek"
+    },
+    {
+      "id": "hd018",
+      "q": "Hücreyi dışarıdan saran, madde giriş çıkışını kontrol eden yapı hangisidir?",
+      "a": ["Sitoplazma", "Hücre zarı", "Çekirdek", "Koful"],
+      "c": 1,
+      "d": "Hücre zarı seçici geçirgen yapısıyla madde giriş çıkışını düzenler.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd019",
+      "q": "Organellerin bulunduğu, yarı akışkan hücre kısmı hangisidir?",
+      "a": ["Çekirdek", "Hücre duvarı", "Sitoplazma", "Hücre zarı"],
+      "c": 2,
+      "d": "Sitoplazma organellerin bulunduğu yarı akışkan ortamdır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Sitoplazma"
+    },
+    {
+      "id": "hd020",
+      "q": "I. Hücre zarı II. Sitoplazma III. Çekirdek. Yukarıdakilerden hangileri 5. sınıfta incelenen bitki ve hayvan hücrelerinin ortak temel kısımlarıdır?",
+      "a": ["Yalnız I", "I ve II", "II ve III", "I, II ve III"],
+      "c": 3,
+      "d": "Hücre zarı, sitoplazma ve çekirdek bitki ve hayvan hücrelerinin ortak temel kısımlarıdır.",
+      "l": 1,
+      "t": "öncüllü",
+      "k": "Hücrenin temel kısımları"
+    },
+    {
+      "id": "hd021",
+      "q": "Bir hücre modelinde yönetim merkezi olarak belediye başkanlığı kullanılacaktır. Bu bölüm hangi hücre kısmını temsil eder?",
+      "a": ["Çekirdek", "Sitoplazma", "Hücre zarı", "Hücre duvarı"],
+      "c": 0,
+      "d": "Yönetim merkezi benzetmesi çekirdeğin görevini temsil eder.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Çekirdek"
+    },
+    {
+      "id": "hd022",
+      "q": "Hücre zarının seçici geçirgen olması ne anlama gelir?",
+      "a": ["Hiçbir maddenin geçememesi", "Bazı maddelerin giriş çıkışına izin vermesi", "Bütün maddelerin kontrolsüz geçmesi", "Yalnızca suyun geçmesi"],
+      "c": 1,
+      "d": "Seçici geçirgenlik, maddelerin giriş çıkışının düzenlenmesi anlamına gelir.",
+      "l": 2,
+      "t": "bilgi",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd023",
+      "q": "Bir okulun güvenlik görevlisi giriş çıkışları kontrol etmektedir. Hücrede buna benzer görev yapan yapı hangisidir?",
+      "a": ["Çekirdek", "Koful", "Hücre zarı", "Mitokondri"],
+      "c": 2,
+      "d": "Hücre zarı hücreye giren ve çıkan maddeleri düzenler.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd024",
+      "q": "I. Hücreye şekil verir. II. Hücreyi dışarıdan sarar. III. Madde giriş çıkışını düzenler. Bu görevlerden hangileri hücre zarına aittir?",
+      "a": ["Yalnız I", "I ve II", "II ve III", "I, II ve III"],
+      "c": 3,
+      "d": "Hücre zarı hücreyi sarar, şeklin korunmasına katkı sağlar ve madde geçişlerini düzenler.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd025",
+      "q": "Bir hücrede organellerin içinde bulunduğu yarı akışkan ortam çıkarılmış olsaydı aşağıdaki yapılardan hangisi eksik olurdu?",
+      "a": ["Sitoplazma", "Çekirdek", "Hücre duvarı", "Hücre zarı"],
+      "c": 0,
+      "d": "Sitoplazma hücre içindeki yarı akışkan ortamdır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Sitoplazma"
+    },
+    {
+      "id": "hd026",
+      "q": "Hücrenin kalıtsal özelliklerinin taşınmasında görevli yapılar hangi temel kısımda bulunur?",
+      "a": ["Hücre zarında", "Çekirdekte", "Sitoplazmada", "Hücre duvarında"],
+      "c": 1,
+      "d": "Kalıtsal özelliklerin aktarılmasında görevli yapılar çekirdekte bulunur.",
+      "l": 2,
+      "t": "bilgi",
+      "k": "Çekirdek"
+    },
+    {
+      "id": "hd027",
+      "q": "Bir öğrencinin hazırladığı hücre modelinde dış sınır için esnek bir malzeme kullanılıyor. Öğrenci hangi yapıyı modellemektedir?",
+      "a": ["Çekirdek", "Koful", "Hücre zarı", "Ribozom"],
+      "c": 2,
+      "d": "Esnek dış sınır hücre zarını temsil edebilir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd028",
+      "q": "I. Organelleri bulundurur. II. Yarı akışkandır. III. Hücrenin dış sınırını oluşturur. Hangileri sitoplazmanın özelliklerindendir?",
+      "a": ["Yalnız I", "Yalnız III", "II ve III", "I ve II"],
+      "c": 3,
+      "d": "Sitoplazma yarı akışkandır ve organelleri bulundurur. Dış sınırı hücre zarı oluşturur.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Sitoplazma"
+    },
+    {
+      "id": "hd029",
+      "q": "Hücre zarının madde giriş çıkışını düzenleyememesi durumunda aşağıdakilerden hangisi beklenir?",
+      "a": ["Hücrenin madde alışverişinde sorun yaşaması", "Hücrenin anında dokuya dönüşmesi", "Organellerin yok olması", "Hücrenin büyüklüğünün hiç değişmemesi"],
+      "c": 0,
+      "d": "Hücre zarındaki bozulma hücrenin madde alışverişini olumsuz etkileyebilir.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd030",
+      "q": "Bir araştırmacı hücrelerin yönetim merkezini incelemek istiyor. Aşağıdaki yapılardan hangisine odaklanmalıdır?",
+      "a": ["Hücre duvarı", "Çekirdek", "Hücre zarı", "Sitoplazma"],
+      "c": 1,
+      "d": "Hücrede gerçekleşen olayların yönetiminden çekirdek sorumludur.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Çekirdek"
+    },
+    {
+      "id": "hd031",
+      "q": "Hücrenin ihtiyaç duyduğu enerjinin üretilmesinde görevli organel hangisidir?",
+      "a": ["Ribozom", "Koful", "Mitokondri", "Golgi aygıtı"],
+      "c": 2,
+      "d": "Mitokondri hücrenin enerji üretiminde görevlidir.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Mitokondri"
+    },
+    {
+      "id": "hd032",
+      "q": "Protein üretiminde görevli hücre yapısı hangisidir?",
+      "a": ["Lizozom", "Koful", "Sentrozom", "Ribozom"],
+      "c": 3,
+      "d": "Ribozom hücrenin ihtiyaç duyduğu proteinlerin üretiminde görevlidir.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Ribozom"
+    },
+    {
+      "id": "hd033",
+      "q": "Hücre içi sindirimde görevli organel hangisidir?",
+      "a": ["Lizozom", "Mitokondri", "Kloroplast", "Ribozom"],
+      "c": 0,
+      "d": "Lizozom hücre içi sindirimde görev alır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Lizozom"
+    },
+    {
+      "id": "hd034",
+      "q": "Su, besin ve atık maddelerin depolanmasında görevli organel hangisidir?",
+      "a": ["Çekirdek", "Koful", "Ribozom", "Sentrozom"],
+      "c": 1,
+      "d": "Koful çeşitli maddelerin depolanmasında görevlidir.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Koful"
+    },
+    {
+      "id": "hd035",
+      "q": "Hücre içinde maddelerin taşınmasına yardımcı olan organel hangisidir?",
+      "a": ["Golgi aygıtı", "Mitokondri", "Endoplazmik retikulum", "Kloroplast"],
+      "c": 2,
+      "d": "Endoplazmik retikulum hücre içi madde iletiminde görev alır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Endoplazmik retikulum"
+    },
+    {
+      "id": "hd036",
+      "q": "Salgı maddelerinin hazırlanması ve paketlenmesinde görevli organel hangisidir?",
+      "a": ["Koful", "Ribozom", "Lizozom", "Golgi aygıtı"],
+      "c": 3,
+      "d": "Golgi aygıtı salgı maddelerinin hazırlanması ve paketlenmesinde görev alır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Golgi aygıtı"
+    },
+    {
+      "id": "hd037",
+      "q": "Bitkinin yeşil kısımlarında besin ve oksijen üretilmesini sağlayan organel hangisidir?",
+      "a": ["Kloroplast", "Sentrozom", "Lizozom", "Golgi aygıtı"],
+      "c": 0,
+      "d": "Kloroplast fotosentezde görev alır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Kloroplast"
+    },
+    {
+      "id": "hd038",
+      "q": "Hayvan hücresinde hücre bölünmesinde görev alan yapı hangisidir?",
+      "a": ["Kloroplast", "Sentrozom", "Koful", "Ribozom"],
+      "c": 1,
+      "d": "Sentrozom hayvan hücresinde hücre bölünmesinde görev alır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Sentrozom"
+    },
+    {
+      "id": "hd039",
+      "q": "Bir fabrikada enerji üretim merkezi bulunmaktadır. Hücrede buna benzer görev yapan organel hangisidir?",
+      "a": ["Koful", "Lizozom", "Mitokondri", "Ribozom"],
+      "c": 2,
+      "d": "Mitokondri hücrenin enerji üretim merkezine benzetilebilir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Mitokondri"
+    },
+    {
+      "id": "hd040",
+      "q": "Bir kargo merkezinde ürünler paketlenerek gönderilmeye hazırlanıyor. Hücrede buna benzer görev yapan organel hangisidir?",
+      "a": ["Mitokondri", "Ribozom", "Koful", "Golgi aygıtı"],
+      "c": 3,
+      "d": "Golgi aygıtı salgı maddelerinin paketlenmesinde görevlidir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Golgi aygıtı"
+    },
+    {
+      "id": "hd041",
+      "q": "Hücre içindeki yolları temsil eden bir modelde hangi organel kullanılmalıdır?",
+      "a": ["Endoplazmik retikulum", "Lizozom", "Koful", "Sentrozom"],
+      "c": 0,
+      "d": "Endoplazmik retikulum hücre içi madde taşınmasında görev alır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Endoplazmik retikulum"
+    },
+    {
+      "id": "hd042",
+      "q": "Bir hücrede protein üretiminin azalması hangi yapının görevini yeterince yapamamasıyla ilişkilendirilebilir?",
+      "a": ["Mitokondri", "Ribozom", "Koful", "Hücre duvarı"],
+      "c": 1,
+      "d": "Protein üretiminde ribozom görev alır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Ribozom"
+    },
+    {
+      "id": "hd043",
+      "q": "I. Mitokondri enerji üretir. II. Ribozom protein üretir. III. Koful hücre içi sindirim yapar. Hangileri doğrudur?",
+      "a": ["Yalnız I", "Yalnız III", "I ve II", "II ve III"],
+      "c": 2,
+      "d": "Hücre içi sindirim lizozomun görevidir.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd044",
+      "q": "Bir hücrede maddelerin depolanmasıyla ilgili bir sorun yaşanıyor. Öncelikle hangi organelin görevi incelenmelidir?",
+      "a": ["Golgi aygıtı", "Ribozom", "Sentrozom", "Koful"],
+      "c": 3,
+      "d": "Koful su, besin ve atık maddelerin depolanmasında görevlidir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Koful"
+    },
+    {
+      "id": "hd045",
+      "q": "Bir hücrede üretilen salgı maddelerinin paketlenmesinde sorun yaşanıyor. Hangi organelin çalışması aksıyor olabilir?",
+      "a": ["Golgi aygıtı", "Mitokondri", "Lizozom", "Kloroplast"],
+      "c": 1,
+      "d": "Salgı maddelerinin paketlenmesi Golgi aygıtının görevidir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Golgi aygıtı"
+    },
+    {
+      "id": "hd046",
+      "q": "Bir öğrenci organelleri görevleriyle eşleştiriyor. Hangi eşleştirme yanlıştır?",
+      "a": ["Mitokondri - Enerji üretimi", "Ribozom - Protein üretimi", "Lizozom - Fotosentez", "Koful - Depolama"],
+      "c": 2,
+      "d": "Fotosentez kloroplastta gerçekleşir. Lizozom hücre içi sindirimde görevlidir.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd047",
+      "q": "Bitkinin yeşil yaprak hücresinde fotosentez yapabilmesini sağlayan yapı aşağıdakilerden hangisidir?",
+      "a": ["Sentrozom", "Lizozom", "Koful", "Kloroplast"],
+      "c": 3,
+      "d": "Kloroplast ışık enerjisinden yararlanarak besin ve oksijen üretilmesini sağlar.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Kloroplast"
+    },
+    {
+      "id": "hd048",
+      "q": "Bir hücre modelinde atıkları parçalayan geri dönüşüm merkezi hangi organeli temsil eder?",
+      "a": ["Lizozom", "Ribozom", "Mitokondri", "Golgi aygıtı"],
+      "c": 0,
+      "d": "Lizozom hücre içi sindirimde görev aldığı için geri dönüşüm merkezine benzetilebilir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Lizozom"
+    },
+    {
+      "id": "hd049",
+      "q": "I. Hücre bölünmesinde görev alır. II. Hayvan hücresinde bulunur. III. Protein üretir. Hangileri sentrozom için doğrudur?",
+      "a": ["Yalnız I", "I ve II", "II ve III", "I, II ve III"],
+      "c": 1,
+      "d": "Sentrozom hayvan hücresinde bölünmede görev alır. Protein üretimi ribozomun görevidir.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Sentrozom"
+    },
+    {
+      "id": "hd050",
+      "q": "Bitki hücresindeki kloroplastların görevini yerine getirememesi öncelikle hangi olayı etkiler?",
+      "a": ["Hücre içi sindirimi", "Protein üretimini", "Fotosentezi", "Salgı maddelerinin paketlenmesini"],
+      "c": 2,
+      "d": "Fotosentez kloroplastlarda gerçekleşir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Kloroplast"
+    },
+    {
+      "id": "hd051",
+      "q": "Bir hücrede madde taşınması ve paketlenmesiyle ilgili iki farklı görev inceleniyor. Bu görevlerde sırasıyla hangi organeller etkilidir?",
+      "a": ["Koful ve ribozom", "Lizozom ve mitokondri", "Ribozom ve sentrozom", "Endoplazmik retikulum ve Golgi aygıtı"],
+      "c": 3,
+      "d": "Endoplazmik retikulum madde iletiminde, Golgi aygıtı paketlemede görev alır.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd052",
+      "q": "I. Kloroplast besin üretiminde görev alır. II. Koful depolama yapar. III. Golgi aygıtı enerji üretir. Hangileri doğrudur?",
+      "a": ["I ve II", "Yalnız III", "II ve III", "I, II ve III"],
+      "c": 0,
+      "d": "Enerji üretimi Golgi aygıtının değil mitokondrinin görevidir.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd053",
+      "q": "Bir hücrede sindirilecek maddelerin parçalanmasında hangi organel görev alır?",
+      "a": ["Ribozom", "Lizozom", "Sentrozom", "Kloroplast"],
+      "c": 1,
+      "d": "Lizozom hücre içi sindirimde görev alır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Lizozom"
+    },
+    {
+      "id": "hd054",
+      "q": "Hücrede üretilen proteinlerin hücrenin farklı bölgelerine ulaştırılmasında aşağıdakilerden hangisi görev alabilir?",
+      "a": ["Sentrozom", "Kloroplast", "Endoplazmik retikulum", "Hücre duvarı"],
+      "c": 2,
+      "d": "Endoplazmik retikulum hücre içi madde iletiminde görev alır.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Endoplazmik retikulum"
+    },
+    {
+      "id": "hd055",
+      "q": "Bir öğrenci organelleri şehrin bölümlerine benzetiyor. Hangi benzetme doğrudur?",
+      "a": ["Ribozom - Atık sindirim merkezi", "Koful - Yönetim merkezi", "Lizozom - Enerji santrali", "Mitokondri - Enerji santrali"],
+      "c": 3,
+      "d": "Mitokondri enerji üretiminde görev aldığı için enerji santraline benzetilebilir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Mitokondri"
+    },
+    {
+      "id": "hd056",
+      "q": "Hücre duvarı hangi hücre çeşidinde bulunur?",
+      "a": ["Bitki hücresi", "Hayvan hücresi", "Yalnızca kas hücresi", "Bütün hayvan hücreleri"],
+      "c": 0,
+      "d": "Hücre duvarı bitki hücresinde bulunur, hayvan hücresinde bulunmaz.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Hücre duvarı"
+    },
+    {
+      "id": "hd057",
+      "q": "Bitki hücresinde hücre duvarı nerede bulunur?",
+      "a": ["Çekirdeğin içinde", "Hücre zarının dışında", "Kofulun içinde", "Sitoplazmanın ortasında"],
+      "c": 1,
+      "d": "Hücre duvarı hücre zarının dışında bulunur.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Hücre duvarı"
+    },
+    {
+      "id": "hd058",
+      "q": "Bitki hücresine dayanıklılık kazandıran ve hücreyi dış etkilerden koruyan yapı hangisidir?",
+      "a": ["Ribozom", "Sentrozom", "Hücre duvarı", "Lizozom"],
+      "c": 2,
+      "d": "Hücre duvarı bitki hücresini korur ve dayanıklılık kazandırır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Hücre duvarı"
+    },
+    {
+      "id": "hd059",
+      "q": "Bitki ve hayvan hücrelerindeki kofullar karşılaştırıldığında hangisi doğrudur?",
+      "a": ["İkisinde de koful bulunmaz.", "Hayvan hücresindeki kofullar her zaman daha büyüktür.", "Bitki hücresinde koful bulunmaz.", "Bitki hücresindeki kofullar genellikle daha büyük ve az sayıdadır."],
+      "c": 3,
+      "d": "Bitki hücrelerinde kofullar genellikle büyük ve az, hayvan hücrelerinde küçük ve çok sayıdadır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Koful"
+    },
+    {
+      "id": "hd060",
+      "q": "Bir öğrenci mikroskopta incelediği hücrede hücre duvarı ve kloroplast bulunduğunu gözlemliyor. Bu hücre hangi canlı grubuna ait olabilir?",
+      "a": ["Bitki", "Hayvan", "İnsan", "Kuş"],
+      "c": 0,
+      "d": "Hücre duvarı ve kloroplast bitki hücresinin ayırt edici özelliklerindendir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Bitki hücresi"
+    },
+    {
+      "id": "hd061",
+      "q": "Aşağıdakilerden hangisi bitki ve hayvan hücrelerinin ortak özelliğidir?",
+      "a": ["Hücre duvarı bulundurmaları", "Hücre zarına sahip olmaları", "Kloroplast bulundurmaları", "Kofullarının aynı büyüklükte olması"],
+      "c": 1,
+      "d": "Bitki ve hayvan hücrelerinin ikisinde de hücre zarı bulunur.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd062",
+      "q": "Bir öğrenci bitki hücresini dikdörtgene, hayvan hücresini ise daha yuvarlak bir şekle benzetiyor. Bitki hücresinin belirgin şeklinin korunmasında hangi yapı etkilidir?",
+      "a": ["Koful", "Çekirdek", "Hücre duvarı", "Ribozom"],
+      "c": 2,
+      "d": "Hücre duvarı bitki hücresine belirgin bir şekil ve dayanıklılık kazandırır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre duvarı"
+    },
+    {
+      "id": "hd063",
+      "q": "I. Hücre duvarı II. Kloroplast III. Hücre zarı. Hangileri bitki hücresinde bulunup hayvan hücresinde bulunmayan yapılardır?",
+      "a": ["Yalnız III", "II ve III", "I ve III", "I ve II"],
+      "c": 3,
+      "d": "Hücre duvarı ve kloroplast bitki hücresinin ayırt edici yapılarıdır.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd064",
+      "q": "Bir öğrenci hazırladığı hayvan hücresi modeline kloroplast ekliyor. Modeldeki hata nedir?",
+      "a": ["Kloroplastın hayvan hücresinde bulunmaması", "Çekirdeğin çok büyük olması", "Sitoplazmanın eksik olması", "Hücre zarının esnek olması"],
+      "c": 0,
+      "d": "Kloroplast bitki hücresinde bulunur, hayvan hücresinde bulunmaz.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hayvan hücresi"
+    },
+    {
+      "id": "hd065",
+      "q": "Aşağıdaki yapılardan hangisi hem bitki hem hayvan hücresinde bulunabilir?",
+      "a": ["Hücre duvarı", "Mitokondri", "Kloroplast", "Sentrozom"],
+      "c": 1,
+      "d": "Mitokondri bitki ve hayvan hücrelerinde enerji üretiminde görev alır.",
+      "l": 2,
+      "t": "bilgi",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd066",
+      "q": "Bir hücre modelinde büyük bir koful, hücre duvarı ve kloroplast bulunuyor. Bu model hangi hücreye aittir?",
+      "a": ["Hayvan hücresi", "Sinir hücresi", "Bitki hücresi", "Kas hücresi"],
+      "c": 2,
+      "d": "Verilen özellikler bitki hücresini gösterir.",
+      "l": 1,
+      "t": "yorum",
+      "k": "Bitki hücresi"
+    },
+    {
+      "id": "hd067",
+      "q": "Aşağıdakilerden hangisi hayvan hücresinin bitki hücresinden farklı olabilen özelliklerinden biridir?",
+      "a": ["Hücre zarına sahip olması", "Sitoplazma bulundurması", "Çekirdeğe sahip olması", "Sentrozom bulundurması"],
+      "c": 3,
+      "d": "Sentrozom hayvan hücresinde bulunur.",
+      "l": 2,
+      "t": "bilgi",
+      "k": "Hayvan hücresi"
+    },
+    {
+      "id": "hd068",
+      "q": "Bir öğrenci bitki ve hayvan hücrelerini karşılaştırırken aşağıdaki ifadeleri kullanıyor. Hangisi yanlıştır?",
+      "a": ["Hayvan hücresinde hücre duvarı bulunur.", "Bitki hücresinde kloroplast bulunabilir.", "İkisinde de hücre zarı bulunur.", "İkisinde de sitoplazma bulunur."],
+      "c": 0,
+      "d": "Hayvan hücresinde hücre duvarı bulunmaz.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd069",
+      "q": "I. Bitki hücresinde hücre duvarı bulunur. II. Hayvan hücresinde kloroplast bulunmaz. III. Bitki hücresinde hücre zarı bulunmaz. Hangileri doğrudur?",
+      "a": ["Yalnız III", "I ve II", "II ve III", "I, II ve III"],
+      "c": 1,
+      "d": "Bitki hücresinde hem hücre zarı hem hücre duvarı bulunur.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd070",
+      "q": "Bir öğrenci iki hücreyi karşılaştırıyor. K hücresinde büyük koful, L hücresinde küçük kofullar bulunuyor. Bu bilgiye göre aşağıdakilerden hangisi daha uygundur?",
+      "a": ["K hayvan, L bitki hücresidir.", "İkisi de kesinlikle hayvan hücresidir.", "K bitki, L hayvan hücresi olabilir.", "İkisi de kesinlikle aynı hücredir."],
+      "c": 2,
+      "d": "Büyük koful bitki, küçük ve çok sayıdaki kofullar hayvan hücresinde daha yaygındır.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Koful"
+    },
+    {
+      "id": "hd071",
+      "q": "Hücrelerin birleşerek oluşturduğu, benzer yapı ve görevdeki hücre topluluğuna ne ad verilir?",
+      "a": ["Organ", "Sistem", "Organizma", "Doku"],
+      "c": 3,
+      "d": "Benzer görev yapan hücreler bir araya gelerek dokuları oluşturur.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd072",
+      "q": "Farklı dokuların bir araya gelerek oluşturduğu yapı hangisidir?",
+      "a": ["Organ", "Hücre", "Organel", "Molekül"],
+      "c": 0,
+      "d": "Farklı dokular birleşerek organları oluşturur.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd073",
+      "q": "Birlikte çalışan organların oluşturduğu yapıya ne ad verilir?",
+      "a": ["Doku", "Sistem", "Hücre", "Organel"],
+      "c": 1,
+      "d": "Belirli bir görevi yerine getirmek üzere birlikte çalışan organlar sistem oluşturur.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd074",
+      "q": "Hücreden organizmaya doğru doğru sıralama hangisidir?",
+      "a": ["Hücre - Organ - Doku - Sistem - Organizma", "Doku - Hücre - Organ - Organizma - Sistem", "Hücre - Doku - Organ - Sistem - Organizma", "Hücre - Doku - Sistem - Organ - Organizma"],
+      "c": 2,
+      "d": "Doğru sıralama hücre, doku, organ, sistem ve organizmadır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd075",
+      "q": "Aşağıdakilerden hangisi bir organdır?",
+      "a": ["Kas hücresi", "Sinir dokusu", "Sindirim sistemi", "Mide"],
+      "c": 3,
+      "d": "Mide farklı dokulardan oluşan bir organdır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Organ"
+    },
+    {
+      "id": "hd076",
+      "q": "Aşağıdakilerden hangisi bir sistemdir?",
+      "a": ["Dolaşım sistemi", "Kalp", "Kas dokusu", "Sinir hücresi"],
+      "c": 0,
+      "d": "Dolaşım sistemi birlikte çalışan organlardan oluşur.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Sistem"
+    },
+    {
+      "id": "hd077",
+      "q": "Bir öğrenci sinir hücresi, sinir dokusu, beyin ve sinir sistemi kavramlarını sıralıyor. Doğru sıralama hangisidir?",
+      "a": ["Beyin - Sinir dokusu - Sinir hücresi - Sinir sistemi", "Sinir hücresi - Sinir dokusu - Beyin - Sinir sistemi", "Sinir dokusu - Sinir hücresi - Beyin - Sinir sistemi", "Sinir hücresi - Beyin - Sinir dokusu - Sinir sistemi"],
+      "c": 1,
+      "d": "Sinir hücreleri sinir dokusunu, dokular beyni, organlar da sistemleri oluşturur.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd078",
+      "q": "Bir bitkinin yaprak, kök ve gövdesi birlikte çalışmaktadır. Bitkinin tamamı hangi organizasyon basamağını temsil eder?",
+      "a": ["Doku", "Organ", "Organizma", "Hücre"],
+      "c": 2,
+      "d": "Canlının bütünü organizma olarak adlandırılır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Organizma"
+    },
+    {
+      "id": "hd079",
+      "q": "I. Hücreler dokuları oluşturur. II. Organlar sistemleri oluşturur. III. Sistemler dokuları oluşturur. Hangileri doğrudur?",
+      "a": ["Yalnız I", "Yalnız III", "II ve III", "I ve II"],
+      "c": 3,
+      "d": "Hücreler dokuları, dokular organları, organlar sistemleri oluşturur.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd080",
+      "q": "Bir öğrenci kalp, damarlar ve kanın birlikte çalışmasını araştırıyor. Öğrencinin incelediği yapı hangi basamaktadır?",
+      "a": ["Sistem", "Doku", "Hücre", "Organel"],
+      "c": 0,
+      "d": "Kalp ve damarlar dolaşım sisteminin organ ve yapılarıdır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Sistem"
+    },
+    {
+      "id": "hd081",
+      "q": "Aşağıdaki örneklerden hangisi en küçük organizasyon basamağıdır?",
+      "a": ["Mide", "Kas hücresi", "Kas dokusu", "Sindirim sistemi"],
+      "c": 1,
+      "d": "Verilenler arasında en küçük basamak kas hücresidir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd082",
+      "q": "Bir öğrencinin oluşturduğu modelde tuğlalar hücreleri, tuğlalardan oluşan duvarlar dokuları temsil ediyor. Duvarların birleşerek oluşturduğu oda hangi basamağa benzetilebilir?",
+      "a": ["Hücre", "Doku", "Organ", "Organel"],
+      "c": 2,
+      "d": "Dokuların birleşerek oluşturduğu yapı organdır.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd083",
+      "q": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "a": ["Kalp - Organ", "İnsan - Organizma", "Kas dokusu - Doku", "Mide - Sistem"],
+      "c": 3,
+      "d": "Mide bir organdır; sindirim sistemi ise sistemdir.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd084",
+      "q": "Bir bitkinin kökünü oluşturan dokular zarar gördüğünde bitkinin su alma görevi aksayabilir. Bu durum aşağıdakilerden hangisini gösterir?",
+      "a": ["Dokuların organların görevlerini etkilediğini", "Hücrelerin önemsiz olduğunu", "Organların sistemlerden bağımsız çalıştığını", "Bütün dokuların aynı görevi yaptığını"],
+      "c": 0,
+      "d": "Organlar dokulardan oluştuğu için dokulardaki sorunlar organın görevini etkileyebilir.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd085",
+      "q": "I. Mide II. Sindirim sistemi III. Mide hücresi IV. Mide dokusu. Küçükten büyüğe doğru sıralama hangisidir?",
+      "a": ["I - II - III - IV", "III - IV - I - II", "IV - III - II - I", "III - I - IV - II"],
+      "c": 1,
+      "d": "Hücreden dokuya, organa ve sisteme doğru sıralanır.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd086",
+      "q": "Bir öğrenci soğan zarını mikroskopta inceliyor. Aşağıdaki şekil, yan yana bulunan hücrelerin basitleştirilmiş görünümüdür. Şekildeki her küçük bölme neyi temsil eder?",
+      "a": ["Bir organı", "Bir sistemi", "Bir hücreyi", "Bir organizmayı"],
+      "c": 2,
+      "d": "Soğan zarındaki küçük bölmeler hücreleri temsil eder.",
+      "l": 1,
+      "t": "görsel",
+      "k": "Hücre",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#ffffff\"/><g stroke=\"#16a34a\" stroke-width=\"3\" fill=\"#dcfce7\"><rect x=\"30\" y=\"30\" width=\"80\" height=\"55\"/><rect x=\"110\" y=\"30\" width=\"80\" height=\"55\"/><rect x=\"190\" y=\"30\" width=\"80\" height=\"55\"/><rect x=\"30\" y=\"85\" width=\"80\" height=\"55\"/><rect x=\"110\" y=\"85\" width=\"80\" height=\"55\"/><rect x=\"190\" y=\"85\" width=\"80\" height=\"55\"/></g><g fill=\"#7c3aed\"><circle cx=\"70\" cy=\"57\" r=\"8\"/><circle cx=\"150\" cy=\"57\" r=\"8\"/><circle cx=\"230\" cy=\"57\" r=\"8\"/><circle cx=\"70\" cy=\"112\" r=\"8\"/><circle cx=\"150\" cy=\"112\" r=\"8\"/><circle cx=\"230\" cy=\"112\" r=\"8\"/></g><text x=\"160\" y=\"165\" text-anchor=\"middle\" font-size=\"14\" fill=\"#334155\">Soğan zarı modeli</text></svg>"
+    },
+    {
+      "id": "hd087",
+      "q": "Şekilde hücrenin ortasında gösterilen büyük mor yapı hangi temel kısmı temsil etmektedir?",
+      "a": ["Koful", "Hücre zarı", "Sitoplazma", "Çekirdek"],
+      "c": 3,
+      "d": "Şemadaki mor yapı çekirdeği temsil eder.",
+      "l": 1,
+      "t": "görsel",
+      "k": "Çekirdek",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#fff\"/><ellipse cx=\"160\" cy=\"90\" rx=\"100\" ry=\"65\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"#a855f7\"/><circle cx=\"160\" cy=\"90\" r=\"10\" fill=\"#6b21a8\"/><path d=\"M195 90H265\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"268\" y=\"95\" font-size=\"16\" fill=\"#334155\">?</text></svg>"
+    },
+    {
+      "id": "hd088",
+      "q": "Şekilde okla gösterilen dış sınır hangi yapıdır?",
+      "a": ["Hücre zarı", "Sitoplazma", "Çekirdek", "Koful"],
+      "c": 0,
+      "d": "Hücrenin dış sınırını hücre zarı oluşturur.",
+      "l": 1,
+      "t": "görsel",
+      "k": "Hücre zarı",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#fff\"/><ellipse cx=\"130\" cy=\"90\" rx=\"90\" ry=\"65\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"4\"/><circle cx=\"130\" cy=\"90\" r=\"25\" fill=\"#a855f7\"/><path d=\"M300 35H235L205 55\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M205 55L216 54L211 64Z\" fill=\"#334155\"/><text x=\"280\" y=\"27\" font-size=\"18\" fill=\"#334155\">?</text></svg>"
+    },
+    {
+      "id": "hd089",
+      "q": "Şekilde gösterilen hücre modelinin bitki hücresi olduğunu düşündüren en güçlü kanıt hangisidir?",
+      "a": ["Çekirdeğinin bulunması", "Hücre duvarı ve kloroplast bulundurması", "Sitoplazmasının bulunması", "Hücre zarının bulunması"],
+      "c": 1,
+      "d": "Hücre duvarı ve kloroplast bitki hücresinin ayırt edici yapılarıdır.",
+      "l": 2,
+      "t": "görsel",
+      "k": "Bitki hücresi",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect width=\"320\" height=\"190\" fill=\"#fff\"/><rect x=\"30\" y=\"20\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"7\"/><rect x=\"39\" y=\"29\" width=\"242\" height=\"132\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#84cc16\" stroke-width=\"3\"/><rect x=\"105\" y=\"55\" width=\"125\" height=\"85\" rx=\"18\" fill=\"#93c5fd\"/><circle cx=\"75\" cy=\"65\" r=\"22\" fill=\"#a855f7\"/><g fill=\"#16a34a\"><ellipse cx=\"65\" cy=\"125\" rx=\"20\" ry=\"9\"/><ellipse cx=\"260\" cy=\"65\" rx=\"18\" ry=\"9\"/><ellipse cx=\"260\" cy=\"130\" rx=\"18\" ry=\"9\"/></g></svg>"
+    },
+    {
+      "id": "hd090",
+      "q": "Şekildeki hücre modelinde büyük mavi bölge hangi organeli temsil eder?",
+      "a": ["Çekirdek", "Mitokondri", "Büyük koful", "Ribozom"],
+      "c": 2,
+      "d": "Bitki hücresindeki büyük mavi bölge kofulu temsil etmektedir.",
+      "l": 1,
+      "t": "görsel",
+      "k": "Koful",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect width=\"320\" height=\"190\" fill=\"#fff\"/><rect x=\"30\" y=\"20\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#166534\" stroke-width=\"6\"/><rect x=\"95\" y=\"45\" width=\"145\" height=\"100\" rx=\"20\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"65\" cy=\"65\" r=\"20\" fill=\"#a855f7\"/><path d=\"M170 95H300\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"85\" font-size=\"18\" fill=\"#334155\">?</text></svg>"
+    },
+    {
+      "id": "hd091",
+      "q": "Şekilde hücrenin çevresindeki kalın yeşil sınır hangi yapıyı temsil etmektedir?",
+      "a": ["Hücre duvarı", "Çekirdek", "Sitoplazma", "Ribozom"],
+      "c": 0,
+      "d": "Bitki hücresinin en dışındaki kalın yapı hücre duvarıdır.",
+      "l": 1,
+      "t": "görsel",
+      "k": "Hücre duvarı",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#fff\"/><rect x=\"35\" y=\"25\" width=\"210\" height=\"130\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#166534\" stroke-width=\"8\"/><rect x=\"45\" y=\"35\" width=\"190\" height=\"110\" rx=\"6\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"90\" r=\"25\" fill=\"#a855f7\"/><path d=\"M300 90H245\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"285\" y=\"80\" font-size=\"18\" fill=\"#334155\">?</text></svg>"
+    },
+    {
+      "id": "hd092",
+      "q": "Şekildeki organizasyon modelinde soru işareti yerine hangisi gelmelidir?",
+      "a": ["Organel", "Hücre", "Sistem", "Organizma"],
+      "c": 2,
+      "d": "Dokular birleşerek organları oluşturur.",
+      "l": 2,
+      "t": "görsel",
+      "k": "Yapısal organizasyon",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 140\"><rect width=\"350\" height=\"140\" fill=\"#fff\"/><g font-size=\"14\" text-anchor=\"middle\" fill=\"#334155\"><rect x=\"5\" y=\"45\" width=\"65\" height=\"45\" rx=\"8\" fill=\"#dbeafe\"/><text x=\"37\" y=\"72\">Hücre</text><rect x=\"90\" y=\"45\" width=\"65\" height=\"45\" rx=\"8\" fill=\"#dcfce7\"/><text x=\"122\" y=\"72\">Doku</text><rect x=\"175\" y=\"45\" width=\"65\" height=\"45\" rx=\"8\" fill=\"#fef3c7\"/><text x=\"207\" y=\"72\">?</text><rect x=\"260\" y=\"45\" width=\"85\" height=\"45\" rx=\"8\" fill=\"#f3e8ff\"/><text x=\"302\" y=\"72\">Sistem</text><path d=\"M70 67H90 M155 67H175 M240 67H260\" stroke=\"#64748b\" stroke-width=\"2\"/></g></svg>"
+    },
+    {
+      "id": "hd093",
+      "q": "Şekildeki hücre modelinde küçük yeşil yapılar aşağıdaki organellerden hangisini temsil edebilir?",
+      "a": ["Lizozom", "Kloroplast", "Sentrozom", "Ribozom"],
+      "c": 1,
+      "d": "Yeşil oval yapılar kloroplastları temsil edebilir.",
+      "l": 1,
+      "t": "görsel",
+      "k": "Kloroplast",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#fff\"/><rect x=\"35\" y=\"20\" width=\"250\" height=\"140\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#166534\" stroke-width=\"5\"/><rect x=\"100\" y=\"45\" width=\"120\" height=\"90\" rx=\"18\" fill=\"#93c5fd\"/><circle cx=\"75\" cy=\"65\" r=\"20\" fill=\"#a855f7\"/><g fill=\"#22c55e\" stroke=\"#15803d\"><ellipse cx=\"70\" cy=\"120\" rx=\"22\" ry=\"12\"/><ellipse cx=\"255\" cy=\"60\" rx=\"20\" ry=\"12\"/><ellipse cx=\"255\" cy=\"125\" rx=\"20\" ry=\"12\"/></g></svg>"
+    },
+    {
+      "id": "hd094",
+      "q": "Şekilde K, L ve M olarak gösterilen yapılardan hangisi hücrenin yönetim merkezidir?",
+      "a": ["K", "L", "M", "Üçü de"],
+      "c": 2,
+      "d": "L harfi çekirdeği göstermektedir.",
+      "l": 1,
+      "t": "görsel",
+      "k": "Çekirdek",
+      "v": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect width=\"320\" height=\"190\" fill=\"#fff\"/><ellipse cx=\"160\" cy=\"95\" rx=\"115\" ry=\"70\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"95\" r=\"30\" fill=\"#a855f7\"/><g font-size=\"17\" font-weight=\"bold\" fill=\"#334155\"><text x=\"75\" y=\"85\">K</text><text x=\"155\" y=\"100\" fill=\"#fff\">L</text><text x=\"235\" y=\"105\">M</text></g></svg>"
+    },
+    {
+      "id": "hd095",
+      "q": "Bir öğrenci hücre zarını delikli bir güvenlik kapısına benzetiyor. Bu benzetmenin nedeni aşağıdakilerden hangisidir?",
+      "a": ["Enerji üretmesi", "Madde giriş çıkışını düzenlemesi", "Protein üretmesi", "Hücreyi yönetmesi"],
+      "c": 1,
+      "d": "Hücre zarı seçici geçirgen yapısıyla madde geçişlerini kontrol eder.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd096",
+      "q": "Bir öğrenci hücrenin içindeki bütün yapıların çekirdeğin içinde bulunduğunu söylüyor. Bu öğrencinin yanlışını düzeltmek için hangisi söylenmelidir?",
+      "a": ["Organeller hücre zarının dışında bulunur.", "Organeller hücre duvarının içinde bulunur.", "Organeller sitoplazmada bulunur.", "Organeller yalnızca kofulda bulunur."],
+      "c": 2,
+      "d": "Organeller hücrenin sitoplazma kısmında bulunur.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Sitoplazma"
+    },
+    {
+      "id": "hd097",
+      "q": "Bir araştırmacı aynı bitkinin yaprak ve kök hücrelerini inceliyor. Yaprak hücresinde kloroplast görürken kökün bazı hücrelerinde göremiyor. Bunun nedeni ne olabilir?",
+      "a": ["Kökün hücrelerden oluşmaması", "Kök hücrelerinin hayvan hücresi olması", "Mikroskobun çalışmaması", "Bitkinin her hücresinin fotosentez yapmaması"],
+      "c": 3,
+      "d": "Bitkinin fotosentez yapmayan bazı kısımlarında kloroplast bulunmayabilir.",
+      "l": 3,
+      "t": "paragraf",
+      "k": "Kloroplast"
+    },
+    {
+      "id": "hd098",
+      "q": "Bir öğrenci hücre modelinde çekirdeği sarı, sitoplazmayı mavi, hücre zarını yeşil renkle gösteriyor. Modelde hücrenin dış sınırını hangi renk temsil eder?",
+      "a": ["Yeşil", "Sarı", "Mavi", "Mor"],
+      "c": 0,
+      "d": "Öğrenci hücre zarını yeşil renkle göstermiştir.",
+      "l": 1,
+      "t": "paragraf",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd099",
+      "q": "Bir öğretmen öğrencilerinden bitki ve hayvan hücrelerini ayırt etmelerini istiyor. Hangi bilgi bu ayrımı yapmada tek başına en güçlü kanıtlardan biridir?",
+      "a": ["Sitoplazmanın bulunması", "Hücre duvarının bulunması", "Hücre zarının bulunması", "Çekirdeğin bulunması"],
+      "c": 1,
+      "d": "Hücre duvarı bitki hücresinde bulunurken hayvan hücresinde bulunmaz.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd100",
+      "q": "Bir hücrede enerji üretimi, protein üretimi ve depolama görevleri sırasıyla hangi yapılar tarafından gerçekleştirilir?",
+      "a": ["Ribozom - Koful - Mitokondri", "Koful - Mitokondri - Ribozom", "Mitokondri - Ribozom - Koful", "Golgi aygıtı - Koful - Lizozom"],
+      "c": 2,
+      "d": "Enerji üretimi mitokondri, protein üretimi ribozom, depolama koful tarafından gerçekleştirilir.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd101",
+      "q": "Bir öğrenci bitki hücresindeki hücre duvarının hücre zarının yerini aldığını düşünüyor. Bu düşünce neden yanlıştır?",
+      "a": ["Hücre duvarı yalnızca hayvan hücresinde bulunur.", "Bitki hücresinde çekirdek bulunmaz.", "Hücre duvarı sitoplazmanın içindedir.", "Bitki hücresinde hücre duvarının yanında hücre zarı da bulunur."],
+      "c": 3,
+      "d": "Bitki hücresinde hücre duvarı hücre zarının dışında bulunur.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre duvarı"
+    },
+    {
+      "id": "hd102",
+      "q": "Bir öğrenci hücrelerin görevlerine göre farklı şekillerde olabileceğini öğreniyor. Aşağıdaki örneklerden hangisi bu düşünceyi destekler?",
+      "a": ["Sinir hücresinin uzantılı bir yapıya sahip olması", "Bütün hücrelerin aynı görünmesi", "Bütün hücrelerin aynı büyüklükte olması", "Bütün hücrelerin aynı görevi yapması"],
+      "c": 0,
+      "d": "Sinir hücrelerinin uzantılı yapısı görevleriyle ilişkilidir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd103",
+      "q": "I. Ribozom hem bitki hem hayvan hücresinde bulunur. II. Mitokondri hem bitki hem hayvan hücresinde bulunur. III. Kloroplast hem bitki hem hayvan hücresinde bulunur. Hangileri doğrudur?",
+      "a": ["Yalnız III", "I ve II", "II ve III", "I, II ve III"],
+      "c": 1,
+      "d": "Ribozom ve mitokondri her iki hücre çeşidinde de bulunur. Kloroplast hayvan hücresinde bulunmaz.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd104",
+      "q": "Bir hücre modelinde salgı maddeleri küçük paketler hâlinde gösteriliyor. Bu paketleri hazırlayan organel hangisidir?",
+      "a": ["Lizozom", "Mitokondri", "Golgi aygıtı", "Sentrozom"],
+      "c": 2,
+      "d": "Golgi aygıtı salgı maddelerinin hazırlanması ve paketlenmesinde görev alır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Golgi aygıtı"
+    },
+    {
+      "id": "hd105",
+      "q": "Bir öğrenci hücreyi incelemek için hazırladığı lamın üzerine lamel kapatırken hava kabarcığı oluştuğunu fark ediyor. Hava kabarcıkları hangi soruna yol açabilir?",
+      "a": ["Hücrelerin çoğalmasına", "Hücrelerin bitkiye dönüşmesine", "Hücrelerin gerçek boyutunun büyümesine", "Görüntünün incelenmesini zorlaştırmasına"],
+      "c": 3,
+      "d": "Hava kabarcıkları mikroskop görüntüsünü bozabilir.",
+      "l": 2,
+      "t": "deney",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd106",
+      "q": "Bir öğrenci mikroskopta gördüğü hücrenin görüntüsünü defterine çiziyor. Arkadaşı çizimin hücrenin gerçek büyüklüğünü gösterdiğini söylüyor. Hangi açıklama doğrudur?",
+      "a": ["Çizim büyütülmüş görüntüyü temsil eder.", "Çizim hücrenin gerçek boyutudur.", "Hücre çizildiği anda büyümüştür.", "Mikroskop hücre sayısını değiştirmiştir."],
+      "c": 0,
+      "d": "Mikroskopla elde edilen görüntü hücrenin gerçek boyutundan büyüktür.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Mikroskop"
+    },
+    {
+      "id": "hd107",
+      "q": "Bir öğrenci hücredeki organellerin her birinin farklı görevler üstlendiğini öğreniyor. Buna göre aşağıdakilerden hangisi çıkarılabilir?",
+      "a": ["Bütün organeller aynı görevi yapar.", "Hücrede iş bölümü vardır.", "Organeller hücre dışında bulunur.", "Organeller dokuları oluşturur."],
+      "c": 1,
+      "d": "Organellerin farklı görevler üstlenmesi hücrede iş bölümü olduğunu gösterir.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd108",
+      "q": "Bir öğrenci mitokondri ile kloroplastı karşılaştırıyor. Bu iki organelin ortak özelliği hangisidir?",
+      "a": ["İkisinin de yalnızca hayvan hücresinde bulunması", "İkisinin de hücre içi sindirim yapması", "İkisinin de enerjiyle ilgili görevlerinin bulunması", "İkisinin de hücre bölünmesini yönetmesi"],
+      "c": 2,
+      "d": "Kloroplast fotosentezle ışık enerjisinden yararlanır, mitokondri hücre için kullanılabilir enerji üretiminde görev alır.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Organeller"
+    },
+    {
+      "id": "hd109",
+      "q": "I. Hücreler farklı görevler üstlenebilir. II. Hücreler farklı şekillerde olabilir. III. Bütün hücreler aynı büyüklüktedir. Hangileri doğrudur?",
+      "a": ["Yalnız I", "Yalnız III", "II ve III", "I ve II"],
+      "c": 3,
+      "d": "Hücreler görevlerine bağlı olarak farklı şekil ve büyüklüklerde olabilir.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Hücre"
+    },
+    {
+      "id": "hd110",
+      "q": "Bir öğrenci hücreleri bir apartmanın tuğlalarına benzetiyor. Bu benzetmede dokular aşağıdakilerden hangisine karşılık gelir?",
+      "a": ["Bir araya gelmiş tuğla topluluklarına", "Apartmanın çevresindeki bahçeye", "Tek bir tuğlaya", "Apartmanın dışındaki yola"],
+      "c": 0,
+      "d": "Benzer hücrelerin birleşmesi dokuları oluşturur.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Doku"
+    },
+    {
+      "id": "hd111",
+      "q": "Bir bitkinin yaprak hücresinde büyük koful bulunması, hayvan hücresindeki kofulların bulunmadığı anlamına gelir mi?",
+      "a": ["Evet, hayvan hücresinde koful bulunmaz.", "Hayır, hayvan hücresinde de genellikle küçük ve çok sayıda koful bulunabilir.", "Evet, koful yalnızca bitki hücresine özgüdür.", "Hayır, ancak kofulların tamamı aynı büyüklüktedir."],
+      "c": 1,
+      "d": "Koful her iki hücre çeşidinde bulunabilir; sayı ve büyüklükleri farklıdır.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Koful"
+    },
+    {
+      "id": "hd112",
+      "q": "Bir araştırmacı hücredeki madde alışverişini inceliyor. Araştırmasında öncelikle hangi yapının görevini incelemelidir?",
+      "a": ["Ribozom", "Çekirdek", "Hücre zarı", "Sentrozom"],
+      "c": 2,
+      "d": "Hücre zarı hücreye madde giriş çıkışını düzenler.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre zarı"
+    },
+    {
+      "id": "hd113",
+      "q": "I. Kalp bir organdır. II. Kas dokusu bir dokudur. III. İnsan bir sistemdir. Hangileri doğrudur?",
+      "a": ["Yalnız III", "II ve III", "I ve III", "I ve II"],
+      "c": 3,
+      "d": "İnsan bir sistem değil, organizmadır.",
+      "l": 2,
+      "t": "öncüllü",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd114",
+      "q": "Bir öğrenci hücre modelinde sitoplazmayı jel, organelleri küçük renkli nesnelerle gösteriyor. Jelin kullanılma nedeni nedir?",
+      "a": ["Sitoplazmanın yarı akışkan ortam olmasını temsil etmek", "Hücre duvarını sertleştirmek", "Çekirdeğin görevini göstermek", "Protein üretimini temsil etmek"],
+      "c": 0,
+      "d": "Jel, sitoplazmanın yarı akışkan yapısını temsil etmek için uygun bir model olabilir.",
+      "l": 2,
+      "t": "deney",
+      "k": "Sitoplazma"
+    },
+    {
+      "id": "hd115",
+      "q": "Bir hücrede protein üretimi için gerekli yapı görevini yaparken üretilen maddelerin hücre içinde taşınmasında sorun yaşanıyor. Hangi organelin görevi aksıyor olabilir?",
+      "a": ["Ribozom", "Endoplazmik retikulum", "Kloroplast", "Sentrozom"],
+      "c": 1,
+      "d": "Hücre içi madde taşınmasında endoplazmik retikulum görev alır.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Endoplazmik retikulum"
+    },
+    {
+      "id": "hd116",
+      "q": "Bir öğrenci mikroskopta gördüğü hücrelerin bazılarında belirgin hücre duvarı, bazılarında ise daha esnek dış sınır gözlemliyor. Bu gözlem hangi karşılaştırmayı destekler?",
+      "a": ["Hücre ve doku karşılaştırmasını", "Organ ve sistem karşılaştırmasını", "Bitki ve hayvan hücresi karşılaştırmasını", "Canlı ve cansız madde karşılaştırmasını"],
+      "c": 2,
+      "d": "Bitki hücresinde hücre duvarı bulunurken hayvan hücresinde bulunmaz.",
+      "l": 2,
+      "t": "yorum",
+      "k": "Hücre çeşitleri"
+    },
+    {
+      "id": "hd117",
+      "q": "Bir öğrenci bitki hücresinde mitokondri bulunmadığını çünkü bitkinin kendi besinini ürettiğini söylüyor. Bu öğrencinin yanlışı nedir?",
+      "a": ["Bitkilerin hücrelerden oluşmaması", "Bitkilerin sitoplazma bulundurmaması", "Bitkilerin hücre zarına sahip olmaması", "Bitki hücrelerinde de enerji üretiminde görevli mitokondri bulunması"],
+      "c": 3,
+      "d": "Bitki hücrelerinde de mitokondri bulunur ve enerji üretiminde görev alır.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Mitokondri"
+    },
+    {
+      "id": "hd118",
+      "q": "Bir öğrenci aşağıdaki sıralamayı hazırlıyor: Hücre - Doku - Organ - Sistem - Organizma. Bu sıralama için hangisi söylenebilir?",
+      "a": ["Küçükten büyüğe doğru sıralanmıştır.", "Büyükten küçüğe doğru sıralanmıştır.", "Yalnızca bitkiler için geçerlidir.", "Hücre ve organın yeri değiştirilmelidir."],
+      "c": 0,
+      "d": "Verilen sıralama yapısal organizasyonun küçükten büyüğe doğru sıralamasıdır.",
+      "l": 1,
+      "t": "bilgi",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd119",
+      "q": "Bir organı oluşturan dokulardan biri görevini yerine getiremezse aşağıdakilerden hangisi gerçekleşebilir?",
+      "a": ["Organın görevi hiçbir zaman etkilenmez.", "Organın çalışması olumsuz etkilenebilir.", "Doku anında başka bir sisteme dönüşür.", "Organ bütün hücrelerini kaybeder."],
+      "c": 1,
+      "d": "Organlar dokulardan oluştuğu için dokulardaki sorunlar organın görevini etkileyebilir.",
+      "l": 3,
+      "t": "yorum",
+      "k": "Yapısal organizasyon"
+    },
+    {
+      "id": "hd120",
+      "q": "Bir öğrenci hücre ile ilgili şu bilgileri yazıyor: Hücre canlıların temel yapı birimidir, organeller hücre içinde görev yapar, hücreler dokuları oluşturabilir. Bu bilgilerden hangisi doğrudur?",
+      "a": ["Yalnız birinci bilgi", "Yalnız ikinci bilgi", "Üçü de", "Yalnız üçüncü bilgi"],
+      "c": 2,
+      "d": "Üç bilgi de doğrudur. Hücre temel yapı birimidir, organeller hücre içinde görev yapar ve hücreler dokuları oluşturabilir.",
+      "l": 2,
+      "t": "paragraf",
+      "k": "Hücre"
+    }
+  ]
+}
