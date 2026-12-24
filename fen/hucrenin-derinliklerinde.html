@@ -1,1 +1,1759 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#6046c7">
 
+<title>Hücrenin Derinliklerinde</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+:root{
+    --mor:#6246ca;
+    --mor-koyu:#46309b;
+    --yesil:#16834d;
+    --kirmizi:#d94343;
+    --yazi:#26334d;
+    --acik:#f4f0ff;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(145deg,#e9e2ff,#e2f8ff,#fff3df);
+    min-height:100vh;
+    color:var(--yazi);
+}
+
+button{
+    font-family:inherit;
+    cursor:pointer;
+    touch-action:manipulation;
+}
+
+.ust{
+    text-align:center;
+    padding:20px 15px;
+    color:white;
+    background:linear-gradient(135deg,#5234ad,#8055df);
+    border-radius:0 0 28px 28px;
+    box-shadow:0 6px 18px #49368a33;
+}
+
+.ust h1{
+    margin:8px 0;
+    font-size:clamp(25px,5vw,42px);
+}
+
+.ust p{
+    margin:5px 0;
+    font-size:15px;
+}
+
+.ust-simgeler{
+    font-size:34px;
+}
+
+.ana-alan{
+    width:min(100% - 24px,950px);
+    margin:22px auto;
+}
+
+.ekran{
+    display:none;
+}
+
+.ekran.aktif{
+    display:block;
+}
+
+.kart{
+    background:white;
+    padding:clamp(18px,4vw,30px);
+    border-radius:24px;
+    box-shadow:0 8px 24px #42367818;
+    margin-bottom:18px;
+}
+
+.giris{
+    text-align:center;
+    padding:35px 20px;
+}
+
+.giris h2{
+    color:var(--mor-koyu);
+    font-size:28px;
+}
+
+.giris-resim{
+    font-size:76px;
+    margin:15px 0;
+}
+
+.bilgi-kutulari{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin:25px 0;
+}
+
+.bilgi{
+    padding:16px 6px;
+    background:#f1edff;
+    border-radius:16px;
+    font-weight:bold;
+}
+
+.bilgi span{
+    display:block;
+    font-size:27px;
+    margin-bottom:6px;
+}
+
+.ana-buton{
+    border:0;
+    border-radius:15px;
+    background:linear-gradient(135deg,#6746d1,#8b5ce6);
+    color:white;
+    padding:15px 24px;
+    font-size:17px;
+    font-weight:bold;
+    box-shadow:0 5px 12px #6046ca44;
+    transition:.2s;
+}
+
+.ana-buton:hover{
+    transform:translateY(-2px);
+}
+
+.ana-buton:disabled{
+    opacity:.5;
+    cursor:default;
+    transform:none;
+}
+
+.ikincil-buton{
+    background:white;
+    color:var(--mor-koyu);
+    border:2px solid #d7cdf9;
+    padding:13px 20px;
+    border-radius:14px;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.oyun-bilgisi{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:8px;
+    margin-bottom:15px;
+}
+
+.sayac{
+    background:white;
+    text-align:center;
+    padding:12px 5px;
+    border-radius:14px;
+    font-weight:bold;
+    box-shadow:0 3px 10px #46369a15;
+}
+
+.dogru-sayac{
+    color:var(--yesil);
+}
+
+.yanlis-sayac{
+    color:var(--kirmizi);
+}
+
+.ilerleme{
+    height:12px;
+    background:#ded8f5;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:15px;
+}
+
+.ilerleme-ic{
+    width:0%;
+    height:100%;
+    border-radius:20px;
+    background:linear-gradient(90deg,#6946d5,#30cbb4);
+    transition:width .3s;
+}
+
+.etiketler{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-bottom:15px;
+}
+
+.etiket{
+    background:#eee8ff;
+    color:#5639a8;
+    padding:7px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.soru{
+    font-size:clamp(19px,3vw,24px);
+    font-weight:bold;
+    line-height:1.6;
+    white-space:pre-line;
+    margin:14px 0 22px;
+}
+
+.gorsel{
+    text-align:center;
+    overflow:auto;
+    margin:15px 0;
+}
+
+.gorsel:empty{
+    display:none;
+}
+
+.gorsel svg{
+    width:100%;
+    max-width:520px;
+    height:auto;
+    max-height:360px;
+}
+
+.gorsel img{
+    max-width:100%;
+    max-height:350px;
+    border-radius:15px;
+}
+
+.secenekler{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+.secenek{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-align:left;
+    padding:15px;
+    border:2px solid #ded8ef;
+    border-radius:16px;
+    background:#fbfaff;
+    color:var(--yazi);
+    font-size:16px;
+    font-weight:bold;
+    line-height:1.4;
+    min-height:65px;
+    transition:.2s;
+}
+
+.secenek:hover:not(:disabled){
+    border-color:#8060dc;
+    background:#eee8ff;
+}
+
+.secenek:disabled{
+    cursor:default;
+}
+
+.harf{
+    flex-shrink:0;
+    width:34px;
+    height:34px;
+    display:grid;
+    place-items:center;
+    border-radius:10px;
+    background:#e8e1fa;
+    color:#583bb4;
+}
+
+.secenek.dogru{
+    background:#e0f8e8;
+    border-color:#38aa68;
+    color:#146b3e;
+}
+
+.secenek.dogru .harf{
+    background:#38aa68;
+    color:white;
+}
+
+.secenek.yanlis{
+    background:#ffe4e4;
+    border-color:#e05b5b;
+    color:#b32626;
+}
+
+.secenek.yanlis .harf{
+    background:#e05b5b;
+    color:white;
+}
+
+.geri-bildirim{
+    display:none;
+    margin-top:18px;
+    padding:15px;
+    border-radius:14px;
+    line-height:1.5;
+}
+
+.geri-bildirim.goster{
+    display:block;
+}
+
+.geri-bildirim.iyi{
+    background:#e0f8e8;
+    color:#146b3e;
+}
+
+.geri-bildirim.kotu{
+    background:#ffe9e9;
+    color:#a82d2d;
+}
+
+.aciklama{
+    margin-top:8px;
+}
+
+.alt-kontrol{
+    display:flex;
+    justify-content:flex-end;
+    margin-top:18px;
+}
+
+.sonuc{
+    text-align:center;
+}
+
+.sonuc-simge{
+    font-size:75px;
+}
+
+.sonuc h2{
+    color:var(--mor-koyu);
+}
+
+.puan{
+    font-size:42px;
+    font-weight:bold;
+    color:var(--mor);
+    margin:15px 0;
+}
+
+.sonuc-butonlar{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+    margin-top:22px;
+}
+
+.yanlis-kart{
+    text-align:left;
+    padding:20px;
+    border-radius:18px;
+    border:2px solid #f0dada;
+    background:#fffafa;
+    margin-bottom:16px;
+}
+
+.yanlis-kart h3{
+    line-height:1.5;
+    white-space:pre-line;
+    margin-top:0;
+}
+
+.yanlis-cevap{
+    color:#b52d2d;
+    margin:10px 0;
+}
+
+.dogru-cevap{
+    color:#16834d;
+    margin:10px 0;
+}
+
+.yanlis-kart .gorsel{
+    background:white;
+    border-radius:12px;
+}
+
+.hata{
+    text-align:center;
+    color:#b32626;
+    line-height:1.6;
+}
+
+.ses-buton{
+    position:absolute;
+    top:14px;
+    right:14px;
+    border:0;
+    border-radius:12px;
+    padding:10px;
+    background:#ffffff33;
+    color:white;
+    font-size:21px;
+}
+
+.alt-yazi{
+    text-align:center;
+    padding:15px;
+    font-size:13px;
+    color:#665a85;
+}
+
+@media(max-width:600px){
+    .secenekler{
+        grid-template-columns:1fr;
+    }
+
+    .bilgi-kutulari{
+        gap:6px;
+    }
+
+    .bilgi{
+        font-size:13px;
+    }
+
+    .ses-buton{
+        position:static;
+        margin-top:8px;
+    }
+
+    .soru{
+        font-size:20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="ust">
+    <div class="ust-simgeler">🔬 🧫 🧬</div>
+    <h1>Hücrenin Derinliklerinde</h1>
+    <p>5. Sınıf Fen Bilimleri • Canlıların Yapısına Yolculuk</p>
+
+    <button id="sesButon" class="ses-buton"
+    aria-label="Sesi aç veya kapat">🔊</button>
+</header>
+
+<main class="ana-alan">
+
+    <!-- GİRİŞ EKRANI -->
+
+    <section id="girisEkrani" class="ekran aktif">
+
+        <div class="kart giris">
+
+            <div class="giris-resim">🧫</div>
+
+            <h2>Hücre Macerasına Hazır mısın?</h2>
+
+            <p>
+                Mikroskobunla canlıların dünyasına gir.
+                Hücreleri incele, organelleri tanı,
+                deneyleri yorumla ve gizemleri çöz!
+            </p>
+
+            <div class="bilgi-kutulari">
+
+                <div class="bilgi">
+                    <span>📝</span>
+                    20 Soru
+                </div>
+
+                <div class="bilgi">
+                    <span>🔀</span>
+                    Karışık Sorular
+                </div>
+
+                <div class="bilgi">
+                    <span>🏆</span>
+                    Başarı Puanı
+                </div>
+
+            </div>
+
+            <p id="havuzBilgisi">
+                Soru havuzu yükleniyor...
+            </p>
+
+            <button id="baslaButon" class="ana-buton" disabled>
+                Soru Havuzu Yükleniyor...
+            </button>
+
+            <p id="hataMesaji" class="hata"></p>
+
+        </div>
+
+    </section>
+
+    <!-- SORU EKRANI -->
+
+    <section id="oyunEkrani" class="ekran">
+
+        <div class="oyun-bilgisi">
+
+            <div class="sayac">
+                📝 <span id="soruSayisi">1/20</span>
+            </div>
+
+            <div class="sayac dogru-sayac">
+                ✓ <span id="dogruSayisi">0</span>
+            </div>
+
+            <div class="sayac yanlis-sayac">
+                ✗ <span id="yanlisSayisi">0</span>
+            </div>
+
+        </div>
+
+        <div class="ilerleme">
+            <div id="ilerlemeIc" class="ilerleme-ic"></div>
+        </div>
+
+        <div class="kart">
+
+            <div class="etiketler">
+
+                <span id="soruTuru" class="etiket">
+                    🔬 Soru
+                </span>
+
+                <span id="soruNo" class="etiket">
+                    Soru 1
+                </span>
+
+            </div>
+
+            <div id="soruGorseli" class="gorsel"></div>
+
+            <div id="soruMetni" class="soru"></div>
+
+            <div id="secenekler" class="secenekler"></div>
+
+            <div id="geriBildirim" class="geri-bildirim"
+            aria-live="polite"></div>
+
+            <div class="alt-kontrol">
+
+                <button id="sonrakiButon"
+                class="ana-buton"
+                style="display:none">
+                    Sonraki Soru ➜
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SONUÇ EKRANI -->
+
+    <section id="sonucEkrani" class="ekran">
+
+        <div class="kart sonuc">
+
+            <div id="sonucSimge" class="sonuc-simge">
+                🏆
+            </div>
+
+            <h2>Macera Tamamlandı!</h2>
+
+            <div id="puan" class="puan">0 Puan</div>
+
+            <p id="sonucMesaji"></p>
+
+            <div class="bilgi-kutulari">
+
+                <div class="bilgi">
+                    <span>📝</span>
+                    20 Soru
+                </div>
+
+                <div class="bilgi">
+                    <span id="sonDogru">0</span>
+                    Doğru
+                </div>
+
+                <div class="bilgi">
+                    <span id="sonYanlis">0</span>
+                    Yanlış
+                </div>
+
+            </div>
+
+            <div class="sonuc-butonlar">
+
+                <button id="yanlislaraGit"
+                class="ikincil-buton">
+                    Yanlışlara Geri Dön
+                </button>
+
+                <button id="yeniMacera"
+                class="ana-buton">
+                    🚀 Yeni Maceraya Başla
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- YANLIŞ SORULAR -->
+
+    <section id="incelemeEkrani" class="ekran">
+
+        <div class="kart">
+
+            <h2>Yanlışlarını İnceleyelim</h2>
+
+            <p>
+                Doğru cevapları inceleyerek
+                hücre bilgilerini güçlendirebilirsin.
+            </p>
+
+            <div id="yanlisListesi"></div>
+
+            <div class="sonuc-butonlar">
+
+                <button id="sonucaDon"
+                class="ikincil-buton">
+                    Sonuçlara Dön
+                </button>
+
+                <button id="yeniMacera2"
+                class="ana-buton">
+                    Yeni Maceraya Başla
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="alt-yazi">
+    🔬 Öğrenme Maceraları • Fen Bilimleri
+</footer>
+
+<script>
+"use strict";
+
+/* ==============================
+   TEMEL AYARLAR
+============================== */
+
+const TEST_SORU_SAYISI = 20;
+
+const JSON_DOSYASI =
+    "./hucrenin-derinliklerinde.json";
+
+const HAFIZA_ANAHTARI =
+    "hucrenin_derinliklerinde_cozulenler_v1";
+
+let soruHavuzu = [];
+let testSorulari = [];
+let mevcutIndex = 0;
+let dogruSayisi = 0;
+let yanlisSayisi = 0;
+let yanlislar = [];
+let cevaplandi = false;
+let sesAcik = true;
+let sesMotoru = null;
+let cozulenler = new Set();
+
+
+/* ==============================
+   KISA ELEMAN SEÇİCİ
+============================== */
+
+const $ = id => document.getElementById(id);
+
+
+/* ==============================
+   EKRANLAR
+============================== */
+
+function ekranAc(id){
+
+    document.querySelectorAll(".ekran")
+    .forEach(ekran=>{
+        ekran.classList.remove("aktif");
+    });
+
+    $(id).classList.add("aktif");
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+
+
+/* ==============================
+   RASTGELE KARIŞTIRMA
+   Fisher-Yates algoritması
+============================== */
+
+function karistir(dizi){
+
+    const yeniDizi = [...dizi];
+
+    for(let i=yeniDizi.length-1;i>0;i--){
+
+        const j=Math.floor(Math.random()*(i+1));
+
+        [yeniDizi[i],yeniDizi[j]]=
+        [yeniDizi[j],yeniDizi[i]];
+    }
+
+    return yeniDizi;
+}
+
+
+/* ==============================
+   HAFIZA İŞLEMLERİ
+============================== */
+
+function hafizadanOku(){
+
+    try{
+
+        const veri=localStorage.getItem(
+            HAFIZA_ANAHTARI
+        );
+
+        if(veri){
+            cozulenler=new Set(JSON.parse(veri));
+        }
+
+    }catch(hata){
+
+        cozulenler=new Set();
+
+    }
+}
+
+function hafizayaKaydet(){
+
+    try{
+
+        localStorage.setItem(
+            HAFIZA_ANAHTARI,
+            JSON.stringify([...cozulenler])
+        );
+
+    }catch(hata){
+
+        // Tarayıcı hafızaya izin vermiyorsa
+        // oyun yine çalışmaya devam eder.
+
+    }
+}
+
+
+/* ==============================
+   GÜVENLİ METİN
+============================== */
+
+function guvenliMetin(deger){
+
+    const eleman=document.createElement("div");
+
+    eleman.textContent=String(deger ?? "");
+
+    return eleman.innerHTML;
+}
+
+
+/* ==============================
+   JSON SORULARINI DÜZENLE
+============================== */
+
+function soruDuzenle(s,index){
+
+    const soruMetni=s.q ?? s.soru;
+
+    let secenekler=
+        s.a ??
+        s.o ??
+        s.options ??
+        s.secenekler;
+
+    if(
+        !soruMetni ||
+        !Array.isArray(secenekler) ||
+        secenekler.length<2
+    ){
+        return null;
+    }
+
+    secenekler=secenekler.map(secenek=>{
+
+        if(typeof secenek==="object"){
+
+            return String(
+                secenek.text ??
+                secenek.metin ??
+                secenek.label ??
+                ""
+            );
+
+        }
+
+        return String(secenek);
+
+    });
+
+    let dogru=s.c ??
+        s.correct ??
+        s.dogru;
+
+    if(typeof dogru==="string"){
+
+        const harfler={
+            "A":0,
+            "B":1,
+            "C":2,
+            "D":3,
+            "E":4
+        };
+
+        const temiz=dogru.trim();
+
+        if(harfler[temiz.toUpperCase()]!==undefined){
+
+            dogru=harfler[temiz.toUpperCase()];
+
+        }else if(/^\d+$/.test(temiz)){
+
+            dogru=Number(temiz);
+
+        }else{
+
+            dogru=secenekler.findIndex(
+                x=>x.trim()===temiz
+            );
+
+        }
+    }
+
+    dogru=Number(dogru);
+
+    if(
+        !Number.isInteger(dogru) ||
+        dogru<0 ||
+        dogru>=secenekler.length
+    ){
+        return null;
+    }
+
+    let aciklama=
+        s.e ??
+        s.explanation ??
+        s.aciklama ??
+        "";
+
+    // d alanı açıklama olarak kullanılmışsa
+    // gösterilir. Sayısal zorluk değerleri
+    // açıklama olarak gösterilmez.
+
+    if(
+        !aciklama &&
+        typeof s.d==="string" &&
+        s.d.length>10
+    ){
+        aciklama=s.d;
+    }
+
+    return{
+
+        id:String(s.id ?? "soru_"+index),
+
+        q:String(soruMetni),
+
+        a:secenekler,
+
+        c:dogru,
+
+        e:String(aciklama),
+
+        t:String(
+            s.t ??
+            s.type ??
+            s.tur ??
+            "Bilgi Sorusu"
+        ),
+
+        l:s.l ?? s.level ?? "",
+
+        k:s.k ?? s.topic ?? "",
+
+        v:s.v ?? s.visual ?? ""
+
+    };
+}
+
+
+/* ==============================
+   SORU HAVUZUNU YÜKLE
+============================== */
+
+async function havuzuYukle(){
+
+    try{
+
+        const cevap=await fetch(JSON_DOSYASI,{
+            cache:"no-store"
+        });
+
+        if(!cevap.ok){
+
+            throw new Error(
+                "JSON dosyası bulunamadı."
+            );
+
+        }
+
+        const veri=await cevap.json();
+
+        let hamSorular;
+
+        if(Array.isArray(veri)){
+
+            hamSorular=veri;
+
+        }else{
+
+            hamSorular=
+                veri.questions ??
+                veri.sorular ??
+                [];
+        }
+
+        if(!Array.isArray(hamSorular)){
+
+            throw new Error(
+                "JSON soru yapısı okunamadı."
+            );
+        }
+
+        const benzersizSorular=new Map();
+
+        hamSorular.forEach((s,index)=>{
+
+            const soru=soruDuzenle(s,index);
+
+            if(soru){
+
+                benzersizSorular.set(
+                    soru.id,
+                    soru
+                );
+
+            }
+        });
+
+        soruHavuzu=[...benzersizSorular.values()];
+
+        if(soruHavuzu.length<TEST_SORU_SAYISI){
+
+            throw new Error(
+                "En az 20 geçerli soru gerekli. " +
+                "Okunabilen soru sayısı: " +
+                soruHavuzu.length
+            );
+
+        }
+
+        hafizadanOku();
+
+        // Havuzda artık bulunmayan eski
+        // soru kimliklerini temizle.
+
+        const gecerliID=new Set(
+            soruHavuzu.map(s=>s.id)
+        );
+
+        cozulenler=new Set(
+            [...cozulenler].filter(
+                id=>gecerliID.has(id)
+            )
+        );
+
+        const kalan=soruHavuzu.filter(
+            s=>!cozulenler.has(s.id)
+        ).length;
+
+        $("havuzBilgisi").textContent=
+            "Toplam "+soruHavuzu.length+
+            " soru • "+kalan+
+            " çözülmemiş soru";
+
+        $("baslaButon").disabled=false;
+
+        $("baslaButon").textContent=
+            "🚀 Maceraya Başla";
+
+        $("hataMesaji").textContent="";
+
+    }catch(hata){
+
+        $("havuzBilgisi").textContent=
+            "Soru havuzu yüklenemedi.";
+
+        $("baslaButon").disabled=true;
+
+        $("hataMesaji").textContent=
+            "JSON dosyasını kontrol et. "+
+            "Dosya adı ve klasörü doğru olmalı. "+
+            "Hata: "+hata.message;
+
+        console.error(hata);
+
+    }
+}
+
+
+/* ==============================
+   20 SORU SEÇ
+   Önce çözülmemiş sorular
+============================== */
+
+function sorulariSec(){
+
+    const yeniSorular=karistir(
+        soruHavuzu.filter(
+            soru=>!cozulenler.has(soru.id)
+        )
+    );
+
+    let secilen=yeniSorular.slice(
+        0,
+        TEST_SORU_SAYISI
+    );
+
+    // Kullanılmamış sorular 20'den azsa
+    // önce kalanları al, sonra havuzun
+    // yeni turundan eksik sayıyı tamamla.
+
+    if(secilen.length<TEST_SORU_SAYISI){
+
+        const secilenID=new Set(
+            secilen.map(s=>s.id)
+        );
+
+        const ekSorular=karistir(
+            soruHavuzu.filter(
+                soru=>!secilenID.has(soru.id)
+            )
+        );
+
+        cozulenler.clear();
+
+        const eksik=
+            TEST_SORU_SAYISI-secilen.length;
+
+        secilen.push(
+            ...ekSorular.slice(0,eksik)
+        );
+
+        hafizayaKaydet();
+    }
+
+    return secilen;
+}
+
+
+/* ==============================
+   YENİ MACERA
+============================== */
+
+function oyunuBaslat(){
+
+    if(soruHavuzu.length<TEST_SORU_SAYISI){
+        return;
+    }
+
+    mevcutIndex=0;
+    dogruSayisi=0;
+    yanlisSayisi=0;
+    yanlislar=[];
+    cevaplandi=false;
+
+    testSorulari=sorulariSec();
+
+    ekranAc("oyunEkrani");
+
+    soruGoster();
+}
+
+
+/* ==============================
+   GÖRSEL GÖSTERME
+============================== */
+
+function gorselGoster(alan,veri){
+
+    alan.replaceChildren();
+
+    if(!veri){
+        return;
+    }
+
+    // JSON'daki SVG görselleri desteklenir.
+
+    if(
+        typeof veri==="string" &&
+        veri.trim().startsWith("<svg")
+    ){
+
+        const parser=new DOMParser();
+
+        const dokuman=parser.parseFromString(
+            veri,
+            "image/svg+xml"
+        );
+
+        const svg=dokuman.documentElement;
+
+        if(
+            svg.localName==="svg" &&
+            !dokuman.querySelector("parsererror")
+        ){
+
+            // SVG içindeki çalıştırılabilir
+            // öğeleri ve olayları temizle.
+
+            svg.querySelectorAll(
+                "script,foreignObject,iframe,object,embed"
+            ).forEach(el=>el.remove());
+
+            [svg,...svg.querySelectorAll("*")]
+            .forEach(el=>{
+
+                [...el.attributes].forEach(attr=>{
+
+                    const ad=attr.name.toLowerCase();
+
+                    if(
+                        ad.startsWith("on") ||
+                        ad==="href" ||
+                        ad==="xlink:href"
+                    ){
+                        el.removeAttribute(attr.name);
+                    }
+
+                });
+
+            });
+
+            alan.appendChild(
+                document.importNode(svg,true)
+            );
+
+        }
+
+    }else if(
+        typeof veri==="string" &&
+        /^(https:\/\/|\.\/|\/)/.test(veri)
+    ){
+
+        const resim=document.createElement("img");
+
+        resim.src=veri;
+
+        resim.alt="Soru görseli";
+
+        alan.appendChild(resim);
+
+    }else if(
+        typeof veri==="object" &&
+        veri.url
+    ){
+
+        const resim=document.createElement("img");
+
+        resim.src=veri.url;
+
+        resim.alt=veri.alt ?? "Soru görseli";
+
+        alan.appendChild(resim);
+    }
+}
+
+
+/* ==============================
+   SORU TÜRÜ ETİKETİ
+============================== */
+
+function turEtiketi(tur){
+
+    const turler={
+
+        "bilgi":"📘 Bilgi Sorusu",
+
+        "öncüllü":"📋 Öncüllü Soru",
+
+        "oncullu":"📋 Öncüllü Soru",
+
+        "yorum":"💡 Yorum Sorusu",
+
+        "paragraf":"📖 Paragraf Sorusu",
+
+        "deney":"🧪 Deney Sorusu",
+
+        "görsel":"🖼️ Görsel Soru",
+
+        "gorsel":"🖼️ Görsel Soru",
+
+        "gözlem":"🔬 Gözlem Sorusu"
+
+    };
+
+    return turler[tur.toLowerCase()] ?? tur;
+}
+
+
+/* ==============================
+   SORUYU GÖSTER
+============================== */
+
+function soruGoster(){
+
+    const soru=testSorulari[mevcutIndex];
+
+    cevaplandi=false;
+
+    $("soruSayisi").textContent=
+        (mevcutIndex+1)+"/"+TEST_SORU_SAYISI;
+
+    $("dogruSayisi").textContent=dogruSayisi;
+
+    $("yanlisSayisi").textContent=yanlisSayisi;
+
+    $("soruNo").textContent=
+        "Soru "+(mevcutIndex+1);
+
+    $("soruTuru").textContent=
+        turEtiketi(soru.t);
+
+    $("soruMetni").textContent=soru.q;
+
+    $("ilerlemeIc").style.width=
+        ((mevcutIndex/TEST_SORU_SAYISI)*100)+"%";
+
+    gorselGoster(
+        $("soruGorseli"),
+        soru.v
+    );
+
+    $("geriBildirim").className=
+        "geri-bildirim";
+
+    $("geriBildirim").textContent="";
+
+    $("sonrakiButon").style.display="none";
+
+    $("secenekler").replaceChildren();
+
+    // Doğru cevap bilgisini koruyarak
+    // seçenekleri karıştır.
+
+    const secenekler=karistir(
+        soru.a.map((metin,index)=>({
+
+            metin:metin,
+
+            orijinalIndex:index
+
+        }))
+    );
+
+    secenekler.forEach((secenek,index)=>{
+
+        const buton=document.createElement("button");
+
+        buton.className="secenek";
+
+        buton.dataset.index=
+            secenek.orijinalIndex;
+
+        const harf=document.createElement("span");
+
+        harf.className="harf";
+
+        harf.textContent=
+            String.fromCharCode(65+index);
+
+        const metin=document.createElement("span");
+
+        metin.textContent=secenek.metin;
+
+        buton.append(harf,metin);
+
+        buton.addEventListener("click",()=>{
+
+            cevapKontrol(
+                secenek.orijinalIndex,
+                buton
+            );
+
+        });
+
+        $("secenekler").appendChild(buton);
+
+    });
+}
+
+
+/* ==============================
+   CEVAP KONTROLÜ
+============================== */
+
+function cevapKontrol(secilen,buton){
+
+    if(cevaplandi){
+        return;
+    }
+
+    cevaplandi=true;
+
+    const soru=testSorulari[mevcutIndex];
+
+    const dogru=secilen===soru.c;
+
+    // Soru cevaplandığında hafızaya eklenir.
+
+    cozulenler.add(soru.id);
+
+    hafizayaKaydet();
+
+    const butonlar=
+        document.querySelectorAll(".secenek");
+
+    butonlar.forEach(b=>{
+
+        b.disabled=true;
+
+        if(Number(b.dataset.index)===soru.c){
+
+            b.classList.add("dogru");
+
+        }
+
+    });
+
+    if(dogru){
+
+        dogruSayisi++;
+
+        $("geriBildirim").classList.add(
+            "iyi"
+        );
+
+        $("geriBildirim").innerHTML=
+            "<strong>🎉 Harika! Doğru cevap.</strong>";
+
+        sesCal(true);
+
+    }else{
+
+        yanlisSayisi++;
+
+        buton.classList.add("yanlis");
+
+        $("geriBildirim").classList.add(
+            "kotu"
+        );
+
+        $("geriBildirim").innerHTML=
+            "<strong>Tekrar deneyelim!</strong><br>"+
+            "Doğru cevap: "+
+            guvenliMetin(soru.a[soru.c]);
+
+        yanlislar.push({
+
+            soru:soru,
+
+            secilen:secilen
+
+        });
+
+        sesCal(false);
+
+    }
+
+    if(soru.e){
+
+        const aciklama=document.createElement("div");
+
+        aciklama.className="aciklama";
+
+        aciklama.textContent=soru.e;
+
+        $("geriBildirim").appendChild(aciklama);
+
+    }
+
+    $("geriBildirim").classList.add("goster");
+
+    $("dogruSayisi").textContent=dogruSayisi;
+
+    $("yanlisSayisi").textContent=yanlisSayisi;
+
+    $("ilerlemeIc").style.width=
+        (((mevcutIndex+1)/TEST_SORU_SAYISI)*100)+"%";
+
+    $("sonrakiButon").textContent=
+        mevcutIndex===TEST_SORU_SAYISI-1
+        ? "Sonuçları Gör 🏆"
+        : "Sonraki Soru ➜";
+
+    $("sonrakiButon").style.display=
+        "inline-block";
+}
+
+
+/* ==============================
+   SONRAKİ SORU
+============================== */
+
+function sonrakiSoru(){
+
+    if(!cevaplandi){
+        return;
+    }
+
+    mevcutIndex++;
+
+    if(mevcutIndex>=TEST_SORU_SAYISI){
+
+        sonucGoster();
+
+    }else{
+
+        soruGoster();
+
+    }
+}
+
+
+/* ==============================
+   SONUÇ EKRANI
+============================== */
+
+function sonucGoster(){
+
+    const puan=Math.round(
+        dogruSayisi/TEST_SORU_SAYISI*100
+    );
+
+    let mesaj="";
+    let simge="";
+
+    if(puan===100){
+
+        simge="🏆";
+
+        mesaj=
+            "Muhteşem! Hücrelerin bütün sırlarını keşfettin!";
+
+    }else if(puan>=80){
+
+        simge="🥇";
+
+        mesaj=
+            "Harika bir bilim insanı gibi çalıştın!";
+
+    }else if(puan>=60){
+
+        simge="🥈";
+
+        mesaj=
+            "Çok iyi gidiyorsun. Biraz daha keşif yap!";
+
+    }else if(puan>=40){
+
+        simge="🥉";
+
+        mesaj=
+            "Güzel bir başlangıç. Yanlışlarını inceleyerek gelişebilirsin.";
+
+    }else{
+
+        simge="🔬";
+
+        mesaj=
+            "Her bilim insanı öğrenerek gelişir. Tekrar denemekten vazgeçme!";
+    }
+
+    $("sonucSimge").textContent=simge;
+
+    $("puan").textContent=puan+" Puan";
+
+    $("sonucMesaji").textContent=mesaj;
+
+    $("sonDogru").textContent=dogruSayisi;
+
+    $("sonYanlis").textContent=yanlisSayisi;
+
+    $("yanlislaraGit").style.display=
+        yanlislar.length>0
+        ? "inline-block"
+        : "none";
+
+    ekranAc("sonucEkrani");
+
+    sesBitis();
+}
+
+
+/* ==============================
+   YANLIŞ SORULARI İNCELE
+============================== */
+
+function yanlislariGoster(){
+
+    const alan=$("yanlisListesi");
+
+    alan.replaceChildren();
+
+    yanlislar.forEach((kayit,index)=>{
+
+        const soru=kayit.soru;
+
+        const kart=document.createElement("div");
+
+        kart.className="yanlis-kart";
+
+        const baslik=document.createElement("h3");
+
+        baslik.textContent=
+            (index+1)+". "+soru.q;
+
+        kart.appendChild(baslik);
+
+        if(soru.v){
+
+            const gorsel=document.createElement("div");
+
+            gorsel.className="gorsel";
+
+            gorselGoster(gorsel,soru.v);
+
+            kart.appendChild(gorsel);
+
+        }
+
+        const yanlis=document.createElement("p");
+
+        yanlis.className="yanlis-cevap";
+
+        yanlis.textContent=
+            "Senin cevabın: "+
+            soru.a[kayit.secilen];
+
+        kart.appendChild(yanlis);
+
+        const dogru=document.createElement("p");
+
+        dogru.className="dogru-cevap";
+
+        dogru.textContent=
+            "Doğru cevap: "+
+            soru.a[soru.c];
+
+        kart.appendChild(dogru);
+
+        if(soru.e){
+
+            const aciklama=document.createElement("p");
+
+            aciklama.textContent=soru.e;
+
+            kart.appendChild(aciklama);
+
+        }
+
+        alan.appendChild(kart);
+
+    });
+
+    ekranAc("incelemeEkrani");
+}
+
+
+/* ==============================
+   SES EFEKTLERİ
+   Harici ses dosyası gerektirmez
+============================== */
+
+function notaCal(frekans,sure=0.15,gecikme=0){
+
+    if(!sesAcik){
+        return;
+    }
+
+    try{
+
+        const AudioSinifi=
+            window.AudioContext ||
+            window.webkitAudioContext;
+
+        if(!AudioSinifi){
+            return;
+        }
+
+        if(!sesMotoru){
+
+            sesMotoru=new AudioSinifi();
+
+        }
+
+        if(sesMotoru.state==="suspended"){
+
+            sesMotoru.resume().catch(()=>{});
+
+        }
+
+        const oscillator=
+            sesMotoru.createOscillator();
+
+        const kazanc=
+            sesMotoru.createGain();
+
+        const baslangic=
+            sesMotoru.currentTime+gecikme;
+
+        oscillator.type="sine";
+
+        oscillator.frequency.value=frekans;
+
+        kazanc.gain.setValueAtTime(
+            0.001,
+            baslangic
+        );
+
+        kazanc.gain.exponentialRampToValueAtTime(
+            0.12,
+            baslangic+0.03
+        );
+
+        kazanc.gain.exponentialRampToValueAtTime(
+            0.001,
+            baslangic+sure
+        );
+
+        oscillator.connect(kazanc);
+
+        kazanc.connect(sesMotoru.destination);
+
+        oscillator.start(baslangic);
+
+        oscillator.stop(baslangic+sure);
+
+    }catch(hata){
+
+        // Ses desteklenmiyorsa oyun devam eder.
+
+    }
+}
+
+function sesCal(dogru){
+
+    if(dogru){
+
+        notaCal(523,0.15);
+
+        notaCal(659,0.20,0.12);
+
+    }else{
+
+        notaCal(330,0.18);
+
+        notaCal(247,0.25,0.15);
+
+    }
+}
+
+function sesBitis(){
+
+    notaCal(523,0.20);
+
+    notaCal(659,0.20,0.18);
+
+    notaCal(784,0.35,0.36);
+}
+
+
+/* ==============================
+   BUTONLAR
+============================== */
+
+$("baslaButon").addEventListener(
+    "click",
+    oyunuBaslat
+);
+
+$("sonrakiButon").addEventListener(
+    "click",
+    sonrakiSoru
+);
+
+$("yanlislaraGit").addEventListener(
+    "click",
+    yanlislariGoster
+);
+
+$("sonucaDon").addEventListener(
+    "click",
+    ()=>ekranAc("sonucEkrani")
+);
+
+$("yeniMacera").addEventListener(
+    "click",
+    oyunuBaslat
+);
+
+$("yeniMacera2").addEventListener(
+    "click",
+    oyunuBaslat
+);
+
+$("sesButon").addEventListener("click",()=>{
+
+    sesAcik=!sesAcik;
+
+    $("sesButon").textContent=
+        sesAcik ? "🔊" : "🔇";
+
+});
+
+
+/* ==============================
+   SAYFA AÇILDIĞINDA
+============================== */
+
+havuzuYukle();
+
+</script>
+
+</body>
+</html>
