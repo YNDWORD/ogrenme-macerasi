@@ -816,6 +816,19 @@ function shuffle(array){
 }
 
 
+function mixOptions(q){
+
+ const fixed=text=>/^(Hepsi|Hiçbiri|Yukarıdakiler)/.test(String(text));
+
+ const all=q.a.map((text,i)=>({text,right:i===q.c}));
+
+ const mixed=[...shuffle(all.filter(o=>!fixed(o.text))),...all.filter(o=>fixed(o.text))];
+
+ return {...q,a:mixed.map(o=>o.text),c:mixed.findIndex(o=>o.right)};
+
+}
+
+
 function arrangeQuestions(questions){
 
  const medium=shuffle(questions.filter(q=>q.l===1));
@@ -824,7 +837,7 @@ function arrangeQuestions(questions){
 
  const hard=shuffle(questions.filter(q=>q.l===3));
 
- return [...medium,...mediumHard,...hard];
+ return [...medium,...mediumHard,...hard].map(mixOptions);
 
 }
 

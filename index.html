@@ -3,528 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>Öğrenme Maceraları</title>
-
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f3f4ff;
-  color: #26304a;
-  position: relative;
-  overflow-x: hidden;
-}
-
-/* ARKA PLAN ZARİF SÜSLEMELER */
-
-.bg-ornament {
-  position: fixed;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.14;
-  font-size: 38px;
-}
-
-.orn-1 { top: 42%; left: 2%; transform: rotate(-15deg); }
-.orn-2 { top: 62%; right: 2%; transform: rotate(15deg); }
-.orn-3 { bottom: 14%; left: 3%; transform: rotate(10deg); }
-.orn-4 { bottom: 20%; right: 3%; transform: rotate(-12deg); }
-
-/* ÜST BANNER (ORİJİNAL HALİ KORUNDU) */
-
-header {
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  background: #2475c9;
-  overflow: hidden;
-  border-radius: 0 0 30px 30px;
-  position: relative;
-  z-index: 1;
-}
-
-header img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-/* ANA ALAN */
-
-main {
-  max-width: 1050px;
-  margin: -25px auto 35px;
-  padding: 0 16px;
-  position: relative;
-  z-index: 1;
-}
-
-/* GİRİŞ BAŞLIĞI */
-
-.intro {
-  text-align: center;
-  margin: 35px 0 25px;
-}
-
-.intro h2 {
-  font-size: 27px;
-}
-
-.intro p {
-  line-height: 1.5;
-}
-
-/* AÇILIR-KAPANIR PANELLER */
-
-.panel-box {
-  border-radius: 24px;
-  margin-bottom: 22px;
-  overflow: hidden;
-  box-shadow: 0 8px 22px #20264b18;
-  border: 2px solid transparent;
-}
-
-/* 5. Sınıf Paneli (Canlı Lacivert-Turkuaz Ton) */
-.panel-sinif5 {
-  background: #e9edff;
-  border-color: #c5d0ff;
-}
-
-.panel-sinif5 .panel-head {
-  background: linear-gradient(135deg, #2b4c9b, #3b6fd8);
-  color: white;
-}
-
-/* Özel Macera Oyunları Paneli (Canlı Zümrüt-Galaksi Ton - Kartlarla Karışmaz) */
-.panel-macera {
-  background: #e6f7f2;
-  border-color: #b7eadc;
-}
-
-.panel-macera .panel-head {
-  background: linear-gradient(135deg, #136f63, #209e8d);
-  color: white;
-}
-
-.panel-head {
-  padding: 18px 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  cursor: pointer;
-  user-select: none;
-  gap: 12px;
-}
-
-.panel-head-left {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.panel-badge-icon {
-  font-size: 28px;
-  background: rgba(255, 255, 255, 0.2);
-  width: 48px;
-  height: 48px;
-  border-radius: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.panel-head-left h3 {
-  margin: 0;
-  font-size: 21px;
-}
-
-.panel-head-left span {
-  display: block;
-  font-size: 13px;
-  opacity: 0.92;
-  margin-top: 3px;
-}
-
-.panel-arrow {
-  font-size: 16px;
-  background: rgba(255, 255, 255, 0.22);
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  transition: transform 0.25s ease;
-}
-
-.panel-box.open .panel-arrow {
-  transform: rotate(180deg);
-}
-
-.panel-content {
-  display: none;
-  padding: 22px;
-}
-
-.panel-box.open .panel-content {
-  display: block;
-}
-
-/* DERS KARTLARI (ORİJİNAL HALİ KORUNDU) */
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.card {
-  display: block;
-  text-decoration: none;
-  color: white;
-  padding: 27px 18px;
-  border-radius: 22px;
-  text-align: center;
-  box-shadow: 0 7px 18px #20264b20;
-  transition: .2s;
-  position: relative;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  filter: brightness(1.05);
-}
-
-.emoji {
-  font-size: 48px;
-}
-
-.card h3 {
-  font-size: 22px;
-  margin: 12px 0 7px;
-}
-
-.card p {
-  margin: 0;
-  font-size: 14px;
-  opacity: .95;
-}
-
-/* KART RENKLERİ (ORİJİNAL HALİ KORUNDU) */
-
-.blue {
-  background: linear-gradient(135deg,#258bd5,#2460b9);
-}
-
-.pink {
-  background: linear-gradient(135deg,#f16b9c,#c83e82);
-}
-
-.orange {
-  background: linear-gradient(135deg,#ffad42,#ed762b);
-}
-
-.green {
-  background: linear-gradient(135deg,#38b982,#168568);
-}
-
-.purple {
-  background: linear-gradient(135deg,#9470e8,#6345bd);
-}
-
-.gold {
-  background: linear-gradient(135deg,#e9b94d,#b47b22);
-}
-
-/* Orion Kartı İçin Galaksi Tonu */
-.space-galaxy {
-  background: linear-gradient(135deg, #3a47a8, #6d3fb5);
-}
-
-/* Yıldız Avcısı Kartı İçin Gece-Pembe Tonu */
-.star-hunter {
-  background: linear-gradient(135deg, #171a4a, #c83e82);
-}
-
-/* Türkiye İlleri Oyunu Kartı İçin Turkuaz-Kehribar Tonu */
-.turkey-quest {
-  background: linear-gradient(135deg, #0288d1, #ff8f00);
-}
-
-.new-tag {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: #ffdf5d;
-  color: #3d2c00;
-  font-size: 11px;
-  font-weight: bold;
-  padding: 4px 9px;
-  border-radius: 12px;
-}
-
-/* ALT SÜSLEME VE BİLGİ ALANI */
-
-.bottom-ornament {
-  text-align: center;
-  font-size: 22px;
-  letter-spacing: 12px;
-  margin-top: 26px;
-  opacity: 0.65;
-}
-
-.note {
-  background: white;
-  border-radius: 20px;
-  text-align: center;
-  padding: 25px;
-  margin-top: 16px;
-  color: #525c78;
-  box-shadow: 0 5px 15px #20264b10;
-}
-
-/* FOOTER */
-
-footer {
-  text-align: center;
-  padding: 22px;
-  color: #77809a;
-  font-size: 13px;
-}
-
-/* TABLET */
-
-@media (max-width: 750px) {
-
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .intro h2 {
-    font-size: 25px;
-  }
-
-}
-
-/* TELEFON */
-
-@media (max-width: 480px) {
-
-  header {
-    border-radius: 0 0 20px 20px;
-  }
-
-  header img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    object-position: center;
-  }
-
-  main {
-    padding: 0 12px;
-    margin-top: -15px;
-  }
-
-  .panel-head {
-    padding: 15px 16px;
-  }
-
-  .panel-head-left h3 {
-    font-size: 18px;
-  }
-
-  .panel-content {
-    padding: 15px;
-  }
-
-  .grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  .card {
-    padding: 22px;
-  }
-
-  .emoji {
-    font-size: 43px;
-  }
-
-  .intro {
-    margin-top: 30px;
-  }
-
-  .intro h2 {
-    font-size: 23px;
-  }
-
-  .note {
-    padding: 20px 12px;
-  }
-
-  footer {
-    padding: 20px 12px;
-    line-height: 1.6;
-  }
-
-}
-
+*{box-sizing:border-box}
+body{margin:0;font-family:'Baloo 2','Trebuchet MS',sans-serif;color:#16305c;background:linear-gradient(#2475c9 0,#8fd3f7 380px,#d8f3ff 60%,#bfe88f) fixed;background-color:#d8f3ff}
+header{background:#2475c9;overflow:hidden;border-radius:0 0 30px 30px;position:relative;z-index:1}
+header img{display:block;width:100%;height:auto}
+main{max-width:1050px;margin:0 auto;padding:18px 16px;position:relative;z-index:1}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.sky span{position:absolute;font-size:60px;opacity:.7;animation:drift 70s linear infinite}
+.sky span:nth-child(even){font-size:26px;animation-duration:110s}
+@keyframes drift{from{transform:translateX(-20vw)}to{transform:translateX(110vw)}}
+.guide{display:flex;align-items:center;gap:14px;justify-content:center;margin:6px 0 14px}
+.owl{font-size:62px;border:0;background:none;cursor:pointer;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.bubble{background:#fff;border-radius:22px;padding:12px 20px;font-size:19px;font-weight:600;border:3px solid #16305c;margin:0}
+.score{text-align:center;background:#fff6c7;border:3px solid #f2b700;border-radius:20px;padding:10px 16px;margin:0 auto 20px;max-width:520px}
+.score p{margin:0;font-weight:700}.badges{font-size:30px;letter-spacing:8px}.badges span{filter:grayscale(1);opacity:.35}.badges span.on{filter:none;opacity:1}
+details{margin-bottom:26px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;color:#fff;border:4px solid #fff;border-radius:30px;padding:18px 20px;margin-bottom:30px;box-shadow:0 9px 0 #16305c40;transition:transform .15s}
+summary::-webkit-details-marker{display:none}
+summary:hover{transform:translateY(-4px)}
+.p5{background:radial-gradient(circle at 85% 20%,#6ea8ff,transparent 45%),#2b4c9b}
+.pm{background:radial-gradient(circle at 85% 20%,#b56ad8,transparent 45%),#2a1f6b}
+.pi{font-size:44px;background:#fff;border-radius:50%;width:76px;height:76px;display:grid;place-items:center;flex-shrink:0}
+.pt{flex:1;display:flex;flex-direction:column}.pt strong{font-size:27px;line-height:1.2}.pt small{font-size:16px;color:#ffe680}
+.pa{background:#ffd53d;color:#3b2800;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex-shrink:0;transition:transform .25s}
+details[open] .pa{transform:rotate(180deg)}
+@media(max-width:480px){summary{gap:10px;padding:14px 12px}.pi{width:56px;height:56px;font-size:32px}.pt strong{font-size:20px}.pt small{font-size:14px}.pa{width:34px;height:34px}}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 26px;padding-bottom:30px}
+.stop{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:#fff;background:var(--c);border:4px solid #fff;border-radius:30px;padding:18px 16px;box-shadow:0 9px 0 #16305c40;transition:transform .15s,box-shadow .15s}
+.stop:nth-child(3n+2){top:28px}
+.stop:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:26px;border-top:6px dotted #fff;margin-left:4px}
+.stop:nth-child(3n)::after{display:none}
+.stop:hover,.stop:focus-visible{transform:translateY(-6px) scale(1.02);box-shadow:0 15px 0 #16305c30}
+.stop:active{transform:translateY(5px);box-shadow:0 3px 0 #16305c40}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid #ffd53d;outline-offset:3px}
+.ico{font-size:58px;line-height:1.3}.stop:hover .ico{animation:bob .6s 2}
+.txt{display:flex;flex-direction:column;flex:1}.txt strong{font-size:23px;line-height:1.2}.txt em{font-style:normal;font-weight:700;color:#ffe680}.txt small{font-size:15px}
+.go{background:#ffd53d;color:#3b2800;font-weight:800;border-radius:30px;padding:4px 24px;margin-top:12px}
+.tag{position:absolute;top:-13px;right:12px;background:#fff;color:#c2306f;border-radius:14px;padding:1px 12px}
+.star{position:absolute;top:8px;left:12px;font-size:25px;font-style:normal;display:none}.stop.seen .star{display:block}
+footer{text-align:center;padding:22px 12px;font-weight:600}
+@media(max-width:750px){.map{grid-template-columns:repeat(2,1fr)}.stop:nth-child(n){top:0}.stop::after{display:none}}
+@media(max-width:480px){header{border-radius:0 0 20px 20px}header img{height:190px;object-fit:cover}main{padding:14px 12px}.map{grid-template-columns:1fr;gap:26px}.stop:not(:last-child)::after{display:block;left:50%;top:100%;width:0;height:22px;margin:8px 0 0;border:0;border-left:6px dotted #fff}.owl{font-size:48px;padding:0}.bubble{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
-
 <body>
-
-<!-- ZARİF ARKA PLAN SÜSLEMELERİ -->
-<div class="bg-ornament orn-1">🪐</div>
-<div class="bg-ornament orn-2">✨</div>
-<div class="bg-ornament orn-3">🚀</div>
-<div class="bg-ornament orn-4">🌟</div>
-
-<!-- ÜST BANNER (ORİJİNAL HALİ KORUNDU) -->
-
-<header>
-  <img src="banner.png"
-       alt="Öğrenme Maceraları - Öğren, Keşfet, Başar">
-</header>
-
-<!-- ANA SAYFA -->
-
+<div class="sky" aria-hidden="true"><span style="top:45%">☁️</span><span style="top:25%;animation-delay:-40s">✨</span><span style="top:70%;animation-delay:-30s">☁️</span><span style="top:85%;animation-delay:-70s">🎈</span></div>
+<header><img src="banner.webp" alt="Öğrenme Maceraları - Öğren, Keşfet, Başar"></header>
 <main>
-
-  <div class="intro">
-    <h2>🎯 Maceranı Seç!</h2>
-    <p>Bir ders seç, oyunlara katıl ve bilgilerini keşfet.</p>
-  </div>
-
-  <!-- 1. PANEL (ÜSTTE): 5. SINIF -->
-  <div class="panel-box panel-sinif5 open" id="panel-5">
-    <div class="panel-head" onclick="togglePanel('panel-5')">
-      <div class="panel-head-left">
-        <div class="panel-badge-icon">📘</div>
-        <div>
-          <h3>5. Sınıf</h3>
-          <span>Ders oyunları ve konu etkinlikleri</span>
-        </div>
-      </div>
-      <div class="panel-arrow">▼</div>
-    </div>
-
-    <div class="panel-content">
-      <!-- DERS KARTLARI (ORİJİNAL RENK VE LİNKLERİYLE KORUNDU) -->
-      <div class="grid">
-
-        <a class="card blue" href="sosyal-bilgiler.html">
-          <div class="emoji">🌍</div>
-          <h3>Sosyal Bilgiler</h3>
-          <p>Ülkemizi ve dünyayı keşfet!</p>
-        </a>
-
-        <a class="card pink" href="turkce.html">
-          <div class="emoji">📚</div>
-          <h3>Türkçe</h3>
-          <p>Kelimelerin gizemli dünyası!</p>
-        </a>
-
-        <a class="card orange" href="matematik.html">
-          <div class="emoji">🔢</div>
-          <h3>Matematik</h3>
-          <p>Sayılarla maceraya çık!</p>
-        </a>
-
-        <a class="card green" href="fen-bilimleri.html">
-          <div class="emoji">🔬</div>
-          <h3>Fen Bilimleri</h3>
-          <p>Bilimin sırlarını keşfet!</p>
-        </a>
-
-        <a class="card purple" href="ingilizce.html">
-          <div class="emoji">🇬🇧</div>
-          <h3>İngilizce</h3>
-          <p>Yeni kelimeler öğren!</p>
-        </a>
-
-        <a class="card gold" href="din-kulturu.html">
-          <div class="emoji">🌙</div>
-          <h3>Din Kültürü ve Ahlak Bilgisi</h3>
-          <p>Değerleri ve bilgileri keşfet!</p>
-        </a>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- 2. PANEL (ALTTA): ÖZEL MACERA OYUNLARI -->
-  <div class="panel-box panel-macera open" id="panel-macera">
-    <div class="panel-head" onclick="togglePanel('panel-macera')">
-      <div class="panel-head-left">
-        <div class="panel-badge-icon">🚀</div>
-        <div>
-          <h3>Özel Macera Oyunları</h3>
-          <span>Keşif Maceraları</span>
-        </div>
-      </div>
-      <div class="panel-arrow">▼</div>
-    </div>
-
-    <div class="panel-content">
-      <div class="grid">
-
-        <a class="card space-galaxy" href="uzay/orion-oyun.html">
-          <span class="new-tag">✨ YENİ</span>
-          <div class="emoji">👽</div>
-          <h3>Orion ile Galaksi Macerası</h3>
-          <p>Uzay gemisini tamir et, gezegenleri keşfet ve Orion'u evine ulaştır!</p>
-        </a>
-
-        <a class="card turkey-quest" href="oyunlar/sehir-oyunu.html">
-          <span class="new-tag">✨ YENİ</span>
-          <div class="emoji">🧭</div>
-          <h3>Ben Kimim? Neredeyim?</h3>
-          <p>İpuçlarını takip et, illerimizi bul ve Türkiye haritasını tamamla!</p>
-        </a>
-
-        <a class="card star-hunter" href="oyunlar/yildiz-avcisi.html">
-          <span class="new-tag">✨ YENİ</span>
-          <div class="emoji">👩‍🚀</div>
-          <h3>Yıldız Avcısı</h3>
-          <p>Yıldızları topla; uzaydan Ay'a, Mars'a uzan ve evine dön!</p>
-        </a>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- ALT SÜSLEME VE MESAJ -->
-  <div class="bottom-ornament">🚀 ✨ 🪐 🌟 🔭</div>
-
-  <div class="note">
-    <h3>⭐ Bu macera birlikte büyüyecek!</h3>
-    <p>Yeni oyunlar ve etkinlikler zamanla eklenecek.</p>
-  </div>
-
+<div class="guide"><button class="owl" type="button" aria-label="Baykuştan yeni bir söz">🦉</button><p class="bubble" id="say" aria-live="polite">Merhaba kâşif! Bugün nereye gidiyoruz?</p></div>
+<div class="score"><p id="count">Kâşif yıldızların</p><div class="badges"><span data-n="1" title="İlk adım">🥉</span><span data-n="4" title="Gezgin">🥈</span><span data-n="6" title="Usta kâşif">🥇</span><span data-n="9" title="Tüm duraklar">🏆</span></div></div>
+<details><summary class="p5"><span class="pi" aria-hidden="true">🎒</span><span class="pt"><strong>5. Sınıf Macera Haritası</strong><small>6 durak: dersini seç, yola çık!</small></span><span class="pa" aria-hidden="true">▼</span></summary><div class="map">
+<a class="stop" href="sosyal-bilgiler.html" style="--c:#1c6fc4"><span class="ico" aria-hidden="true">🌍</span><span class="txt"><strong>Sosyal Bilgiler</strong><em>Kâşifler Adası</em><small>Ülkemizi ve dünyayı keşfet!</small></span><span class="go">Oyna ▶</span><i class="star" aria-hidden="true">⭐</i></a>
+<a class="stop" href="turkce.html" style="--c:#c2306f"><span class="ico" aria-hidden="true">📚</span><span class="txt"><strong>Türkçe</strong><em>Kelime Ormanı</em><small>Kelimelerin gizemli dünyası!</small></span><span class="go">Oyna ▶</span><i class="star" aria-hidden="true">⭐</i></a>
+<a class="stop" href="matematik.html" style="--c:#c2570c"><span class="ico" aria-hidden="true">🔢</span><span class="txt"><strong>Matematik</strong><em>Sayı Kalesi</em><small>Sayılarla maceraya çık!</small></span><span class="go">Oyna ▶</span><i class="star" aria-hidden="true">⭐</i></a>
+<a class="stop" href="fen-bilimleri.html" style="--c:#127a58"><span class="ico" aria-hidden="true">🔬</span><span class="txt"><strong>Fen Bilimleri</strong><em>Bilim Gezegeni</em><small>Bilimin sırlarını keşfet!</small></span><span class="go">Oyna ▶</span><i class="star" aria-hidden="true">⭐</i></a>
+<a class="stop" href="ingilizce.html" style="--c:#6345bd"><b class="tag">Yakında</b><span class="ico" aria-hidden="true">🇬🇧</span><span class="txt"><strong>İngilizce</strong><em>Dil Limanı</em><small>Yeni kelimeler öğren!</small></span><span class="go">Göz at</span><i class="star" aria-hidden="true">⭐</i></a>
+<a class="stop" href="din-kulturu.html" style="--c:#8a5d12"><b class="tag">Yakında</b><span class="ico" aria-hidden="true">🌙</span><span class="txt"><strong>Din Kültürü ve Ahlak Bilgisi</strong><em>Değerler Bahçesi</em><small>Değerleri ve bilgileri keşfet!</small></span><span class="go">Göz at</span><i class="star" aria-hidden="true">⭐</i></a>
+</div></details>
+<details><summary class="pm"><span class="pi" aria-hidden="true">🚀</span><span class="pt"><strong>Özel Macera Oyunları</strong><small>3 oyun: uzayı ve Türkiye’yi keşfet!</small></span><span class="pa" aria-hidden="true">▼</span></summary><div class="map">
+<a class="stop" href="uzay/orion-oyun.html" style="--c:#4a3fb0"><b class="tag">Yeni</b><span class="ico" aria-hidden="true">👽</span><span class="txt"><strong>Orion ile Galaksi Macerası</strong><em>Uzay Yolu</em><small>Gemiyi tamir et, Orion'u evine ulaştır!</small></span><span class="go">Oyna ▶</span><i class="star" aria-hidden="true">⭐</i></a>
+<a class="stop" href="oyunlar/sehir-oyunu.html" style="--c:#0a6f8f"><b class="tag">Yeni</b><span class="ico" aria-hidden="true">🧭</span><span class="txt"><strong>Ben Kimim? Neredeyim?</strong><em>Türkiye Haritası</em><small>İpuçlarını izle, illeri bul!</small></span><span class="go">Oyna ▶</span><i class="star" aria-hidden="true">⭐</i></a>
+<a class="stop" href="oyunlar/yildiz-avcisi.html" style="--c:#8c2a75"><b class="tag">Yeni</b><span class="ico" aria-hidden="true">👩‍🚀</span><span class="txt"><strong>Yıldız Avcısı</strong><em>Yıldızlı Gökyüzü</em><small>Yıldızları topla, Ay'a ve Mars'a uzan!</small></span><span class="go">Oyna ▶</span><i class="star" aria-hidden="true">⭐</i></a>
+</div></details>
 </main>
-
-<!-- ALT BİLGİ -->
-
-<footer>
-  © 2026 Öğrenme Maceraları •
-  Öğrenmek hiç bu kadar eğlenceli olmamıştı!
-</footer>
-
+<footer>© 2026 Öğrenme Maceraları. Bu macera birlikte büyüyecek! ⭐</footer>
 <script>
-  function togglePanel(panelId) {
-    document.getElementById(panelId).classList.toggle('open');
-  }
+const KEY='ogrenmeYildizlari';
+let seen=[];try{const v=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(v))seen=v}catch(e){}
+const stops=[...document.querySelectorAll('.stop')];
+function draw(){
+  let n=0;stops.forEach(s=>{const on=seen.includes(s.getAttribute('href'));s.classList.toggle('seen',on);if(on)n++});
+  document.getElementById('count').textContent='Kâşif yıldızların: '+n+' / '+stops.length;
+  document.querySelectorAll('.badges span').forEach(b=>b.classList.toggle('on',n>=+b.dataset.n));
+}
+stops.forEach(s=>s.addEventListener('click',()=>{const h=s.getAttribute('href');if(!seen.includes(h))seen.push(h);try{localStorage.setItem(KEY,JSON.stringify(seen))}catch(e){}}));
+const soz=['Bugün nereye gidiyoruz?','Her durakta bir yıldız seni bekliyor!','Yanlış yapmak da öğrenmenin parçası.','Hadi, yeni bir yer keşfedelim!'];
+let i=0;document.querySelector('.owl').addEventListener('click',()=>{i=(i+1)%soz.length;document.getElementById('say').textContent=soz[i]});
+window.addEventListener('pageshow',draw);
 </script>
-
 </body>
 </html>
