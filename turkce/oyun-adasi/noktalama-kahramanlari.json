@@ -1,0 +1,2552 @@
+[
+ {
+  "q": "Parkta saklambaç oynadık ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Bu oyunun kuralını kim anlatacak ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Eyvah ( ) Topumuz dereye düştü.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Noktalı virgül (;)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Çantasına ip ( ) top ve misket koydu.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Soru işareti (?)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Ali ( )nin uçurtması çok yükseldi.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Noktalı virgül (;)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Oyun için şunlar gerekli ( ) tebeşir, taş ve boş alan.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Bahçede kimler yoktu ki ( ) Ece, Mert, Can",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Yaşasın ( ) Takımımız finale kaldı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "Soru işareti (?)",
+   "İki nokta (:)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Ankara ( )da uçurtma şenliği düzenlendi.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "Noktalı virgül (;)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Sence hangi oyun daha eğlenceli ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Dedem akşam bize eski oyunları anlattı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "İki nokta (:)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Kırmızı ( ) mavi ve sarı misketlerim var.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "En sevdiğim üç oyun var ( ) körebe, sek sek, mendil kapmaca.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Dikkat et ( ) Yer çok kaygan.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Noktalı virgül (;)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Ayşe ( )ye sıranın geldiğini söyle.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Noktalı virgül (;)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Yarın maça gelecek misin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Koştu ( ) zıpladı, sonunda bayrağı kaptı.",
+  "c": "Virgül (,)",
+  "w": [
+   "Soru işareti (?)",
+   "Kesme işareti (’)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Pazar günü hep birlikte pikniğe gittik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Ah ( ) Dizim çok acıdı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Noktalı virgül (;)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "23 Nisan ( )da halat çekme yarışı yapıldı.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Nokta (.)",
+   "Virgül (,)",
+   "Noktalı virgül (;)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Topacı nereye koydun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Oyuncak kutusunda neler yoktu: bilyeler, topaçlar, ipler ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Atasözü şöyle der ( ) Birlikten kuvvet doğar.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Kesme işareti (’)",
+   "Üç nokta (…)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Annem ( ) “Hava kararmadan dön.” dedi.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Soru işareti (?)",
+   "Ünlem (!)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Sabah erkenden okula gittik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Kardeşim resim yapmayı çok seviyor ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Akşam yemeğinden sonra kitap okudum ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Bahçedeki güller açtı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Öğretmenimiz yeni bir oyun öğretti ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Yazın köyümüze gideceğiz ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Kedimiz koltuğun altında uyuyor ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Maçımız yağmur yüzünden ertelendi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Babam bisikletimin zincirini onardı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Kütüphaneden iki kitap aldım ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Ninem bize masal anlattı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Sınıfımız satranç turnuvasına katıldı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Güneş dağların ardında kayboldu ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Bu cümlede Nokta (.) kullanılır."
+ },
+ {
+  "q": "Kalemimi gören oldu mu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Saat kaçta buluşacağız ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Bu resmi kim çizdi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Neden geç kaldın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Bize katılmak ister misin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Kitabın sonunda ne oluyor ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Sıra kimde ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Hangi takımda oynayacaksın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Uçurtmanın ipi nerede ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Ödevini bitirdin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Kaç puan topladınız ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Yarın hava nasıl olacak ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "Seksek oynamayı biliyor musun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Bu cümlede Soru işareti (?) kullanılır."
+ },
+ {
+  "q": "İmdat ( ) Kapı sıkıştı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Hey ( ) Orada dur.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Aman ( ) Bardak devriliyor.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Bravo ( ) Harika bir atıştı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Of ( ) Yine yağmur başladı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Yangın var ( ) Hemen dışarı çıkın.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Vay canına ( ) Kule ne kadar yüksek.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Eyvah ( ) Anahtarı içeride unuttum.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Haydi ( ) Koş, yetiş.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Sakın ( ) O cama dokunma.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Yaşasın ( ) Yarın pikniğe gidiyoruz.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Ünlem (!) kullanılır."
+ },
+ {
+  "q": "Manavdan elma ( ) armut ve kiraz aldık.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Sırt çantama defter ( ) kalem ve silgi koydum.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Zeynep ( ) Ali ve Ece aynı takımda.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Uzun ( ) ince bir yoldan yürüdük.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Kapıyı açtı ( ) içeri girdi, ışığı yaktı.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Sevgili arkadaşım ( ) seni çok özledim.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Evet ( ) bu akşam size geleceğiz.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Hayır ( ) o top benim değil.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Bahçede koştuk ( ) oynadık, yorulduk.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Ankara ( ) İzmir ve Bursa’yı haritada bulduk.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Kedi ( ) köpek ve kuş besliyorlar.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Yorgun ( ) uykulu çocuk yatağına uzandı.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Peki ( ) dediğin gibi yapalım.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Virgül (,) kullanılır."
+ },
+ {
+  "q": "Çantamda üç şey var ( ) kitap, mendil ve matara.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Takımda şu oyuncular var ( ) Efe, Naz, Arda.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Dedem hep aynı şeyi söyler ( ) “Acele etme.”",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Sevdiğim renkler şunlar ( ) mavi, yeşil ve mor.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Öğretmen tahtaya şunu yazdı ( ) “Okumak güzeldir.”",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "İki seçeneğimiz var ( ) yürümek ya da beklemek.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Dört mevsim vardır ( ) ilkbahar, yaz, sonbahar, kış.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Oyunun tek şartı var ( ) sırayı beklemek.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Alışveriş listesi şöyle ( ) süt, ekmek, peynir.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Afişte şu yazıyordu ( ) “Şenliğe davetlisiniz.”",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede İki nokta (:) kullanılır."
+ },
+ {
+  "q": "Elif ( )in kalemi masada kaldı.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Yazın İzmir ( )e taşınacağız.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Mehmet ( )ten haber geldi.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Konya ( )nın düzlükleri çok geniştir.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Atatürk ( )ün kitaplarını inceledik.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "29 Ekim ( )de tören yapılacak.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Zeynep ( )e bir kart yazdım.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Türkiye ( )nin yedi coğrafi bölgesi vardır.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Kızılırmak ( )ın suları yükseldi.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Van Gölü ( )nde tekne gezisi yaptık.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Saat 10.00 ( )da zil çalacak.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Bu cümlede Kesme işareti (’) kullanılır."
+ },
+ {
+  "q": "Sepette neler yoktu ki: armutlar, incirler, üzümler ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Uzaktan bir ses geldi, sonra ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Gökyüzünde uçurtmalar, balonlar, kuşlar ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Kapıyı yavaşça araladım ve karşımda ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Rafta romanlar, masallar, şiir kitapları ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Bir varmış bir yokmuş ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Panayırda dönme dolaplar, satıcılar, palyaçolar ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Keşke o gün orada olsaydım ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Deniz, kum, güneş ( )",
+  "c": "Üç nokta (…)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Bu cümlede Üç nokta (…) kullanılır."
+ },
+ {
+  "q": "Annem çorba pişirdi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Dün sinemaya gittik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kuşlar güneye uçtu ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Otobüs durakta bekledi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Fidanları birlikte suladık ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kardeşim ilk adımını attı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Müzede eski paralar gördük ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Akşam hava serinledi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Dayım bana mektup yazdı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sınıfımızı elbirliğiyle süsledik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Balıkçı ağlarını topladı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Köprünün altından sular akıyor ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ressam tablosunu tamamladı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Arılar çiçeklere kondu ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Dedem gazetesini okuyor ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Yeni ayakkabılarım çok rahat ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Tren istasyona yaklaştı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Fırından taze ekmek aldım ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Koşu yarışında üçüncü oldum ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kar bütün şehri kapladı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ablam gitar çalmayı öğreniyor ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Çiftçiler buğdayı biçti ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sabah horoz sesiyle uyandım ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Deney sonuçlarını deftere yazdık ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Komşumuz bize aşure getirdi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Vapur iskeleye yanaştı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Odamı kendim topladım ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Leylekler yuvalarına döndü ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bu çanta kimin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Okul ne zaman açılacak ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Annen evde mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Hangi kitabı seçtin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Topu kim getirecek ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Buradan parka nasıl gidilir ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kaç kardeşsiniz ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Akşam ne yiyeceğiz ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kapıyı kilitledin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Niçin bu kadar sessizsin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bulmacayı çözebildin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Deden nerede oturuyor ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Hangisi daha ağır ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Film kaçta başlayacak ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bahçeye neden çıkmadınız ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bana yardım eder misin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bu ses nereden geliyor ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sınavın nasıl geçti ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Resmini hangi renge boyayacaksın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Misketlerin kaç tane ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Yarın erken kalkacak mıyız ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kediyi kim besledi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Oyunu kim kazandı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Şemsiyeni aldın mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "En sevdiğin ders ne ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ne zaman döneceksin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bu soruyu anladınız mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sence kim haklı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Nokta (.)",
+   "İki nokta (:)",
+   "Virgül (,)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Aferin ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "İmdat ( ) Ayağım sıkıştı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Hişt ( ) Bebek uyuyor.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Vah vah ( ) Vazo kırılmış.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Oh ( ) Sonunda serinledik.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Hurra ( ) Gol attık.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ay ( ) Elim yandı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Tüh ( ) Treni kaçırdık.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Hey gidi günler ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Yuppi ( ) Tatil başladı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Dur ( ) Araba geliyor.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Aman Allah’ım ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ne güzel bir manzara ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Çabuk ol ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sessiz olun ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Heyhat ( ) Zaman ne çabuk geçti.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kaçın ( ) Arılar geliyor.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Müjde ( ) Yavrular yumurtadan çıktı.",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ne kadar şanslıyız ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Yazıklar olsun ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "İleri ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Harikasın ( )",
+  "c": "Ünlem (!)",
+  "w": [
+   "İki nokta (:)",
+   "Kesme işareti (’)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kalemliğimde şunlar var ( ) silgi, cetvel, kalem.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Üç dilek tuttum ( ) sağlık, neşe, başarı.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kuralımız açık ( ) Kimse itişmeyecek.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Nasreddin Hoca demiş ki ( ) “Ya tutarsa!”",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Pazardan şunları aldık ( ) domates, biber, soğan.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ana yönler dörttür ( ) kuzey, güney, doğu, batı.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kaptan seslendi ( ) “Yelkenler açılsın!”",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Tek isteğim var ( ) huzur.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Koleksiyonumda şunlar bulunur ( ) pul, para, kartpostal.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Tabelada şu uyarı vardı ( ) “Çimlere basmayın.”",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Annemin öğüdü şuydu ( ) “Sözünü tut.”",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Geziye katılanlar şunlar ( ) Ada, Bora, Cem.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bir şeyi unutma ( ) Seni çok seviyoruz.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Masada üç meyve duruyor ( ) muz, ayva, nar.",
+  "c": "İki nokta (:)",
+  "w": [
+   "Soru işareti (?)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ali ( )nin topu patladı.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ece ( )ye bir sürprizim var.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Can ( )dan selam söyle.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Naz ( )la parkta buluşacağız.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Efe ( )de iki bilet kaldı.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Su ( )yu sınıf başkanı seçtik.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Bursa ( )nın şeftalisi meşhurdur.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Trabzon ( )a uçakla gittik.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Edirne ( )de Selimiye Camisi’ni gezdik.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sivas ( )tan amcam geldi.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "İstanbul ( )un köprüleri ışıl ışıldı.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Muğla ( )ya yaz tatiline gideceğiz.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Ağrı Dağı ( )nın zirvesi karlıydı.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Mimar Sinan ( )ın eserlerini araştırdık.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Yunus Emre ( )nin şiirlerini okuduk.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Saat 15.00 ( )te toplanacağız.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "1923 ( )te Cumhuriyet ilan edildi.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Japonya ( )dan bir öğrenci geldi.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Toros Dağları ( )nda kamp kurduk.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Karadeniz ( )in yaylaları yemyeşildir.",
+  "c": "Kesme işareti (’)",
+  "w": [
+   "Virgül (,)",
+   "İki nokta (:)",
+   "Soru işareti (?)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Çantaya havlu ( ) terlik ve şapka koyduk.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Çantaya su ( ) sandviç ve peçete koyduk.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Çantaya fırça ( ) boya ve kâğıt koyduk.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Çantaya forma ( ) krampon ve matara koyduk.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Çantaya fener ( ) harita ve pusula koyduk.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sayın veliler ( ) toplantımız başlıyor.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Evet ( ) haklısın.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Hayır ( ) gelemeyeceğim.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Tamam ( ) hemen geliyorum.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Güneşli ( ) ılık bir sabahtı.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Küçük ( ) sevimli bir yavru gördük.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Sevgili dedeciğim ( ) mektubunu aldım.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kalktı ( ) giyindi, kahvaltıya oturdu.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Peki ( ) sıradaki kim?",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Yeşil ( ) sessiz bir köyde yaşadık.",
+  "c": "Virgül (,)",
+  "w": [
+   "Nokta (.)",
+   "Ünlem (!)",
+   "Kesme işareti (’)"
+  ],
+  "d": "Cümledeki boşluğa bu işaret gelmelidir."
+ },
+ {
+  "q": "Kardeşim uçurtmasını gökyüzüne saldı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Okul bahçesine çınar diktik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Annem perdeleri yeni astı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Arkadaşım bana misket hediye etti ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Bayram sabahı büyüklerimizi ziyaret ettik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Kaplumbağa ağır ağır ilerledi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Halam bize kurabiye yaptı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Gemiler limanda demirledi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Akşamüstü bisiklete bindim ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Yeni komşularımız çok güler yüzlü ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Sincap cevizi toprağa gömdü ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Takımımız sahaya çıktı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Ağabeyim satrançta beni yendi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Yapraklar rüzgârla savruldu ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Küçük kuzu annesini buldu ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Müzik dersinde yeni bir türkü öğrendik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Fırıncı simitleri tezgâha dizdi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Sabah sisi yavaşça dağıldı ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Dedem bahçedeki otları yoldu ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Proje ödevimizi zamanında teslim ettik ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Teyzem atkımı ördü ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Işıklar birden söndü ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Kütüphaneci raflara yeni kitaplar yerleştirdi ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ },
+ {
+  "q": "Ördekler gölde yüzüyor ( )",
+  "c": "Nokta (.)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "İki nokta (:)"
+  ],
+  "d": "Tamamlanmış cümlenin sonuna nokta konur."
+ }
+]

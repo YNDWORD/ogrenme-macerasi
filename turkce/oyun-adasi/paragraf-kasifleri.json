@@ -1,0 +1,2763 @@
+[
+ {
+  "q": "Elif seksek çizgilerini silen yağmura üzüldü. Sonra salona renkli bantla yeni çizgiler yaptı.\n\nElif ile ilgili ne söylenebilir?",
+  "c": "Soruna çözüm üretmiştir.",
+  "w": [
+   "Oyundan hemen vazgeçmiştir.",
+   "Yağmurda oynamayı sever.",
+   "Tek başına kalmak istemiştir."
+  ],
+  "d": "Doğru cevap: Soruna çözüm üretmiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Mert yarışta düşen arkadaşını görünce durdu, elinden tutup kaldırdı. Birinciliği kaçırdı ama herkes onu alkışladı.\n\nMetnin ana fikri nedir?",
+  "c": "Yardımlaşmak kazanmaktan değerlidir.",
+  "w": [
+   "Yarışlarda hızlı koşmak gerekir.",
+   "Alkış yalnız birinciye yapılır.",
+   "Yarışı kazanmak her şeyden daha önemlidir."
+  ],
+  "d": "Doğru cevap: Yardımlaşmak kazanmaktan değerlidir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Körebe, saklambaç ve mendil kapmaca dedelerimizin de oynadığı oyunlardır. Bu oyunlar kuşaktan kuşağa aktarılmıştır.\n\nMetnin konusu nedir?",
+  "c": "Geleneksel çocuk oyunları",
+  "w": [
+   "Dedelerin meslekleri",
+   "Spor salonlarının yapım aşamaları",
+   "Oyuncak alışverişi"
+  ],
+  "d": "Doğru cevap: Geleneksel çocuk oyunları",
+  "tur": "konu"
+ },
+ {
+  "q": "Satranç oynayan kişi hamle yapmadan önce düşünür, rakibinin ne yapacağını tahmin etmeye çalışır.\n\nBu parçaya göre satranç neyi geliştirir?",
+  "c": "Plan yapma becerisini",
+  "w": [
+   "Koşma hızını",
+   "Şarkı söylemeyi",
+   "Resim yapma yeteneğini"
+  ],
+  "d": "Doğru cevap: Plan yapma becerisini",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Zeynep kurallar anlatılırken dinlemedi. Oyun başlayınca yanlış tarafa koştu ve takımı puan kaybetti.\n\nTakımın puan kaybetmesinin nedeni nedir?",
+  "c": "Zeynep’in kuralları dinlememesi",
+  "w": [
+   "Takımın az kişiden oluşması",
+   "Oyun alanının küçük olması",
+   "Rakibin daha yaşlı olması"
+  ],
+  "d": "Doğru cevap: Zeynep’in kuralları dinlememesi",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Can bir sabah penceresini açtı. Gökyüzü açıktı, ağaç dalları hızla sallanıyordu. Can hemen dolaptan uçurtmasını çıkardı.\n\nCan’ın uçurtmasını çıkarmasının nedeni ne olabilir?",
+  "c": "Havanın rüzgârlı olması",
+  "w": [
+   "Yağmurun başlaması",
+   "Odasını toplamak istemesi",
+   "Uçurtmanın yırtılması"
+  ],
+  "d": "Doğru cevap: Havanın rüzgârlı olması",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Eskiden çocuklar oyuncaklarının çoğunu kendileri yapardı. Tahtadan araba, bezden bebek üretirlerdi.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Çocuklar el becerisi kullanırdı.",
+  "w": [
+   "Eskiden hiç oyun oynanmazdı.",
+   "Her oyuncak büyük mağazalardan alınırdı.",
+   "Bez bulmak çok zordu."
+  ],
+  "d": "Doğru cevap: Çocuklar el becerisi kullanırdı.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Deniz arkadaşlarını oyuna çağırdı. Yeni gelen Efe kenarda bekliyordu. Deniz ona da “Bizim takımda bir yer var.” dedi.\n\nDeniz’in hangi özelliği öne çıkıyor?",
+  "c": "Kapsayıcı olması",
+  "w": [
+   "Başkalarını kıskanması",
+   "Aceleci olması",
+   "Unutkan olması"
+  ],
+  "d": "Doğru cevap: Kapsayıcı olması",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Ağaçların altında toplandık. Birimiz gözünü yumup yirmiye kadar saydı, diğerleri hızla dağıldı.\n\nParçada hangi oyun anlatılıyor?",
+  "c": "Saklambaç",
+  "w": [
+   "Seksek",
+   "Satranç",
+   "Halat çekme"
+  ],
+  "d": "Doğru cevap: Saklambaç",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Bir ip bulan çocuk atlayabilir, çember çizebilir ya da arkadaşlarıyla çekişme oyunu kurabilir.\n\nParçanın ana düşüncesi nedir?",
+  "c": "Basit bir eşyayla çeşitli oyunlar kurulabilir.",
+  "w": [
+   "İp yalnızca tek başına atlamak için kullanılabilir.",
+   "Oyun için pahalı araç gerekir.",
+   "Çember çizmek çok zordur."
+  ],
+  "d": "Doğru cevap: Basit bir eşyayla çeşitli oyunlar kurulabilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Ekran başında saatlerce oturan Arda’nın gözleri yoruldu. Parkta top oynayınca kendini dinç hissetti.\n\nParçada neler karşılaştırılmıştır?",
+  "c": "Ekran başında kalmak ile açık havada oynamak",
+  "w": [
+   "Futbol ile basketbol",
+   "Okul ile ev",
+   "Yaz ile kış"
+  ],
+  "d": "Doğru cevap: Ekran başında kalmak ile açık havada oynamak",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Takım kaptanı kaybettikleri maçtan sonra “Neyi daha iyi yapabiliriz?” diye sordu.\n\nKaptanın amacı nedir?",
+  "c": "Hatalardan ders çıkarmak",
+  "w": [
+   "Maç için suçlu birini bulmak",
+   "Takımı dağıtmak",
+   "Hakemi değiştirmek"
+  ],
+  "d": "Doğru cevap: Hatalardan ders çıkarmak",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Lale yaptığı bez bebeği kardeşine verdi. Kardeşi bebeğe sarılıp uzun süre bırakmadı.\n\nKardeşin duygusu hangisidir?",
+  "c": "Sevinç",
+  "w": [
+   "Korku ve endişe",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Doğru cevap: Sevinç",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Oyunda herkesin sırası vardır. Sırasını beklemeyen oyuncu hem kuralı çiğner hem arkadaşlarını üzer.\n\nBu parçada hangi değer vurgulanıyor?",
+  "c": "Saygı",
+  "w": [
+   "Tutumluluk",
+   "Temizlik",
+   "Merak"
+  ],
+  "d": "Doğru cevap: Saygı",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Bilge ilk denemede topacı döndüremedi. İkinci, üçüncü kez denedi; sonunda topaç dönmeye başladı.\n\nParçaya uygun başlık hangisidir?",
+  "c": "Pes Etmeyen Bilge",
+  "w": [
+   "Kırılan Topaç",
+   "Pazarda Alışveriş Günü",
+   "Yağmurlu Bir Gün"
+  ],
+  "d": "Doğru cevap: Pes Etmeyen Bilge",
+  "tur": "başlık"
+ },
+ {
+  "q": "Mahalledeki boş arsa otopark olunca çocuklar oynayacak yer bulamadı.\n\nParçada anlatılan sorun nedir?",
+  "c": "Oyun alanının kalmaması",
+  "w": [
+   "Arabaların bozulması",
+   "Çocukların az olması",
+   "Okulun kapanması"
+  ],
+  "d": "Doğru cevap: Oyun alanının kalmaması",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Halat çekmede tek bir güçlü oyuncu yetmez. Herkes aynı anda asılırsa takım kazanır.\n\nParçanın verdiği mesaj nedir?",
+  "c": "Başarı için birlikte hareket edilmelidir.",
+  "w": [
+   "En güçlü oyuncu takımı tek başına kazandırabilir.",
+   "Halat kısa olursa oyun kazanılır.",
+   "Kazanmak yalnızca şansa bağlıdır."
+  ],
+  "d": "Doğru cevap: Başarı için birlikte hareket edilmelidir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Nine torununa beş taş oynamayı öğretirken çocukluğunu hatırlayıp gülümsedi.\n\nNinenin gülümsemesinin nedeni nedir?",
+  "c": "Güzel anılarını hatırlaması",
+  "w": [
+   "Torununun uyuması",
+   "Oyun taşlarının birden kaybolması",
+   "Havanın soğuması"
+  ],
+  "d": "Doğru cevap: Güzel anılarını hatırlaması",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Ozan yeni oyunun kutusundaki resme ve “Uzay Yolcuları” adına bakıp oyunun gezegenlerle ilgili olduğunu düşündü.\n\nOzan hangi stratejiyi kullanmıştır?",
+  "c": "Tahmin etme",
+  "w": [
+   "Ezberleme",
+   "Kopyalama",
+   "Özet çıkarma"
+  ],
+  "d": "Doğru cevap: Tahmin etme",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Sınıfça yeni bir oyun tasarladık. Önce amacı belirledik, sonra kuralları yazdık, en son deneyip eksikleri düzelttik.\n\nOyun tasarlanırken ilk ne yapılmıştır?",
+  "c": "Amaç belirlenmiştir.",
+  "w": [
+   "Kurallar yazılmıştır.",
+   "Oyun denenmiştir.",
+   "Eksikler düzeltilmiştir."
+  ],
+  "d": "Doğru cevap: Amaç belirlenmiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Ada tohumu ekti, her gün suladı. İki hafta sonra toprakta yeşil bir filiz gördü.\n\nParçaya göre filizin çıkmasını ne sağlamıştır?",
+  "c": "Düzenli bakım",
+  "w": [
+   "Rüzgârlı hava",
+   "Saksının rengi",
+   "Ada’nın boyu"
+  ],
+  "d": "Doğru cevap: Düzenli bakım",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kerem kütüphaneden aldığı kitabı yırtık sayfasını bantlayıp zamanında geri verdi.\n\nKerem’in hangi özelliği vurgulanmıştır?",
+  "c": "Sorumluluk sahibi olması",
+  "w": [
+   "Sabırsız olması",
+   "Unutkan olması",
+   "Utangaç olması"
+  ],
+  "d": "Doğru cevap: Sorumluluk sahibi olması",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Arılar çiçekten çiçeğe konarken polen taşır. Böylece birçok bitki meyve verebilir.\n\nParçanın konusu nedir?",
+  "c": "Arıların bitkilere katkısı",
+  "w": [
+   "Balın fiyatı",
+   "Çiçeklerin renkleri",
+   "Arı sokmasının evde tedavi yolları"
+  ],
+  "d": "Doğru cevap: Arıların bitkilere katkısı",
+  "tur": "konu"
+ },
+ {
+  "q": "Selin sunumdan önce aynanın karşısında üç kez prova yaptı. Sınıfta rahatça konuştu.\n\nSelin’in rahat konuşmasının nedeni nedir?",
+  "c": "Hazırlık yapması",
+  "w": [
+   "Sınıfın boş olması",
+   "Sunumun iptal edilmesi",
+   "Aynayı sınıfa getirmesi"
+  ],
+  "d": "Doğru cevap: Hazırlık yapması",
+  "tur": "konu"
+ },
+ {
+  "q": "Gökyüzü karardı, kuşlar yuvalarına çekildi, uzaktan gürültüler duyuldu.\n\nBundan sonra ne olması beklenir?",
+  "c": "Yağmur yağması",
+  "w": [
+   "Güneşin parlaması",
+   "Kar topu oynanması",
+   "Havanın çok ısınması"
+  ],
+  "d": "Doğru cevap: Yağmur yağması",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Muslukları açık bırakmayan, bulaşık makinesini dolunca çalıştıran aile faturasının azaldığını gördü.\n\nParçanın ana fikri nedir?",
+  "c": "Tasarruf alışkanlığı fayda sağlar.",
+  "w": [
+   "Faturalar her ay artar.",
+   "Bulaşık makinesi evde hiç çalıştırılmamalıdır.",
+   "Su yalnız yazın gereklidir."
+  ],
+  "d": "Doğru cevap: Tasarruf alışkanlığı fayda sağlar.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Onur yeni okulunda kimseyi tanımıyordu. Bir arkadaşı yanına oturunca yüzü aydınlandı.\n\nOnur’un duygusu nasıl değişmiştir?",
+  "c": "Yalnızlıktan sevince",
+  "w": [
+   "Büyük bir sevinçten öfkeye",
+   "Meraktan korkuya",
+   "Gururdan utanca"
+  ],
+  "d": "Doğru cevap: Yalnızlıktan sevince",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Karıncalar yaz boyunca yiyecek taşır, kış için depolar.\n\nKarıncalardan hangi ders çıkarılabilir?",
+  "c": "Geleceğe hazırlık yapmalıyız.",
+  "w": [
+   "Yazın hiç dinlenmemeliyiz.",
+   "Yalnız çalışmalıyız.",
+   "Kışın dışarı çıkmalıyız."
+  ],
+  "d": "Doğru cevap: Geleceğe hazırlık yapmalıyız.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Nil resmini beğenmedi ama yırtmadı. Üzerine yeni renkler ekleyip bambaşka bir manzara yaptı.\n\nParçaya uygun başlık hangisidir?",
+  "c": "Hatadan Doğan Manzara",
+  "w": [
+   "Yırtılan Kâğıt",
+   "Boya Mağazasında Alışveriş",
+   "Kayıp Fırça"
+  ],
+  "d": "Doğru cevap: Hatadan Doğan Manzara",
+  "tur": "başlık"
+ },
+ {
+  "q": "Eskiden haberler güvercinlerle ya da atlı ulaklarla günlerce yol alırdı. Bugün saniyeler içinde ulaşıyor.\n\nParçada neler karşılaştırılmıştır?",
+  "c": "Eski ve yeni haberleşme",
+  "w": [
+   "Güvercin ve at beslemek",
+   "Köy ve şehir hayatı",
+   "Gece ve gündüz yolculuğu"
+  ],
+  "d": "Doğru cevap: Eski ve yeni haberleşme",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Sokaktaki köpek için kapının önüne su koyan Mina, ertesi gün kabı yeniden doldurdu.\n\nMina için hangisi söylenebilir?",
+  "c": "Hayvanlara karşı duyarlıdır.",
+  "w": [
+   "Köpeklerden korkar.",
+   "Suyu boşa harcar.",
+   "Evden dışarı çıkmayı hiç sevmez."
+  ],
+  "d": "Doğru cevap: Hayvanlara karşı duyarlıdır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Hava tahminine bakmadan yola çıkan Arda, sağanakta sırılsıklam oldu.\n\nArda ıslanmamak için ne yapmalıydı?",
+  "c": "Hava durumunu öğrenmeliydi.",
+  "w": [
+   "Daha hızlı uyumalıydı.",
+   "İnce giyinmeliydi.",
+   "Yola geç saatte çıkmalıydı."
+  ],
+  "d": "Doğru cevap: Hava durumunu öğrenmeliydi.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Müzede sessizce yürüyen çocuklar eserlere dokunmadan bilgi yazılarını okudu.\n\nParçada çocukların hangi davranışı anlatılır?",
+  "c": "Kurallara uymaları",
+  "w": [
+   "Acele etmeleri",
+   "Eserleri taşımaları",
+   "Oyun kurmaları"
+  ],
+  "d": "Doğru cevap: Kurallara uymaları",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Bir kitap okuyan, evinden çıkmadan çölleri, denizleri, uzak yıldızları tanıyabilir.\n\nParçanın anlatmak istediği nedir?",
+  "c": "Okumak dünyamızı genişletir.",
+  "w": [
+   "Yolculuk yapmak artık tamamen gereksizdir.",
+   "Yıldızlar çok yakındır.",
+   "Kitaplar ağır eşyalardır."
+  ],
+  "d": "Doğru cevap: Okumak dünyamızı genişletir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Tuna takım arkadaşı hata yapınca “Olsun, birlikte telafi ederiz.” dedi.\n\nTuna’nın tutumu nasıldır?",
+  "c": "Destekleyici",
+  "w": [
+   "Alaycı",
+   "Suçlayıcı",
+   "İlgisiz;Kütükten düşen fidan kuruyacaktı. Bahçıvan onu dikip bir sopaya bağladı"
+  ],
+  "d": "Doğru cevap: Destekleyici",
+  "tur": "çıkarım"
+ },
+ {
+  "q": " fidan dik büyüdü.\n\nSopa niçin kullanılmıştır?",
+  "c": "Fidana destek olmak için",
+  "w": [
+   "Kuşları kovalamak için",
+   "Toprağı ölçmek için",
+   "Meyve toplamak için"
+  ],
+  "d": "Doğru cevap: Fidana destek olmak için",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Pınar harçlığının bir kısmını her hafta kumbaraya attı ve istediği teleskobu aldı.\n\nPınar amacına nasıl ulaşmıştır?",
+  "c": "Biriktirerek",
+  "w": [
+   "Borç alarak",
+   "Takas yaparak",
+   "Çekiliş kazanarak"
+  ],
+  "d": "Doğru cevap: Biriktirerek",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Deniz kıyısındaki çöpler kaplumbağaların yuva yapmasını zorlaştırıyor. Gönüllüler her ay kumsalı temizliyor.\n\nGönüllülerin amacı nedir?",
+  "c": "Canlıların yaşam alanını korumak",
+  "w": [
+   "Kum satmak",
+   "Yüzme yarışı düzenlemek",
+   "Kaplumbağaları toplayıp evlerine götürmek"
+  ],
+  "d": "Doğru cevap: Canlıların yaşam alanını korumak",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Uyku saatini geciktiren Bora, sabah derste sık sık esnedi.\n\nBora’nın esnemesinin nedeni nedir?",
+  "c": "Yeterince uyumaması",
+  "w": [
+   "Kahvaltıda süt içmesi",
+   "Dersin erken bitmesi",
+   "Sırasının yeni olması"
+  ],
+  "d": "Doğru cevap: Yeterince uyumaması",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Ninemin tarhanası yazın hazırlanır, güneşte kurutulur, kışın çorba olur.\n\nTarhana yapımında güneşten ne için yararlanılır?",
+  "c": "Kurutmak için",
+  "w": [
+   "Yoğurmak için",
+   "Pişirmek için",
+   "Saklama kabı yapmak için"
+  ],
+  "d": "Doğru cevap: Kurutmak için",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Robot süpürge sandalye ayağına çarpınca durmadı, yön değiştirip yoluna devam etti.\n\nBu parçadan çıkarılabilecek yargı hangisidir?",
+  "c": "Engelle karşılaşınca yolunu değiştirebiliyor.",
+  "w": [
+   "Sandalyeleri taşıyabiliyor.",
+   "Çarpınca hemen bozuluyor.",
+   "Yalnızca düz duvarların boyunca ilerleyebiliyor."
+  ],
+  "d": "Doğru cevap: Engelle karşılaşınca yolunu değiştirebiliyor.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Defne balkondaki saksıya fesleğen ekti. İlk günler toprakta hiçbir şey görünmeyince sulamayı bırakmayı düşündü. Sabretti; onuncu gün minik yapraklar çıktı.\n\nParçanın ana fikri nedir?",
+  "c": "Sabredince emeğin karşılığı alınır.",
+  "w": [
+   "Her bitki balkonda yetişir.",
+   "Fesleğen az su ister.",
+   "Tohumlar toprağa ekilince bir günde filizlenir."
+  ],
+  "d": "Doğru cevap: Sabredince emeğin karşılığı alınır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Defne balkondaki saksıya fesleğen ekti. İlk günler toprakta hiçbir şey görünmeyince sulamayı bırakmayı düşündü. Sabretti; onuncu gün minik yapraklar çıktı.\n\nDefne’nin duygusu nasıl değişmiştir?",
+  "c": "Umutsuzken sevinmeye başlamıştır.",
+  "w": [
+   "Sevinçliyken öfkelenmiştir.",
+   "Korkarken utanmıştır.",
+   "Baştan sona kaygısız kalmıştır."
+  ],
+  "d": "Doğru cevap: Umutsuzken sevinmeye başlamıştır.",
+  "tur": "karakter ve duygu"
+ },
+ {
+  "q": "Defne balkondaki saksıya fesleğen ekti. İlk günler toprakta hiçbir şey görünmeyince sulamayı bırakmayı düşündü. Sabretti; onuncu gün minik yapraklar çıktı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Sabrın Yeşerttiği Saksı",
+  "w": [
+   "Balkon Temizliği",
+   "Pazardan Alınan Taze Fesleğen",
+   "Kuruyan Bahçe"
+  ],
+  "d": "Doğru cevap: Sabrın Yeşerttiği Saksı",
+  "tur": "başlık"
+ },
+ {
+  "q": "Baran robot kulübünde arkadaşlarıyla bir çöp toplayan araç tasarladı. Araç ilk denemede devrildi. Ekip tekerlekleri genişletince sorun çözüldü.\n\nAracın devrilme sorununu ne çözmüştür?",
+  "c": "Tekerleklerin genişletilmesi",
+  "w": [
+   "Aracın boyanması",
+   "Ekibin dağılması",
+   "Toplanacak çöplerin azaltılması"
+  ],
+  "d": "Doğru cevap: Tekerleklerin genişletilmesi",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Baran robot kulübünde arkadaşlarıyla bir çöp toplayan araç tasarladı. Araç ilk denemede devrildi. Ekip tekerlekleri genişletince sorun çözüldü.\n\nParçanın konusu nedir?",
+  "c": "Bir ekibin araç tasarlama çalışması",
+  "w": [
+   "Çöp kamyonlarının tarihi",
+   "Okul bahçesinin ne kadar büyük olduğu",
+   "Tekerlek fabrikaları"
+  ],
+  "d": "Doğru cevap: Bir ekibin araç tasarlama çalışması",
+  "tur": "konu"
+ },
+ {
+  "q": "Baran robot kulübünde arkadaşlarıyla bir çöp toplayan araç tasarladı. Araç ilk denemede devrildi. Ekip tekerlekleri genişletince sorun çözüldü.\n\nParçanın ana fikri nedir?",
+  "c": "Sorunlar deneyerek ve düzelterek çözülebilir.",
+  "w": [
+   "İlk tasarım her zaman kusursuz olur.",
+   "Robotları yalnız yetişkinler yapar.",
+   "Devrilen araç bir daha kullanılamaz."
+  ],
+  "d": "Doğru cevap: Sorunlar deneyerek ve düzelterek çözülebilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Göçmen leylekler sonbaharda sıcak bölgelere uçar. İlkbahar gelince çoğu kez eski yuvalarına döner ve onları onararak yeniden kullanır.\n\nParçanın konusu nedir?",
+  "c": "Leyleklerin göç ve yuva alışkanlığı",
+  "w": [
+   "Kuş kafesi yapımı",
+   "Sonbaharda ağaçlardan dökülen yapraklar",
+   "Uçakların uçuş yolları"
+  ],
+  "d": "Doğru cevap: Leyleklerin göç ve yuva alışkanlığı",
+  "tur": "konu"
+ },
+ {
+  "q": "Göçmen leylekler sonbaharda sıcak bölgelere uçar. İlkbahar gelince çoğu kez eski yuvalarına döner ve onları onararak yeniden kullanır.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Leylekler yuvalarını yeniden kullanabilir.",
+  "w": [
+   "Leylekler kışın buzda yaşar.",
+   "Her yıl yuva yapmak yasaktır.",
+   "Leylekler yaşadıkları yeri hiçbir zaman değiştirmez."
+  ],
+  "d": "Doğru cevap: Leylekler yuvalarını yeniden kullanabilir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Göçmen leylekler sonbaharda sıcak bölgelere uçar. İlkbahar gelince çoğu kez eski yuvalarına döner ve onları onararak yeniden kullanır.\n\nLeylekler sonbaharda niçin uçar?",
+  "c": "Daha sıcak yerlerde kışı geçirmek için",
+  "w": [
+   "Yepyeni renkler ve manzaralar görmek için",
+   "Yuvalarını satmak için",
+   "Yüzme öğrenmek için"
+  ],
+  "d": "Doğru cevap: Daha sıcak yerlerde kışı geçirmek için",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Yağız sınıf gazetesine haber yazacaktı. Duyduklarını hemen yazmadı; olayı gören iki kişiyle konuştu ve tarihleri kontrol etti.\n\nYağız’ın çalışma biçimi için hangisi söylenebilir?",
+  "c": "Araştırmacı ve dikkatli",
+  "w": [
+   "Aceleci ve dalgın",
+   "Kıskanç ve kırıcı",
+   "Çekingen ve ilgisiz"
+  ],
+  "d": "Doğru cevap: Araştırmacı ve dikkatli",
+  "tur": "karakter ve duygu"
+ },
+ {
+  "q": "Yağız sınıf gazetesine haber yazacaktı. Duyduklarını hemen yazmadı; olayı gören iki kişiyle konuştu ve tarihleri kontrol etti.\n\nParçanın ana fikri nedir?",
+  "c": "Bilgiyi paylaşmadan önce doğrulamak gerekir.",
+  "w": [
+   "Haber kısa olursa doğrudur.",
+   "Duyulan her söz yazılabilir.",
+   "Gazeteleri yalnızca yetişkinler hazırlayıp yazabilir."
+  ],
+  "d": "Doğru cevap: Bilgiyi paylaşmadan önce doğrulamak gerekir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Yağız sınıf gazetesine haber yazacaktı. Duyduklarını hemen yazmadı; olayı gören iki kişiyle konuştu ve tarihleri kontrol etti.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Doğrusunu Araştıran Muhabir",
+  "w": [
+   "Sınıfta Kaybolan Eski Tarih Kitabı",
+   "Teneffüste Top Oyunu",
+   "Kâğıttan Gemiler"
+  ],
+  "d": "Doğru cevap: Doğrusunu Araştıran Muhabir",
+  "tur": "başlık"
+ },
+ {
+  "q": "Köydeki yaşlı çınarın gölgesinde insanlar dinlenir, çocuklar oyun oynar, kuşlar dallarına yuva kurar. Köylüler onu gözleri gibi korur.\n\nParçanın konusu nedir?",
+  "c": "Çınarın köy için önemi",
+  "w": [
+   "Kuşların göç yolları",
+   "Köy evlerinin yapımı",
+   "Çocukların ders saatleri"
+  ],
+  "d": "Doğru cevap: Çınarın köy için önemi",
+  "tur": "konu"
+ },
+ {
+  "q": "Köydeki yaşlı çınarın gölgesinde insanlar dinlenir, çocuklar oyun oynar, kuşlar dallarına yuva kurar. Köylüler onu gözleri gibi korur.\n\nKöylüler çınarı niçin korur?",
+  "c": "Canlılara çok yararı olduğu için",
+  "w": [
+   "Meyvesi pazarda çok pahalı olduğu için",
+   "Yeni dikildiği için",
+   "Kesilip satılacağı için"
+  ],
+  "d": "Doğru cevap: Canlılara çok yararı olduğu için",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Köydeki yaşlı çınarın gölgesinde insanlar dinlenir, çocuklar oyun oynar, kuşlar dallarına yuva kurar. Köylüler onu gözleri gibi korur.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ağaç hem insanlara hem kuşlara yarar sağlar.",
+  "w": [
+   "Çınarın altında oyun oynanmaz.",
+   "Köyde hiç kuş yaşamaz.",
+   "Köylüler ağacı önemsemez."
+  ],
+  "d": "Doğru cevap: Ağaç hem insanlara hem kuşlara yarar sağlar.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Melis piyano dersinde aynı parçayı günlerce çalıştı. Parmakları önce takılıyordu, hafta sonunda parçayı hiç durmadan çaldı.\n\nParçanın ana fikri nedir?",
+  "c": "Düzenli çalışmak beceriyi geliştirir.",
+  "w": [
+   "Yetenekli kişi çalışmaz.",
+   "Müzik yalnızca başkalarını dinleyerek öğrenilir.",
+   "Zor parçalar bırakılmalıdır."
+  ],
+  "d": "Doğru cevap: Düzenli çalışmak beceriyi geliştirir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Melis piyano dersinde aynı parçayı günlerce çalıştı. Parmakları önce takılıyordu, hafta sonunda parçayı hiç durmadan çaldı.\n\nMelis parçayı hangi sayede çalabilmiştir?",
+  "c": "Günlerce tekrar etmesi",
+  "w": [
+   "Yeni piyano alması",
+   "Çalacağı parçayı değiştirmesi",
+   "Derse gitmemesi"
+  ],
+  "d": "Doğru cevap: Günlerce tekrar etmesi",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Melis piyano dersinde aynı parçayı günlerce çalıştı. Parmakları önce takılıyordu, hafta sonunda parçayı hiç durmadan çaldı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Tekrarın Gücü",
+  "w": [
+   "Eski Bir Davul",
+   "Konser Salonunun Kapısı",
+   "Sessiz Tatil"
+  ],
+  "d": "Doğru cevap: Tekrarın Gücü",
+  "tur": "başlık"
+ },
+ {
+  "q": "Emir pazara giderken evden bez çanta aldı. Annesi nedenini sorunca “Her poşet doğada yıllarca kalıyor.” dedi.\n\nEmir nasıl bir çocuktur?",
+  "c": "Çevreye duyarlı",
+  "w": [
+   "Savurgan",
+   "Unutkan",
+   "İnatçı ve kırıcı biri"
+  ],
+  "d": "Doğru cevap: Çevreye duyarlı",
+  "tur": "karakter ve duygu"
+ },
+ {
+  "q": "Emir pazara giderken evden bez çanta aldı. Annesi nedenini sorunca “Her poşet doğada yıllarca kalıyor.” dedi.\n\nEmir niçin bez çanta almıştır?",
+  "c": "Doğada kalan atığı azaltmak için",
+  "w": [
+   "Daha çok alışveriş için",
+   "Annesini kızdırmak için",
+   "Çantasını satmak için"
+  ],
+  "d": "Doğru cevap: Doğada kalan atığı azaltmak için",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Emir pazara giderken evden bez çanta aldı. Annesi nedenini sorunca “Her poşet doğada yıllarca kalıyor.” dedi.\n\nParçanın konusu nedir?",
+  "c": "Alışverişte çevreyi koruyan bir tercih",
+  "w": [
+   "Pazarda satılan meyvelerin güncel fiyatları",
+   "Çanta dikme teknikleri",
+   "Annelerin iş yaşamı"
+  ],
+  "d": "Doğru cevap: Alışverişte çevreyi koruyan bir tercih",
+  "tur": "konu"
+ },
+ {
+  "q": "Astronotlar uzay istasyonunda havada süzülür. Uyurken bir yere çarpmamak için uyku tulumlarını duvara bağlarlar.\n\nAstronotlar tulumları niçin bağlar?",
+  "c": "Uyurken sürüklenmemek için",
+  "w": [
+   "Daha hızlı koşup yarışabilmek için",
+   "Güneşlenmek için",
+   "Duvarı süslemek için"
+  ],
+  "d": "Doğru cevap: Uyurken sürüklenmemek için",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Astronotlar uzay istasyonunda havada süzülür. Uyurken bir yere çarpmamak için uyku tulumlarını duvara bağlarlar.\n\nParçanın konusu nedir?",
+  "c": "Uzay istasyonunda yaşam",
+  "w": [
+   "Kamp çadırı kurma",
+   "Gezegen adları",
+   "Dünyadaki yatak odaları"
+  ],
+  "d": "Doğru cevap: Uzay istasyonunda yaşam",
+  "tur": "konu"
+ },
+ {
+  "q": "Astronotlar uzay istasyonunda havada süzülür. Uyurken bir yere çarpmamak için uyku tulumlarını duvara bağlarlar.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "İstasyonda cisimler ve insanlar süzülebilir.",
+  "w": [
+   "Astronotlar hiç uyumaz.",
+   "Uyku tulumları istasyonda hep yerde serili durur.",
+   "Uzayda koşu pisti vardır."
+  ],
+  "d": "Doğru cevap: İstasyonda cisimler ve insanlar süzülebilir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kaan kardeşinin kulesini yanlışlıkla yıktı. Kardeşi ağlayınca özür diledi ve kuleyi birlikte yeniden yaptılar.\n\nKaan’ın davranışı onu nasıl biri yapar?",
+  "c": "Hatasını telafi eden",
+  "w": [
+   "Başkasını suçlayan",
+   "Olayı umursamayan",
+   "Kardeşiyle alay eden"
+  ],
+  "d": "Doğru cevap: Hatasını telafi eden",
+  "tur": "karakter ve duygu"
+ },
+ {
+  "q": "Kaan kardeşinin kulesini yanlışlıkla yıktı. Kardeşi ağlayınca özür diledi ve kuleyi birlikte yeniden yaptılar.\n\nParçanın ana fikri nedir?",
+  "c": "Hata yapınca özür dileyip onarmaya çalışmalıyız.",
+  "w": [
+   "Küçükler oyuncakla oynamamalıdır.",
+   "Kule yapmak tehlikelidir.",
+   "Ağlayan kişi yalnız bırakılmalıdır."
+  ],
+  "d": "Doğru cevap: Hata yapınca özür dileyip onarmaya çalışmalıyız.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Kaan kardeşinin kulesini yanlışlıkla yıktı. Kardeşi ağlayınca özür diledi ve kuleyi birlikte yeniden yaptılar.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Yeniden Yükselen Kule",
+  "w": [
+   "Kaybolan Büyük Oyuncak Sepeti",
+   "Doğum Günü Pastası",
+   "Uzun Yolculuk"
+  ],
+  "d": "Doğru cevap: Yeniden Yükselen Kule",
+  "tur": "başlık"
+ },
+ {
+  "q": "Bir zamanlar mektup bekleyen insanlar postacının yolunu gözlerdi. Gelen zarfı açmadan önce heyecanlanır, mektubu defalarca okurlardı.\n\nParçanın konusu nedir?",
+  "c": "Eskiden mektubun insanlar için anlamı",
+  "w": [
+   "Eski postane binalarının mimari özellikleri",
+   "Zarf üretimi",
+   "Telefon onarımı"
+  ],
+  "d": "Doğru cevap: Eskiden mektubun insanlar için anlamı",
+  "tur": "konu"
+ },
+ {
+  "q": "Bir zamanlar mektup bekleyen insanlar postacının yolunu gözlerdi. Gelen zarfı açmadan önce heyecanlanır, mektubu defalarca okurlardı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Mektuplar heyecanla beklenirdi.",
+  "w": [
+   "Mektuplar hiç okunmazdı.",
+   "Herkes postacıyı görünce korkardı.",
+   "Haberler anında ulaşırdı."
+  ],
+  "d": "Doğru cevap: Mektuplar heyecanla beklenirdi.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Bir zamanlar mektup bekleyen insanlar postacının yolunu gözlerdi. Gelen zarfı açmadan önce heyecanlanır, mektubu defalarca okurlardı.\n\nParçanın ana fikri nedir?",
+  "c": "Mektup insanlar için değerli bir bağdı.",
+  "w": [
+   "Kâğıt her zaman pahalıdır.",
+   "Postacılar hızlı koşmalıdır.",
+   "Zarflar renkli olmalıdır."
+  ],
+  "d": "Doğru cevap: Mektup insanlar için değerli bir bağdı.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Yüzme kursunda Asya suya girmekten çekiniyordu. Öğretmeni önce ayaklarını, sonra kollarını alıştırdı. Ay sonunda Asya havuzu geçti.\n\nAsya’nın duygusu nasıl değişmiştir?",
+  "c": "Çekingenlikten güvene",
+  "w": [
+   "Güvenden korkuya",
+   "Sevinçten öfkeye",
+   "Meraktan büyük bir bıkkınlığa"
+  ],
+  "d": "Doğru cevap: Çekingenlikten güvene",
+  "tur": "karakter ve duygu"
+ },
+ {
+  "q": "Yüzme kursunda Asya suya girmekten çekiniyordu. Öğretmeni önce ayaklarını, sonra kollarını alıştırdı. Ay sonunda Asya havuzu geçti.\n\nAsya’nın havuzu geçmesini ne sağlamıştır?",
+  "c": "Adım adım alıştırılması",
+  "w": [
+   "Havuzun boşaltılması",
+   "Kursu bırakması",
+   "Suyun renginin değişmesi"
+  ],
+  "d": "Doğru cevap: Adım adım alıştırılması",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Yüzme kursunda Asya suya girmekten çekiniyordu. Öğretmeni önce ayaklarını, sonra kollarını alıştırdı. Ay sonunda Asya havuzu geçti.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Kulaç Kulaç Cesaret",
+  "w": [
+   "Deniz Kabukları",
+   "Yeni Açılan Mayo Mağazası",
+   "Yağmurlu Piknik"
+  ],
+  "d": "Doğru cevap: Kulaç Kulaç Cesaret",
+  "tur": "başlık"
+ },
+ {
+  "q": "Fırıncı Hasan Usta güneş doğmadan kalkar, hamuru yoğurur, fırını yakar. Mahalleli sabah sıcak ekmeği onun sayesinde bulur.\n\nParçanın konusu nedir?",
+  "c": "Bir fırıncının emeği",
+  "w": [
+   "Tarlaya buğday ekilmesi",
+   "Mahalle parkı",
+   "Güneşin hareketi"
+  ],
+  "d": "Doğru cevap: Bir fırıncının emeği",
+  "tur": "konu"
+ },
+ {
+  "q": "Fırıncı Hasan Usta güneş doğmadan kalkar, hamuru yoğurur, fırını yakar. Mahalleli sabah sıcak ekmeği onun sayesinde bulur.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Hasan Usta işine erkenden başlar.",
+  "w": [
+   "Ekmek akşam pişirilir.",
+   "Fırın kendiliğinden yanar.",
+   "Mahallede ekmek satılmaz."
+  ],
+  "d": "Doğru cevap: Hasan Usta işine erkenden başlar.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Fırıncı Hasan Usta güneş doğmadan kalkar, hamuru yoğurur, fırını yakar. Mahalleli sabah sıcak ekmeği onun sayesinde bulur.\n\nParçanın ana fikri nedir?",
+  "c": "Günlük ihtiyaçlarımızın arkasında emek vardır.",
+  "w": [
+   "Erken kalkmak yalnızca fırıncılar için gerekli bir alışkanlıktır.",
+   "Ekmek evde yapılamaz.",
+   "Sıcak yiyecek zararlıdır."
+  ],
+  "d": "Doğru cevap: Günlük ihtiyaçlarımızın arkasında emek vardır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "İrem arkadaşının sırrını başkalarına anlatmadı. Merak eden çocuklar ısrar etse de “Bunu anlatmak bana düşmez.” dedi.\n\nİrem’in hangi özelliği öne çıkıyor?",
+  "c": "Güvenilir",
+  "w": [
+   "Dedikoducu",
+   "Sabırsız",
+   "Alaycı"
+  ],
+  "d": "Doğru cevap: Güvenilir",
+  "tur": "karakter ve duygu"
+ },
+ {
+  "q": "İrem arkadaşının sırrını başkalarına anlatmadı. Merak eden çocuklar ısrar etse de “Bunu anlatmak bana düşmez.” dedi.\n\nParçanın ana fikri nedir?",
+  "c": "Dostluk güveni korumayı gerektirir.",
+  "w": [
+   "Duyulan her bilgi hemen herkese söylenmelidir.",
+   "Israr eden kişi haklıdır.",
+   "Sır saklamak imkânsızdır."
+  ],
+  "d": "Doğru cevap: Dostluk güveni korumayı gerektirir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "İrem arkadaşının sırrını başkalarına anlatmadı. Merak eden çocuklar ısrar etse de “Bunu anlatmak bana düşmez.” dedi.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Güvenin Anahtarı",
+  "w": [
+   "Gizli Hazine Haritası",
+   "Sınıf Gezisi",
+   "Konuşan Papağan"
+  ],
+  "d": "Doğru cevap: Güvenin Anahtarı",
+  "tur": "başlık"
+ },
+ {
+  "q": "Yarasalar karanlıkta ses dalgaları gönderir. Geri dönen yankıdan önlerindeki engelin ve avın yerini anlarlar.\n\nParçanın konusu nedir?",
+  "c": "Yarasaların yön bulma yöntemi",
+  "w": [
+   "Mağaraların oluşumu",
+   "Gece lambaları",
+   "Farklı kuşların tüylerinin renkleri"
+  ],
+  "d": "Doğru cevap: Yarasaların yön bulma yöntemi",
+  "tur": "konu"
+ },
+ {
+  "q": "Yarasalar karanlıkta ses dalgaları gönderir. Geri dönen yankıdan önlerindeki engelin ve avın yerini anlarlar.\n\nYarasalar engelleri nasıl anlar?",
+  "c": "Yankıdan yararlandıkları için",
+  "w": [
+   "Güneş ışığı taşıdıkları için",
+   "Harita okudukları için",
+   "Yerde yürüdükleri için"
+  ],
+  "d": "Doğru cevap: Yankıdan yararlandıkları için",
+  "tur": "sebep-sonuç"
+ },
+ {
+  "q": "Yarasalar karanlıkta ses dalgaları gönderir. Geri dönen yankıdan önlerindeki engelin ve avın yerini anlarlar.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Yarasalar sesle engelleri fark edebilir.",
+  "w": [
+   "Yarasalar yalnızca gündüz vakti uçabilen canlılardır.",
+   "Yankı avı saklar.",
+   "Karanlık yarasayı durdurur."
+  ],
+  "d": "Doğru cevap: Yarasalar sesle engelleri fark edebilir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Toprak solucanları yerin altında tüneller açar. Bu tünellerden toprağa hava ve su girer, bitkilerin kökleri daha rahat gelişir.\n\nParçanın ana fikri nedir?",
+  "c": "Küçük canlıların doğaya büyük yararı olabilir.",
+  "w": [
+   "Bir canlının yararlı olması için çok iri olması gerekir.",
+   "Bitkiler susuz büyür.",
+   "Toprak kazmak zararlıdır."
+  ],
+  "d": "Doğru cevap: Küçük canlıların doğaya büyük yararı olabilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Toprak solucanları yerin altında tüneller açar. Bu tünellerden toprağa hava ve su girer, bitkilerin kökleri daha rahat gelişir.\n\nParçanın konusu nedir?",
+  "c": "Solucanların toprağa katkısı",
+  "w": [
+   "Balık tutarken kullanılan yem çeşitleri",
+   "Kök sebzeler",
+   "Yeraltı trenleri"
+  ],
+  "d": "Doğru cevap: Solucanların toprağa katkısı",
+  "tur": "konu"
+ },
+ {
+  "q": "Toprak solucanları yerin altında tüneller açar. Bu tünellerden toprağa hava ve su girer, bitkilerin kökleri daha rahat gelişir.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Toprağın Sessiz İşçileri",
+  "w": [
+   "Yağmurlu Bir Günde Yapılan Gezi",
+   "Balıkçı Teknesi",
+   "Meyve Tabağı"
+  ],
+  "d": "Doğru cevap: Toprağın Sessiz İşçileri",
+  "tur": "başlık"
+ },
+ {
+  "q": "Toprak solucanları yerin altında tüneller açar. Bu tünellerden toprağa hava ve su girer, bitkilerin kökleri daha rahat gelişir.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Solucan tünelleri köklerin gelişmesine yardım eder.",
+  "w": [
+   "Solucanlar yalnızca ağaçların tepesindeki yapraklarda yaşar.",
+   "Toprağa hava girmez.",
+   "Kökler tünel açar."
+  ],
+  "d": "Doğru cevap: Solucan tünelleri köklerin gelişmesine yardım eder.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Ela satranç turnuvasında ilk maçını kaybetti. Akşam hamlelerini tek tek inceledi. Ertesi gün aynı hatayı yapmadı ve maçı kazandı.\n\nParçanın ana fikri nedir?",
+  "c": "Hatalar incelenirse öğretici olur.",
+  "w": [
+   "İlk maçı kaybeden oyuncu turnuvayı hemen bırakmalıdır.",
+   "Satranç şans oyunudur.",
+   "Kazanan hata yapmaz."
+  ],
+  "d": "Doğru cevap: Hatalar incelenirse öğretici olur.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Ela satranç turnuvasında ilk maçını kaybetti. Akşam hamlelerini tek tek inceledi. Ertesi gün aynı hatayı yapmadı ve maçı kazandı.\n\nParçanın konusu nedir?",
+  "c": "Bir oyuncunun hatasından ders alması",
+  "w": [
+   "Satranç taşlarının hangi ağaçtan yapıldığı",
+   "Okul kantini",
+   "Akşam yemeği"
+  ],
+  "d": "Doğru cevap: Bir oyuncunun hatasından ders alması",
+  "tur": "konu"
+ },
+ {
+  "q": "Ela satranç turnuvasında ilk maçını kaybetti. Akşam hamlelerini tek tek inceledi. Ertesi gün aynı hatayı yapmadı ve maçı kazandı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Yenilgiden Gelen Ders",
+  "w": [
+   "Kaybolan Satranç Tahtasının Peşinde",
+   "Sessiz Kütüphane",
+   "Yeni Arkadaş"
+  ],
+  "d": "Doğru cevap: Yenilgiden Gelen Ders",
+  "tur": "başlık"
+ },
+ {
+  "q": "Ela satranç turnuvasında ilk maçını kaybetti. Akşam hamlelerini tek tek inceledi. Ertesi gün aynı hatayı yapmadı ve maçı kazandı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ela yenilgiden sonra oyununu geliştirmiştir.",
+  "w": [
+   "Ela ertesi günkü maçına hiç hazırlanmadan gitmiştir.",
+   "Ela satrancı bırakmıştır.",
+   "İlk maçı Ela kazanmıştır."
+  ],
+  "d": "Doğru cevap: Ela yenilgiden sonra oyununu geliştirmiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Mahalle sakinleri boş arsayı birlikte temizledi. Kimi çöpleri topladı, kimi fidan dikti, kimi bank boyadı. Arsa güzel bir parka dönüştü.\n\nParçanın ana fikri nedir?",
+  "c": "El birliği büyük işleri kolaylaştırır.",
+  "w": [
+   "Boş arsalar kimsenin ilgilenmemesi gereken yerlerdir.",
+   "Bank boyamak zordur.",
+   "Fidan yalnız dikilmez."
+  ],
+  "d": "Doğru cevap: El birliği büyük işleri kolaylaştırır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Mahalle sakinleri boş arsayı birlikte temizledi. Kimi çöpleri topladı, kimi fidan dikti, kimi bank boyadı. Arsa güzel bir parka dönüştü.\n\nParçanın konusu nedir?",
+  "c": "Komşuların bir arsayı parka çevirmesi",
+  "w": [
+   "Belediye otobüslerinin mahalleden geçiş saatleri",
+   "Boya çeşitleri",
+   "Orman hayvanları"
+  ],
+  "d": "Doğru cevap: Komşuların bir arsayı parka çevirmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Mahalle sakinleri boş arsayı birlikte temizledi. Kimi çöpleri topladı, kimi fidan dikti, kimi bank boyadı. Arsa güzel bir parka dönüştü.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "El Ele Kurulan Park",
+  "w": [
+   "Fidanlıkta Satılan Çiçeklerin Fiyatları",
+   "Yalnız Bir Bahçıvan",
+   "Eski Okulum"
+  ],
+  "d": "Doğru cevap: El Ele Kurulan Park",
+  "tur": "başlık"
+ },
+ {
+  "q": "Mahalle sakinleri boş arsayı birlikte temizledi. Kimi çöpleri topladı, kimi fidan dikti, kimi bank boyadı. Arsa güzel bir parka dönüştü.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Mahalleliler iş bölümü yapmıştır.",
+  "w": [
+   "Parkın bütün işlerini tek bir kişi sabahtan akşama yapmıştır.",
+   "Arsa otopark olmuştur.",
+   "Hiç ağaç dikilmemiştir."
+  ],
+  "d": "Doğru cevap: Mahalleliler iş bölümü yapmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Penguenler uçamaz ama çok iyi yüzer. Kanatlarını kürek gibi kullanır, kalın yağ tabakaları sayesinde soğuk sularda üşümez.\n\nParçanın ana fikri nedir?",
+  "c": "Her canlı yaşadığı ortama uygun özellikler taşır.",
+  "w": [
+   "Uçamayan bütün kuşlar yaşamlarını sürdürmekte çok zorlanır.",
+   "Kuşlar yüzemez.",
+   "Yağ her canlıya zararlıdır."
+  ],
+  "d": "Doğru cevap: Her canlı yaşadığı ortama uygun özellikler taşır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Penguenler uçamaz ama çok iyi yüzer. Kanatlarını kürek gibi kullanır, kalın yağ tabakaları sayesinde soğuk sularda üşümez.\n\nParçanın konusu nedir?",
+  "c": "Penguenlerin yaşama uyumu",
+  "w": [
+   "Kutup gezisine giderken hazırlanacak bavul",
+   "Kürek sporu",
+   "Kuş yuvaları"
+  ],
+  "d": "Doğru cevap: Penguenlerin yaşama uyumu",
+  "tur": "konu"
+ },
+ {
+  "q": "Penguenler uçamaz ama çok iyi yüzer. Kanatlarını kürek gibi kullanır, kalın yağ tabakaları sayesinde soğuk sularda üşümez.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Uçamayan Usta Yüzücü",
+  "w": [
+   "Sıcak Çöllerde Yapılan Uzun Yürüyüş",
+   "Renkli Kelebek",
+   "Göl Kıyısında Piknik"
+  ],
+  "d": "Doğru cevap: Uçamayan Usta Yüzücü",
+  "tur": "başlık"
+ },
+ {
+  "q": "Penguenler uçamaz ama çok iyi yüzer. Kanatlarını kürek gibi kullanır, kalın yağ tabakaları sayesinde soğuk sularda üşümez.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Yağ tabakası pengueni soğuktan korur.",
+  "w": [
+   "Penguenler soğuk sulara yalnızca yaz aylarında ayak basabilir.",
+   "Penguenler çok iyi uçar.",
+   "Kanatları yürümeye yarar."
+  ],
+  "d": "Doğru cevap: Yağ tabakası pengueni soğuktan korur.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Umut eski kavanozları atmadı. Birini kalemlik, birini saksı yaptı, birine de düğmelerini koydu. Odası hem düzenli hem renkli oldu.\n\nParçanın ana fikri nedir?",
+  "c": "Eşyalar yeniden değerlendirilebilir.",
+  "w": [
+   "Kullanılan her eşya hiç düşünülmeden çöpe atılmalıdır.",
+   "Kavanoz yalnız reçel içindir.",
+   "Renkli oda dağınık olur."
+  ],
+  "d": "Doğru cevap: Eşyalar yeniden değerlendirilebilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Umut eski kavanozları atmadı. Birini kalemlik, birini saksı yaptı, birine de düğmelerini koydu. Odası hem düzenli hem renkli oldu.\n\nParçanın konusu nedir?",
+  "c": "Kavanozların yeni amaçlarla kullanılması",
+  "w": [
+   "Reçel yaparken dikkat edilmesi gereken noktalar",
+   "Düğme üretimi",
+   "Çiçek hastalıkları"
+  ],
+  "d": "Doğru cevap: Kavanozların yeni amaçlarla kullanılması",
+  "tur": "konu"
+ },
+ {
+  "q": "Umut eski kavanozları atmadı. Birini kalemlik, birini saksı yaptı, birine de düğmelerini koydu. Odası hem düzenli hem renkli oldu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Kavanozların İkinci Hayatı",
+  "w": [
+   "Mutfakta Kaybolan Büyük Tencere",
+   "Terzi Dükkânı",
+   "Bahar Temizliği Yarışması"
+  ],
+  "d": "Doğru cevap: Kavanozların İkinci Hayatı",
+  "tur": "başlık"
+ },
+ {
+  "q": "Umut eski kavanozları atmadı. Birini kalemlik, birini saksı yaptı, birine de düğmelerini koydu. Odası hem düzenli hem renkli oldu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Umut yaratıcı düşünen bir çocuktur.",
+  "w": [
+   "Umut evdeki bütün eşyalarını arkadaşlarına dağıtmayı sever.",
+   "Umut kavanozları satmıştır.",
+   "Umut’un odası boştur."
+  ],
+  "d": "Doğru cevap: Umut yaratıcı düşünen bir çocuktur.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Itır her gece yatmadan önce on beş dakika kitap okudu. Yıl sonunda hem on iki kitap bitirmiş hem de yeni pek çok kelime öğrenmişti.\n\nParçanın ana fikri nedir?",
+  "c": "Küçük ama düzenli adımlar büyük sonuç verir.",
+  "w": [
+   "Kitap okumak için bütün bir günü boş bırakmak gerekir.",
+   "Gece okumak zararlıdır.",
+   "Kelimeler yalnız sözlükten öğrenilir."
+  ],
+  "d": "Doğru cevap: Küçük ama düzenli adımlar büyük sonuç verir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Itır her gece yatmadan önce on beş dakika kitap okudu. Yıl sonunda hem on iki kitap bitirmiş hem de yeni pek çok kelime öğrenmişti.\n\nParçanın konusu nedir?",
+  "c": "Düzenli okumanın kazandırdıkları",
+  "w": [
+   "Kitapçıların hafta sonu açık olduğu saatler",
+   "Uyku düzeni",
+   "Yılbaşı kutlaması"
+  ],
+  "d": "Doğru cevap: Düzenli okumanın kazandırdıkları",
+  "tur": "konu"
+ },
+ {
+  "q": "Itır her gece yatmadan önce on beş dakika kitap okudu. Yıl sonunda hem on iki kitap bitirmiş hem de yeni pek çok kelime öğrenmişti.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "On Beş Dakikanın Gücü",
+  "w": [
+   "Kütüphane Binasının Onarım Çalışmaları",
+   "Uykusuz Kedi",
+   "Kayıp Ayraç"
+  ],
+  "d": "Doğru cevap: On Beş Dakikanın Gücü",
+  "tur": "başlık"
+ },
+ {
+  "q": "Itır her gece yatmadan önce on beş dakika kitap okudu. Yıl sonunda hem on iki kitap bitirmiş hem de yeni pek çok kelime öğrenmişti.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Okumak Itır’ın söz varlığını artırmıştır.",
+  "w": [
+   "Itır yıl boyunca yalnızca tek bir kitabı tekrar tekrar okumuştur.",
+   "Itır okumayı sevmez.",
+   "Itır sabahları okur."
+  ],
+  "d": "Doğru cevap: Okumak Itır’ın söz varlığını artırmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Deniz fenerleri geceleri ışık saçarak kaptanlara kıyının ve kayalıkların yerini bildirir. Böylece gemiler güvenle yol alır.\n\nParçanın ana fikri nedir?",
+  "c": "Deniz fenerleri denizcilikte güvenlik sağlar.",
+  "w": [
+   "Gemiler geceleri hiçbir zaman denizde yol almamalıdır.",
+   "Kayalar ışık saçar.",
+   "Kaptanlar harita kullanmaz."
+  ],
+  "d": "Doğru cevap: Deniz fenerleri denizcilikte güvenlik sağlar.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Deniz fenerleri geceleri ışık saçarak kaptanlara kıyının ve kayalıkların yerini bildirir. Böylece gemiler güvenle yol alır.\n\nParçanın konusu nedir?",
+  "c": "Deniz fenerlerinin görevi",
+  "w": [
+   "Balıkçıların sabah kahvaltısında yedikleri",
+   "Gemi boyama",
+   "Ampul fabrikası"
+  ],
+  "d": "Doğru cevap: Deniz fenerlerinin görevi",
+  "tur": "konu"
+ },
+ {
+  "q": "Deniz fenerleri geceleri ışık saçarak kaptanlara kıyının ve kayalıkların yerini bildirir. Böylece gemiler güvenle yol alır.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Gecenin Yol Göstericisi",
+  "w": [
+   "Kumsalda Kaybolan Küçük Deniz Kabuğu",
+   "Yaz Tatili",
+   "Balık Pazarı"
+  ],
+  "d": "Doğru cevap: Gecenin Yol Göstericisi",
+  "tur": "başlık"
+ },
+ {
+  "q": "Deniz fenerleri geceleri ışık saçarak kaptanlara kıyının ve kayalıkların yerini bildirir. Böylece gemiler güvenle yol alır.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Fenerler tehlikeli yerlerin fark edilmesine yardım eder.",
+  "w": [
+   "Deniz fenerleri yalnızca güneşli öğle saatlerinde işe yarar.",
+   "Fenerler gemi taşır.",
+   "Kıyıda kayalık olmaz."
+  ],
+  "d": "Doğru cevap: Fenerler tehlikeli yerlerin fark edilmesine yardım eder.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Poyraz grup ödevinde her şeyi kendisi yapmak istedi ve yetiştiremedi. Sonraki ödevde görevleri paylaştılar; iş zamanında bitti.\n\nParçanın ana fikri nedir?",
+  "c": "İş bölümü başarıyı kolaylaştırır.",
+  "w": [
+   "Grup ödevlerinde bütün yükü tek bir kişi üstlenmelidir.",
+   "Ödevler geç teslim edilmelidir.",
+   "Paylaşmak işi uzatır."
+  ],
+  "d": "Doğru cevap: İş bölümü başarıyı kolaylaştırır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Poyraz grup ödevinde her şeyi kendisi yapmak istedi ve yetiştiremedi. Sonraki ödevde görevleri paylaştılar; iş zamanında bitti.\n\nParçanın konusu nedir?",
+  "c": "Grup çalışmasında görev paylaşımı",
+  "w": [
+   "Okulda teneffüs zilinin çalma saatleri",
+   "Poyraz rüzgârı",
+   "Kırtasiye alışverişi"
+  ],
+  "d": "Doğru cevap: Grup çalışmasında görev paylaşımı",
+  "tur": "konu"
+ },
+ {
+  "q": "Poyraz grup ödevinde her şeyi kendisi yapmak istedi ve yetiştiremedi. Sonraki ödevde görevleri paylaştılar; iş zamanında bitti.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Paylaşınca Kolaylaşan İş",
+  "w": [
+   "Sınıf Penceresinden Görünen Yüksek Dağlar",
+   "Yalnız Kaptan",
+   "Boş Defter"
+  ],
+  "d": "Doğru cevap: Paylaşınca Kolaylaşan İş",
+  "tur": "başlık"
+ },
+ {
+  "q": "Poyraz grup ödevinde her şeyi kendisi yapmak istedi ve yetiştiremedi. Sonraki ödevde görevleri paylaştılar; iş zamanında bitti.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Poyraz deneyiminden ders çıkarmıştır.",
+  "w": [
+   "Poyraz ikinci ödevde arkadaşlarının hiçbir şey yapmasına izin vermemiştir.",
+   "İkinci ödev yetişmemiştir.",
+   "İlk ödev erken bitmiştir."
+  ],
+  "d": "Doğru cevap: Poyraz deneyiminden ders çıkarmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Sude dedesiyle bostana gitti. Dedesi karpuza parmağıyla vurup sesini dinledi. Tok ses gelen karpuzu kopardı; karpuz bal gibi çıktı.\n\nParçanın ana fikri nedir?",
+  "c": "Deneyim, insana işine yarayan bilgiler kazandırır.",
+  "w": [
+   "Bostana giden her çocuğun karpuz yetiştirmeyi hemen öğrenmesi gerekir.",
+   "Karpuz her zaman tatlıdır.",
+   "Ses dinlemek zordur."
+  ],
+  "d": "Doğru cevap: Deneyim, insana işine yarayan bilgiler kazandırır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Sude dedesiyle bostana gitti. Dedesi karpuza parmağıyla vurup sesini dinledi. Tok ses gelen karpuzu kopardı; karpuz bal gibi çıktı.\n\nParçanın konusu nedir?",
+  "c": "Bir dedenin olgun karpuzu seçmesi",
+  "w": [
+   "Pazarda satılan sebzelerin nasıl taşındığı",
+   "Yaz sıcakları",
+   "Müzik dersi"
+  ],
+  "d": "Doğru cevap: Bir dedenin olgun karpuzu seçmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Sude dedesiyle bostana gitti. Dedesi karpuza parmağıyla vurup sesini dinledi. Tok ses gelen karpuzu kopardı; karpuz bal gibi çıktı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Karpuzun Sesindeki Sır",
+  "w": [
+   "Sude’nin Okulda Geçirdiği İlk Gün",
+   "Kış Uykusu",
+   "Eski Bir Tambur"
+  ],
+  "d": "Doğru cevap: Karpuzun Sesindeki Sır",
+  "tur": "başlık"
+ },
+ {
+  "q": "Sude dedesiyle bostana gitti. Dedesi karpuza parmağıyla vurup sesini dinledi. Tok ses gelen karpuzu kopardı; karpuz bal gibi çıktı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Dedenin karpuz seçmede tecrübesi vardır.",
+  "w": [
+   "Sude ve dedesi karpuzu yol kenarındaki bir marketten satın almıştır.",
+   "Karpuz ham çıkmıştır.",
+   "Dede sese aldırmaz."
+  ],
+  "d": "Doğru cevap: Dedenin karpuz seçmede tecrübesi vardır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kutup yıldızı gökyüzünde hep kuzeyi gösterir. Pusulanın olmadığı zamanlarda yolcular ve denizciler yönlerini ona bakarak bulurdu.\n\nParçanın ana fikri nedir?",
+  "c": "Doğadaki işaretler insana yol gösterebilir.",
+  "w": [
+   "Pusulası olmayan bir kimse gece hiçbir zaman yola çıkmamalıdır.",
+   "Yıldızlar sayılamaz.",
+   "Denizciler gündüz uyur."
+  ],
+  "d": "Doğru cevap: Doğadaki işaretler insana yol gösterebilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Kutup yıldızı gökyüzünde hep kuzeyi gösterir. Pusulanın olmadığı zamanlarda yolcular ve denizciler yönlerini ona bakarak bulurdu.\n\nParçanın konusu nedir?",
+  "c": "Kutup yıldızıyla yön bulma",
+  "w": [
+   "Gökyüzünde görülen uçakların izlediği yollar",
+   "Deniz canlıları",
+   "Pusula satışı"
+  ],
+  "d": "Doğru cevap: Kutup yıldızıyla yön bulma",
+  "tur": "konu"
+ },
+ {
+  "q": "Kutup yıldızı gökyüzünde hep kuzeyi gösterir. Pusulanın olmadığı zamanlarda yolcular ve denizciler yönlerini ona bakarak bulurdu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Gökyüzündeki Pusula",
+  "w": [
+   "Limanda Bekleyen Eski Yük Gemisi",
+   "Güneşli Tatil",
+   "Kayıp Bavul"
+  ],
+  "d": "Doğru cevap: Gökyüzündeki Pusula",
+  "tur": "başlık"
+ },
+ {
+  "q": "Kutup yıldızı gökyüzünde hep kuzeyi gösterir. Pusulanın olmadığı zamanlarda yolcular ve denizciler yönlerini ona bakarak bulurdu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Kutup yıldızına bakan kişi kuzeyi bulabilir.",
+  "w": [
+   "Kutup yıldızı yalnızca güneşli bir öğle vaktinde açıkça görülebilir.",
+   "Yolcular yön aramazdı.",
+   "Yıldız güneyi gösterir."
+  ],
+  "d": "Doğru cevap: Kutup yıldızına bakan kişi kuzeyi bulabilir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Berk tiyatro oyununda ağaç rolü alınca üzüldü. Sonra rüzgârda sallanışını öyle güzel canlandırdı ki seyirciler en çok onu alkışladı.\n\nParçanın ana fikri nedir?",
+  "c": "Her görev özenle yapılırsa değer kazanır.",
+  "w": [
+   "Tiyatroda yalnızca başrol alan oyuncuların çabası önemlidir.",
+   "Ağaç rolü zordur.",
+   "Alkış beklenmemelidir."
+  ],
+  "d": "Doğru cevap: Her görev özenle yapılırsa değer kazanır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Berk tiyatro oyununda ağaç rolü alınca üzüldü. Sonra rüzgârda sallanışını öyle güzel canlandırdı ki seyirciler en çok onu alkışladı.\n\nParçanın konusu nedir?",
+  "c": "Berk’in küçük bir rolü başarıyla oynaması",
+  "w": [
+   "Tiyatro salonuna alınacak yeni koltukların rengi",
+   "Orman yangını",
+   "Rüzgâr gülü"
+  ],
+  "d": "Doğru cevap: Berk’in küçük bir rolü başarıyla oynaması",
+  "tur": "konu"
+ },
+ {
+  "q": "Berk tiyatro oyununda ağaç rolü alınca üzüldü. Sonra rüzgârda sallanışını öyle güzel canlandırdı ki seyirciler en çok onu alkışladı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Alkış Toplayan Ağaç",
+  "w": [
+   "Seyircilerin Salona Geç Kalma Nedenleri",
+   "Boş Sahne",
+   "Fidan Dikimi"
+  ],
+  "d": "Doğru cevap: Alkış Toplayan Ağaç",
+  "tur": "başlık"
+ },
+ {
+  "q": "Berk tiyatro oyununda ağaç rolü alınca üzüldü. Sonra rüzgârda sallanışını öyle güzel canlandırdı ki seyirciler en çok onu alkışladı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Berk’in duygusu zamanla olumlu yönde değişmiştir.",
+  "w": [
+   "Berk üzüldüğü için oyunun sergileneceği gün sahneye hiç çıkmamıştır.",
+   "Seyirciler oyunu beğenmemiştir.",
+   "Berk başrol almıştır."
+  ],
+  "d": "Doğru cevap: Berk’in duygusu zamanla olumlu yönde değişmiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Develer sıcak çölde günlerce su içmeden yol alabilir. Uzun kirpikleri gözlerini kumdan, geniş tabanları da kuma batmaktan korur.\n\nParçanın ana fikri nedir?",
+  "c": "Canlıların vücudu yaşadıkları yere uyum sağlar.",
+  "w": [
+   "Çölde yolculuk yapacak herkesin yanında mutlaka bir deve olmalıdır.",
+   "Kum göze yararlıdır.",
+   "Su gereksizdir."
+  ],
+  "d": "Doğru cevap: Canlıların vücudu yaşadıkları yere uyum sağlar.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Develer sıcak çölde günlerce su içmeden yol alabilir. Uzun kirpikleri gözlerini kumdan, geniş tabanları da kuma batmaktan korur.\n\nParçanın konusu nedir?",
+  "c": "Devenin çöl yaşamına uygun özellikleri",
+  "w": [
+   "Çölde kurulan çadırların hangi kumaştan yapıldığı",
+   "Kirpik bakımı",
+   "Yağmur ormanı"
+  ],
+  "d": "Doğru cevap: Devenin çöl yaşamına uygun özellikleri",
+  "tur": "konu"
+ },
+ {
+  "q": "Develer sıcak çölde günlerce su içmeden yol alabilir. Uzun kirpikleri gözlerini kumdan, geniş tabanları da kuma batmaktan korur.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Çölün Dayanıklı Yolcusu",
+  "w": [
+   "Kutuplarda Buz Üstünde Balık Avı",
+   "Yeşil Vadi",
+   "Küçük Serçe"
+  ],
+  "d": "Doğru cevap: Çölün Dayanıklı Yolcusu",
+  "tur": "başlık"
+ },
+ {
+  "q": "Develer sıcak çölde günlerce su içmeden yol alabilir. Uzun kirpikleri gözlerini kumdan, geniş tabanları da kuma batmaktan korur.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Geniş tabanlar devenin kumda yürümesini kolaylaştırır.",
+  "w": [
+   "Develer su içmeden yalnızca birkaç dakika boyunca yürüyebilir.",
+   "Kirpikler tabanı korur.",
+   "Develer kutupta yaşar."
+  ],
+  "d": "Doğru cevap: Geniş tabanlar devenin kumda yürümesini kolaylaştırır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Nehir sınıfın kitaplığını düzenlemeyi önerdi. Kitapları türlerine göre ayırıp raflara etiket yapıştırdılar. Artık herkes aradığını kolayca buluyor.\n\nParçanın ana fikri nedir?",
+  "c": "Düzenli olmak zamandan kazandırır.",
+  "w": [
+   "Kitaplıktaki bütün kitapların boyları birbiriyle aynı olmalıdır.",
+   "Etiket süs içindir.",
+   "Raflar boş kalmalıdır."
+  ],
+  "d": "Doğru cevap: Düzenli olmak zamandan kazandırır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Nehir sınıfın kitaplığını düzenlemeyi önerdi. Kitapları türlerine göre ayırıp raflara etiket yapıştırdılar. Artık herkes aradığını kolayca buluyor.\n\nParçanın konusu nedir?",
+  "c": "Sınıf kitaplığının düzenlenmesi",
+  "w": [
+   "Bir kitabın basımevinde hangi aşamalardan geçtiği",
+   "Kâğıt geri dönüşümü",
+   "Okul servisi"
+  ],
+  "d": "Doğru cevap: Sınıf kitaplığının düzenlenmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Nehir sınıfın kitaplığını düzenlemeyi önerdi. Kitapları türlerine göre ayırıp raflara etiket yapıştırdılar. Artık herkes aradığını kolayca buluyor.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Aradığını Bulan Sınıf",
+  "w": [
+   "Yazarın İmza Gününde Uzayan Sıra",
+   "Yırtık Sayfa",
+   "Yeni Sıralar"
+  ],
+  "d": "Doğru cevap: Aradığını Bulan Sınıf",
+  "tur": "başlık"
+ },
+ {
+  "q": "Nehir sınıfın kitaplığını düzenlemeyi önerdi. Kitapları türlerine göre ayırıp raflara etiket yapıştırdılar. Artık herkes aradığını kolayca buluyor.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Nehir sorunlara çözüm üreten bir öğrencidir.",
+  "w": [
+   "Nehir kitaplık düzenlenirken arkadaşlarının yardım etmesine karşı çıkmıştır.",
+   "Kitaplar kaybolmuştur.",
+   "Etiket kullanılmamıştır."
+  ],
+  "d": "Doğru cevap: Nehir sorunlara çözüm üreten bir öğrencidir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Eskiden insanlar yiyecekleri serin kuyulara sarkıtır ya da toprak küplerde saklardı. Bugün aynı işi buzdolapları yapıyor.\n\nParçanın ana fikri nedir?",
+  "c": "İhtiyaçlar aynı kalsa da yöntemler değişebilir.",
+  "w": [
+   "Eski yöntemlerin tamamı bugünkü araçlardan daha kullanışlıdır.",
+   "Kuyular gereksizdi.",
+   "Yiyecek saklanmamalıdır."
+  ],
+  "d": "Doğru cevap: İhtiyaçlar aynı kalsa da yöntemler değişebilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Eskiden insanlar yiyecekleri serin kuyulara sarkıtır ya da toprak küplerde saklardı. Bugün aynı işi buzdolapları yapıyor.\n\nParçanın konusu nedir?",
+  "c": "Geçmişte ve bugün yiyecek saklama",
+  "w": [
+   "Toprak küp yapan ustaların kullandığı fırınlar",
+   "Su kuyusu açma",
+   "Yemek tarifleri"
+  ],
+  "d": "Doğru cevap: Geçmişte ve bugün yiyecek saklama",
+  "tur": "konu"
+ },
+ {
+  "q": "Eskiden insanlar yiyecekleri serin kuyulara sarkıtır ya da toprak küplerde saklardı. Bugün aynı işi buzdolapları yapıyor.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Kuyudan Buzdolabına",
+  "w": [
+   "Mutfakta Yapılan Bayram Hazırlığı",
+   "Çömlek Pazarı",
+   "Yaz Yağmuru"
+  ],
+  "d": "Doğru cevap: Kuyudan Buzdolabına",
+  "tur": "başlık"
+ },
+ {
+  "q": "Eskiden insanlar yiyecekleri serin kuyulara sarkıtır ya da toprak küplerde saklardı. Bugün aynı işi buzdolapları yapıyor.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Serinlik yiyeceklerin korunmasına yardım eder.",
+  "w": [
+   "Eskiden insanlar yiyeceklerini hiçbir biçimde saklamayı düşünmemiştir.",
+   "Buzdolabı ısıtır.",
+   "Küpler metaldendi."
+  ],
+  "d": "Doğru cevap: Serinlik yiyeceklerin korunmasına yardım eder.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Ege sabah koşusuna ilk gün beş dakika dayanabildi. Her hafta süreyi biraz artırdı. İki ay sonra parkı hiç durmadan üç kez dolaşıyordu.\n\nParçanın ana fikri nedir?",
+  "c": "Düzenli çaba insanın gücünü artırır.",
+  "w": [
+   "Spora başlayan biri ilk günden saatlerce koşabilmelidir.",
+   "Parkta koşulmaz.",
+   "Spor yorucu diye bırakılır."
+  ],
+  "d": "Doğru cevap: Düzenli çaba insanın gücünü artırır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Ege sabah koşusuna ilk gün beş dakika dayanabildi. Her hafta süreyi biraz artırdı. İki ay sonra parkı hiç durmadan üç kez dolaşıyordu.\n\nParçanın konusu nedir?",
+  "c": "Ege’nin koşuda adım adım ilerlemesi",
+  "w": [
+   "Parktaki ağaçların kaç yıl önce dikildiği",
+   "Spor ayakkabı satışı",
+   "Sabah haberleri"
+  ],
+  "d": "Doğru cevap: Ege’nin koşuda adım adım ilerlemesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Ege sabah koşusuna ilk gün beş dakika dayanabildi. Her hafta süreyi biraz artırdı. İki ay sonra parkı hiç durmadan üç kez dolaşıyordu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Adım Adım Dayanıklılık",
+  "w": [
+   "Parkın Girişindeki Eski Demir Kapı",
+   "Akşam Yemeği",
+   "Kayıp Kronometre"
+  ],
+  "d": "Doğru cevap: Adım Adım Dayanıklılık",
+  "tur": "başlık"
+ },
+ {
+  "q": "Ege sabah koşusuna ilk gün beş dakika dayanabildi. Her hafta süreyi biraz artırdı. İki ay sonra parkı hiç durmadan üç kez dolaşıyordu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ege’nin dayanıklılığı zamanla artmıştır.",
+  "w": [
+   "Ege ilk günkü yorgunluktan sonra koşmaktan tamamen vazgeçmiştir.",
+   "Süre hiç değişmemiştir.",
+   "Ege hep yürümüştür."
+  ],
+  "d": "Doğru cevap: Ege’nin dayanıklılığı zamanla artmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kışın yiyecek bulamayan kuşlar için Ayla pencere önüne yem koydu. Kısa sürede serçeler gelmeye başladı. Ayla yemliği her gün doldurdu.\n\nParçanın ana fikri nedir?",
+  "c": "Zor zamanlarda canlılara yardım etmeliyiz.",
+  "w": [
+   "Kuşlar yalnızca yaz aylarında insanların ilgisine ihtiyaç duyar.",
+   "Yem pahalıdır.",
+   "Pencere açılmamalıdır."
+  ],
+  "d": "Doğru cevap: Zor zamanlarda canlılara yardım etmeliyiz.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Kışın yiyecek bulamayan kuşlar için Ayla pencere önüne yem koydu. Kısa sürede serçeler gelmeye başladı. Ayla yemliği her gün doldurdu.\n\nParçanın konusu nedir?",
+  "c": "Kışın kuşlara yem verilmesi",
+  "w": [
+   "Pencere camlarının nasıl silinmesi gerektiği",
+   "Kış sporları",
+   "Kuş resmi çizme"
+  ],
+  "d": "Doğru cevap: Kışın kuşlara yem verilmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Kışın yiyecek bulamayan kuşlar için Ayla pencere önüne yem koydu. Kısa sürede serçeler gelmeye başladı. Ayla yemliği her gün doldurdu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Penceredeki Kış Sofrası",
+  "w": [
+   "Kar Tatilinde Oynanan Masa Oyunları",
+   "Yaz Bahçesi",
+   "Boş Kafes"
+  ],
+  "d": "Doğru cevap: Penceredeki Kış Sofrası",
+  "tur": "başlık"
+ },
+ {
+  "q": "Kışın yiyecek bulamayan kuşlar için Ayla pencere önüne yem koydu. Kısa sürede serçeler gelmeye başladı. Ayla yemliği her gün doldurdu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ayla yardımını düzenli olarak sürdürmüştür.",
+  "w": [
+   "Ayla yemliği bir kez doldurduktan sonra kuşlarla hiç ilgilenmemiştir.",
+   "Kuşlar gelmemiştir.",
+   "Ayla kuşlardan korkar."
+  ],
+  "d": "Doğru cevap: Ayla yardımını düzenli olarak sürdürmüştür.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kâğıt ağaçtan üretilir. Defterin boş sayfalarını koparıp atmak yerine kullanmak, daha az ağacın kesilmesine katkı sağlar.\n\nParçanın ana fikri nedir?",
+  "c": "Tutumlu davranmak doğayı korur.",
+  "w": [
+   "Yazı yazarken her sayfada yalnızca tek bir satır kullanılmalıdır.",
+   "Ağaçlar tükenmez.",
+   "Defter gereksizdir."
+  ],
+  "d": "Doğru cevap: Tutumlu davranmak doğayı korur.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Kâğıt ağaçtan üretilir. Defterin boş sayfalarını koparıp atmak yerine kullanmak, daha az ağacın kesilmesine katkı sağlar.\n\nParçanın konusu nedir?",
+  "c": "Kâğıdı tutumlu kullanmanın yararı",
+  "w": [
+   "Kırtasiyelerde satılan kalemlerin çeşitleri",
+   "Güzel yazı",
+   "Meyve ağaçları"
+  ],
+  "d": "Doğru cevap: Kâğıdı tutumlu kullanmanın yararı",
+  "tur": "konu"
+ },
+ {
+  "q": "Kâğıt ağaçtan üretilir. Defterin boş sayfalarını koparıp atmak yerine kullanmak, daha az ağacın kesilmesine katkı sağlar.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Her Sayfada Bir Ağaç Sevgisi",
+  "w": [
+   "Okul Çantasının Ağırlığını Azaltma Yolları",
+   "Renkli Kalemler",
+   "Marangoz Atölyesi"
+  ],
+  "d": "Doğru cevap: Her Sayfada Bir Ağaç Sevgisi",
+  "tur": "başlık"
+ },
+ {
+  "q": "Kâğıt ağaçtan üretilir. Defterin boş sayfalarını koparıp atmak yerine kullanmak, daha az ağacın kesilmesine katkı sağlar.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Kâğıt israfı ağaçları da etkiler.",
+  "w": [
+   "Kâğıt üretiminin ormanlarla ve ağaçlarla hiçbir ilgisi bulunmamaktadır.",
+   "Boş sayfa atılmalıdır.",
+   "Kâğıt taştan yapılır."
+  ],
+  "d": "Doğru cevap: Kâğıt israfı ağaçları da etkiler.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Lina yeni taşındıkları mahallede komşularına annesinin yaptığı kekten götürdü. Ertesi hafta herkes kapılarını çalıp “Hoş geldiniz.” dedi.\n\nParçanın ana fikri nedir?",
+  "c": "İkram ve ilgi komşuluk bağı kurar.",
+  "w": [
+   "Yeni taşınan aileler komşularıyla hiçbir zaman konuşmamalıdır.",
+   "Kek yapmak zordur.",
+   "Kapılar kapalı kalmalıdır."
+  ],
+  "d": "Doğru cevap: İkram ve ilgi komşuluk bağı kurar.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Lina yeni taşındıkları mahallede komşularına annesinin yaptığı kekten götürdü. Ertesi hafta herkes kapılarını çalıp “Hoş geldiniz.” dedi.\n\nParçanın konusu nedir?",
+  "c": "Yeni komşularla tanışma",
+  "w": [
+   "Evlerde kullanılan fırınların temizlenmesi",
+   "Taşınma kamyonu",
+   "Doğum günü"
+  ],
+  "d": "Doğru cevap: Yeni komşularla tanışma",
+  "tur": "konu"
+ },
+ {
+  "q": "Lina yeni taşındıkları mahallede komşularına annesinin yaptığı kekten götürdü. Ertesi hafta herkes kapılarını çalıp “Hoş geldiniz.” dedi.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Bir Dilim Komşuluk",
+  "w": [
+   "Apartman Asansörünün Bozulduğu Gün",
+   "Boş Tabak",
+   "Eski Ev"
+  ],
+  "d": "Doğru cevap: Bir Dilim Komşuluk",
+  "tur": "başlık"
+ },
+ {
+  "q": "Lina yeni taşındıkları mahallede komşularına annesinin yaptığı kekten götürdü. Ertesi hafta herkes kapılarını çalıp “Hoş geldiniz.” dedi.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Lina’nın davranışı komşuları yakınlaştırmıştır.",
+  "w": [
+   "Komşular yeni gelen aileyi görmezden gelmiş ve hiç selam vermemiştir.",
+   "Lina evden çıkmamıştır.",
+   "Kek yanmıştır."
+  ],
+  "d": "Doğru cevap: Lina’nın davranışı komşuları yakınlaştırmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Arda parkta bir cüzdan buldu. İçindeki paraya dokunmadan annesiyle birlikte karakola götürdü. Cüzdanın sahibi yaşlı bir teyze çok sevindi.\n\nParçanın ana fikri nedir?",
+  "c": "Dürüst davranış insanları mutlu eder.",
+  "w": [
+   "Yerde bulunan her eşya onu ilk gören kişinin malı olur.",
+   "Cüzdan taşınmaz.",
+   "Parka gidilmemelidir."
+  ],
+  "d": "Doğru cevap: Dürüst davranış insanları mutlu eder.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Arda parkta bir cüzdan buldu. İçindeki paraya dokunmadan annesiyle birlikte karakola götürdü. Cüzdanın sahibi yaşlı bir teyze çok sevindi.\n\nParçanın konusu nedir?",
+  "c": "Bulunan bir cüzdanın sahibine ulaştırılması",
+  "w": [
+   "Parklarda bulunan oyun araçlarının ne zaman boyandığı",
+   "Para biriktirme",
+   "Cüzdan dikimi"
+  ],
+  "d": "Doğru cevap: Bulunan bir cüzdanın sahibine ulaştırılması",
+  "tur": "konu"
+ },
+ {
+  "q": "Arda parkta bir cüzdan buldu. İçindeki paraya dokunmadan annesiyle birlikte karakola götürdü. Cüzdanın sahibi yaşlı bir teyze çok sevindi.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Sahibine Dönen Cüzdan",
+  "w": [
+   "Parktaki Salıncakta Geçen Uzun Öğleden Sonra",
+   "Boş Kumbara",
+   "Yeni Karakol"
+  ],
+  "d": "Doğru cevap: Sahibine Dönen Cüzdan",
+  "tur": "başlık"
+ },
+ {
+  "q": "Arda parkta bir cüzdan buldu. İçindeki paraya dokunmadan annesiyle birlikte karakola götürdü. Cüzdanın sahibi yaşlı bir teyze çok sevindi.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Arda güvenilir bir davranış göstermiştir.",
+  "w": [
+   "Arda cüzdandaki parayla kendisine hemen yeni bir oyuncak almıştır.",
+   "Teyze üzülmüştür.",
+   "Arda yalnız gitmiştir."
+  ],
+  "d": "Doğru cevap: Arda güvenilir bir davranış göstermiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Bulutlar küçücük su damlacıklarından oluşur. Damlacıklar birleşip ağırlaşınca yağmur olarak yere düşer.\n\nParçanın ana fikri nedir?",
+  "c": "Doğadaki olaylar belli bir sıra içinde gerçekleşir.",
+  "w": [
+   "Bulut görülen her gün mutlaka sabahtan akşama yağmur yağar.",
+   "Su hiç buharlaşmaz.",
+   "Bulut pamuktandır."
+  ],
+  "d": "Doğru cevap: Doğadaki olaylar belli bir sıra içinde gerçekleşir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Bulutlar küçücük su damlacıklarından oluşur. Damlacıklar birleşip ağırlaşınca yağmur olarak yere düşer.\n\nParçanın konusu nedir?",
+  "c": "Yağmurun nasıl oluştuğu",
+  "w": [
+   "Yağmurlu günlerde hangi ayakkabıların giyileceği",
+   "Şemsiye yapımı",
+   "Uçak yolculuğu"
+  ],
+  "d": "Doğru cevap: Yağmurun nasıl oluştuğu",
+  "tur": "konu"
+ },
+ {
+  "q": "Bulutlar küçücük su damlacıklarından oluşur. Damlacıklar birleşip ağırlaşınca yağmur olarak yere düşer.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Damlanın Gökyüzü Yolculuğu",
+  "w": [
+   "Şemsiyecinin Dükkânındaki Kalabalık Sabah",
+   "Kuru Toprak",
+   "Gece Gökyüzü"
+  ],
+  "d": "Doğru cevap: Damlanın Gökyüzü Yolculuğu",
+  "tur": "başlık"
+ },
+ {
+  "q": "Bulutlar küçücük su damlacıklarından oluşur. Damlacıklar birleşip ağırlaşınca yağmur olarak yere düşer.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ağırlaşan damlacıklar yeryüzüne düşer.",
+  "w": [
+   "Yağmur damlaları yerden havaya doğru fırlayarak bulutlardan uzaklaşır.",
+   "Bulutta su yoktur.",
+   "Damlalar hiç birleşmez."
+  ],
+  "d": "Doğru cevap: Ağırlaşan damlacıklar yeryüzüne düşer.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Zehra ninesinden kilim dokumayı öğrendi. Ninesi “Bu desenleri ben de annemden öğrendim.” dedi. Zehra ilk küçük kilimini duvarına astı.\n\nParçanın ana fikri nedir?",
+  "c": "Kültürel beceriler kuşaktan kuşağa aktarılır.",
+  "w": [
+   "El sanatlarını yalnızca çok yaşlı insanlar öğrenip uygulayabilir.",
+   "Kilim satılmaz.",
+   "Desenler önemsizdir."
+  ],
+  "d": "Doğru cevap: Kültürel beceriler kuşaktan kuşağa aktarılır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Zehra ninesinden kilim dokumayı öğrendi. Ninesi “Bu desenleri ben de annemden öğrendim.” dedi. Zehra ilk küçük kilimini duvarına astı.\n\nParçanın konusu nedir?",
+  "c": "Kilim dokuma geleneğinin öğrenilmesi",
+  "w": [
+   "Evlerin duvarlarına hangi renk boyanın yakışacağı",
+   "Halı temizliği",
+   "Koyun besleme"
+  ],
+  "d": "Doğru cevap: Kilim dokuma geleneğinin öğrenilmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Zehra ninesinden kilim dokumayı öğrendi. Ninesi “Bu desenleri ben de annemden öğrendim.” dedi. Zehra ilk küçük kilimini duvarına astı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "İlmek İlmek Miras",
+  "w": [
+   "Duvarda Asılı Duran Eski Saatin Arızası",
+   "Yün Pazarı",
+   "Boş Oda"
+  ],
+  "d": "Doğru cevap: İlmek İlmek Miras",
+  "tur": "başlık"
+ },
+ {
+  "q": "Zehra ninesinden kilim dokumayı öğrendi. Ninesi “Bu desenleri ben de annemden öğrendim.” dedi. Zehra ilk küçük kilimini duvarına astı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Zehra’nın ailesinde dokuma bilinmektedir.",
+  "w": [
+   "Zehra kilim dokumayı hiç kimseden yardım almadan kendi kendine keşfetmiştir.",
+   "Ninesi dokuma bilmez.",
+   "Zehra vazgeçmiştir."
+  ],
+  "d": "Doğru cevap: Zehra’nın ailesinde dokuma bilinmektedir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Yunuslar birbirleriyle ıslığa benzer sesler çıkararak anlaşır. Sürü hâlinde yaşar, yaralanan arkadaşlarını yalnız bırakmazlar.\n\nParçanın ana fikri nedir?",
+  "c": "Dayanışma yalnızca insanlara özgü değildir.",
+  "w": [
+   "Denizde yaşayan canlıların birbirleriyle anlaşması mümkün değildir.",
+   "Yunuslar yalnızdır.",
+   "Ses suda yayılmaz."
+  ],
+  "d": "Doğru cevap: Dayanışma yalnızca insanlara özgü değildir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Yunuslar birbirleriyle ıslığa benzer sesler çıkararak anlaşır. Sürü hâlinde yaşar, yaralanan arkadaşlarını yalnız bırakmazlar.\n\nParçanın konusu nedir?",
+  "c": "Yunusların iletişimi ve dayanışması",
+  "w": [
+   "Balık lokantalarında en çok tercih edilen yemekler",
+   "Yüzme yarışı",
+   "Deniz tuzu"
+  ],
+  "d": "Doğru cevap: Yunusların iletişimi ve dayanışması",
+  "tur": "konu"
+ },
+ {
+  "q": "Yunuslar birbirleriyle ıslığa benzer sesler çıkararak anlaşır. Sürü hâlinde yaşar, yaralanan arkadaşlarını yalnız bırakmazlar.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Denizin Konuşkan Dostları",
+  "w": [
+   "Balıkçı Ağlarını Onarmanın Eski Yolları",
+   "Sessiz Göl",
+   "Kumdan Kale"
+  ],
+  "d": "Doğru cevap: Denizin Konuşkan Dostları",
+  "tur": "başlık"
+ },
+ {
+  "q": "Yunuslar birbirleriyle ıslığa benzer sesler çıkararak anlaşır. Sürü hâlinde yaşar, yaralanan arkadaşlarını yalnız bırakmazlar.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Yunuslar sesle haberleşebilir.",
+  "w": [
+   "Yunuslar sürüden ayrılan arkadaşlarıyla hiçbir biçimde ilgilenmeyen canlılardır.",
+   "Yunuslar karada yaşar.",
+   "Yunuslar hiç ses çıkarmaz."
+  ],
+  "d": "Doğru cevap: Yunuslar sesle haberleşebilir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Toprak ödevini hep son güne bırakırdı. Bu kez bir plan yapıp her gün bir bölüm yazdı. Teslim günü geldiğinde rahattı.\n\nParçanın ana fikri nedir?",
+  "c": "Planlı çalışmak telaşı önler.",
+  "w": [
+   "Ödevlerin tamamı teslim edileceği sabah hazırlanmaya başlanmalıdır.",
+   "Plan zaman kaybıdır.",
+   "Ödev yapılmamalıdır."
+  ],
+  "d": "Doğru cevap: Planlı çalışmak telaşı önler.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Toprak ödevini hep son güne bırakırdı. Bu kez bir plan yapıp her gün bir bölüm yazdı. Teslim günü geldiğinde rahattı.\n\nParçanın konusu nedir?",
+  "c": "Planlı çalışmanın sağladığı rahatlık",
+  "w": [
+   "Okul çantasında bulunması gereken araç gereçler",
+   "Saat çeşitleri",
+   "Sınıf seçimi"
+  ],
+  "d": "Doğru cevap: Planlı çalışmanın sağladığı rahatlık",
+  "tur": "konu"
+ },
+ {
+  "q": "Toprak ödevini hep son güne bırakırdı. Bu kez bir plan yapıp her gün bir bölüm yazdı. Teslim günü geldiğinde rahattı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Plan Yapınca Gelen Huzur",
+  "w": [
+   "Teneffüste Kaybolan Mavi Kapaklı Defter",
+   "Geç Kalan Servis",
+   "Boş Takvim"
+  ],
+  "d": "Doğru cevap: Plan Yapınca Gelen Huzur",
+  "tur": "başlık"
+ },
+ {
+  "q": "Toprak ödevini hep son güne bırakırdı. Bu kez bir plan yapıp her gün bir bölüm yazdı. Teslim günü geldiğinde rahattı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Toprak çalışma alışkanlığını değiştirmiştir.",
+  "w": [
+   "Toprak bu ödevi de her zamanki gibi son gecede aceleyle yazıp bitirmiştir.",
+   "Ödev teslim edilmemiştir.",
+   "Toprak telaşlanmıştır."
+  ],
+  "d": "Doğru cevap: Toprak çalışma alışkanlığını değiştirmiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Sinemanın olmadığı zamanlarda insanlar gölge oyunu izlerdi. Perde arkasındaki usta, Karagöz ile Hacivat’ı hem oynatır hem konuştururdu.\n\nParçanın ana fikri nedir?",
+  "c": "Geleneksel sanatlar ustalık ister.",
+  "w": [
+   "Sinema ortaya çıkmadan önce insanların hiçbir eğlencesi yoktu.",
+   "Gölge görülmez.",
+   "Perde gereksizdir."
+  ],
+  "d": "Doğru cevap: Geleneksel sanatlar ustalık ister.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Sinemanın olmadığı zamanlarda insanlar gölge oyunu izlerdi. Perde arkasındaki usta, Karagöz ile Hacivat’ı hem oynatır hem konuştururdu.\n\nParçanın konusu nedir?",
+  "c": "Gölge oyunu geleneği",
+  "w": [
+   "Sinema salonlarında uyulması gereken kuralların listesi",
+   "Perde dikimi",
+   "Işık faturası"
+  ],
+  "d": "Doğru cevap: Gölge oyunu geleneği",
+  "tur": "konu"
+ },
+ {
+  "q": "Sinemanın olmadığı zamanlarda insanlar gölge oyunu izlerdi. Perde arkasındaki usta, Karagöz ile Hacivat’ı hem oynatır hem konuştururdu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Perdedeki Usta Eller",
+  "w": [
+   "Akşam Vakti Uzayan Ağaç Gölgeleri",
+   "Yeni Film",
+   "Boş Salon"
+  ],
+  "d": "Doğru cevap: Perdedeki Usta Eller",
+  "tur": "başlık"
+ },
+ {
+  "q": "Sinemanın olmadığı zamanlarda insanlar gölge oyunu izlerdi. Perde arkasındaki usta, Karagöz ile Hacivat’ı hem oynatır hem konuştururdu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Gölge oyununda ustanın birden çok görevi vardır.",
+  "w": [
+   "Karagöz ile Hacivat perde önünde kendi başlarına yürüyüp konuşan gerçek insanlardır.",
+   "Usta yalnız seyreder.",
+   "Oyun sessizdir."
+  ],
+  "d": "Doğru cevap: Gölge oyununda ustanın birden çok görevi vardır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Güneş’in yeni gözlüğü vardı ve arkadaşlarının güleceğinden çekiniyordu. Sınıfta Mina “Sana çok yakışmış.” deyince omuzları dikleşti.\n\nParçanın ana fikri nedir?",
+  "c": "Güzel bir söz insana güven verebilir.",
+  "w": [
+   "Gözlük kullanan çocuklar arkadaşlarından mutlaka uzak durmalıdır.",
+   "Gözlük takılmaz.",
+   "Sözler etkisizdir."
+  ],
+  "d": "Doğru cevap: Güzel bir söz insana güven verebilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Güneş’in yeni gözlüğü vardı ve arkadaşlarının güleceğinden çekiniyordu. Sınıfta Mina “Sana çok yakışmış.” deyince omuzları dikleşti.\n\nParçanın konusu nedir?",
+  "c": "Bir iltifatın özgüvene etkisi",
+  "w": [
+   "Gözlük camlarının fabrikada hangi yöntemle kesildiği",
+   "Göz rengi",
+   "Sınıf mevcudu"
+  ],
+  "d": "Doğru cevap: Bir iltifatın özgüvene etkisi",
+  "tur": "konu"
+ },
+ {
+  "q": "Güneş’in yeni gözlüğü vardı ve arkadaşlarının güleceğinden çekiniyordu. Sınıfta Mina “Sana çok yakışmış.” deyince omuzları dikleşti.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Bir Cümlelik Cesaret",
+  "w": [
+   "Gözlükçü Vitrinindeki Renkli Çerçeveler",
+   "Kayıp Kılıf",
+   "Sessiz Sıra"
+  ],
+  "d": "Doğru cevap: Bir Cümlelik Cesaret",
+  "tur": "başlık"
+ },
+ {
+  "q": "Güneş’in yeni gözlüğü vardı ve arkadaşlarının güleceğinden çekiniyordu. Sınıfta Mina “Sana çok yakışmış.” deyince omuzları dikleşti.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Güneş’in çekingenliği azalmıştır.",
+  "w": [
+   "Mina’nın sözünden sonra Güneş gözlüğünü bir daha hiç takmamaya karar vermiştir.",
+   "Mina gülmüştür.",
+   "Güneş ağlamıştır."
+  ],
+  "d": "Doğru cevap: Güneş’in çekingenliği azalmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kuzey, fasulyesinin birini pencere önüne, diğerini dolaba koydu. İkisini de suladı. Bir hafta sonra ışık alan yeşermiş, dolaptaki sararmıştı.\n\nParçanın ana fikri nedir?",
+  "c": "Bitkilerin gelişmesi için ışık gerekir.",
+  "w": [
+   "Bir bitkiyi büyütmek için yalnızca bol su vermek her zaman yeterlidir.",
+   "Fasulye ekilmez.",
+   "Dolap topraktır."
+  ],
+  "d": "Doğru cevap: Bitkilerin gelişmesi için ışık gerekir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Kuzey, fasulyesinin birini pencere önüne, diğerini dolaba koydu. İkisini de suladı. Bir hafta sonra ışık alan yeşermiş, dolaptaki sararmıştı.\n\nParçanın konusu nedir?",
+  "c": "Işığın bitkiye etkisini gösteren deney",
+  "w": [
+   "Evdeki dolapların düzenli tutulması için yapılabilecekler",
+   "Yemek pişirme",
+   "Pencere temizliği"
+  ],
+  "d": "Doğru cevap: Işığın bitkiye etkisini gösteren deney",
+  "tur": "konu"
+ },
+ {
+  "q": "Kuzey, fasulyesinin birini pencere önüne, diğerini dolaba koydu. İkisini de suladı. Bir hafta sonra ışık alan yeşermiş, dolaptaki sararmıştı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Işığı Arayan Fasulye",
+  "w": [
+   "Mutfak Dolabında Unutulan Eski Kavanozlar",
+   "Pazar Sepeti",
+   "Kırık Cam"
+  ],
+  "d": "Doğru cevap: Işığı Arayan Fasulye",
+  "tur": "başlık"
+ },
+ {
+  "q": "Kuzey, fasulyesinin birini pencere önüne, diğerini dolaba koydu. İkisini de suladı. Bir hafta sonra ışık alan yeşermiş, dolaptaki sararmıştı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Kuzey iki bitkiyi karşılaştırmıştır.",
+  "w": [
+   "Kuzey dolaptaki fasulyeye hiç su vermediği için sararmasını beklemiştir.",
+   "İkisi de yeşermiştir.",
+   "Deney bir gün sürmüştür."
+  ],
+  "d": "Doğru cevap: Kuzey iki bitkiyi karşılaştırmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Azra konuşurken arkadaşının sözünü sık sık kesiyordu. Bir gün kendi sözü kesilince nasıl hissettiğini anladı ve dinlemeye özen gösterdi.\n\nParçanın ana fikri nedir?",
+  "c": "Kendimizi başkasının yerine koymalıyız.",
+  "w": [
+   "Konuşmak isteyen kişi karşısındakinin bitirmesini beklememelidir.",
+   "Susmak yanlıştır.",
+   "Dinlemek zordur."
+  ],
+  "d": "Doğru cevap: Kendimizi başkasının yerine koymalıyız.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Azra konuşurken arkadaşının sözünü sık sık kesiyordu. Bir gün kendi sözü kesilince nasıl hissettiğini anladı ve dinlemeye özen gösterdi.\n\nParçanın konusu nedir?",
+  "c": "Dinlemenin önemini fark etme",
+  "w": [
+   "Sınıfta söz alırken kullanılan mikrofonun özellikleri",
+   "Şarkı söyleme",
+   "Telefon konuşması"
+  ],
+  "d": "Doğru cevap: Dinlemenin önemini fark etme",
+  "tur": "konu"
+ },
+ {
+  "q": "Azra konuşurken arkadaşının sözünü sık sık kesiyordu. Bir gün kendi sözü kesilince nasıl hissettiğini anladı ve dinlemeye özen gösterdi.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Önce Dinle",
+  "w": [
+   "Teneffüs Zilinden Sonra Boşalan Koridor",
+   "Yüksek Ses",
+   "Yeni Sınıf"
+  ],
+  "d": "Doğru cevap: Önce Dinle",
+  "tur": "başlık"
+ },
+ {
+  "q": "Azra konuşurken arkadaşının sözünü sık sık kesiyordu. Bir gün kendi sözü kesilince nasıl hissettiğini anladı ve dinlemeye özen gösterdi.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Azra davranışını düzeltmeye çalışmıştır.",
+  "w": [
+   "Azra sözü kesilince bundan sonra daha da çok araya girmeye karar vermiştir.",
+   "Azra küsmüştür.",
+   "Azra hiç konuşmaz."
+  ],
+  "d": "Doğru cevap: Azra davranışını düzeltmeye çalışmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kirpi tehlike sezince yuvarlanıp top gibi olur. Sırtındaki dikenler yumuşak karnını korur ve düşmanları uzaklaştırır.\n\nParçanın ana fikri nedir?",
+  "c": "Canlıların kendilerini koruma yolları vardır.",
+  "w": [
+   "Ormanda yaşayan bütün hayvanların sırtında sivri dikenler bulunur.",
+   "Kirpi saldırgandır.",
+   "Diken gereksizdir."
+  ],
+  "d": "Doğru cevap: Canlıların kendilerini koruma yolları vardır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Kirpi tehlike sezince yuvarlanıp top gibi olur. Sırtındaki dikenler yumuşak karnını korur ve düşmanları uzaklaştırır.\n\nParçanın konusu nedir?",
+  "c": "Kirpinin savunma yöntemi",
+  "w": [
+   "Bahçede kullanılan top çeşitlerinin özellikleri",
+   "Kaktüs yetiştirme",
+   "Kış uykusu"
+  ],
+  "d": "Doğru cevap: Kirpinin savunma yöntemi",
+  "tur": "konu"
+ },
+ {
+  "q": "Kirpi tehlike sezince yuvarlanıp top gibi olur. Sırtındaki dikenler yumuşak karnını korur ve düşmanları uzaklaştırır.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Dikenden Zırh",
+  "w": [
+   "Bahçıvanın Elindeki Keskin Budama Makası",
+   "Yumuşak Yastık",
+   "Orman Yolu"
+  ],
+  "d": "Doğru cevap: Dikenden Zırh",
+  "tur": "başlık"
+ },
+ {
+  "q": "Kirpi tehlike sezince yuvarlanıp top gibi olur. Sırtındaki dikenler yumuşak karnını korur ve düşmanları uzaklaştırır.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Kirpinin karnı sırtına göre korunmasızdır.",
+  "w": [
+   "Kirpi tehlikeyle karşılaşınca hızla ağaca tırmanıp dallarda saklanır.",
+   "Kirpi uçar.",
+   "Kirpinin dikeni yoktur."
+  ],
+  "d": "Doğru cevap: Kirpinin karnı sırtına göre korunmasızdır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Demir annesine sürpriz yapmak için erken kalktı. Sofrayı kurdu, zeytinleri dizdi. Annesi sofrayı görünce gözleri parladı.\n\nParçanın ana fikri nedir?",
+  "c": "Küçük bir emek sevdiklerimizi mutlu eder.",
+  "w": [
+   "Sevgiyi göstermenin tek yolu pahalı bir armağan satın almaktır.",
+   "Sofra kurulmaz.",
+   "Sürpriz üzücüdür."
+  ],
+  "d": "Doğru cevap: Küçük bir emek sevdiklerimizi mutlu eder.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Demir annesine sürpriz yapmak için erken kalktı. Sofrayı kurdu, zeytinleri dizdi. Annesi sofrayı görünce gözleri parladı.\n\nParçanın konusu nedir?",
+  "c": "Demir’in kahvaltı sürprizi",
+  "w": [
+   "Zeytin ağaçlarının hangi bölgelerde yetiştiği",
+   "Alışveriş listesi",
+   "Mutfak eşyaları"
+  ],
+  "d": "Doğru cevap: Demir’in kahvaltı sürprizi",
+  "tur": "konu"
+ },
+ {
+  "q": "Demir annesine sürpriz yapmak için erken kalktı. Sofrayı kurdu, zeytinleri dizdi. Annesi sofrayı görünce gözleri parladı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Sabah Sürprizi",
+  "w": [
+   "Zeytinyağı Fabrikasında Geçen Bir Gün",
+   "Boş Tabak",
+   "Geç Kalkış"
+  ],
+  "d": "Doğru cevap: Sabah Sürprizi",
+  "tur": "başlık"
+ },
+ {
+  "q": "Demir annesine sürpriz yapmak için erken kalktı. Sofrayı kurdu, zeytinleri dizdi. Annesi sofrayı görünce gözleri parladı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Demir annesini sevindirmiştir.",
+  "w": [
+   "Annesi sofrayı görünce kızmış ve her şeyi hemen toplamasını istemiştir.",
+   "Demir uyumuştur.",
+   "Sofra kurulmamıştır."
+  ],
+  "d": "Doğru cevap: Demir annesini sevindirmiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "İlk tekerlekler ağır tahtadandı. Zamanla daha hafif ve dayanıklı olanları yapıldı. Bugün bisikletten uçağa pek çok araçta tekerlek var.\n\nParçanın ana fikri nedir?",
+  "c": "Buluşlar zaman içinde geliştirilir.",
+  "w": [
+   "Eskiden yapılan araçların tamamı bugünkülerden daha hızlı gidiyordu.",
+   "Tekerlek ağırdır.",
+   "Uçak tahtadandır."
+  ],
+  "d": "Doğru cevap: Buluşlar zaman içinde geliştirilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "İlk tekerlekler ağır tahtadandı. Zamanla daha hafif ve dayanıklı olanları yapıldı. Bugün bisikletten uçağa pek çok araçta tekerlek var.\n\nParçanın konusu nedir?",
+  "c": "Tekerleğin zaman içindeki gelişimi",
+  "w": [
+   "Bisiklet sürerken takılması gereken koruyucular",
+   "Tahta oymacılığı",
+   "Hava alanları"
+  ],
+  "d": "Doğru cevap: Tekerleğin zaman içindeki gelişimi",
+  "tur": "konu"
+ },
+ {
+  "q": "İlk tekerlekler ağır tahtadandı. Zamanla daha hafif ve dayanıklı olanları yapıldı. Bugün bisikletten uçağa pek çok araçta tekerlek var.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Dönen Büyük Buluş",
+  "w": [
+   "Bisiklet Yarışında Verilen Kısa Mola",
+   "Eski Sandık",
+   "Yelkenli"
+  ],
+  "d": "Doğru cevap: Dönen Büyük Buluş",
+  "tur": "başlık"
+ },
+ {
+  "q": "İlk tekerlekler ağır tahtadandı. Zamanla daha hafif ve dayanıklı olanları yapıldı. Bugün bisikletten uçağa pek çok araçta tekerlek var.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Tekerlek birçok araçta kullanılır.",
+  "w": [
+   "Tekerlek ilk yapıldığı günden bugüne hiçbir değişikliğe uğramamıştır.",
+   "Tekerlek yenidir.",
+   "Bisiklet tekersizdir."
+  ],
+  "d": "Doğru cevap: Tekerlek birçok araçta kullanılır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Ceren’in köpeği hasta görünüyordu. Ceren ona rastgele ilaç vermedi, ailesiyle veterinere götürdü. Birkaç gün sonra köpek yine koşuyordu.\n\nParçanın ana fikri nedir?",
+  "c": "Sağlık sorunlarında uzmana başvurulmalıdır.",
+  "w": [
+   "Hasta bir hayvana evde bulunan herhangi bir ilaç hemen verilebilir.",
+   "Köpek koşmaz.",
+   "Veteriner gereksizdir."
+  ],
+  "d": "Doğru cevap: Sağlık sorunlarında uzmana başvurulmalıdır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Ceren’in köpeği hasta görünüyordu. Ceren ona rastgele ilaç vermedi, ailesiyle veterinere götürdü. Birkaç gün sonra köpek yine koşuyordu.\n\nParçanın konusu nedir?",
+  "c": "Hasta köpeğin tedavi ettirilmesi",
+  "w": [
+   "Köpek kulübesi yaparken kullanılacak malzemeler",
+   "Park gezisi",
+   "Mama fiyatları"
+  ],
+  "d": "Doğru cevap: Hasta köpeğin tedavi ettirilmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Ceren’in köpeği hasta görünüyordu. Ceren ona rastgele ilaç vermedi, ailesiyle veterinere götürdü. Birkaç gün sonra köpek yine koşuyordu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Yeniden Koşan Dost",
+  "w": [
+   "Mahalledeki Eski Kulübenin Boyanması",
+   "Boş Tasma",
+   "Kedi Evi"
+  ],
+  "d": "Doğru cevap: Yeniden Koşan Dost",
+  "tur": "başlık"
+ },
+ {
+  "q": "Ceren’in köpeği hasta görünüyordu. Ceren ona rastgele ilaç vermedi, ailesiyle veterinere götürdü. Birkaç gün sonra köpek yine koşuyordu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ceren bilinçli davranmıştır.",
+  "w": [
+   "Ceren köpeğinin hasta olduğunu fark etmesine rağmen hiçbir şey yapmamıştır.",
+   "Köpek iyileşmemiştir.",
+   "Ceren yalnız gitmiştir."
+  ],
+  "d": "Doğru cevap: Ceren bilinçli davranmıştır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Bal yapmak için binlerce arı birlikte çalışır. Kimi çiçekten öz toplar, kimi peteği örer, kimi kovanı korur.\n\nParçanın ana fikri nedir?",
+  "c": "İş bölümü ortak başarı sağlar.",
+  "w": [
+   "Kovandaki bütün işleri yalnızca tek bir arı baştan sona yapar.",
+   "Bal kendiliğinden olur.",
+   "Arılar uyur."
+  ],
+  "d": "Doğru cevap: İş bölümü ortak başarı sağlar.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Bal yapmak için binlerce arı birlikte çalışır. Kimi çiçekten öz toplar, kimi peteği örer, kimi kovanı korur.\n\nParçanın konusu nedir?",
+  "c": "Arıların kovandaki iş bölümü",
+  "w": [
+   "Balın kahvaltıda hangi yiyeceklerle sunulacağı",
+   "Çiçek satışı",
+   "Kovan boyama"
+  ],
+  "d": "Doğru cevap: Arıların kovandaki iş bölümü",
+  "tur": "konu"
+ },
+ {
+  "q": "Bal yapmak için binlerce arı birlikte çalışır. Kimi çiçekten öz toplar, kimi peteği örer, kimi kovanı korur.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Kovandaki Takım Çalışması",
+  "w": [
+   "Kahvaltı Masasındaki Boş Bal Kavanozu",
+   "Yalnız Arı",
+   "Kuru Çiçek"
+  ],
+  "d": "Doğru cevap: Kovandaki Takım Çalışması",
+  "tur": "başlık"
+ },
+ {
+  "q": "Bal yapmak için binlerce arı birlikte çalışır. Kimi çiçekten öz toplar, kimi peteği örer, kimi kovanı korur.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Arıların farklı görevleri vardır.",
+  "w": [
+   "Arılar kovanı korumak yerine hep birlikte yalnızca petek örmekle uğraşır.",
+   "Arılar çalışmaz.",
+   "Petek toplanır."
+  ],
+  "d": "Doğru cevap: Arıların farklı görevleri vardır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Rüzgâr bisiklete binmeyi öğrenirken defalarca sendeledi. Ablası arkadan tuttu, sonra yavaşça bıraktı. Rüzgâr tek başına ilerlediğini fark etti.\n\nParçanın ana fikri nedir?",
+  "c": "Destek ve denemeyle beceri kazanılır.",
+  "w": [
+   "Bisiklet sürmeyi öğrenmek isteyen kimse hiç yardım almamalıdır.",
+   "Düşen vazgeçmelidir.",
+   "Abla engel olur."
+  ],
+  "d": "Doğru cevap: Destek ve denemeyle beceri kazanılır.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Rüzgâr bisiklete binmeyi öğrenirken defalarca sendeledi. Ablası arkadan tuttu, sonra yavaşça bıraktı. Rüzgâr tek başına ilerlediğini fark etti.\n\nParçanın konusu nedir?",
+  "c": "Bisiklet sürmeyi öğrenme süreci",
+  "w": [
+   "Bisiklet lastiği patladığında gidilebilecek yerler",
+   "Trafik ışıkları",
+   "Yaz kampı"
+  ],
+  "d": "Doğru cevap: Bisiklet sürmeyi öğrenme süreci",
+  "tur": "konu"
+ },
+ {
+  "q": "Rüzgâr bisiklete binmeyi öğrenirken defalarca sendeledi. Ablası arkadan tuttu, sonra yavaşça bıraktı. Rüzgâr tek başına ilerlediğini fark etti.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "İlk Kez Tek Başına",
+  "w": [
+   "Tamircinin Önünde Bekleyen Eski Bisikletler",
+   "Boş Yol",
+   "Yeni Zil"
+  ],
+  "d": "Doğru cevap: İlk Kez Tek Başına",
+  "tur": "başlık"
+ },
+ {
+  "q": "Rüzgâr bisiklete binmeyi öğrenirken defalarca sendeledi. Ablası arkadan tuttu, sonra yavaşça bıraktı. Rüzgâr tek başına ilerlediğini fark etti.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ablası Rüzgâr’a yardımcı olmuştur.",
+  "w": [
+   "Ablası bisikleti bir an bile bırakmadığı için Rüzgâr tek başına hiç gidememiştir.",
+   "Rüzgâr vazgeçmiştir.",
+   "Ablası gülmüştür."
+  ],
+  "d": "Doğru cevap: Ablası Rüzgâr’a yardımcı olmuştur.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Kütüphanede herkes alçak sesle konuşur. Böylece okuyan ve ders çalışan kişiler rahatsız olmaz.\n\nParçanın ana fikri nedir?",
+  "c": "Ortak alanlarda başkalarını düşünmeliyiz.",
+  "w": [
+   "Bir yerde istediğimiz kadar gürültü yapmak herkesin hakkıdır.",
+   "Okumak yasaktır.",
+   "Ders çalışılmaz."
+  ],
+  "d": "Doğru cevap: Ortak alanlarda başkalarını düşünmeliyiz.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Kütüphanede herkes alçak sesle konuşur. Böylece okuyan ve ders çalışan kişiler rahatsız olmaz.\n\nParçanın konusu nedir?",
+  "c": "Kütüphanede uyulan sessizlik kuralı",
+  "w": [
+   "Kütüphane binasının hangi yıl yapıldığı",
+   "Kitap fiyatları",
+   "Konser hazırlığı"
+  ],
+  "d": "Doğru cevap: Kütüphanede uyulan sessizlik kuralı",
+  "tur": "konu"
+ },
+ {
+  "q": "Kütüphanede herkes alçak sesle konuşur. Böylece okuyan ve ders çalışan kişiler rahatsız olmaz.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Sessizliğin Saygısı",
+  "w": [
+   "Raftaki Kalın Ansiklopedinin Ağırlığı",
+   "Gürültülü Pazar",
+   "Boş Salon"
+  ],
+  "d": "Doğru cevap: Sessizliğin Saygısı",
+  "tur": "başlık"
+ },
+ {
+  "q": "Kütüphanede herkes alçak sesle konuşur. Böylece okuyan ve ders çalışan kişiler rahatsız olmaz.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Sessizlik çalışanların dikkatini korur.",
+  "w": [
+   "Kütüphaneye gelenler yüksek sesle şarkı söyleyerek ders çalışırlar.",
+   "Kütüphane boştur.",
+   "Kimse okumaz."
+  ],
+  "d": "Doğru cevap: Sessizlik çalışanların dikkatini korur.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Ilgın müzede taştan yapılmış eski aletler gördü. Rehber, insanların bunlarla yiyecek hazırladığını anlattı. Ilgın evdeki mutfak araçlarını düşününce şaşırdı.\n\nParçanın ana fikri nedir?",
+  "c": "Müzeler geçmişi tanımamıza yardım eder.",
+  "w": [
+   "Eskiyen bütün eşyalar saklanmadan hemen çöpe atılmalıdır.",
+   "Taş yumuşaktır.",
+   "Müze kapalıdır."
+  ],
+  "d": "Doğru cevap: Müzeler geçmişi tanımamıza yardım eder.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Ilgın müzede taştan yapılmış eski aletler gördü. Rehber, insanların bunlarla yiyecek hazırladığını anlattı. Ilgın evdeki mutfak araçlarını düşününce şaşırdı.\n\nParçanın konusu nedir?",
+  "c": "Müzede eski aletlerin tanınması",
+  "w": [
+   "Mutfak araçlarının satıldığı mağazaların yerleri",
+   "Taş boyama",
+   "Yemek yarışması"
+  ],
+  "d": "Doğru cevap: Müzede eski aletlerin tanınması",
+  "tur": "konu"
+ },
+ {
+  "q": "Ilgın müzede taştan yapılmış eski aletler gördü. Rehber, insanların bunlarla yiyecek hazırladığını anlattı. Ilgın evdeki mutfak araçlarını düşününce şaşırdı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Taşların Anlattığı Geçmiş",
+  "w": [
+   "Mutfak Rafında Duran Yeni Tencere",
+   "Boş Vitrin",
+   "Okul Bahçesi"
+  ],
+  "d": "Doğru cevap: Taşların Anlattığı Geçmiş",
+  "tur": "başlık"
+ },
+ {
+  "q": "Ilgın müzede taştan yapılmış eski aletler gördü. Rehber, insanların bunlarla yiyecek hazırladığını anlattı. Ilgın evdeki mutfak araçlarını düşününce şaşırdı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Eski aletler bugünkülerden farklıdır.",
+  "w": [
+   "Ilgın müzedeki aletlerin evindekilerle tamamen aynı olduğunu görmüştür.",
+   "Rehber susmuştur.",
+   "Aletler plastiktir."
+  ],
+  "d": "Doğru cevap: Eski aletler bugünkülerden farklıdır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Atlas yağmurlu günde sıkılmamak için eski bir koliden kukla sahnesi yaptı. Çoraplarından kuklalar hazırlayıp kardeşine gösteri sundu.\n\nParçanın ana fikri nedir?",
+  "c": "Hayal gücü sıradan eşyaları değerlendirir.",
+  "w": [
+   "Eğlenmek için mutlaka pahalı ve yeni bir oyuncak gerekir.",
+   "Koli atılmalıdır.",
+   "Yağmur eğlencelidir."
+  ],
+  "d": "Doğru cevap: Hayal gücü sıradan eşyaları değerlendirir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Atlas yağmurlu günde sıkılmamak için eski bir koliden kukla sahnesi yaptı. Çoraplarından kuklalar hazırlayıp kardeşine gösteri sundu.\n\nParçanın konusu nedir?",
+  "c": "Evdeki eşyalarla kukla gösterisi",
+  "w": [
+   "Yağmurlu havalarda araç kullanırken dikkat edilecekler",
+   "Çorap örme",
+   "Kargo gönderme"
+  ],
+  "d": "Doğru cevap: Evdeki eşyalarla kukla gösterisi",
+  "tur": "konu"
+ },
+ {
+  "q": "Atlas yağmurlu günde sıkılmamak için eski bir koliden kukla sahnesi yaptı. Çoraplarından kuklalar hazırlayıp kardeşine gösteri sundu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Koliden Doğan Sahne",
+  "w": [
+   "Kapının Önünde Islanan Eski Şemsiye",
+   "Kayıp Çorap",
+   "Güneşli Park"
+  ],
+  "d": "Doğru cevap: Koliden Doğan Sahne",
+  "tur": "başlık"
+ },
+ {
+  "q": "Atlas yağmurlu günde sıkılmamak için eski bir koliden kukla sahnesi yaptı. Çoraplarından kuklalar hazırlayıp kardeşine gösteri sundu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Atlas yaratıcı bir çocuktur.",
+  "w": [
+   "Atlas yağmur dinene kadar pencerenin önünde hiçbir şey yapmadan beklemiştir.",
+   "Atlas uyumuştur.",
+   "Kardeşi yoktur."
+  ],
+  "d": "Doğru cevap: Atlas yaratıcı bir çocuktur.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Orman yangınlarının bir kısmı söndürülmeden bırakılan ateşten çıkar. Piknikten ayrılırken ateşi suyla söndürüp kontrol etmek gerekir.\n\nParçanın ana fikri nedir?",
+  "c": "Küçük bir dikkatsizlik büyük zarar verebilir.",
+  "w": [
+   "Ormanda yakılan ateş zamanla kendiliğinden söneceği için bırakılabilir.",
+   "Piknik yasaktır.",
+   "Su yakıcıdır."
+  ],
+  "d": "Doğru cevap: Küçük bir dikkatsizlik büyük zarar verebilir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Orman yangınlarının bir kısmı söndürülmeden bırakılan ateşten çıkar. Piknikten ayrılırken ateşi suyla söndürüp kontrol etmek gerekir.\n\nParçanın konusu nedir?",
+  "c": "Piknik ateşinin doğru söndürülmesi",
+  "w": [
+   "Piknikte hazırlanabilecek yiyeceklerin listesi",
+   "Kamp çadırı",
+   "Odun satışı"
+  ],
+  "d": "Doğru cevap: Piknik ateşinin doğru söndürülmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Orman yangınlarının bir kısmı söndürülmeden bırakılan ateşten çıkar. Piknikten ayrılırken ateşi suyla söndürüp kontrol etmek gerekir.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Sönmeden Ayrılma",
+  "w": [
+   "Piknik Sepetini Hazırlamanın Püf Noktaları",
+   "Yaz Yağmuru",
+   "Yeşil Çimen"
+  ],
+  "d": "Doğru cevap: Sönmeden Ayrılma",
+  "tur": "başlık"
+ },
+ {
+  "q": "Orman yangınlarının bir kısmı söndürülmeden bırakılan ateşten çıkar. Piknikten ayrılırken ateşi suyla söndürüp kontrol etmek gerekir.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Ateş kontrol edilmeden bırakılmamalıdır.",
+  "w": [
+   "Yanan ateşin üzerine kuru yaprak atmak onu güvenle söndürmeye yeter.",
+   "Ateş zararsızdır.",
+   "Orman yanmaz."
+  ],
+  "d": "Doğru cevap: Ateş kontrol edilmeden bırakılmamalıdır.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Mira sınıf başkanlığı seçimini kaybetti. Kazanan arkadaşını kutladı ve “Panoyu birlikte hazırlayabiliriz.” dedi.\n\nParçanın ana fikri nedir?",
+  "c": "Sonucu olgunlukla karşılamak erdemdir.",
+  "w": [
+   "Seçimi kaybeden kişi sınıftaki bütün çalışmalardan uzak durmalıdır.",
+   "Seçim yapılmaz.",
+   "Kutlamak yanlıştır."
+  ],
+  "d": "Doğru cevap: Sonucu olgunlukla karşılamak erdemdir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Mira sınıf başkanlığı seçimini kaybetti. Kazanan arkadaşını kutladı ve “Panoyu birlikte hazırlayabiliriz.” dedi.\n\nParçanın konusu nedir?",
+  "c": "Seçim sonrası olgun bir davranış",
+  "w": [
+   "Sınıf panosunda kullanılacak kâğıtların renkleri",
+   "Oy sandığı yapımı",
+   "Okul gezisi"
+  ],
+  "d": "Doğru cevap: Seçim sonrası olgun bir davranış",
+  "tur": "konu"
+ },
+ {
+  "q": "Mira sınıf başkanlığı seçimini kaybetti. Kazanan arkadaşını kutladı ve “Panoyu birlikte hazırlayabiliriz.” dedi.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Kaybederken Kazanmak",
+  "w": [
+   "Sınıf Panosundan Düşen Renkli Raptiye",
+   "Boş Sandık",
+   "Ders Zili"
+  ],
+  "d": "Doğru cevap: Kaybederken Kazanmak",
+  "tur": "başlık"
+ },
+ {
+  "q": "Mira sınıf başkanlığı seçimini kaybetti. Kazanan arkadaşını kutladı ve “Panoyu birlikte hazırlayabiliriz.” dedi.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Mira yardım etmeye isteklidir.",
+  "w": [
+   "Mira sonucu duyunca arkadaşına küsmüş ve onunla konuşmayı tamamen kesmiştir.",
+   "Mira kazanmıştır.",
+   "Seçim olmamıştır."
+  ],
+  "d": "Doğru cevap: Mira yardım etmeye isteklidir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Balıklar solungaçlarıyla suda çözünmüş oksijeni alır. Kirli suda oksijen azalınca yaşamaları zorlaşır.\n\nParçanın ana fikri nedir?",
+  "c": "Suların temizliği canlılar için önemlidir.",
+  "w": [
+   "Balıklar en kirli sularda bile hiç etkilenmeden yaşamayı sürdürebilir.",
+   "Balık uçar.",
+   "Su gereksizdir."
+  ],
+  "d": "Doğru cevap: Suların temizliği canlılar için önemlidir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Balıklar solungaçlarıyla suda çözünmüş oksijeni alır. Kirli suda oksijen azalınca yaşamaları zorlaşır.\n\nParçanın konusu nedir?",
+  "c": "Su kirliliğinin balıklara etkisi",
+  "w": [
+   "Akvaryum süslemek için kullanılan taş çeşitleri",
+   "Balık tutma",
+   "Yüzme dersi"
+  ],
+  "d": "Doğru cevap: Su kirliliğinin balıklara etkisi",
+  "tur": "konu"
+ },
+ {
+  "q": "Balıklar solungaçlarıyla suda çözünmüş oksijeni alır. Kirli suda oksijen azalınca yaşamaları zorlaşır.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Temiz Su, Canlı Balık",
+  "w": [
+   "Balıkçı Dükkânında Sabah Temizliği Telaşı",
+   "Boş Kova",
+   "Kum Tepesi"
+  ],
+  "d": "Doğru cevap: Temiz Su, Canlı Balık",
+  "tur": "başlık"
+ },
+ {
+  "q": "Balıklar solungaçlarıyla suda çözünmüş oksijeni alır. Kirli suda oksijen azalınca yaşamaları zorlaşır.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Kirlilik sudaki yaşamı olumsuz etkiler.",
+  "w": [
+   "Balıkların suda soluyabilmesi için oksijene hiçbir ihtiyacı bulunmaz.",
+   "Kirli su yararlıdır.",
+   "Balık ciğerlidir."
+  ],
+  "d": "Doğru cevap: Kirlilik sudaki yaşamı olumsuz etkiler.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Çınar ödünç aldığı topu patlattı. Saklamadı; arkadaşına olanı anlattı ve harçlığıyla yenisini aldı.\n\nParçanın ana fikri nedir?",
+  "c": "Verdiğimiz zararı dürüstçe gidermeliyiz.",
+  "w": [
+   "Ödünç alınan bir eşya bozulursa bunu sahibinden gizlemek en doğrusudur.",
+   "Top alınmaz.",
+   "Harçlık saklanır."
+  ],
+  "d": "Doğru cevap: Verdiğimiz zararı dürüstçe gidermeliyiz.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Çınar ödünç aldığı topu patlattı. Saklamadı; arkadaşına olanı anlattı ve harçlığıyla yenisini aldı.\n\nParçanın konusu nedir?",
+  "c": "Zarar gören topun telafi edilmesi",
+  "w": [
+   "Spor mağazasında satılan topların boyutları",
+   "Maç kuralları",
+   "Para sayma"
+  ],
+  "d": "Doğru cevap: Zarar gören topun telafi edilmesi",
+  "tur": "konu"
+ },
+ {
+  "q": "Çınar ödünç aldığı topu patlattı. Saklamadı; arkadaşına olanı anlattı ve harçlığıyla yenisini aldı.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Patlayan Top, Sağlam Dostluk",
+  "w": [
+   "Spor Salonundaki Potanın Yeniden Boyanması",
+   "Boş Saha",
+   "Yeni Forma"
+  ],
+  "d": "Doğru cevap: Patlayan Top, Sağlam Dostluk",
+  "tur": "başlık"
+ },
+ {
+  "q": "Çınar ödünç aldığı topu patlattı. Saklamadı; arkadaşına olanı anlattı ve harçlığıyla yenisini aldı.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Çınar sorumluluk sahibidir.",
+  "w": [
+   "Çınar topun patladığını kimse görmesin diye onu bahçeye saklamıştır.",
+   "Çınar yalan söylemiştir.",
+   "Top sağlamdır."
+  ],
+  "d": "Doğru cevap: Çınar sorumluluk sahibidir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Aynı masalı dinleyen iki kardeş farklı resimler çizdi. Biri kaleyi dağın tepesine, öteki deniz kıyısına koydu.\n\nParçanın ana fikri nedir?",
+  "c": "Herkesin hayal dünyası kendine özgüdür.",
+  "w": [
+   "Bir masalı dinleyen herkes aklında mutlaka aynı görüntüyü canlandırır.",
+   "Masal sıkıcıdır.",
+   "Resim zordur."
+  ],
+  "d": "Doğru cevap: Herkesin hayal dünyası kendine özgüdür.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Aynı masalı dinleyen iki kardeş farklı resimler çizdi. Biri kaleyi dağın tepesine, öteki deniz kıyısına koydu.\n\nParçanın konusu nedir?",
+  "c": "Aynı masalın farklı canlandırılması",
+  "w": [
+   "Kale gezilerinde giriş ücretlerinin belirlenmesi",
+   "Boya üretimi",
+   "Deniz tatili"
+  ],
+  "d": "Doğru cevap: Aynı masalın farklı canlandırılması",
+  "tur": "konu"
+ },
+ {
+  "q": "Aynı masalı dinleyen iki kardeş farklı resimler çizdi. Biri kaleyi dağın tepesine, öteki deniz kıyısına koydu.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Bir Masal, İki Dünya",
+  "w": [
+   "Dağ Yolunda Karşılaşılan Eski Bir Kale Kapısı",
+   "Boş Kâğıt",
+   "Kırık Kalem"
+  ],
+  "d": "Doğru cevap: Bir Masal, İki Dünya",
+  "tur": "başlık"
+ },
+ {
+  "q": "Aynı masalı dinleyen iki kardeş farklı resimler çizdi. Biri kaleyi dağın tepesine, öteki deniz kıyısına koydu.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Kardeşler masalı farklı hayal etmiştir.",
+  "w": [
+   "İki kardeş birbirinin kâğıdına bakarak tıpatıp aynı resmi çizmiştir.",
+   "Resim çizilmemiştir.",
+   "Kale yoktur."
+  ],
+  "d": "Doğru cevap: Kardeşler masalı farklı hayal etmiştir.",
+  "tur": "çıkarım"
+ },
+ {
+  "q": "Büyükanne Nermin, mahalledeki çocuklara her cuma masal anlatır. Çocuklar o günü iple çeker, evlerine yeni sözcüklerle döner.\n\nParçanın ana fikri nedir?",
+  "c": "Masal anlatımı çocukların dünyasını zenginleştirir.",
+  "w": [
+   "Masallar yalnızca uyumadan önce ve yalnız başına okunmalıdır.",
+   "Cuma tatildir.",
+   "Sözcük azalır."
+  ],
+  "d": "Doğru cevap: Masal anlatımı çocukların dünyasını zenginleştirir.",
+  "tur": "ana fikir"
+ },
+ {
+  "q": "Büyükanne Nermin, mahalledeki çocuklara her cuma masal anlatır. Çocuklar o günü iple çeker, evlerine yeni sözcüklerle döner.\n\nParçanın konusu nedir?",
+  "c": "Mahallede düzenlenen masal saati",
+  "w": [
+   "Cuma günleri kurulan pazarda satılan ürünler",
+   "Ev temizliği",
+   "Bayram hazırlığı"
+  ],
+  "d": "Doğru cevap: Mahallede düzenlenen masal saati",
+  "tur": "konu"
+ },
+ {
+  "q": "Büyükanne Nermin, mahalledeki çocuklara her cuma masal anlatır. Çocuklar o günü iple çeker, evlerine yeni sözcüklerle döner.\n\nParçaya en uygun başlık hangisidir?",
+  "c": "Cuma Masalları",
+  "w": [
+   "Nermin Hanım’ın Balkonundaki Saksı Çiçekleri",
+   "Sessiz Sokak",
+   "Eski Koltuk"
+  ],
+  "d": "Doğru cevap: Cuma Masalları",
+  "tur": "başlık"
+ },
+ {
+  "q": "Büyükanne Nermin, mahalledeki çocuklara her cuma masal anlatır. Çocuklar o günü iple çeker, evlerine yeni sözcüklerle döner.\n\nParçadan hangisi çıkarılabilir?",
+  "c": "Çocuklar masal saatini sevmektedir.",
+  "w": [
+   "Çocuklar masal dinlememek için cuma günleri evden hiç dışarı çıkmaz.",
+   "Masal anlatılmaz.",
+   "Nermin susar."
+  ],
+  "d": "Doğru cevap: Çocuklar masal saatini sevmektedir.",
+  "tur": "çıkarım"
+ }
+]

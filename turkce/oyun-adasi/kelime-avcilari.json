@@ -1,1 +1,2562 @@
-
+[
+ {
+  "q": "“cevap” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yanıt",
+  "w": [
+   "soru",
+   "ödev",
+   "not"
+  ],
+  "d": "“cevap” ile “yanıt” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“zor” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "güç",
+  "w": [
+   "basit",
+   "uzun",
+   "yeni"
+  ],
+  "d": "“zor” ile “güç” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“hediye” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "armağan",
+  "w": [
+   "kutu",
+   "süs",
+   "ödül"
+  ],
+  "d": "“hediye” ile “armağan” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“okul” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "mektep",
+  "w": [
+   "sınıf",
+   "ders",
+   "bahçe"
+  ],
+  "d": "“okul” ile “mektep” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“misafir” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "konuk",
+  "w": [
+   "komşu",
+   "akraba",
+   "yolcu"
+  ],
+  "d": "“misafir” ile “konuk” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kelime” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sözcük",
+  "w": [
+   "cümle",
+   "hece",
+   "harf"
+  ],
+  "d": "“kelime” ile “sözcük” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yaşlı” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "ihtiyar",
+  "w": [
+   "genç",
+   "yorgun",
+   "hasta"
+  ],
+  "d": "“yaşlı” ile “ihtiyar” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“siyah” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kara",
+  "w": [
+   "ak",
+   "koyu",
+   "gri"
+  ],
+  "d": "“siyah” ile “kara” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“hızlı” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "süratli",
+  "w": [
+   "yavaş",
+   "sessiz",
+   "dikkatli"
+  ],
+  "d": "“hızlı” ile “süratli” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“doktor” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "hekim",
+  "w": [
+   "hemşire",
+   "eczacı",
+   "hasta"
+  ],
+  "d": "“doktor” ile “hekim” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yıl” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sene",
+  "w": [
+   "ay",
+   "mevsim",
+   "hafta"
+  ],
+  "d": "“yıl” ile “sene” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“rüzgâr” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yel",
+  "w": [
+   "sel",
+   "bulut",
+   "yağmur"
+  ],
+  "d": "“rüzgâr” ile “yel” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“fakir” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yoksul",
+  "w": [
+   "zengin",
+   "cimri",
+   "tutumlu"
+  ],
+  "d": "“fakir” ile “yoksul” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“cesur” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yürekli",
+  "w": [
+   "ürkek",
+   "utangaç",
+   "sakin"
+  ],
+  "d": "“cesur” ile “yürekli” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“vazife” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "görev",
+  "w": [
+   "ödül",
+   "meslek",
+   "istek"
+  ],
+  "d": "“vazife” ile “görev” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“örnek” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "misal",
+  "w": [
+   "kural",
+   "konu",
+   "sonuç"
+  ],
+  "d": "“örnek” ile “misal” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“fikir” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "düşünce",
+  "w": [
+   "duygu",
+   "hayal",
+   "istek"
+  ],
+  "d": "“fikir” ile “düşünce” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“imkân” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "olanak",
+  "w": [
+   "engel",
+   "sınır",
+   "koşul"
+  ],
+  "d": "“imkân” ile “olanak” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kural” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kaide",
+  "w": [
+   "ceza",
+   "oyun",
+   "karar"
+  ],
+  "d": "“kural” ile “kaide” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“mutlu” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sevinçli",
+  "w": [
+   "üzgün",
+   "şaşkın",
+   "heyecanlı"
+  ],
+  "d": "“mutlu” ile “sevinçli” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yarış” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "müsabaka",
+  "w": [
+   "antrenman",
+   "kutlama",
+   "gösteri"
+  ],
+  "d": "“yarış” ile “müsabaka” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“galip” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yenen",
+  "w": [
+   "yenilen",
+   "hakem",
+   "seyirci"
+  ],
+  "d": "“galip” ile “yenen” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“neşe” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sevinç",
+  "w": [
+   "keder",
+   "öfke",
+   "merak"
+  ],
+  "d": "“neşe” ile “sevinç” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“tabiat” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "doğa",
+  "w": [
+   "çevre",
+   "orman",
+   "iklim"
+  ],
+  "d": "“tabiat” ile “doğa” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“galibiyet” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yenilgi",
+  "w": [
+   "başarı",
+   "zafer",
+   "ödül"
+  ],
+  "d": "“galibiyet” ile “yenilgi” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“cömert” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "cimri",
+  "w": [
+   "zengin",
+   "nazik",
+   "dürüst"
+  ],
+  "d": "“cömert” ile “cimri” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“geçmiş” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "gelecek",
+  "w": [
+   "tarih",
+   "dün",
+   "anı"
+  ],
+  "d": "“geçmiş” ile “gelecek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ucuz” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "pahalı",
+  "w": [
+   "bedava",
+   "indirimli",
+   "hesaplı"
+  ],
+  "d": "“ucuz” ile “pahalı” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kolay” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "zor",
+  "w": [
+   "basit",
+   "sade",
+   "rahat"
+  ],
+  "d": "“kolay” ile “zor” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“açık” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kapalı",
+  "w": [
+   "aydınlık",
+   "geniş",
+   "berrak"
+  ],
+  "d": "“açık” ile “kapalı” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ıslak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kuru",
+  "w": [
+   "nemli",
+   "serin",
+   "soğuk"
+  ],
+  "d": "“ıslak” ile “kuru” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dost” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "düşman",
+  "w": [
+   "arkadaş",
+   "komşu",
+   "yabancı"
+  ],
+  "d": "“dost” ile “düşman” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“başlamak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "bitirmek",
+  "w": [
+   "denemek",
+   "sürdürmek",
+   "beklemek"
+  ],
+  "d": "“başlamak” ile “bitirmek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ağlamak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "gülmek",
+  "w": [
+   "üzülmek",
+   "susmak",
+   "bağırmak"
+  ],
+  "d": "“ağlamak” ile “gülmek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ileri” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "geri",
+  "w": [
+   "yukarı",
+   "öte",
+   "karşı"
+  ],
+  "d": "“ileri” ile “geri” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“taze” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "bayat",
+  "w": [
+   "yeni",
+   "sıcak",
+   "ham"
+  ],
+  "d": "“taze” ile “bayat” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“cesur” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "korkak",
+  "w": [
+   "güçlü",
+   "atik",
+   "kararlı"
+  ],
+  "d": "“cesur” ile “korkak” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kalabalık” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "tenha",
+  "w": [
+   "gürültülü",
+   "büyük",
+   "dar"
+  ],
+  "d": "“kalabalık” ile “tenha” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“erken” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "geç",
+  "w": [
+   "hemen",
+   "önce",
+   "şimdi"
+  ],
+  "d": "“erken” ile “geç” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dolu” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "boş",
+  "w": [
+   "ağır",
+   "yarım",
+   "derin"
+  ],
+  "d": "“dolu” ile “boş” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kazanmak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kaybetmek",
+  "w": [
+   "yarışmak",
+   "oynamak",
+   "katılmak"
+  ],
+  "d": "“kazanmak” ile “kaybetmek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“iyimser” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kötümser",
+  "w": [
+   "neşeli",
+   "sabırlı",
+   "ciddi"
+  ],
+  "d": "“iyimser” ile “kötümser” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“artmak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "azalmak",
+  "w": [
+   "çoğalmak",
+   "büyümek",
+   "yükselmek"
+  ],
+  "d": "“artmak” ile “azalmak” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sık” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "seyrek",
+  "w": [
+   "ince",
+   "kısa",
+   "gür"
+  ],
+  "d": "“sık” ile “seyrek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“almak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "vermek",
+  "w": [
+   "tutmak",
+   "istemek",
+   "toplamak"
+  ],
+  "d": "“almak” ile “vermek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“uzak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yakın",
+  "w": [
+   "ırak",
+   "öte",
+   "ayrı"
+  ],
+  "d": "“uzak” ile “yakın” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yumuşak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "sert",
+  "w": [
+   "pürüzlü",
+   "ağır",
+   "kalın"
+  ],
+  "d": "“yumuşak” ile “sert” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“övmek” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yermek",
+  "w": [
+   "beğenmek",
+   "alkışlamak",
+   "kutlamak"
+  ],
+  "d": "“övmek” ile “yermek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“al” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kırmızı",
+  "w": [
+   "katre",
+   "istenç",
+   "konuk"
+  ],
+  "d": "“al” ile “kırmızı” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ak” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "beyaz",
+  "w": [
+   "şeref",
+   "sual",
+   "suç"
+  ],
+  "d": "“ak” ile “beyaz” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“acele” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "ivedi",
+  "w": [
+   "yurt",
+   "konuk",
+   "fazilet"
+  ],
+  "d": "“acele” ile “ivedi” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ad” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "isim",
+  "w": [
+   "kampüs",
+   "hatıra",
+   "yurt"
+  ],
+  "d": "“ad” ile “isim” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“anı” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "hatıra",
+  "w": [
+   "merasim",
+   "seher",
+   "enteresan"
+  ],
+  "d": "“anı” ile “hatıra” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ant” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yemin",
+  "w": [
+   "fazilet",
+   "yüzyıl",
+   "lisan"
+  ],
+  "d": "“ant” ile “yemin” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“araç” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "vasıta",
+  "w": [
+   "savaş",
+   "hikâye",
+   "cümle"
+  ],
+  "d": "“araç” ile “vasıta” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“asır” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yüzyıl",
+  "w": [
+   "enteresan",
+   "hür",
+   "metot"
+  ],
+  "d": "“asır” ile “yüzyıl” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ayakkabı” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "pabuç",
+  "w": [
+   "emir",
+   "mana",
+   "enteresan"
+  ],
+  "d": "“ayakkabı” ile “pabuç” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“baş” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kafa",
+  "w": [
+   "beyaz",
+   "sezon",
+   "komik"
+  ],
+  "d": "“baş” ile “kafa” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“bayrak” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sancak",
+  "w": [
+   "imtihan",
+   "şehir",
+   "aşama"
+  ],
+  "d": "“bayrak” ile “sancak” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“bellek” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "hafıza",
+  "w": [
+   "düş",
+   "nehir",
+   "lisan"
+  ],
+  "d": "“bellek” ile “hafıza” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“biçim” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "şekil",
+  "w": [
+   "kıstas",
+   "netice",
+   "kafa"
+  ],
+  "d": "“biçim” ile “şekil” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“bilgin” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "âlim",
+  "w": [
+   "küs",
+   "katre",
+   "talih"
+  ],
+  "d": "“bilgin” ile “âlim” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“buyruk” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "emir",
+  "w": [
+   "deva",
+   "kırmızı",
+   "müşahede"
+  ],
+  "d": "“buyruk” ile “emir” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“cenk” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "savaş",
+  "w": [
+   "seher",
+   "komik",
+   "mısra"
+  ],
+  "d": "“cenk” ile “savaş” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“çağrı” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "davet",
+  "w": [
+   "mısra",
+   "değer",
+   "ulus"
+  ],
+  "d": "“çağrı” ile “davet” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“çare” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "deva",
+  "w": [
+   "elbise",
+   "metot",
+   "ek"
+  ],
+  "d": "“çare” ile “deva” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dargın” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "küs",
+  "w": [
+   "tecrübe",
+   "müşahede",
+   "aşama"
+  ],
+  "d": "“dargın” ile “küs” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“deprem” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "zelzele",
+  "w": [
+   "suç",
+   "elbise",
+   "nehir"
+  ],
+  "d": "“deprem” ile “zelzele” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“devlet” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "hükûmet",
+  "w": [
+   "mesken",
+   "ivedi",
+   "şair"
+  ],
+  "d": "“devlet” ile “hükûmet” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dil” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "lisan",
+  "w": [
+   "çehre",
+   "mısra",
+   "küs"
+  ],
+  "d": "“dil” ile “lisan” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dize” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "mısra",
+  "w": [
+   "yürek",
+   "pabuç",
+   "öğüt"
+  ],
+  "d": "“dize” ile “mısra” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“eser” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yapıt",
+  "w": [
+   "mesken",
+   "doğa",
+   "müşabih"
+  ],
+  "d": "“eser” ile “yapıt” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“evre” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "aşama",
+  "w": [
+   "çevik",
+   "kırmızı",
+   "affetmek"
+  ],
+  "d": "“evre” ile “aşama” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“gereç” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "malzeme",
+  "w": [
+   "ek",
+   "giriş",
+   "vasıf"
+  ],
+  "d": "“gereç” ile “malzeme” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“giysi” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "elbise",
+  "w": [
+   "pabuç",
+   "şüphe",
+   "şeref"
+  ],
+  "d": "“giysi” ile “elbise” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“gözlem” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "müşahede",
+  "w": [
+   "doğa",
+   "şüphe",
+   "medeniyet"
+  ],
+  "d": "“gözlem” ile “müşahede” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“gülünç” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "komik",
+  "w": [
+   "konvoy",
+   "ulus",
+   "yapıt"
+  ],
+  "d": "“gülünç” ile “komik” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“güz” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sonbahar",
+  "w": [
+   "medeniyet",
+   "cümle",
+   "giriş"
+  ],
+  "d": "“güz” ile “sonbahar” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“hekim” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "tabip",
+  "w": [
+   "mısra",
+   "yüzyıl",
+   "istenç"
+  ],
+  "d": "“hekim” ile “tabip” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ileti” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "mesaj",
+  "w": [
+   "ivedi",
+   "kuşak",
+   "şeref"
+  ],
+  "d": "“ileti” ile “mesaj” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ilginç” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "enteresan",
+  "w": [
+   "destek",
+   "müdafaa",
+   "ivedi"
+  ],
+  "d": "“ilginç” ile “enteresan” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“irade” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "istenç",
+  "w": [
+   "utku",
+   "yıl",
+   "çehre"
+  ],
+  "d": "“irade” ile “istenç” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kalp” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yürek",
+  "w": [
+   "şair",
+   "hür",
+   "hediye"
+  ],
+  "d": "“kalp” ile “yürek” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kanıt” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "delil",
+  "w": [
+   "yurt",
+   "beyaz",
+   "şahit"
+  ],
+  "d": "“kanıt” ile “delil” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kent” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "şehir",
+  "w": [
+   "yemin",
+   "giriş",
+   "yapıt"
+  ],
+  "d": "“kent” ile “şehir” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kılavuz” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "rehber",
+  "w": [
+   "katre",
+   "malzeme",
+   "savaş"
+  ],
+  "d": "“kılavuz” ile “rehber” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kıymet” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "değer",
+  "w": [
+   "imkân",
+   "mesaj",
+   "doğa"
+  ],
+  "d": "“kıymet” ile “değer” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“konut” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "mesken",
+  "w": [
+   "merasim",
+   "vaka",
+   "kanun"
+  ],
+  "d": "“konut” ile “mesken” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kuşku” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "şüphe",
+  "w": [
+   "şeref",
+   "kampüs",
+   "enteresan"
+  ],
+  "d": "“kuşku” ile “şüphe” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“millet” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "ulus",
+  "w": [
+   "seher",
+   "merasim",
+   "âlim"
+  ],
+  "d": "“millet” ile “ulus” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“model” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "örnek",
+  "w": [
+   "çevik",
+   "kuşak",
+   "seher"
+  ],
+  "d": "“model” ile “örnek” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“nasihat” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "öğüt",
+  "w": [
+   "netice",
+   "hikâye",
+   "rehber"
+  ],
+  "d": "“nasihat” ile “öğüt” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“nitelik” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "vasıf",
+  "w": [
+   "hatıra",
+   "lügat",
+   "hafıza"
+  ],
+  "d": "“nitelik” ile “vasıf” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“olay” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "vaka",
+  "w": [
+   "elbise",
+   "öğüt",
+   "kanun"
+  ],
+  "d": "“olay” ile “vaka” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“onur” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "şeref",
+  "w": [
+   "tez",
+   "şair",
+   "küs"
+  ],
+  "d": "“onur” ile “şeref” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ozan” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "şair",
+  "w": [
+   "öğüt",
+   "delil",
+   "konvoy"
+  ],
+  "d": "“ozan” ile “şair” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“öykü” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "hikâye",
+  "w": [
+   "metot",
+   "hafıza",
+   "mesken"
+  ],
+  "d": "“öykü” ile “hikâye” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“özgür” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "hür",
+  "w": [
+   "bilim",
+   "şüphe",
+   "mesken"
+  ],
+  "d": "“özgür” ile “hür” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ırmak” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "nehir",
+  "w": [
+   "mısra",
+   "netice",
+   "sancak"
+  ],
+  "d": "“ırmak” ile “nehir” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sağlık” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sıhhat",
+  "w": [
+   "tecrübe",
+   "zelzele",
+   "önder"
+  ],
+  "d": "“sağlık” ile “sıhhat” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“savunma” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "müdafaa",
+  "w": [
+   "suç",
+   "mesken",
+   "medeniyet"
+  ],
+  "d": "“savunma” ile “müdafaa” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sınav” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "imtihan",
+  "w": [
+   "hükûmet",
+   "önder",
+   "vasıta"
+  ],
+  "d": "“sınav” ile “imtihan” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sima” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "çehre",
+  "w": [
+   "sancak",
+   "affetmek",
+   "kayıp"
+  ],
+  "d": "“sima” ile “çehre” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sorun” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "mesele",
+  "w": [
+   "sıhhat",
+   "hatıra",
+   "tabip"
+  ],
+  "d": "“sorun” ile “mesele” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sözlük” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "lügat",
+  "w": [
+   "konuk",
+   "affetmek",
+   "vasıf"
+  ],
+  "d": "“sözlük” ile “lügat” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“şans” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "talih",
+  "w": [
+   "onarım",
+   "enteresan",
+   "kaygı"
+  ],
+  "d": "“şans” ile “talih” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“tanık” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "şahit",
+  "w": [
+   "fazilet",
+   "imtihan",
+   "küs"
+  ],
+  "d": "“tanık” ile “şahit” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“tasa” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kaygı",
+  "w": [
+   "yüzyıl",
+   "ahbap",
+   "hatıra"
+  ],
+  "d": "“tasa” ile “kaygı” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“tören” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "merasim",
+  "w": [
+   "netice",
+   "zengin",
+   "örnek"
+  ],
+  "d": "“tören” ile “merasim” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“tümce” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "cümle",
+  "w": [
+   "yurt",
+   "elbise",
+   "davet"
+  ],
+  "d": "“tümce” ile “cümle” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“uygarlık” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "medeniyet",
+  "w": [
+   "sezon",
+   "gaye",
+   "davet"
+  ],
+  "d": "“uygarlık” ile “medeniyet” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ulu” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yüce",
+  "w": [
+   "tecrübe",
+   "yıl",
+   "müdafaa"
+  ],
+  "d": "“ulu” ile “yüce” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“varlıklı” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "zengin",
+  "w": [
+   "âlim",
+   "lisan",
+   "mesele"
+  ],
+  "d": "“varlıklı” ile “zengin” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yanıt” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "karşılık",
+  "w": [
+   "şair",
+   "zelzele",
+   "yüzyıl"
+  ],
+  "d": "“yanıt” ile “karşılık” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yasa” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kanun",
+  "w": [
+   "destek",
+   "imtihan",
+   "rehber"
+  ],
+  "d": "“yasa” ile “kanun” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yazar” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "müellif",
+  "w": [
+   "küs",
+   "şahit",
+   "katre"
+  ],
+  "d": "“yazar” ile “müellif” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yerleşke” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kampüs",
+  "w": [
+   "vakit",
+   "lisan",
+   "kanun"
+  ],
+  "d": "“yerleşke” ile “kampüs” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yitik” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kayıp",
+  "w": [
+   "şahit",
+   "medeniyet",
+   "suç"
+  ],
+  "d": "“yitik” ile “kayıp” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yöntem” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "metot",
+  "w": [
+   "sezon",
+   "şüphe",
+   "cümle"
+  ],
+  "d": "“yöntem” ile “metot” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“zafer” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "utku",
+  "w": [
+   "delil",
+   "rehber",
+   "merasim"
+  ],
+  "d": "“zafer” ile “utku” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“amaç” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "gaye",
+  "w": [
+   "hikâye",
+   "onarım",
+   "kampüs"
+  ],
+  "d": "“amaç” ile “gaye” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“anlam” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "mana",
+  "w": [
+   "mısra",
+   "tecrübe",
+   "yüce"
+  ],
+  "d": "“anlam” ile “mana” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“atik” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "çevik",
+  "w": [
+   "öğüt",
+   "yapıt",
+   "hafıza"
+  ],
+  "d": "“atik” ile “çevik” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“bağışlamak” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "affetmek",
+  "w": [
+   "medeniyet",
+   "yürek",
+   "karşılık"
+  ],
+  "d": "“bağışlamak” ile “affetmek” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“benzer” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "müşabih",
+  "w": [
+   "yıl",
+   "metot",
+   "zengin"
+  ],
+  "d": "“benzer” ile “müşabih” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“çabuk” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "tez",
+  "w": [
+   "şeref",
+   "pabuç",
+   "yıl"
+  ],
+  "d": "“çabuk” ile “tez” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“damla” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "katre",
+  "w": [
+   "sual",
+   "seher",
+   "vaka"
+  ],
+  "d": "“damla” ile “katre” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“deneyim” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "tecrübe",
+  "w": [
+   "suç",
+   "hediye",
+   "kâinat"
+  ],
+  "d": "“deneyim” ile “tecrübe” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dost” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "ahbap",
+  "w": [
+   "hatıra",
+   "kıstas",
+   "mesken"
+  ],
+  "d": "“dost” ile “ahbap” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“edebiyat” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yazın",
+  "w": [
+   "şeref",
+   "utku",
+   "giriş"
+  ],
+  "d": "“edebiyat” ile “yazın” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“erdem” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "fazilet",
+  "w": [
+   "kuvvet",
+   "delil",
+   "esas"
+  ],
+  "d": "“erdem” ile “fazilet” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“evren” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kâinat",
+  "w": [
+   "medeniyet",
+   "istenç",
+   "düş"
+  ],
+  "d": "“evren” ile “kâinat” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“güç” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kuvvet",
+  "w": [
+   "suç",
+   "basit",
+   "rehber"
+  ],
+  "d": "“güç” ile “kuvvet” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ilave” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "ek",
+  "w": [
+   "öğüt",
+   "yazın",
+   "mısra"
+  ],
+  "d": "“ilave” ile “ek” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ilim” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "bilim",
+  "w": [
+   "mana",
+   "vakit",
+   "beyaz"
+  ],
+  "d": "“ilim” ile “bilim” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kabahat” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "suç",
+  "w": [
+   "merasim",
+   "metot",
+   "seher"
+  ],
+  "d": "“kabahat” ile “suç” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kafile” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "konvoy",
+  "w": [
+   "enteresan",
+   "ulus",
+   "kâinat"
+  ],
+  "d": "“kafile” ile “konvoy” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kolay” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "basit",
+  "w": [
+   "doğa",
+   "zengin",
+   "ahbap"
+  ],
+  "d": "“kolay” ile “basit” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“lider” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "önder",
+  "w": [
+   "kuvvet",
+   "netice",
+   "vaka"
+  ],
+  "d": "“lider” ile “önder” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“mevsim” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sezon",
+  "w": [
+   "vasıf",
+   "delil",
+   "ahbap"
+  ],
+  "d": "“mevsim” ile “sezon” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“nesil” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kuşak",
+  "w": [
+   "vasıf",
+   "sezon",
+   "esas"
+  ],
+  "d": "“nesil” ile “kuşak” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ölçü” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "kıstas",
+  "w": [
+   "mısra",
+   "bilim",
+   "talih"
+  ],
+  "d": "“ölçü” ile “kıstas” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“rüya” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "düş",
+  "w": [
+   "şeref",
+   "örnek",
+   "kanun"
+  ],
+  "d": "“rüya” ile “düş” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sabah” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "seher",
+  "w": [
+   "küs",
+   "müellif",
+   "lisan"
+  ],
+  "d": "“sabah” ile “seher” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“soru” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "sual",
+  "w": [
+   "vakit",
+   "cümle",
+   "şehir"
+  ],
+  "d": "“soru” ile “sual” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sonuç” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "netice",
+  "w": [
+   "bilim",
+   "sancak",
+   "basit"
+  ],
+  "d": "“sonuç” ile “netice” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“şimdi” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "hâlen",
+  "w": [
+   "kâinat",
+   "önder",
+   "imtihan"
+  ],
+  "d": "“şimdi” ile “hâlen” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“tamir” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "onarım",
+  "w": [
+   "lisan",
+   "müşabih",
+   "düş"
+  ],
+  "d": "“tamir” ile “onarım” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“temel” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "esas",
+  "w": [
+   "mana",
+   "kanun",
+   "kâinat"
+  ],
+  "d": "“temel” ile “esas” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“vatan” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "yurt",
+  "w": [
+   "imtihan",
+   "değer",
+   "tez"
+  ],
+  "d": "“vatan” ile “yurt” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yardım” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "destek",
+  "w": [
+   "metot",
+   "düş",
+   "tecrübe"
+  ],
+  "d": "“yardım” ile “destek” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“zaman” kelimesinin yakın anlamlısı hangisidir?",
+  "c": "vakit",
+  "w": [
+   "yürek",
+   "basit",
+   "isim"
+  ],
+  "d": "“zaman” ile “vakit” yakın anlamlı kelimelerdir."
+ },
+ {
+  "q": "“aç” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "tok",
+  "w": [
+   "küçük",
+   "cahil",
+   "uzun"
+  ],
+  "d": "“aç” ile “tok” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“acemi” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "usta",
+  "w": [
+   "kuzey",
+   "kederli",
+   "soğuk"
+  ],
+  "d": "“acemi” ile “usta” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“acı” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "tatlı",
+  "w": [
+   "dolu",
+   "güzel",
+   "kış"
+  ],
+  "d": "“acı” ile “tatlı” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“alçak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yüksek",
+  "w": [
+   "sol",
+   "dolu",
+   "hareketli"
+  ],
+  "d": "“alçak” ile “yüksek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“alkış” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yuhalama",
+  "w": [
+   "zayıf",
+   "tatlı",
+   "yavaş"
+  ],
+  "d": "“alkış” ile “yuhalama” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ağır” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "hafif",
+  "w": [
+   "güzel",
+   "cahil",
+   "yüksek"
+  ],
+  "d": "“ağır” ile “hafif” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“aydınlık” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "karanlık",
+  "w": [
+   "cansız",
+   "doğu",
+   "savaş"
+  ],
+  "d": "“aydınlık” ile “karanlık” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“az” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "çok",
+  "w": [
+   "eğri",
+   "hayal",
+   "dolu"
+  ],
+  "d": "“az” ile “çok” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“barış” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "savaş",
+  "w": [
+   "yavaş",
+   "küçük",
+   "ince"
+  ],
+  "d": "“barış” ile “savaş” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“batı” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "doğu",
+  "w": [
+   "tatlı",
+   "çıkış",
+   "haksız"
+  ],
+  "d": "“batı” ile “doğu” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“bilgili” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "cahil",
+  "w": [
+   "kederli",
+   "yuhalama",
+   "uzun"
+  ],
+  "d": "“bilgili” ile “cahil” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“büyük” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "küçük",
+  "w": [
+   "cansız",
+   "zarar",
+   "tok"
+  ],
+  "d": "“büyük” ile “küçük” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“çalışkan” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "tembel",
+  "w": [
+   "yeni",
+   "ihtiyar",
+   "sıkılmak"
+  ],
+  "d": "“çalışkan” ile “tembel” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“çirkin” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "güzel",
+  "w": [
+   "dalgın",
+   "hatırlamak",
+   "çıkış"
+  ],
+  "d": "“çirkin” ile “güzel” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dar” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "geniş",
+  "w": [
+   "yermek",
+   "çok",
+   "tutumlu"
+  ],
+  "d": "“dar” ile “geniş” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“derin” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "sığ",
+  "w": [
+   "gülmek",
+   "ince",
+   "zarar"
+  ],
+  "d": "“derin” ile “sığ” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“dikkatli” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "dalgın",
+  "w": [
+   "hayal",
+   "tatlı",
+   "ince"
+  ],
+  "d": "“dikkatli” ile “dalgın” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“doğru” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yanlış",
+  "w": [
+   "kederli",
+   "düşman",
+   "karanlık"
+  ],
+  "d": "“doğru” ile “yanlış” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“düz” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "eğri",
+  "w": [
+   "dalgın",
+   "son",
+   "binmek"
+  ],
+  "d": "“düz” ile “eğri” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“eski” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yeni",
+  "w": [
+   "eğri",
+   "sıkılmak",
+   "uzun"
+  ],
+  "d": "“eski” ile “yeni” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“fayda” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "zarar",
+  "w": [
+   "dalgın",
+   "hayal",
+   "geç"
+  ],
+  "d": "“fayda” ile “zarar” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“gece” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "gündüz",
+  "w": [
+   "satmak",
+   "savaş",
+   "çıkış"
+  ],
+  "d": "“gece” ile “gündüz” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“genç” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "ihtiyar",
+  "w": [
+   "çıkış",
+   "satmak",
+   "temiz"
+  ],
+  "d": "“genç” ile “ihtiyar” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“giriş” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "çıkış",
+  "w": [
+   "soğuk",
+   "son",
+   "yeni"
+  ],
+  "d": "“giriş” ile “çıkış” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“gelmek” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "gitmek",
+  "w": [
+   "haksız",
+   "doğu",
+   "taze"
+  ],
+  "d": "“gelmek” ile “gitmek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“güney” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kuzey",
+  "w": [
+   "kaba",
+   "zarar",
+   "temiz"
+  ],
+  "d": "“güney” ile “kuzey” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“haklı” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "haksız",
+  "w": [
+   "yavaş",
+   "hayal",
+   "dolu"
+  ],
+  "d": "“haklı” ile “haksız” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“hızlı” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yavaş",
+  "w": [
+   "hayal",
+   "savaş",
+   "kaba"
+  ],
+  "d": "“hızlı” ile “yavaş” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“iç” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "dış",
+  "w": [
+   "hafif",
+   "geç",
+   "satmak"
+  ],
+  "d": "“iç” ile “dış” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“inmek” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "binmek",
+  "w": [
+   "cansız",
+   "yumuşak",
+   "tok"
+  ],
+  "d": "“inmek” ile “binmek” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“iyi” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kötü",
+  "w": [
+   "zarar",
+   "karanlık",
+   "düşman"
+  ],
+  "d": "“iyi” ile “kötü” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ilk” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "son",
+  "w": [
+   "temiz",
+   "yabancı",
+   "kederli"
+  ],
+  "d": "“ilk” ile “son” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kalın” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "ince",
+  "w": [
+   "kötü",
+   "doğu",
+   "düşman"
+  ],
+  "d": "“kalın” ile “ince” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kirli” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "temiz",
+  "w": [
+   "hareketli",
+   "alçalmak",
+   "cansız"
+  ],
+  "d": "“kirli” ile “temiz” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“kısa” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "uzun",
+  "w": [
+   "ince",
+   "zarar",
+   "çıkış"
+  ],
+  "d": "“kısa” ile “uzun” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“nazik” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kaba",
+  "w": [
+   "çıkış",
+   "tembel",
+   "yavaş"
+  ],
+  "d": "“nazik” ile “kaba” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“neşeli” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kederli",
+  "w": [
+   "dalgın",
+   "haksız",
+   "zayıf"
+  ],
+  "d": "“neşeli” ile “kederli” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sabit” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "hareketli",
+  "w": [
+   "zarar",
+   "hayal",
+   "hatırlamak"
+  ],
+  "d": "“sabit” ile “hareketli” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sıcak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "soğuk",
+  "w": [
+   "yabancı",
+   "taze",
+   "uzun"
+  ],
+  "d": "“sıcak” ile “soğuk” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“sağ” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "sol",
+  "w": [
+   "yanlış",
+   "yavaş",
+   "geniş"
+  ],
+  "d": "“sağ” ile “sol” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“savurgan” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "tutumlu",
+  "w": [
+   "ihtiyar",
+   "usta",
+   "düşman"
+  ],
+  "d": "“savurgan” ile “tutumlu” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“şişman” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "zayıf",
+  "w": [
+   "sıkılmak",
+   "yanlış",
+   "yavaş"
+  ],
+  "d": "“şişman” ile “zayıf” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“ön” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "arka",
+  "w": [
+   "kıt",
+   "dalgın",
+   "doğu"
+  ],
+  "d": "“ön” ile “arka” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“üst” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "alt",
+  "w": [
+   "haksız",
+   "usta",
+   "çok"
+  ],
+  "d": "“üst” ile “alt” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yaz” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kış",
+  "w": [
+   "soğuk",
+   "kaba",
+   "hayal"
+  ],
+  "d": "“yaz” ile “kış” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“açmak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kapamak",
+  "w": [
+   "satmak",
+   "gündüz",
+   "tok"
+  ],
+  "d": "“açmak” ile “kapamak” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“unutmak” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "hatırlamak",
+  "w": [
+   "haksız",
+   "kötü",
+   "son"
+  ],
+  "d": "“unutmak” ile “hatırlamak” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“yükselmek” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "alçalmak",
+  "w": [
+   "sığ",
+   "güzel",
+   "kıt"
+  ],
+  "d": "“yükselmek” ile “alçalmak” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“canlı” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "cansız",
+  "w": [
+   "haksız",
+   "uzak",
+   "tatlı"
+  ],
+  "d": "“canlı” ile “cansız” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“tanıdık” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "yabancı",
+  "w": [
+   "güzel",
+   "yavaş",
+   "sığ"
+  ],
+  "d": "“tanıdık” ile “yabancı” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“bol” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "kıt",
+  "w": [
+   "gülmek",
+   "doğu",
+   "zayıf"
+  ],
+  "d": "“bol” ile “kıt” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“gerçek” kelimesinin zıt anlamlısı hangisidir?",
+  "c": "hayal",
+  "w": [
+   "haksız",
+   "binmek",
+   "hareketli"
+  ],
+  "d": "“gerçek” ile “hayal” zıt anlamlı kelimelerdir."
+ },
+ {
+  "q": "“Ağır bir söz duydu.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "kırıcı",
+  "w": [
+   "ilgi çekici",
+   "kibirli",
+   "rehberlik etti"
+  ],
+  "d": "Cümlede “kırıcı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Sıcak bir gülümsemeyle karşıladı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "içten",
+  "w": [
+   "üstün",
+   "telaşlandı",
+   "öfkeli"
+  ],
+  "d": "Cümlede “içten” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Keskin zekâsıyla bulmacayı çözdü.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "üstün",
+  "w": [
+   "başarılı",
+   "utanmaz",
+   "ağır"
+  ],
+  "d": "Cümlede “üstün” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Soğuk davranınca üzüldüm.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "ilgisiz",
+  "w": [
+   "onurlu",
+   "çok sevinçli",
+   "öfkeli"
+  ],
+  "d": "Cümlede “ilgisiz” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Parlak bir fikir buldu.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "başarılı",
+  "w": [
+   "mutlu",
+   "araya girdi",
+   "anlamsız"
+  ],
+  "d": "Cümlede “başarılı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“İnce düşünceli bir çocuktur.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "nazik",
+  "w": [
+   "kendini adadı",
+   "öfkeli",
+   "kırıcı"
+  ],
+  "d": "Cümlede “nazik” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Tatlı dille anlattı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "hoş",
+  "w": [
+   "zorbalık",
+   "cesur",
+   "deneyimsiz"
+  ],
+  "d": "Cümlede “hoş” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Boş sözlere inanma.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "anlamsız",
+  "w": [
+   "dürüst",
+   "mutlu",
+   "utanmaz"
+  ],
+  "d": "Cümlede “anlamsız” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Derin bir uykuya daldı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "ağır",
+  "w": [
+   "başarılı",
+   "gür",
+   "çok heyecanlı"
+  ],
+  "d": "Cümlede “ağır” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Yüksek sesle okudu.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "gür",
+  "w": [
+   "ağır",
+   "kırıcı",
+   "zorbalık"
+  ],
+  "d": "Cümlede “gür” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Kara haber tez yayıldı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "üzücü",
+  "w": [
+   "zorbalık",
+   "utanmaz",
+   "acımasız"
+  ],
+  "d": "Cümlede “üzücü” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Pişkin pişkin güldü.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "utanmaz",
+  "w": [
+   "sır saklayan",
+   "samimiyetsiz",
+   "araya girdi"
+  ],
+  "d": "Cümlede “utanmaz” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Açık sözlü biridir.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "dürüst",
+  "w": [
+   "zorbalık",
+   "utanmaz",
+   "samimiyetsiz"
+  ],
+  "d": "Cümlede “dürüst” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Kuru bir teşekkür etti.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "samimiyetsiz",
+  "w": [
+   "mutlu",
+   "sorgulamadan",
+   "içten"
+  ],
+  "d": "Cümlede “samimiyetsiz” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Kaba kuvvet çözüm değildir.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "zorbalık",
+  "w": [
+   "onurlu",
+   "cesur",
+   "üzücü"
+  ],
+  "d": "Cümlede “zorbalık” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Dar görüşlü davranma.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "anlayışsız",
+  "w": [
+   "gür",
+   "ilgi çekici",
+   "başarılı"
+  ],
+  "d": "Cümlede “anlayışsız” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Sert bir bakış attı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "öfkeli",
+  "w": [
+   "cömert",
+   "sorgulamadan",
+   "büyük istekle çalıştı"
+  ],
+  "d": "Cümlede “öfkeli” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Renkli bir kişiliği var.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "ilgi çekici",
+  "w": [
+   "çok çalıştı",
+   "kırıcı",
+   "büyük istekle çalıştı"
+  ],
+  "d": "Cümlede “ilgi çekici” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Toy bir oyuncu gibi davrandı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "deneyimsiz",
+  "w": [
+   "cömert",
+   "başarılı",
+   "sorgulamadan"
+  ],
+  "d": "Cümlede “deneyimsiz” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Taş kalpli davranmadı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "acımasız",
+  "w": [
+   "kibirli",
+   "sorgulamadan",
+   "çok sevinçli"
+  ],
+  "d": "Cümlede “acımasız” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Körü körüne inanma.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "sorgulamadan",
+  "w": [
+   "sır saklayan",
+   "utanmaz",
+   "çok sevinçli"
+  ],
+  "d": "Cümlede “sorgulamadan” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Ağzı sıkı bir arkadaştır.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "sır saklayan",
+  "w": [
+   "çok sevinçli",
+   "utanmaz",
+   "ilgisiz"
+  ],
+  "d": "Cümlede “sır saklayan” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Eli açık bir insandır.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "cömert",
+  "w": [
+   "öfkeli",
+   "içten",
+   "kibirli"
+  ],
+  "d": "Cümlede “cömert” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Burnu büyük davranıyor.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "kibirli",
+  "w": [
+   "haberdar",
+   "içten",
+   "kırgınlığı giderdi"
+  ],
+  "d": "Cümlede “kibirli” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Başı dik yürüdü.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "onurlu",
+  "w": [
+   "cesur",
+   "kibirli",
+   "mutlu"
+  ],
+  "d": "Cümlede “onurlu” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Yüzü gülüyordu.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "mutlu",
+  "w": [
+   "kırıcı",
+   "telaşlandı",
+   "üstün"
+  ],
+  "d": "Cümlede “mutlu” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Kulağı delik biridir.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "haberdar",
+  "w": [
+   "utanmaz",
+   "dürüst",
+   "anlamsız"
+  ],
+  "d": "Cümlede “haberdar” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Gözü pek bir denizcidir.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "cesur",
+  "w": [
+   "anlayışsız",
+   "telaşlandı",
+   "cömert"
+  ],
+  "d": "Cümlede “cesur” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Dili tutuldu.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "konuşamadı",
+  "w": [
+   "dinledi",
+   "cömert",
+   "rehberlik etti"
+  ],
+  "d": "Cümlede “konuşamadı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“İçi içine sığmıyordu.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "çok heyecanlı",
+  "w": [
+   "öfkeli",
+   "kısaca baktı",
+   "hoş"
+  ],
+  "d": "Cümlede “çok heyecanlı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Eli ayağı dolaştı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "telaşlandı",
+  "w": [
+   "çok çalıştı",
+   "kibirli",
+   "deneyimsiz"
+  ],
+  "d": "Cümlede “telaşlandı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Ağzı kulaklarındaydı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "çok sevinçli",
+  "w": [
+   "üstün",
+   "konuşamadı",
+   "nazik"
+  ],
+  "d": "Cümlede “çok sevinçli” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Göz attı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "kısaca baktı",
+  "w": [
+   "samimiyetsiz",
+   "sır saklayan",
+   "dinledi"
+  ],
+  "d": "Cümlede “kısaca baktı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Kulak verdi.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "dinledi",
+  "w": [
+   "kibirli",
+   "gür",
+   "sır saklayan"
+  ],
+  "d": "Cümlede “dinledi” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Yol gösterdi.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "rehberlik etti",
+  "w": [
+   "ilgi çekici",
+   "araya girdi",
+   "nazik"
+  ],
+  "d": "Cümlede “rehberlik etti” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Söz kesti.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "araya girdi",
+  "w": [
+   "acımasız",
+   "sorgulamadan",
+   "utanmaz"
+  ],
+  "d": "Cümlede “araya girdi” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Gönül aldı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "kırgınlığı giderdi",
+  "w": [
+   "nazik",
+   "gür",
+   "acımasız"
+  ],
+  "d": "Cümlede “kırgınlığı giderdi” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Baş koydu.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "kendini adadı",
+  "w": [
+   "telaşlandı",
+   "üzücü",
+   "ilgisiz"
+  ],
+  "d": "Cümlede “kendini adadı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Ter döktü.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "çok çalıştı",
+  "w": [
+   "nazik",
+   "rehberlik etti",
+   "mutlu"
+  ],
+  "d": "Cümlede “çok çalıştı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Dört elle sarıldı.” Bu cümledeki anlatım hangisine en yakındır?",
+  "c": "büyük istekle çalıştı",
+  "w": [
+   "üstün",
+   "anlayışsız",
+   "cömert"
+  ],
+  "d": "Cümlede “büyük istekle çalıştı” anlamı anlatılmaktadır."
+ },
+ {
+  "q": "“Pamuk gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "yumuşak",
+  "w": [
+   "sert",
+   "çalışkan",
+   "yavaş"
+  ],
+  "d": "“Pamuk gibi” denince akla “yumuşak” olma özelliği gelir."
+ },
+ {
+  "q": "“Buz gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "soğuk",
+  "w": [
+   "ağır",
+   "yumuşak",
+   "hızlı"
+  ],
+  "d": "“Buz gibi” denince akla “soğuk” olma özelliği gelir."
+ },
+ {
+  "q": "“Tüy gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "hafif",
+  "w": [
+   "çalışkan",
+   "kurnaz",
+   "tatlı"
+  ],
+  "d": "“Tüy gibi” denince akla “hafif” olma özelliği gelir."
+ },
+ {
+  "q": "“Kurşun gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "ağır",
+  "w": [
+   "hafif",
+   "hızlı",
+   "parlak"
+  ],
+  "d": "“Kurşun gibi” denince akla “ağır” olma özelliği gelir."
+ },
+ {
+  "q": "“Limon gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "ekşi",
+  "w": [
+   "parlak",
+   "kurnaz",
+   "soğuk"
+  ],
+  "d": "“Limon gibi” denince akla “ekşi” olma özelliği gelir."
+ },
+ {
+  "q": "“Bal gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "tatlı",
+  "w": [
+   "hafif",
+   "kurnaz",
+   "sert"
+  ],
+  "d": "“Bal gibi” denince akla “tatlı” olma özelliği gelir."
+ },
+ {
+  "q": "“Kaya gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "sert",
+  "w": [
+   "hafif",
+   "yumuşak",
+   "kurnaz"
+  ],
+  "d": "“Kaya gibi” denince akla “sert” olma özelliği gelir."
+ },
+ {
+  "q": "“Tilki gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "kurnaz",
+  "w": [
+   "ekşi",
+   "hafif",
+   "yavaş"
+  ],
+  "d": "“Tilki gibi” denince akla “kurnaz” olma özelliği gelir."
+ },
+ {
+  "q": "“Kaplumbağa gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "yavaş",
+  "w": [
+   "hızlı",
+   "hafif",
+   "çalışkan"
+  ],
+  "d": "“Kaplumbağa gibi” denince akla “yavaş” olma özelliği gelir."
+ },
+ {
+  "q": "“Karınca gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "çalışkan",
+  "w": [
+   "kurnaz",
+   "parlak",
+   "tatlı"
+  ],
+  "d": "“Karınca gibi” denince akla “çalışkan” olma özelliği gelir."
+ },
+ {
+  "q": "“Ok gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "hızlı",
+  "w": [
+   "kurnaz",
+   "ekşi",
+   "çalışkan"
+  ],
+  "d": "“Ok gibi” denince akla “hızlı” olma özelliği gelir."
+ },
+ {
+  "q": "“Ayna gibi” benzetmesinde genellikle hangi özellik anlatılır?",
+  "c": "parlak",
+  "w": [
+   "kurnaz",
+   "sert",
+   "hafif"
+  ],
+  "d": "“Ayna gibi” denince akla “parlak” olma özelliği gelir."
+ }
+]
