@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#7545bd">
 <title>Türkçe Maceraları | Öğrenme Maceraları</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 *{
  box-sizing:border-box;
@@ -425,6 +426,45 @@ body{
   transition:none!important;
  }
 }
+
+/* MACERA KARTLARI: yan yana ve dengeli */
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.games .game-card{flex-direction:column;text-align:center;gap:18px;padding:30px 24px}
+.games .game-content{display:flex;flex-direction:column;align-items:center;width:100%}
+.games .game-content p{flex:1}
+.games .game-bottom{width:100%}
+.games .play{width:100%}
+.games .ada{background:linear-gradient(160deg,#fff 0%,#effcff 55%,#fff6dc 100%)}
+.ada::before{background:#bfeaf7}.ada::after{background:#ffe6a8}
+.games .ada:hover{border-color:#bfeaf7}
+.ada .game-icon{background:linear-gradient(145deg,#c4f0fa,#ffeab5)}
+.ada .game-content h3{color:#0f6d8c}
+.ada .play{background:linear-gradient(90deg,#0f7f9f,#12806a)}
+@media(max-width:700px){.games{grid-template-columns:1fr;gap:18px}}
+
+/* CANLI ÇOCUK TEMASI */
+body{font-family:'Baloo 2',system-ui,sans-serif;color:#16305c;background:linear-gradient(180deg,#58bdf0 0,#a8e4ff 340px,#fff1b8 70%,#c8ee9a 100%)}
+.back{color:#16305c;box-shadow:0 5px 0 #16305c30}
+.hero{margin:18px 0 28px;padding:40px 15px 44px;border-radius:40px;border:5px solid #fff;background:radial-gradient(circle at 15% 25%,#ff8fc755,transparent 30%),radial-gradient(circle at 85% 70%,#33d6c855,transparent 35%),linear-gradient(135deg,#5b35b8,#8d3fc4 55%,#c9388a);box-shadow:0 10px 0 #16305c35}
+.hero h1{background:none;color:#fff;letter-spacing:0;text-shadow:0 5px 0 #3b1d7a}
+.hero p{color:#fff}
+.hero-label{background:#ffd53d;color:#3b2800}
+.hero-art{animation:float 3.5s ease-in-out infinite}
+.section-heading h2{color:#16305c;background:#fff;border-radius:30px;padding:6px 20px}
+.section-heading span{background:#ff6b4a;color:#3b0d00}
+.games .game-card{border:6px solid #fff;color:#fff;box-shadow:0 11px 0 #16305c40;background:linear-gradient(160deg,#7b3fd0,#c02f86)}
+.games .ada{background:linear-gradient(160deg,#0a76a8,#0d7d5c)}
+.games .game-card:hover{transform:translateY(-7px) rotate(-.7deg);border-color:#ffd53d}
+.games .game-card:active{transform:translateY(5px);box-shadow:0 4px 0 #16305c40}
+.game-card::before,.game-card::after,.ada::before,.ada::after{background:#fff;opacity:.14}
+.games .game-icon,.ada .game-icon{background:#fff;border-radius:50%;border:7px solid #ffd53d}
+.games .game-card:hover .game-icon{animation:float .8s ease-in-out 2}
+.games .game-content h3,.ada .game-content h3{color:#fff;text-shadow:0 3px 0 #00000035}
+.games .game-content p{color:#fff}
+.games .play,.ada .play,.games .game-card:hover .play{background:#ffd53d;color:#3b2800;font-size:1.15rem;box-shadow:0 6px 0 #a87a00}
+.footer{background:#fff;border:4px dashed #ffb400}
+a:focus-visible{outline:5px solid #ffd53d;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 
@@ -459,6 +499,8 @@ body{
  <span>KEŞFE HAZIR OL!</span>
 </div>
 
+<div class="games">
+
 <a class="game-card" href="deyimlerin-pesinde.html">
 
  <div class="game-icon">🧭</div>
@@ -482,6 +524,18 @@ body{
  </div>
 
 </a>
+
+<a class="game-card ada" href="turkce/oyun-adasi.html">
+ <div class="game-icon">🎲</div>
+ <div class="game-content">
+  <span class="tag">📚 1. TEMA: OYUN DÜNYASI</span>
+  <h3>Oyun Adası</h3>
+  <p>Kelime Avcıları, Paragraf Kaşifleri ve Noktalama Kahramanları seni bekliyor!</p>
+  <div class="game-bottom"><span class="play">Maceraya Başla <span>➜</span></span></div>
+ </div>
+</a>
+
+</div>
 
 <footer class="footer">
 
