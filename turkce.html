@@ -428,7 +428,7 @@ body{
 }
 
 /* MACERA KARTLARI: yan yana ve dengeli */
-.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
 .games .game-card{flex-direction:column;text-align:center;gap:18px;padding:30px 24px}
 .games .game-content{display:flex;flex-direction:column;align-items:center;width:100%}
 .games .game-content p{flex:1}
@@ -465,6 +465,7 @@ body{font-family:'Baloo 2',system-ui,sans-serif;color:#16305c;background:linear-
 .footer{background:#fff;border:4px dashed #ffb400}
 a:focus-visible{outline:5px solid #ffd53d;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.games .ata{background:linear-gradient(160deg,#c8202f,#8f1d4a)}
 </style>
 </head>
 
@@ -531,6 +532,16 @@ a:focus-visible{outline:5px solid #ffd53d;outline-offset:4px}
   <span class="tag">📚 1. TEMA: OYUN DÜNYASI</span>
   <h3>Oyun Adası</h3>
   <p>Kelime Avcıları, Paragraf Kaşifleri ve Noktalama Kahramanları seni bekliyor!</p>
+  <div class="game-bottom"><span class="play">Maceraya Başla <span>➜</span></span></div>
+ </div>
+</a>
+
+<a class="game-card ata" href="turkce/atamin-izinde.html">
+ <div class="game-icon">🇹🇷</div>
+ <div class="game-content">
+  <span class="tag">📚 2. TEMA: ATATÜRK’Ü TANIMAK</span>
+  <h3>Atamın İzinde</h3>
+  <p>Hikâye, anlam, şiir ve yazım oyunlarıyla iz sürmeye hazır mısın?</p>
   <div class="game-bottom"><span class="play">Maceraya Başla <span>➜</span></span></div>
  </div>
 </a>
