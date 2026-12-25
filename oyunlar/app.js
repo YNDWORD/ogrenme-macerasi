@@ -452,7 +452,7 @@ function puanTablosunuCiz() {
     govde.innerHTML += `
       <tr>
         <td>${madalya}</td>
-        <td><strong>${k.ad}</strong></td>
+        <td><strong>${String(k.ad).replace(/&/g, '&amp;').replace(/</g, '&lt;')}</strong></td>
         <td>${k.mod}</td>
         <td><strong>${k.puan}</strong></td>
       </tr>
