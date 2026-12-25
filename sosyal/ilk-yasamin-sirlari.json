@@ -1,446 +1,721 @@
 {
-  "name": "İlk Yaşamın Sırları",
-  "color": "green",
-  "questions": [
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Orta",
-      "q": "İlk insanlar yaşamlarını sürdürebilmek için en çok hangi faaliyetlerle uğraşmıştır?",
-      "options": ["Sanayi ve ticaret", "Avcılık ve toplayıcılık", "Bankacılık ve madencilik", "Deniz taşımacılığı ve turizm"],
-      "answer": 1,
-      "explanation": "İlk insanlar besin ihtiyaçlarını karşılamak için hayvanları avlamış, doğada yetişen bitkileri toplamıştır."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Orta",
-      "q": "Avcı-toplayıcı toplulukların sık sık yer değiştirmesinin temel nedeni nedir?",
-      "options": ["Yeni saraylar inşa etmek", "Yazılı kanunlar hazırlamak", "Besin kaynaklarını takip etmek", "Ticaret yollarını denetlemek"],
-      "answer": 2,
-      "explanation": "Av hayvanları ve yenilebilir bitkiler azaldığında insanlar yeni besin kaynakları bulmak için başka yerlere göç etmiştir."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Orta",
-      "q": "İlk insanların barınmak için kullandığı doğal yerlerden biri hangisidir?",
-      "options": ["Mağaralar", "Gökdelenler", "Taş saraylar", "Apartmanlar"],
-      "answer": 0,
-      "explanation": "Mağaralar insanlara yağmur, soğuk ve vahşi hayvanlara karşı korunma imkânı sağlamıştır."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Orta",
-      "q": "İnsanların tarım yapmaya başlaması yaşamlarında hangi önemli değişikliğe yol açmıştır?",
-      "options": ["Yazının hemen bulunmasına", "Bütün insanların denizci olmasına", "Avcılığın tamamen sona ermesine", "Yerleşik yaşamın yaygınlaşmasına"],
-      "answer": 3,
-      "explanation": "Ekinlerini yetiştirmek ve hasat etmek isteyen insanlar aynı bölgede daha uzun süre yaşamaya başlamıştır."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Orta",
-      "q": "Yerleşik yaşam ne anlama gelir?",
-      "options": ["Sürekli av peşinde dolaşmak", "Belirli bir yerde uzun süre yaşamak", "Yalnızca mağaralarda barınmak", "Her mevsim başka ülkeye gitmek"],
-      "answer": 1,
-      "explanation": "Yerleşik yaşam, insanların belirli bir yerde sürekli veya uzun süreli olarak yaşamlarını sürdürmesidir."
-    },
-    {
-      "topic": "Tarımın Başlaması",
-      "level": "Orta",
-      "q": "Tarımın başlamasıyla insanlar hangi işi yapmaya başlamıştır?",
-      "options": ["Bitki yetiştirmek", "Fabrika işletmek", "Matbaa kurmak", "Elektrik üretmek"],
-      "answer": 0,
-      "explanation": "İnsanlar doğada buldukları bitkileri yetiştirmeyi öğrenerek tarımsal üretime başlamıştır."
-    },
-    {
-      "topic": "Tarımın Başlaması",
-      "level": "Orta",
-      "q": "Aşağıdakilerden hangisi tarımın gelişmesine katkı sağlayan doğal unsurlardan biridir?",
-      "options": ["Yüksek binalar", "Yazılı belgeler", "Verimli topraklar", "Taş yollar"],
-      "answer": 2,
-      "explanation": "Verimli topraklar, bitkilerin yetişmesini kolaylaştırdığı için tarımın gelişmesinde önemlidir."
-    },
-    {
-      "topic": "Hayvanların Evcilleştirilmesi",
-      "level": "Orta",
-      "q": "Hayvanların evcilleştirilmesi insanlara aşağıdakilerden hangisini sağlamıştır?",
-      "options": ["Yalnızca süs eşyası üretmeyi", "Yazıyı kullanmayı", "Denizlerde yol almayı", "Et, süt ve yün gibi ürünlerden yararlanmayı"],
-      "answer": 3,
-      "explanation": "Evcilleştirilen hayvanlar insanlara besin, giysi yapımında kullanılan malzeme ve başka ihtiyaçlar için kaynak sağlamıştır."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Orta",
-      "q": "Çatalhöyük hangi özelliğiyle tanınan önemli bir tarih öncesi yerleşimidir?",
-      "options": ["Modern limanlarıyla", "Bitişik düzenli evleriyle", "Büyük demir fabrikalarıyla", "Yüksek gökdelenleriyle"],
-      "answer": 1,
-      "explanation": "Çatalhöyük'te evler birbirine bitişik biçimde yapılmış, bazı evlere çatılardaki açıklıklardan girilmiştir."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Orta",
-      "q": "Çayönü yerleşimi neden tarih açısından önemlidir?",
-      "options": ["Erken dönem yerleşik yaşam ve tarım hakkında bilgiler vermesi", "İlk buharlı trenin burada yapılması", "Roma İmparatorluğu'nun başkenti olması", "İlk matbaanın burada kurulması"],
-      "answer": 0,
-      "explanation": "Çayönü buluntuları, insanların yerleşik yaşama ve üretime geçiş süreçlerini anlamamıza yardımcı olur."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Orta",
-      "q": "Geçmişte yaşamış insanlardan kalan eşya, yapı ve kalıntıları inceleyen bilim dalı hangisidir?",
-      "options": ["Astronomi", "Meteoroloji", "Arkeoloji", "Botanik"],
-      "answer": 2,
-      "explanation": "Arkeoloji, geçmiş toplumları maddi kalıntılardan yararlanarak araştıran bilim dalıdır."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Orta",
-      "q": "Arkeolojik kazılarda bulunan çanak çömlek parçaları bize en çok hangi konuda bilgi verebilir?",
-      "options": ["Gelecekteki hava durumu", "Günümüzdeki nüfus sayısı", "Uzaydaki gezegenlerin sayısı", "Geçmiş insanların günlük yaşamı"],
-      "answer": 3,
-      "explanation": "Kap kacak gibi buluntular, geçmişte insanların beslenme ve günlük yaşam alışkanlıkları hakkında ipuçları verir."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Orta",
-      "q": "Geçmişte insanların yaşadığı yerleşimlerin zamanla üst üste birikmesiyle oluşan tepelere ne ad verilir?",
-      "options": ["Kanyon", "Höyük", "Delta", "Plato"],
-      "answer": 1,
-      "explanation": "Aynı yerde farklı dönemlerde kurulan yerleşimlerin kalıntıları zamanla üst üste birikerek höyükleri oluşturabilir."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Orta",
-      "q": "Hacılar yerleşimi hangi alandaki tarihî buluntularıyla tanınır?",
-      "options": ["Tarih öncesi yerleşim ve çanak çömlek kültürü", "Modern otomobil üretimi", "Orta Çağ deniz ticareti", "Sanayi Devrimi fabrikaları"],
-      "answer": 0,
-      "explanation": "Hacılar, Anadolu'nun tarih öncesi dönemlerini tanımamızı sağlayan önemli yerleşim alanlarından biridir."
-    },
-    {
-      "topic": "Geçmişi Anlamak",
-      "level": "Orta",
-      "q": "Bir kazıda bulunan tahıl taneleri geçmişteki insanlar hakkında hangi sonuca ulaşmamıza yardımcı olabilir?",
-      "options": ["Elektrik kullandıklarına", "Uçak yaptıklarına", "Tarım ve beslenme alışkanlıklarına", "Matbaa kurduklarına"],
-      "answer": 2,
-      "explanation": "Tahıl kalıntıları, insanların hangi bitkileri yetiştirdiği ve nasıl beslendiği konusunda bilgi verebilir."
-    },
-    {
-      "topic": "Yerleşik Yaşam",
-      "level": "Orta",
-      "q": "Yerleşik yaşama geçen insanların evler yapmasının temel nedeni nedir?",
-      "options": ["Sürekli göç etmek", "Ürünleri ve eşyaları yok etmek", "Yalnızca avlanmak", "Belirli bir yerde barınma ve yaşam ihtiyaçlarını karşılamak"],
-      "answer": 3,
-      "explanation": "Yerleşik yaşamla birlikte insanlar barınma, depolama ve günlük ihtiyaçları için kalıcı yapılar yapmıştır."
-    },
-    {
-      "topic": "Tarım ve Üretim",
-      "level": "Orta-Üst",
-      "q": "Tarım yapan bir topluluğun hasat ettiği ürünleri saklamak istemesinin en önemli nedeni nedir?",
-      "options": ["Ürünleri süs olarak kullanmak", "Gelecekteki ihtiyaçları için yiyecek biriktirmek", "Bütün ürünleri hemen tüketmek", "Ürünlerin yetişmesini engellemek"],
-      "answer": 1,
-      "explanation": "Ürünleri depolamak, insanların yiyeceklerini daha sonra da kullanabilmesini sağlamıştır."
-    },
-    {
-      "topic": "Yerleşik Yaşam",
-      "level": "Orta-Üst",
-      "q": "Tarımın gelişmesiyle birlikte nüfusun bazı bölgelerde artmasının temel nedeni hangisidir?",
-      "options": ["Besin üretiminin daha düzenli hâle gelmesi", "İnsanların hiç çalışmaması", "Av hayvanlarının tamamen yok olması", "Bütün insanların aynı mesleği yapması"],
-      "answer": 0,
-      "explanation": "Düzenli besin üretimi, insanların aynı bölgede daha uzun süre yaşamasını ve toplulukların büyümesini desteklemiştir."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Orta-Üst",
-      "q": "Çatalhöyük'te evlere çoğunlukla çatılardan girilmesi aşağıdakilerden hangisini düşündürür?",
-      "options": ["Evlerin çok katlı gökdelenler olduğunu", "İnsanların hiç kapı kullanmadığını", "Yerleşimin kendine özgü bir mimari düzeni olduğunu", "Bütün evlerin taşınabilir olduğunu"],
-      "answer": 2,
-      "explanation": "Çatalhöyük'ün bitişik ev düzeni ve çatıdan girişleri, kendine özgü bir yerleşim planına sahip olduğunu gösterir."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Orta-Üst",
-      "q": "Çatalhöyük'te duvar resimleri ve çeşitli süslemelerin bulunması hangi konuda bilgi sağlar?",
-      "options": ["Günümüzdeki ulaşım ağı", "Modern eğitim sistemi", "Elektrik üretimi", "İnançlar ve sanatsal faaliyetler"],
-      "answer": 3,
-      "explanation": "Duvar resimleri ve süslemeler, geçmiş insanların düşünceleri, inançları ve sanatsal anlatımları hakkında ipuçları sunar."
-    },
-    {
-      "topic": "Çayönü",
-      "level": "Orta-Üst",
-      "q": "Çayönü'nde bulunan bitki kalıntıları ve yerleşim izleri tarihçilere hangi konuda yardımcı olur?",
-      "options": ["Sanayi üretiminin başlangıcını belirlemeye", "Tarım ve yerleşik yaşama geçişi anlamaya", "Modern devletlerin sınırlarını çizmeye", "Uzay araştırmalarını incelemeye"],
-      "answer": 1,
-      "explanation": "Çayönü buluntuları, Anadolu'da üretici yaşamın ve yerleşik hayatın gelişimini anlamak için önemlidir."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Orta-Üst",
-      "q": "Avcı-toplayıcı bir toplulukta av hayvanlarının başka bir bölgeye gitmesi öncelikle hangi sonucu doğurabilir?",
-      "options": ["Topluluğun besin bulmak için yer değiştirmesi", "Topluluğun fabrika kurması", "Yazının kendiliğinden ortaya çıkması", "Tarım araçlarının hemen icat edilmesi"],
-      "answer": 0,
-      "explanation": "Av hayvanlarının azalması veya yer değiştirmesi, avcı-toplayıcı toplulukları yeni besin kaynakları aramaya yöneltebilir."
-    },
-    {
-      "topic": "Hayvanların Evcilleştirilmesi",
-      "level": "Orta-Üst",
-      "q": "Hayvanların evcilleştirilmesiyle insanların yaşamında hangi değişim yaşanmıştır?",
-      "options": ["Hayvanlarla bütün ilişkileri sona ermiştir", "İnsanlar tarımı bırakmıştır", "Hayvanlardan besin ve iş gücü gibi alanlarda yararlanmaya başlamışlardır", "Bütün topluluklar göçebe olmuştur"],
-      "answer": 2,
-      "explanation": "Evcilleştirilen hayvanlar, zamanla beslenme, taşımacılık ve üretim gibi farklı ihtiyaçlarda kullanılmıştır."
-    },
-    {
-      "topic": "Tarım ve Üretim",
-      "level": "Orta-Üst",
-      "q": "Bir yerleşimde tahıl depolarının bulunması aşağıdakilerden hangisine kanıt olabilir?",
-      "options": ["Topluluğun yalnızca avcılıkla geçindiğine", "İnsanların hiç ürün biriktirmediğine", "Yerleşimde yazının kullanıldığına kesin kanıt olduğuna", "Ürünlerin saklanması ve geleceğe yönelik planlama yapıldığına"],
-      "answer": 3,
-      "explanation": "Depolama alanları, insanların ürettikleri ürünleri koruyup daha sonra kullanmayı planladıklarını gösterebilir."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Orta-Üst",
-      "q": "Arkeologların kazı sırasında buluntuların yerini ve derinliğini dikkatle kaydetmesinin nedeni nedir?",
-      "options": ["Buluntuların değerini artırmak", "Buluntular arasındaki ilişkileri ve tarihî bağlamı korumak", "Kazıyı daha hızlı bitirmek için her şeyi karıştırmak", "Buluntuları birbirinden ayırmadan taşımak"],
-      "answer": 1,
-      "explanation": "Bir buluntunun nerede ve hangi tabakada bulunduğu, onun geçmişini yorumlamak için önemlidir."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Orta-Üst",
-      "q": "Bir arkeolojik kazıda farklı dönemlere ait yapı kalıntılarının üst üste bulunması neyi gösterir?",
-      "options": ["Aynı alanın farklı zamanlarda yeniden yerleşim yeri olarak kullanıldığını", "Bütün yapıların aynı gün yapıldığını", "Bölgede hiç insan yaşamadığını", "Yapıların tamamının günümüzde inşa edildiğini"],
-      "answer": 0,
-      "explanation": "Farklı tabakalardaki yapılar, aynı yerde farklı dönemlerde yaşamın devam ettiğini gösterebilir."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Orta-Üst",
-      "q": "Anadolu'daki erken yerleşimlerin incelenmesi dünya tarihi açısından neden önemlidir?",
-      "options": ["Günümüz ülkelerinin nüfusunu göstermesi", "Modern ulaşım araçlarını tanıtması", "İnsanların üretime ve yerleşik yaşama geçişi hakkında bilgi vermesi", "Sanayi Devrimi'nin tarihini açıklaması"],
-      "answer": 2,
-      "explanation": "Anadolu'daki erken yerleşimler, insanlık tarihindeki önemli yaşam biçimi değişimlerini anlamamıza katkı sağlar."
-    },
-    {
-      "topic": "Tarım ve Üretim",
-      "level": "Orta-Üst",
-      "q": "Tarım toplumlarında iş bölümünün gelişmesine aşağıdakilerden hangisi katkı sağlamıştır?",
-      "options": ["Herkesin sürekli göç etmesi", "Üretim ve depolama gibi farklı ihtiyaçların ortaya çıkması", "Yerleşimlerin tamamen terk edilmesi", "İnsanların hiçbir araç kullanmaması"],
-      "answer": 1,
-      "explanation": "Üretim, depolama, yapı yapımı ve diğer ihtiyaçlar farklı görevlerin ortaya çıkmasını desteklemiştir."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Orta-Üst",
-      "q": "Aşağıdakilerden hangisi göçebe yaşam ile yerleşik yaşam arasındaki farkı doğru açıklar?",
-      "options": ["Göçebeler yalnızca şehirlerde yaşar", "Yerleşik yaşayanlar hiç üretim yapmaz", "Her iki yaşam biçiminde de insanlar aynı yerde kalır", "Göçebeler sık yer değiştirirken yerleşikler belirli bir yerde uzun süre yaşar"],
-      "answer": 3,
-      "explanation": "Göçebe yaşamda insanlar çeşitli nedenlerle yer değiştirirken yerleşik yaşamda belirli bir yerde uzun süre kalırlar."
-    },
-    {
-      "topic": "Hacılar",
-      "level": "Orta-Üst",
-      "q": "Hacılar'da bulunan seramik kaplar ve ev kalıntıları hangi çıkarımı destekler?",
-      "options": ["İnsanların günlük yaşamda çeşitli eşyalar ürettiğini ve kullandığını", "Bölgede modern fabrikaların bulunduğunu", "Yerleşimde hiç konut yapılmadığını", "İnsanların yalnızca deniz ticaretiyle uğraştığını"],
-      "answer": 0,
-      "explanation": "Seramik kaplar ve konut kalıntıları, geçmişteki üretim ve günlük yaşam hakkında bilgi verir."
-    },
-    {
-      "topic": "Geçmişi Anlamak",
-      "level": "Orta-Üst",
-      "q": "Bir kazıda bulunan hayvan kemikleri, geçmişteki insanların yaşamı hakkında hangi bilgiyi sağlayabilir?",
-      "options": ["Kullandıkları yazı sistemini kesin olarak", "Gelecekteki nüfuslarını", "Beslenme biçimleri ve hayvanlarla ilişkilerini", "Bugünkü şehirlerin planını"],
-      "answer": 2,
-      "explanation": "Hayvan kemikleri, insanların hangi hayvanları tükettiği veya hangi hayvanlardan yararlandığı konusunda ipuçları verebilir."
-    },
-    {
-      "topic": "Tarımın Başlaması",
-      "level": "Orta-Üst",
-      "q": "Tarımın gelişmesiyle insanların doğal çevre üzerindeki etkisi nasıl değişmiştir?",
-      "options": ["İnsanlar çevreyle hiç etkileşim kurmamıştır", "İnsanlar yalnızca mağaralarda yaşamıştır", "Doğal kaynakları kullanmayı tamamen bırakmıştır", "Toprağı ekmiş, su kaynaklarından yararlanmış ve çevreyi yaşamlarına göre düzenlemiştir"],
-      "answer": 3,
-      "explanation": "Tarım yapan topluluklar toprağı işleyerek, suyu kullanarak ve alanları düzenleyerek çevreleriyle daha yoğun ilişki kurmuştur."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Orta-Üst",
-      "q": "Bir arkeolog, kazıda bulunan taş aletlerin biçimlerini ve üzerlerindeki izleri inceliyor. Bu incelemenin amacı ne olabilir?",
-      "options": ["Aletlerin hangi amaçlarla kullanıldığını anlamak", "Aletlerin bugünkü satış fiyatını belirlemek", "Bölgenin gelecekteki iklimini kesin olarak bilmek", "İnsanların konuştuğu dili tek başına belirlemek"],
-      "answer": 0,
-      "explanation": "Taş aletlerin biçimi ve kullanım izleri, geçmiş insanların hangi işleri yaptığını anlamaya yardımcı olur."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Orta-Üst",
-      "q": "Çayönü, Çatalhöyük ve Hacılar gibi yerleşimlerin ortak özelliği hangisidir?",
-      "options": ["Hepsinin günümüzde büyük şehir olması", "Hepsinin aynı dönemde kurulmuş olması", "Anadolu'nun tarih öncesi dönemlerini aydınlatmaları", "Hepsinde yazılı kanunların bulunması"],
-      "answer": 2,
-      "explanation": "Bu yerleşimler, Anadolu'da tarih öncesi dönemlerdeki yaşam ve toplumsal değişimler hakkında bilgi verir."
-    },
-    {
-      "topic": "Tarım ve Üretim",
-      "level": "Orta-Üst",
-      "q": "Tarım yapan insanların mevsimleri ve yağışları takip etmesi neden önemli hâle gelmiştir?",
-      "options": ["Deniz yolculuğu yapmak için", "Ekim ve hasat zamanlarını planlayabilmek için", "Madenleri eritmek için", "Yazılı antlaşmalar hazırlamak için"],
-      "answer": 1,
-      "explanation": "Tarım faaliyetlerinin başarısı mevsimlere ve yağışlara bağlı olduğundan doğal döngüleri takip etmek önem kazanmıştır."
-    },
-    {
-      "topic": "Yerleşik Yaşam",
-      "level": "Orta-Üst",
-      "q": "Yerleşik yaşamın yaygınlaşmasıyla aşağıdakilerden hangisinin gelişmesi beklenir?",
-      "options": ["Kalıcı konutlar ve depolama alanları", "Sürekli yer değiştirme zorunluluğu", "Bütün üretim faaliyetlerinin sona ermesi", "İnsanların birbirleriyle iletişiminin kesilmesi"],
-      "answer": 0,
-      "explanation": "Aynı yerde uzun süre yaşayan topluluklar kalıcı evler, depolar ve ortak kullanım alanları oluşturmuştur."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Zor",
-      "q": "Bir kazıda aynı tabakada tahıl kalıntıları, öğütme taşları ve depolama kapları bulunmuştur. Bu buluntular birlikte değerlendirildiğinde en güçlü çıkarım hangisidir?",
-      "options": ["Topluluk yalnızca avcılıkla geçinmiştir", "Bölgede modern tarım makineleri kullanılmıştır", "İnsanlar tahılı işlemeyi ve saklamayı biliyor olabilir", "Yerleşimde hiçbir üretim faaliyeti yapılmamıştır"],
-      "answer": 2,
-      "explanation": "Tahıl, öğütme taşı ve depolama kaplarının birlikte bulunması, tahılın işlendiği ve saklandığı düşüncesini destekler."
-    },
-    {
-      "topic": "Çatalhöyük",
-      "level": "Zor",
-      "q": "Çatalhöyük'te evlerin birbirine bitişik olması ve sokakların sınırlı olması, yerleşim planı hakkında hangi yorumu destekler?",
-      "options": ["Evlerin birbirinden çok uzak kurulduğunu", "Yerleşimin yoğun ve bütünleşik bir yapı gösterdiğini", "Bütün insanların ayrı kalelerde yaşadığını", "Yerleşimin yalnızca geçici çadırlardan oluştuğunu"],
-      "answer": 1,
-      "explanation": "Bitişik evler ve çatıdan giriş düzeni, Çatalhöyük'ün yoğun ve kendine özgü bir yerleşim yapısına sahip olduğunu gösterir."
-    },
-    {
-      "topic": "Çayönü",
-      "level": "Zor",
-      "q": "Çayönü'nde farklı dönemlere ait yapı kalıntılarının bulunması tarihçilere hangi olanağı sağlar?",
-      "options": ["Yerleşimin zaman içindeki değişimini incelemek", "Bütün yapıların aynı kişi tarafından yapıldığını kanıtlamak", "Bölgede hiç kültürel değişim yaşanmadığını göstermek", "Günümüzdeki nüfusu hesaplamak"],
-      "answer": 0,
-      "explanation": "Farklı dönemlere ait yapı kalıntıları, yerleşimin mimarisindeki ve yaşam biçimindeki değişimleri karşılaştırmayı sağlar."
-    },
-    {
-      "topic": "Hacılar",
-      "level": "Zor",
-      "q": "Bir öğrenci Hacılar'da bulunan seramik örneklerini başka yerleşimlerdeki seramiklerle karşılaştırıyor. Bu çalışma hangi konuda bilgi sağlayabilir?",
-      "options": ["Günümüzdeki ulaşım süreleri", "Modern ülkelerin sınırları", "Gelecekteki tarım ürünleri", "Üretim teknikleri ve kültürel benzerlikler"],
-      "answer": 3,
-      "explanation": "Seramiklerin biçim ve süsleme özelliklerini karşılaştırmak, üretim teknikleri ve topluluklar arasındaki kültürel ilişkiler hakkında ipucu verebilir."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Zor",
-      "q": "Bir topluluğun avcılık ve toplayıcılıktan tarım ve hayvancılığa yönelmesi aşağıdakilerden hangisinin örneğidir?",
-      "options": ["Yönetim biçiminin değişmesinin", "Üretici yaşam biçimine geçişin", "Yazının icat edilmesinin", "Sanayi üretiminin başlamasının"],
-      "answer": 1,
-      "explanation": "İnsanların kendi besinlerini üretmeye başlaması, tüketici yaşamdan üretici yaşam biçimine geçişin önemli bir göstergesidir."
-    },
-    {
-      "topic": "Tarım ve Üretim",
-      "level": "Zor",
-      "q": "Tarım ürünlerinin depolanabilmesi, bir yerleşimde yaşayan insanların hangi ihtiyacını karşılamaya yardımcı olmuştur?",
-      "options": ["Gelecekte oluşabilecek besin sıkıntılarına karşı hazırlıklı olmayı", "Her mevsim başka yere taşınmayı", "Bütün meslekleri ortadan kaldırmayı", "Üretim araçlarını kullanmayı bırakmayı"],
-      "answer": 0,
-      "explanation": "Depolanan ürünler, hasat dışındaki dönemlerde veya ürünün az olduğu zamanlarda besin ihtiyacının karşılanmasına yardımcı olmuştur."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Zor",
-      "q": "Bir arkeolog, bir yerleşimde bulunan kemiklerin hem hayvan türlerini hem de kesilme izlerini inceliyor. Bu iki bilgi birlikte neyi anlamaya yardımcı olur?",
-      "options": ["Yerleşimin bugünkü yönetimini", "İnsanların kullandığı yazı türünü", "İnsanların hayvanları nasıl değerlendirdiğini", "Bölgenin gelecekteki nüfusunu"],
-      "answer": 2,
-      "explanation": "Kemiklerin türü ve üzerlerindeki izler, hayvanların beslenme amacıyla mı yoksa başka amaçlarla mı kullanıldığı konusunda bilgi sağlayabilir."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Zor",
-      "q": "Çayönü, Çatalhöyük ve Hacılar'ın farklı dönemlere ait olması bu yerleşimlerin incelenmesinde hangi yöntemi önemli kılar?",
-      "options": ["Hepsini aynı döneme ait kabul etmek", "Yalnızca günümüzdeki fotoğraflara bakmak", "Buluntuları tarihî bağlamından ayırmak", "Dönemlere göre karşılaştırma yapmak"],
-      "answer": 3,
-      "explanation": "Yerleşimleri kendi dönemleri içinde değerlendirmek, zamanla ortaya çıkan değişimleri doğru anlamayı sağlar."
-    },
-    {
-      "topic": "Yerleşik Yaşam",
-      "level": "Zor",
-      "q": "Bir yerleşimde evler, tahıl depoları ve ortak kullanım alanları bulunmuştur. Bu buluntuların birlikte değerlendirilmesi hangi sonucu destekler?",
-      "options": ["Topluluğun yalnızca kısa süreli konakladığını", "Yerleşimde düzenli ve örgütlü bir toplumsal yaşam bulunduğunu", "İnsanların birbirleriyle hiç iletişim kurmadığını", "Bütün insanların tek bir işle uğraştığını"],
-      "answer": 1,
-      "explanation": "Konutlar, depolar ve ortak alanlar, topluluğun günlük yaşamını düzenlediğini ve farklı ihtiyaçlarını karşıladığını düşündürür."
-    },
-    {
-      "topic": "Tarımın Başlaması",
-      "level": "Zor",
-      "q": "Tarımın başlaması bütün toplulukların aynı anda yerleşik yaşama geçtiğini kanıtlar mı?",
-      "options": ["Evet, bütün topluluklar aynı dönemde yerleşmiştir", "Evet, tarım yapan herkes aynı yerde yaşamıştır", "Hayır, tarım yalnızca şehirlerde yapılmıştır", "Hayır, farklı topluluklar farklı zamanlarda ve farklı yaşam biçimleriyle devam etmiştir"],
-      "answer": 3,
-      "explanation": "Tarım ve yerleşik yaşama geçiş her bölgede aynı zamanda gerçekleşmemiştir. Bazı topluluklar farklı yaşam biçimlerini sürdürmüştür."
-    },
-    {
-      "topic": "Geçmişi Anlamak",
-      "level": "Zor",
-      "q": "Bir araştırmacı yalnızca bir taş aletin bulunmasına dayanarak o topluluğun bütün yaşam biçimini açıklayabilir mi?",
-      "options": ["Evet, tek buluntu bütün yaşamı açıklar", "Evet, taş aletler yazılı belge sayılır", "Hayır, farklı buluntular ve diğer kanıtlar birlikte değerlendirilmelidir", "Hayır, arkeolojik buluntular hiçbir bilgi vermez"],
-      "answer": 2,
-      "explanation": "Geçmişi doğru yorumlamak için tek bir buluntu yeterli olmayabilir; farklı kanıtlar birlikte incelenmelidir."
-    },
-    {
-      "topic": "Çatalhöyük",
-      "level": "Zor",
-      "q": "Çatalhöyük'te duvar resimleri, ev kalıntıları ve günlük kullanım eşyalarının birlikte bulunması tarihçilere hangi avantajı sağlar?",
-      "options": ["Yerleşimin yalnızca ekonomik yaşamını incelemeyi", "Topluluğun günlük yaşamı, inançları ve sanatını birlikte değerlendirmeyi", "Bütün insanların aynı düşünceye sahip olduğunu kanıtlamayı", "Yerleşimin kesin nüfusunu hiçbir hesap yapmadan bulmayı"],
-      "answer": 1,
-      "explanation": "Farklı türde buluntular birlikte incelendiğinde bir topluluğun yaşamı daha geniş açıdan anlaşılabilir."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Zor",
-      "q": "Kazı alanında bulunan bir eşyanın hangi tabakadan çıktığının kaydedilmemesi neden sorun oluşturur?",
-      "options": ["Eşyanın tarihî bağlamı hakkında bilgi kaybına yol açar", "Eşyanın rengini hemen değiştirir", "Eşyanın yapıldığı madeni yok eder", "Kazı alanının coğrafi konumunu değiştirir"],
-      "answer": 0,
-      "explanation": "Buluntunun bulunduğu tabaka, onun diğer kalıntılarla ilişkisini ve hangi döneme ait olabileceğini anlamada önemlidir."
-    },
-    {
-      "topic": "Hayvanların Evcilleştirilmesi",
-      "level": "Zor",
-      "q": "Hayvanların evcilleştirilmesi ile hayvanların yalnızca avlanması arasındaki temel fark hangisidir?",
-      "options": ["Avlanan hayvanlar her zaman evcil olur", "Evcilleştirme yalnızca hayvanları gözlemlemektir", "Evcilleştirme hayvanlarla uzun süreli ve kontrollü ilişki kurmayı içerir", "Avcılıkta insanlar hayvanlardan hiç yararlanmaz"],
-      "answer": 2,
-      "explanation": "Evcilleştirme, hayvanların insan yaşamına uyum sağlayacak biçimde uzun süreli olarak kontrol altında yetiştirilmesini içerir."
-    },
-    {
-      "topic": "İlk Yerleşimler",
-      "level": "Zor",
-      "q": "Bir yerleşimin yakınında su kaynaklarının bulunması, geçmişte insanların orayı tercih etmesinde neden etkili olmuş olabilir?",
-      "options": ["Su kaynakları bütün hastalıkları önlediği için", "Su yalnızca süs amacıyla kullanıldığı için", "İnsanların tarım yapmasını imkânsızlaştırdığı için", "İçme, temizlik, hayvan yetiştirme ve tarım için suya ihtiyaç duyulduğu için"],
-      "answer": 3,
-      "explanation": "Su, günlük yaşamın yanı sıra tarım ve hayvancılık için de gerekli olduğundan yerleşim yeri seçiminde etkili olmuştur."
-    },
-    {
-      "topic": "Tarım ve Üretim",
-      "level": "Zor",
-      "q": "Tarım yapan bir toplulukta bazı kişilerin üretim yerine araç yapımı veya çömlekçilikle uğraşması hangi gelişmeyle ilişkilidir?",
-      "options": ["Topluluğun besin üretimini tamamen bırakmasıyla", "Üretim fazlası ve iş bölümünün gelişmesiyle", "Yerleşik yaşamın sona ermesiyle", "İnsanların bütün ihtiyaçlarını doğadan hazır bulmasıyla"],
-      "answer": 1,
-      "explanation": "Üretimin artması ve farklı ihtiyaçların ortaya çıkması, insanların farklı işlerde uzmanlaşmasını desteklemiştir."
-    },
-    {
-      "topic": "Geçmişi Anlamak",
-      "level": "Zor",
-      "q": "Bir araştırmacı iki yerleşimde benzer biçimde yapılmış kaplar buluyor. Bu benzerlik tek başına hangi sonucu kesin olarak kanıtlamaz?",
-      "options": ["Kapların geçmişte kullanılmış olabileceğini", "Kapların benzer özellikler taşıdığını", "İki topluluğun mutlaka aynı dili konuştuğunu", "Kapların üretim tekniklerinin karşılaştırılabileceğini"],
-      "answer": 2,
-      "explanation": "Benzer eşyalar kültürel etkileşim veya benzer ihtiyaçlarla ilişkili olabilir; ancak tek başına aynı dilin konuşulduğunu kanıtlamaz."
-    },
-    {
-      "topic": "İlk İnsanların Yaşamı",
-      "level": "Zor",
-      "q": "İnsanların üretime geçmesiyle doğal çevreyi daha fazla düzenlemesi arasında nasıl bir ilişki vardır?",
-      "options": ["Üretim arttıkça insanlar çevreyi kullanma ve dönüştürme ihtiyacı duymuştur", "Üretim başladığında doğal çevre önemini tamamen kaybetmiştir", "İnsanlar üretime geçince su ve toprağa ihtiyaç duymamıştır", "Üretim yalnızca mağaralarda yapılmıştır"],
-      "answer": 0,
-      "explanation": "Tarım alanları açmak, suyu yönlendirmek ve hayvanları yetiştirmek gibi faaliyetler insanın çevreyle ilişkisini değiştirmiştir."
-    },
-    {
-      "topic": "Arkeoloji",
-      "level": "Zor",
-      "q": "Arkeolojik buluntuların bilimsel yöntemlerle incelenmesi neden önemlidir?",
-      "options": ["Geçmiş hakkında istenen her yorumun doğru kabul edilmesini sağlar", "Buluntuların yalnızca maddi değerini ortaya çıkarır", "Tarihî kalıntıların herkes tarafından değiştirilmesini sağlar", "Geçmiş hakkında kanıta dayalı ve güvenilir sonuçlara ulaşmaya yardımcı olur"],
-      "answer": 3,
-      "explanation": "Bilimsel inceleme, buluntuların dikkatle değerlendirilmesini ve yorumların kanıtlara dayanmasını sağlar."
-    }
-  ]
+ "name": "İlk Yaşamın Sırları",
+ "color": "green",
+ "questions": [
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Orta",
+   "q": "İlk insanlar yaşamlarını sürdürebilmek için en çok hangi faaliyetlerle uğraşmıştır?",
+   "options": [
+    "Sanayi ve ticaret",
+    "Avcılık ve toplayıcılık",
+    "Bankacılık ve madencilik",
+    "Deniz taşımacılığı ve turizm"
+   ],
+   "answer": 1,
+   "explanation": "İlk insanlar besin ihtiyaçlarını karşılamak için hayvanları avlamış, doğada yetişen bitkileri toplamıştır."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Orta",
+   "q": "Avcı-toplayıcı toplulukların sık sık yer değiştirmesinin temel nedeni nedir?",
+   "options": [
+    "Yeni saraylar inşa etmek",
+    "Yazılı kanunlar hazırlamak",
+    "Besin kaynaklarını takip etmek",
+    "Uzak ülkelerle kurulan ticaret yollarını denetlemek"
+   ],
+   "answer": 2,
+   "explanation": "Av hayvanları ve yenilebilir bitkiler azaldığında insanlar yeni besin kaynakları bulmak için başka yerlere göç etmiştir."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Orta",
+   "q": "İlk insanların barınmak için kullandığı doğal yerlerden biri hangisidir?",
+   "options": [
+    "Mağaralar",
+    "Gökdelenler",
+    "Taş saraylar",
+    "Apartmanlar"
+   ],
+   "answer": 0,
+   "explanation": "Mağaralar insanlara yağmur, soğuk ve vahşi hayvanlara karşı korunma imkânı sağlamıştır."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Orta",
+   "q": "İnsanların tarım yapmaya başlaması yaşamlarında hangi önemli değişikliğe yol açmıştır?",
+   "options": [
+    "Yazının hemen bulunmasına",
+    "Bütün insanların denizci olmasına",
+    "Avcılığın tamamen sona ermesine",
+    "Yerleşik yaşamın yaygınlaşmasına"
+   ],
+   "answer": 3,
+   "explanation": "Ekinlerini yetiştirmek ve hasat etmek isteyen insanlar aynı bölgede daha uzun süre yaşamaya başlamıştır."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Orta",
+   "q": "Yerleşik yaşam ne anlama gelir?",
+   "options": [
+    "Sürekli av peşinde dolaşmak",
+    "Belirli bir yerde uzun süre yaşamak",
+    "Yalnızca mağaralarda barınmak",
+    "Her mevsim değiştikçe başka bir ülkeye göç etmek"
+   ],
+   "answer": 1,
+   "explanation": "Yerleşik yaşam, insanların belirli bir yerde sürekli veya uzun süreli olarak yaşamlarını sürdürmesidir."
+  },
+  {
+   "topic": "Tarımın Başlaması",
+   "level": "Orta",
+   "q": "Tarımın başlamasıyla insanlar hangi işi yapmaya başlamıştır?",
+   "options": [
+    "Bitki yetiştirmek",
+    "Fabrikalarda makine işletmek",
+    "Matbaa kurmak",
+    "Elektrik üretmek"
+   ],
+   "answer": 0,
+   "explanation": "İnsanlar doğada buldukları bitkileri yetiştirmeyi öğrenerek tarımsal üretime başlamıştır."
+  },
+  {
+   "topic": "Tarımın Başlaması",
+   "level": "Orta",
+   "q": "Aşağıdakilerden hangisi tarımın gelişmesine katkı sağlayan doğal unsurlardan biridir?",
+   "options": [
+    "Yüksek binalar",
+    "Yazılı belgeler",
+    "Verimli topraklar",
+    "Taş yollar"
+   ],
+   "answer": 2,
+   "explanation": "Verimli topraklar, bitkilerin yetişmesini kolaylaştırdığı için tarımın gelişmesinde önemlidir."
+  },
+  {
+   "topic": "Hayvanların Evcilleştirilmesi",
+   "level": "Orta",
+   "q": "Hayvanların evcilleştirilmesi insanlara aşağıdakilerden hangisini sağlamıştır?",
+   "options": [
+    "Yalnızca süs ve gösteriş amaçlı eşyalar üretmeyi öğrenmeleri",
+    "Yazıyı kullanmayı",
+    "Denizlerde yol almayı",
+    "Et, süt ve yün gibi ürünlerden yararlanmayı"
+   ],
+   "answer": 3,
+   "explanation": "Evcilleştirilen hayvanlar insanlara besin, giysi yapımında kullanılan malzeme ve başka ihtiyaçlar için kaynak sağlamıştır."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Orta",
+   "q": "Çatalhöyük hangi özelliğiyle tanınan önemli bir tarih öncesi yerleşimidir?",
+   "options": [
+    "Modern limanlarıyla",
+    "Bitişik düzenli evleriyle",
+    "Büyük demir fabrikalarıyla",
+    "Yüksek gökdelenleriyle"
+   ],
+   "answer": 1,
+   "explanation": "Çatalhöyük'te evler birbirine bitişik biçimde yapılmış, bazı evlere çatılardaki açıklıklardan girilmiştir."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Orta",
+   "q": "Çayönü yerleşimi neden tarih açısından önemlidir?",
+   "options": [
+    "Erken dönem yerleşik yaşam ve tarım hakkında bilgiler vermesi",
+    "İlk buharlı trenin burada yapılması",
+    "Roma İmparatorluğu'nun ilk ve en kalabalık başkenti olarak kullanılmış olması",
+    "İlk matbaanın burada kurulması"
+   ],
+   "answer": 0,
+   "explanation": "Çayönü buluntuları, insanların yerleşik yaşama ve üretime geçiş süreçlerini anlamamıza yardımcı olur."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Orta",
+   "q": "Geçmişte yaşamış insanlardan kalan eşya, yapı ve kalıntıları inceleyen bilim dalı hangisidir?",
+   "options": [
+    "Astronomi",
+    "Meteoroloji",
+    "Arkeoloji",
+    "Botanik"
+   ],
+   "answer": 2,
+   "explanation": "Arkeoloji, geçmiş toplumları maddi kalıntılardan yararlanarak araştıran bilim dalıdır."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Orta",
+   "q": "Arkeolojik kazılarda bulunan çanak çömlek parçaları bize en çok hangi konuda bilgi verebilir?",
+   "options": [
+    "Gelecekteki hava durumu",
+    "Günümüzdeki nüfus sayısı",
+    "Uzaydaki gezegenlerin sayısı ve hareketleri",
+    "Geçmiş insanların günlük yaşamı"
+   ],
+   "answer": 3,
+   "explanation": "Kap kacak gibi buluntular, geçmişte insanların beslenme ve günlük yaşam alışkanlıkları hakkında ipuçları verir."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Orta",
+   "q": "Geçmişte insanların yaşadığı yerleşimlerin zamanla üst üste birikmesiyle oluşan tepelere ne ad verilir?",
+   "options": [
+    "Kanyon",
+    "Höyük",
+    "Delta",
+    "Plato"
+   ],
+   "answer": 1,
+   "explanation": "Aynı yerde farklı dönemlerde kurulan yerleşimlerin kalıntıları zamanla üst üste birikerek höyükleri oluşturabilir."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Orta",
+   "q": "Hacılar yerleşimi hangi alandaki tarihî buluntularıyla tanınır?",
+   "options": [
+    "Tarih öncesi yerleşim ve çanak çömlek kültürü",
+    "Modern otomobil üretimi",
+    "Orta Çağ deniz ticareti",
+    "Sanayi Devrimi fabrikaları"
+   ],
+   "answer": 0,
+   "explanation": "Hacılar, Anadolu'nun tarih öncesi dönemlerini tanımamızı sağlayan önemli yerleşim alanlarından biridir."
+  },
+  {
+   "topic": "Geçmişi Anlamak",
+   "level": "Orta",
+   "q": "Bir kazıda bulunan tahıl taneleri geçmişteki insanlar hakkında hangi sonuca ulaşmamıza yardımcı olabilir?",
+   "options": [
+    "Elektrikli araçlar kullandıklarına ve bunları ürettiklerine",
+    "Uçak yaptıklarına",
+    "Tarım ve beslenme alışkanlıklarına",
+    "Matbaa kurduklarına"
+   ],
+   "answer": 2,
+   "explanation": "Tahıl kalıntıları, insanların hangi bitkileri yetiştirdiği ve nasıl beslendiği konusunda bilgi verebilir."
+  },
+  {
+   "topic": "Yerleşik Yaşam",
+   "level": "Orta",
+   "q": "Yerleşik yaşama geçen insanların evler yapmasının temel nedeni nedir?",
+   "options": [
+    "Sürekli göç etmek",
+    "Ellerindeki ürünleri ve eşyaları saklamadan yok edip sürekli yer değiştirmek",
+    "Yalnızca avlanmak",
+    "Belirli bir yerde barınma ve yaşam ihtiyaçlarını karşılamak"
+   ],
+   "answer": 3,
+   "explanation": "Yerleşik yaşamla birlikte insanlar barınma, depolama ve günlük ihtiyaçları için kalıcı yapılar yapmıştır."
+  },
+  {
+   "topic": "Tarım ve Üretim",
+   "level": "Orta-Üst",
+   "q": "Tarım yapan bir topluluğun hasat ettiği ürünleri saklamak istemesinin en önemli nedeni nedir?",
+   "options": [
+    "Ürünleri süs olarak kullanmak",
+    "Gelecekteki ihtiyaçları için yiyecek biriktirmek",
+    "Bütün ürünleri hemen tüketmek",
+    "Tarladaki ürünlerin yetişmesini ve çoğalmasını mümkün olduğunca engellemek"
+   ],
+   "answer": 1,
+   "explanation": "Ürünleri depolamak, insanların yiyeceklerini daha sonra da kullanabilmesini sağlamıştır."
+  },
+  {
+   "topic": "Yerleşik Yaşam",
+   "level": "Orta-Üst",
+   "q": "Tarımın gelişmesiyle birlikte nüfusun bazı bölgelerde artmasının temel nedeni hangisidir?",
+   "options": [
+    "Besin üretiminin daha düzenli hâle gelmesi",
+    "İnsanların hiç çalışmaması",
+    "Av hayvanlarının tamamen yok olması",
+    "Bütün insanların aynı mesleği yapması"
+   ],
+   "answer": 0,
+   "explanation": "Düzenli besin üretimi, insanların aynı bölgede daha uzun süre yaşamasını ve toplulukların büyümesini desteklemiştir."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Orta-Üst",
+   "q": "Çatalhöyük'te evlere çoğunlukla çatılardan girilmesi aşağıdakilerden hangisini düşündürür?",
+   "options": [
+    "Yerleşimde birbirinden uzak, çok katlı ve asansörlü yapıların bulunduğunu",
+    "İnsanların hiç kapı kullanmadığını",
+    "Yerleşimin kendine özgü bir mimari düzeni olduğunu",
+    "Bütün evlerin taşınabilir olduğunu"
+   ],
+   "answer": 2,
+   "explanation": "Çatalhöyük'ün bitişik ev düzeni ve çatıdan girişleri, kendine özgü bir yerleşim planına sahip olduğunu gösterir."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Orta-Üst",
+   "q": "Çatalhöyük'te duvar resimleri ve çeşitli süslemelerin bulunması hangi konuda bilgi sağlar?",
+   "options": [
+    "Günümüzdeki ulaşım ağları ve ulaşım araçları",
+    "Modern eğitim sistemi",
+    "Elektrik üretimi",
+    "İnançlar ve sanatsal faaliyetler"
+   ],
+   "answer": 3,
+   "explanation": "Duvar resimleri ve süslemeler, geçmiş insanların düşünceleri, inançları ve sanatsal anlatımları hakkında ipuçları sunar."
+  },
+  {
+   "topic": "Çayönü",
+   "level": "Orta-Üst",
+   "q": "Çayönü'nde bulunan bitki kalıntıları ve yerleşim izleri tarihçilere hangi konuda yardımcı olur?",
+   "options": [
+    "Sanayi üretiminin başlangıcını belirlemeye",
+    "Tarım ve yerleşik yaşama geçişi anlamaya",
+    "Modern devletlerin sınırlarını çizmeye",
+    "Uzay araştırmalarını incelemeye"
+   ],
+   "answer": 1,
+   "explanation": "Çayönü buluntuları, Anadolu'da üretici yaşamın ve yerleşik hayatın gelişimini anlamak için önemlidir."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Orta-Üst",
+   "q": "Avcı-toplayıcı bir toplulukta av hayvanlarının başka bir bölgeye gitmesi öncelikle hangi sonucu doğurabilir?",
+   "options": [
+    "Topluluğun besin bulmak için yer değiştirmesi",
+    "Topluluğun fabrika kurması",
+    "Yazının kendiliğinden ortaya çıkması",
+    "Tarım için gereken makinelerin ve sulama araçlarının hemen icat edilmesi"
+   ],
+   "answer": 0,
+   "explanation": "Av hayvanlarının azalması veya yer değiştirmesi, avcı-toplayıcı toplulukları yeni besin kaynakları aramaya yöneltebilir."
+  },
+  {
+   "topic": "Hayvanların Evcilleştirilmesi",
+   "level": "Orta-Üst",
+   "q": "Hayvanların evcilleştirilmesiyle insanların yaşamında hangi değişim yaşanmıştır?",
+   "options": [
+    "Hayvanlarla bütün ilişkileri sona ermiştir",
+    "İnsanlar tarımı bırakmıştır",
+    "Hayvanlardan besin ve iş gücü gibi alanlarda yararlanmaya başlamışlardır",
+    "Bütün topluluklar göçebe olmuştur"
+   ],
+   "answer": 2,
+   "explanation": "Evcilleştirilen hayvanlar, zamanla beslenme, taşımacılık ve üretim gibi farklı ihtiyaçlarda kullanılmıştır."
+  },
+  {
+   "topic": "Tarım ve Üretim",
+   "level": "Orta-Üst",
+   "q": "Bir yerleşimde tahıl depolarının bulunması aşağıdakilerden hangisine kanıt olabilir?",
+   "options": [
+    "Topluluğun yalnızca avcılıkla geçindiğine",
+    "İnsanların hiç ürün biriktirmediğine",
+    "Yerleşimde yazının yaygın biçimde kullanıldığına dair kesin ve tartışmasız bir kanıt bulunduğuna",
+    "Ürünlerin saklanması ve geleceğe yönelik planlama yapıldığına"
+   ],
+   "answer": 3,
+   "explanation": "Depolama alanları, insanların ürettikleri ürünleri koruyup daha sonra kullanmayı planladıklarını gösterebilir."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Orta-Üst",
+   "q": "Arkeologların kazı sırasında buluntuların yerini ve derinliğini dikkatle kaydetmesinin nedeni nedir?",
+   "options": [
+    "Buluntuların değerini artırmak",
+    "Buluntular arasındaki ilişkileri ve tarihî bağlamı korumak",
+    "Kazıyı bir an önce bitirmek için farklı katmanlardaki buluntuları birbirine karıştırmak",
+    "Buluntuları birbirinden ayırmadan taşımak"
+   ],
+   "answer": 1,
+   "explanation": "Bir buluntunun nerede ve hangi tabakada bulunduğu, onun geçmişini yorumlamak için önemlidir."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Orta-Üst",
+   "q": "Bir arkeolojik kazıda farklı dönemlere ait yapı kalıntılarının üst üste bulunması neyi gösterir?",
+   "options": [
+    "Aynı alanın farklı zamanlarda yeniden yerleşim yeri olarak kullanıldığını",
+    "Bütün yapıların aynı gün yapıldığını",
+    "Bölgede hiç insan yaşamadığını",
+    "Alandaki yapıların tamamının yakın zamanda, tek bir seferde inşa edilip hiç kullanılmadığını"
+   ],
+   "answer": 0,
+   "explanation": "Farklı tabakalardaki yapılar, aynı yerde farklı dönemlerde yaşamın devam ettiğini gösterebilir."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Orta-Üst",
+   "q": "Anadolu'daki erken yerleşimlerin incelenmesi dünya tarihi açısından neden önemlidir?",
+   "options": [
+    "Günümüz ülkelerinin nüfusunu göstermesi",
+    "Modern ulaşım araçlarını tanıtması",
+    "İnsanların üretime ve yerleşik yaşama geçişi hakkında bilgi vermesi",
+    "Sanayi Devrimi'nin tarihini açıklaması"
+   ],
+   "answer": 2,
+   "explanation": "Anadolu'daki erken yerleşimler, insanlık tarihindeki önemli yaşam biçimi değişimlerini anlamamıza katkı sağlar."
+  },
+  {
+   "topic": "Tarım ve Üretim",
+   "level": "Orta-Üst",
+   "q": "Tarım toplumlarında iş bölümünün gelişmesine aşağıdakilerden hangisi katkı sağlamıştır?",
+   "options": [
+    "Herkesin sürekli göç etmesi",
+    "Üretim ve depolama gibi farklı ihtiyaçların ortaya çıkması",
+    "İnsanların ürettiklerini saklama gereği duymadan yerleşimleri tamamen terk etmesi",
+    "İnsanların hiçbir araç kullanmaması"
+   ],
+   "answer": 1,
+   "explanation": "Üretim, depolama, yapı yapımı ve diğer ihtiyaçlar farklı görevlerin ortaya çıkmasını desteklemiştir."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Orta-Üst",
+   "q": "Aşağıdakilerden hangisi göçebe yaşam ile yerleşik yaşam arasındaki farkı doğru açıklar?",
+   "options": [
+    "Göçebeler yalnızca şehirlerde yaşar",
+    "Yerleşik yaşayanlar hiç üretim yapmaz",
+    "Her iki yaşam biçiminde de insanlar bütün yıl boyunca aynı yerde kalıp hiç yer değiştirmez",
+    "Göçebeler sık yer değiştirirken yerleşikler belirli bir yerde uzun süre yaşar"
+   ],
+   "answer": 3,
+   "explanation": "Göçebe yaşamda insanlar çeşitli nedenlerle yer değiştirirken yerleşik yaşamda belirli bir yerde uzun süre kalırlar."
+  },
+  {
+   "topic": "Hacılar",
+   "level": "Orta-Üst",
+   "q": "Hacılar'da bulunan seramik kaplar ve ev kalıntıları hangi çıkarımı destekler?",
+   "options": [
+    "İnsanların günlük yaşamda çeşitli eşyalar ürettiğini ve kullandığını",
+    "Bölgede modern fabrikaların bulunduğunu",
+    "Yerleşimde hiç konut yapılmadığını",
+    "İnsanların hiçbir eşya üretmeden yalnızca uzak ülkelerle deniz ticaretiyle uğraştığını"
+   ],
+   "answer": 0,
+   "explanation": "Seramik kaplar ve konut kalıntıları, geçmişteki üretim ve günlük yaşam hakkında bilgi verir."
+  },
+  {
+   "topic": "Geçmişi Anlamak",
+   "level": "Orta-Üst",
+   "q": "Bir kazıda bulunan hayvan kemikleri, geçmişteki insanların yaşamı hakkında hangi bilgiyi sağlayabilir?",
+   "options": [
+    "Kullandıkları yazı sistemini kesin olarak",
+    "Gelecekteki nüfuslarını",
+    "Beslenme biçimleri ve hayvanlarla ilişkilerini",
+    "Bugünkü şehirlerin planını"
+   ],
+   "answer": 2,
+   "explanation": "Hayvan kemikleri, insanların hangi hayvanları tükettiği veya hangi hayvanlardan yararlandığı konusunda ipuçları verebilir."
+  },
+  {
+   "topic": "Tarımın Başlaması",
+   "level": "Orta-Üst",
+   "q": "Tarımın gelişmesiyle insanların doğal çevre üzerindeki etkisi nasıl değişmiştir?",
+   "options": [
+    "İnsanlar çevreyle hiç etkileşim kurmamıştır",
+    "İnsanlar yalnızca mağaralarda yaşamıştır",
+    "Doğal kaynakları kullanmayı tamamen bırakmış, toprağa ve suya hiçbir biçimde dokunmadan yaşamıştır",
+    "Toprağı ekmiş, su kaynaklarından yararlanmış ve çevreyi yaşamlarına göre düzenlemiştir"
+   ],
+   "answer": 3,
+   "explanation": "Tarım yapan topluluklar toprağı işleyerek, suyu kullanarak ve alanları düzenleyerek çevreleriyle daha yoğun ilişki kurmuştur."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Orta-Üst",
+   "q": "Bir arkeolog, kazıda bulunan taş aletlerin biçimlerini ve üzerlerindeki izleri inceliyor. Bu incelemenin amacı ne olabilir?",
+   "options": [
+    "Aletlerin hangi amaçlarla kullanıldığını anlamak",
+    "Aletlerin bugünkü satış fiyatını belirlemek",
+    "Bölgenin gelecekteki iklimini kesin olarak bilmek",
+    "İnsanların konuştuğu dili tek başına belirlemek"
+   ],
+   "answer": 0,
+   "explanation": "Taş aletlerin biçimi ve kullanım izleri, geçmiş insanların hangi işleri yaptığını anlamaya yardımcı olur."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Orta-Üst",
+   "q": "Çayönü, Çatalhöyük ve Hacılar gibi yerleşimlerin ortak özelliği hangisidir?",
+   "options": [
+    "Hepsinin günümüzde milyonlarca kişinin yaşadığı büyük şehirler olması",
+    "Hepsinin aynı dönemde kurulmuş olması",
+    "Anadolu'nun tarih öncesi dönemlerini aydınlatmaları",
+    "Hepsinde yazılı kanunların bulunması"
+   ],
+   "answer": 2,
+   "explanation": "Bu yerleşimler, Anadolu'da tarih öncesi dönemlerdeki yaşam ve toplumsal değişimler hakkında bilgi verir."
+  },
+  {
+   "topic": "Tarım ve Üretim",
+   "level": "Orta-Üst",
+   "q": "Tarım yapan insanların mevsimleri ve yağışları takip etmesi neden önemli hâle gelmiştir?",
+   "options": [
+    "Deniz yolculuğu yapmak için",
+    "Ekim ve hasat zamanlarını planlayabilmek için",
+    "Madenleri eritmek için",
+    "Başka devletlerle yapılacak yazılı antlaşmaları hazırlayabilmek için"
+   ],
+   "answer": 1,
+   "explanation": "Tarım faaliyetlerinin başarısı mevsimlere ve yağışlara bağlı olduğundan doğal döngüleri takip etmek önem kazanmıştır."
+  },
+  {
+   "topic": "Yerleşik Yaşam",
+   "level": "Orta-Üst",
+   "q": "Yerleşik yaşamın yaygınlaşmasıyla aşağıdakilerden hangisinin gelişmesi beklenir?",
+   "options": [
+    "Kalıcı konutlar ve depolama alanları",
+    "Sürekli yer değiştirme zorunluluğu",
+    "Bütün üretim faaliyetlerinin sona ermesi",
+    "İnsanların birbirleriyle iletişiminin kesilmesi"
+   ],
+   "answer": 0,
+   "explanation": "Aynı yerde uzun süre yaşayan topluluklar kalıcı evler, depolar ve ortak kullanım alanları oluşturmuştur."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Zor",
+   "q": "Bir kazıda aynı tabakada tahıl kalıntıları, öğütme taşları ve depolama kapları bulunmuştur. Bu buluntular birlikte değerlendirildiğinde en güçlü çıkarım hangisidir?",
+   "options": [
+    "Topluluk yalnızca avcılıkla geçinmiştir",
+    "Bölgede modern tarım makineleri kullanılmıştır",
+    "İnsanlar tahılı işlemeyi ve saklamayı biliyor olabilir",
+    "Yerleşimde hiçbir üretim faaliyeti yapılmamıştır"
+   ],
+   "answer": 2,
+   "explanation": "Tahıl, öğütme taşı ve depolama kaplarının birlikte bulunması, tahılın işlendiği ve saklandığı düşüncesini destekler."
+  },
+  {
+   "topic": "Çatalhöyük",
+   "level": "Zor",
+   "q": "Çatalhöyük'te evlerin birbirine bitişik olması ve sokakların sınırlı olması, yerleşim planı hakkında hangi yorumu destekler?",
+   "options": [
+    "Evlerin birbirinden çok uzak kurulduğunu",
+    "Yerleşimin yoğun ve bütünleşik bir yapı gösterdiğini",
+    "Bütün insanların ayrı kalelerde yaşadığını",
+    "Yerleşimin yalnızca birbirinden çok uzağa kurulan geçici çadırlardan oluştuğunu"
+   ],
+   "answer": 1,
+   "explanation": "Bitişik evler ve çatıdan giriş düzeni, Çatalhöyük'ün yoğun ve kendine özgü bir yerleşim yapısına sahip olduğunu gösterir."
+  },
+  {
+   "topic": "Çayönü",
+   "level": "Zor",
+   "q": "Çayönü'nde farklı dönemlere ait yapı kalıntılarının bulunması tarihçilere hangi olanağı sağlar?",
+   "options": [
+    "Yerleşimin zaman içindeki değişimini incelemek",
+    "Bütün yapıların aynı kişi tarafından yapıldığını kanıtlamak",
+    "Bölgede hiç kültürel değişim yaşanmadığını göstermek",
+    "Günümüzdeki nüfusu hesaplamak"
+   ],
+   "answer": 0,
+   "explanation": "Farklı dönemlere ait yapı kalıntıları, yerleşimin mimarisindeki ve yaşam biçimindeki değişimleri karşılaştırmayı sağlar."
+  },
+  {
+   "topic": "Hacılar",
+   "level": "Zor",
+   "q": "Bir öğrenci Hacılar'da bulunan seramik örneklerini başka yerleşimlerdeki seramiklerle karşılaştırıyor. Bu çalışma hangi konuda bilgi sağlayabilir?",
+   "options": [
+    "Günümüzdeki ulaşım araçlarının yolculuk süreleri",
+    "Modern ülkelerin sınırları",
+    "Gelecekteki tarım ürünleri",
+    "Üretim teknikleri ve kültürel benzerlikler"
+   ],
+   "answer": 3,
+   "explanation": "Seramiklerin biçim ve süsleme özelliklerini karşılaştırmak, üretim teknikleri ve topluluklar arasındaki kültürel ilişkiler hakkında ipucu verebilir."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Zor",
+   "q": "Bir topluluğun avcılık ve toplayıcılıktan tarım ve hayvancılığa yönelmesi aşağıdakilerden hangisinin örneğidir?",
+   "options": [
+    "Yönetim biçiminin değişmesinin",
+    "Üretici yaşam biçimine geçişin",
+    "Yazının icat edilmesinin",
+    "Sanayi üretiminin başlamasının"
+   ],
+   "answer": 1,
+   "explanation": "İnsanların kendi besinlerini üretmeye başlaması, tüketici yaşamdan üretici yaşam biçimine geçişin önemli bir göstergesidir."
+  },
+  {
+   "topic": "Tarım ve Üretim",
+   "level": "Zor",
+   "q": "Tarım ürünlerinin depolanabilmesi, bir yerleşimde yaşayan insanların hangi ihtiyacını karşılamaya yardımcı olmuştur?",
+   "options": [
+    "Gelecekte oluşabilecek besin sıkıntılarına karşı hazırlıklı olmayı",
+    "Her mevsim başka yere taşınmayı",
+    "Bütün meslekleri ortadan kaldırmayı",
+    "Ellerindeki üretim araçlarını ve depoları artık hiç kullanmamaya karar vermeyi"
+   ],
+   "answer": 0,
+   "explanation": "Depolanan ürünler, hasat dışındaki dönemlerde veya ürünün az olduğu zamanlarda besin ihtiyacının karşılanmasına yardımcı olmuştur."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Zor",
+   "q": "Bir arkeolog, bir yerleşimde bulunan kemiklerin hem hayvan türlerini hem de kesilme izlerini inceliyor. Bu iki bilgi birlikte neyi anlamaya yardımcı olur?",
+   "options": [
+    "Yerleşimin bugünkü yönetimini",
+    "İnsanların kullandığı yazı türünü",
+    "İnsanların hayvanları nasıl değerlendirdiğini",
+    "Bölgenin gelecekteki nüfusunu"
+   ],
+   "answer": 2,
+   "explanation": "Kemiklerin türü ve üzerlerindeki izler, hayvanların beslenme amacıyla mı yoksa başka amaçlarla mı kullanıldığı konusunda bilgi sağlayabilir."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Zor",
+   "q": "Çayönü, Çatalhöyük ve Hacılar'ın farklı dönemlere ait olması bu yerleşimlerin incelenmesinde hangi yöntemi önemli kılar?",
+   "options": [
+    "Hepsini aynı döneme ait kabul etmek",
+    "Yalnızca günümüzdeki fotoğraflara bakmak",
+    "Buluntuları tarihî bağlamından ayırmak",
+    "Dönemlere göre karşılaştırma yapmak"
+   ],
+   "answer": 3,
+   "explanation": "Yerleşimleri kendi dönemleri içinde değerlendirmek, zamanla ortaya çıkan değişimleri doğru anlamayı sağlar."
+  },
+  {
+   "topic": "Yerleşik Yaşam",
+   "level": "Zor",
+   "q": "Bir yerleşimde evler, tahıl depoları ve ortak kullanım alanları bulunmuştur. Bu buluntuların birlikte değerlendirilmesi hangi sonucu destekler?",
+   "options": [
+    "Topluluğun yalnızca kısa süreli konakladığını",
+    "Yerleşimde düzenli ve örgütlü bir toplumsal yaşam bulunduğunu",
+    "İnsanların birbirleriyle hiç iletişim kurmadan ve iş bölümü yapmadan yaşadığını",
+    "Bütün insanların tek bir işle uğraştığını"
+   ],
+   "answer": 1,
+   "explanation": "Konutlar, depolar ve ortak alanlar, topluluğun günlük yaşamını düzenlediğini ve farklı ihtiyaçlarını karşıladığını düşündürür."
+  },
+  {
+   "topic": "Tarımın Başlaması",
+   "level": "Zor",
+   "q": "Tarımın başlaması bütün toplulukların aynı anda yerleşik yaşama geçtiğini kanıtlar mı?",
+   "options": [
+    "Evet, dünyadaki bütün topluluklar aynı yılda yerleşik hayata geçmiş ve aynı biçimde yaşamıştır",
+    "Evet, tarım yapan herkes aynı yerde yaşamıştır",
+    "Hayır, tarım yalnızca şehirlerde yapılmıştır",
+    "Hayır, farklı topluluklar farklı zamanlarda ve farklı yaşam biçimleriyle devam etmiştir"
+   ],
+   "answer": 3,
+   "explanation": "Tarım ve yerleşik yaşama geçiş her bölgede aynı zamanda gerçekleşmemiştir. Bazı topluluklar farklı yaşam biçimlerini sürdürmüştür."
+  },
+  {
+   "topic": "Geçmişi Anlamak",
+   "level": "Zor",
+   "q": "Bir araştırmacı yalnızca bir taş aletin bulunmasına dayanarak o topluluğun bütün yaşam biçimini açıklayabilir mi?",
+   "options": [
+    "Evet, tek buluntu bütün yaşamı açıklar",
+    "Evet, taş aletler yazılı belge sayılır",
+    "Hayır, farklı buluntular ve diğer kanıtlar birlikte değerlendirilmelidir",
+    "Hayır, arkeolojik buluntular geçmişteki insanların yaşamı hakkında hiçbir bilgi veremez"
+   ],
+   "answer": 2,
+   "explanation": "Geçmişi doğru yorumlamak için tek bir buluntu yeterli olmayabilir; farklı kanıtlar birlikte incelenmelidir."
+  },
+  {
+   "topic": "Çatalhöyük",
+   "level": "Zor",
+   "q": "Çatalhöyük'te duvar resimleri, ev kalıntıları ve günlük kullanım eşyalarının birlikte bulunması tarihçilere hangi avantajı sağlar?",
+   "options": [
+    "Yerleşimin yalnızca ekonomik yaşamını incelemeyi",
+    "Topluluğun günlük yaşamı, inançları ve sanatını birlikte değerlendirmeyi",
+    "Bütün insanların aynı düşünceye sahip olduğunu kanıtlamayı",
+    "Yerleşimin kesin nüfusunu hiçbir hesap yapmadan bulmayı"
+   ],
+   "answer": 1,
+   "explanation": "Farklı türde buluntular birlikte incelendiğinde bir topluluğun yaşamı daha geniş açıdan anlaşılabilir."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Zor",
+   "q": "Kazı alanında bulunan bir eşyanın hangi tabakadan çıktığının kaydedilmemesi neden sorun oluşturur?",
+   "options": [
+    "Eşyanın tarihî bağlamı hakkında bilgi kaybına yol açar",
+    "Eşyanın rengini hemen değiştirir",
+    "Eşyanın yapıldığı madeni yok eder",
+    "Kazı alanının bulunduğu coğrafi konumun ve iklim koşullarının değişmesine yol açar"
+   ],
+   "answer": 0,
+   "explanation": "Buluntunun bulunduğu tabaka, onun diğer kalıntılarla ilişkisini ve hangi döneme ait olabileceğini anlamada önemlidir."
+  },
+  {
+   "topic": "Hayvanların Evcilleştirilmesi",
+   "level": "Zor",
+   "q": "Hayvanların evcilleştirilmesi ile hayvanların yalnızca avlanması arasındaki temel fark hangisidir?",
+   "options": [
+    "Avlanan hayvanlar her zaman evcil olur",
+    "Evcilleştirme, hayvanları hiç müdahale etmeden yalnızca uzaktan gözlemleyip izlemektir",
+    "Evcilleştirme hayvanlarla uzun süreli ve kontrollü ilişki kurmayı içerir",
+    "Avcılıkta insanlar hayvanlardan hiç yararlanmaz"
+   ],
+   "answer": 2,
+   "explanation": "Evcilleştirme, hayvanların insan yaşamına uyum sağlayacak biçimde uzun süreli olarak kontrol altında yetiştirilmesini içerir."
+  },
+  {
+   "topic": "İlk Yerleşimler",
+   "level": "Zor",
+   "q": "Bir yerleşimin yakınında su kaynaklarının bulunması, geçmişte insanların orayı tercih etmesinde neden etkili olmuş olabilir?",
+   "options": [
+    "Su kaynakları bütün hastalıkları önlediği için",
+    "Su yalnızca süs amacıyla kullanıldığı için",
+    "Suya yakın olmak, insanların tarım yapmasını ve hayvan yetiştirmesini imkânsız hâle getirdiği için",
+    "İçme, temizlik, hayvan yetiştirme ve tarım için suya ihtiyaç duyulduğu için"
+   ],
+   "answer": 3,
+   "explanation": "Su, günlük yaşamın yanı sıra tarım ve hayvancılık için de gerekli olduğundan yerleşim yeri seçiminde etkili olmuştur."
+  },
+  {
+   "topic": "Tarım ve Üretim",
+   "level": "Zor",
+   "q": "Tarım yapan bir toplulukta bazı kişilerin üretim yerine araç yapımı veya çömlekçilikle uğraşması hangi gelişmeyle ilişkilidir?",
+   "options": [
+    "Topluluğun besin üretimini tamamen bırakmasıyla",
+    "Üretim fazlası ve iş bölümünün gelişmesiyle",
+    "Yerleşik yaşamın sona ermesiyle",
+    "İnsanların bütün ihtiyaçlarını doğadan hazır bulmasıyla"
+   ],
+   "answer": 1,
+   "explanation": "Üretimin artması ve farklı ihtiyaçların ortaya çıkması, insanların farklı işlerde uzmanlaşmasını desteklemiştir."
+  },
+  {
+   "topic": "Geçmişi Anlamak",
+   "level": "Zor",
+   "q": "Bir araştırmacı iki yerleşimde benzer biçimde yapılmış kaplar buluyor. Bu benzerlik tek başına hangi sonucu kesin olarak kanıtlamaz?",
+   "options": [
+    "Kapların geçmişte kullanılmış olabileceğini",
+    "Kapların benzer özellikler taşıdığını",
+    "İki topluluğun mutlaka aynı dili konuştuğunu",
+    "Kapların üretim tekniklerinin karşılaştırılabileceğini"
+   ],
+   "answer": 2,
+   "explanation": "Benzer eşyalar kültürel etkileşim veya benzer ihtiyaçlarla ilişkili olabilir; ancak tek başına aynı dilin konuşulduğunu kanıtlamaz."
+  },
+  {
+   "topic": "İlk İnsanların Yaşamı",
+   "level": "Zor",
+   "q": "İnsanların üretime geçmesiyle doğal çevreyi daha fazla düzenlemesi arasında nasıl bir ilişki vardır?",
+   "options": [
+    "Üretim arttıkça insanlar çevreyi kullanma ve dönüştürme ihtiyacı duymuştur",
+    "Üretim başladığında doğal çevre önemini tamamen kaybetmiştir",
+    "İnsanlar üretime geçince su ve toprağa ihtiyaç duymamıştır",
+    "Üretim yalnızca mağaralarda yapılmıştır"
+   ],
+   "answer": 0,
+   "explanation": "Tarım alanları açmak, suyu yönlendirmek ve hayvanları yetiştirmek gibi faaliyetler insanın çevreyle ilişkisini değiştirmiştir."
+  },
+  {
+   "topic": "Arkeoloji",
+   "level": "Zor",
+   "q": "Arkeolojik buluntuların bilimsel yöntemlerle incelenmesi neden önemlidir?",
+   "options": [
+    "Geçmiş hakkında kanıt aranmadan ileri sürülen her yorumun doğru kabul edilmesini sağlar",
+    "Buluntuların yalnızca maddi değerini ortaya çıkarır",
+    "Tarihî kalıntıların herkes tarafından değiştirilmesini sağlar",
+    "Geçmiş hakkında kanıta dayalı ve güvenilir sonuçlara ulaşmaya yardımcı olur"
+   ],
+   "answer": 3,
+   "explanation": "Bilimsel inceleme, buluntuların dikkatle değerlendirilmesini ve yorumların kanıtlara dayanmasını sağlar."
+  }
+ ]
 }
