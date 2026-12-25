@@ -1,0 +1,222 @@
+[
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nBayrak gökte bir gelincik gibi açtı.",
+  "c": "Benzetme",
+  "w": [
+   "Kişileştirme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede benzetme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nRüzgâr kulağıma eski günleri fısıldadı.",
+  "c": "Kişileştirme",
+  "w": [
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede kişileştirme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nSevincimden göklere uçtum.",
+  "c": "Abartma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede abartma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nFidan dedi ki: “Beni susuz bırakma.”",
+  "c": "Konuşturma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Abartma"
+  ],
+  "d": "Bu dizede konuşturma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nGözleri deniz gibi maviydi.",
+  "c": "Benzetme",
+  "w": [
+   "Kişileştirme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede benzetme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nDağlar bize el salladı.",
+  "c": "Kişileştirme",
+  "w": [
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede kişileştirme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nTörende dünya kadar insan vardı.",
+  "c": "Abartma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede abartma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nToprak seslendi: “Bana iyi bakın çocuklar.”",
+  "c": "Konuşturma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Abartma"
+  ],
+  "d": "Bu dizede konuşturma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nAskerler aslan gibi savaştı.",
+  "c": "Benzetme",
+  "w": [
+   "Kişileştirme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede benzetme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nGüneş sabah bize gülümsedi.",
+  "c": "Kişileştirme",
+  "w": [
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede kişileştirme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nHeyecandan kalbim yerinden fırlayacaktı.",
+  "c": "Abartma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede abartma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nKitap, “Kapağımı aç, sana anlatayım.” dedi.",
+  "c": "Konuşturma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Abartma"
+  ],
+  "d": "Bu dizede konuşturma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nYurdum cennet kadar güzel.",
+  "c": "Benzetme",
+  "w": [
+   "Kişileştirme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede benzetme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nYapraklar neşeyle dans etti.",
+  "c": "Kişileştirme",
+  "w": [
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede kişileştirme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nBir ömür kadar uzun bekledim.",
+  "c": "Abartma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede abartma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nSaat, “Geç kalıyorsun!” diye bağırdı.",
+  "c": "Konuşturma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Abartma"
+  ],
+  "d": "Bu dizede konuşturma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nSözleri bal gibi tatlıydı.",
+  "c": "Benzetme",
+  "w": [
+   "Kişileştirme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede benzetme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nBulutlar ağlamaya başladı.",
+  "c": "Kişileştirme",
+  "w": [
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede kişileştirme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nAğlasam gözyaşımdan göl olur.",
+  "c": "Abartma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede abartma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nKalem dedi: “Bugün güzel şeyler yazalım.”",
+  "c": "Konuşturma",
+  "w": [
+   "Benzetme",
+   "Kişileştirme",
+   "Abartma"
+  ],
+  "d": "Bu dizede konuşturma sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nAtlar rüzgâr gibi koşuyordu.",
+  "c": "Benzetme",
+  "w": [
+   "Kişileştirme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede benzetme sanatı öne çıkar."
+ },
+ {
+  "q": "Aşağıdaki dizede hangi söz sanatı ağır basar?\nYorgun sokaklar uykuya daldı.",
+  "c": "Kişileştirme",
+  "w": [
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "d": "Bu dizede kişileştirme sanatı öne çıkar."
+ }
+]

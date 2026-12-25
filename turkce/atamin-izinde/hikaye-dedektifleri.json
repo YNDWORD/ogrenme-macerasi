@@ -1,1 +1,242 @@
-
+[
+ {
+  "q": "Ali, 10 Kasım sabahı okul bahçesinde arkadaşlarıyla saygı duruşunda bekledi.\n\nHikâyenin kişisi kimdir?",
+  "c": "Ali",
+  "w": [
+   "Ece",
+   "Mert",
+   "Zeynep"
+  ],
+  "d": "Bu soru hikâyenin kişi unsurunu soruyor."
+ },
+ {
+  "q": "Ali, 10 Kasım sabahı okul bahçesinde arkadaşlarıyla saygı duruşunda bekledi.\n\nOlay nerede geçmektedir?",
+  "c": "Okul bahçesinde",
+  "w": [
+   "Anıtkabir’de",
+   "Evde",
+   "Kütüphanede"
+  ],
+  "d": "Bu soru hikâyenin yer unsurunu soruyor."
+ },
+ {
+  "q": "Ali, 10 Kasım sabahı okul bahçesinde arkadaşlarıyla saygı duruşunda bekledi.\n\nOlay ne zaman gerçekleşmiştir?",
+  "c": "10 Kasım sabahı",
+  "w": [
+   "23 Nisan günü",
+   "Akşam yemeğinden sonra",
+   "Cuma öğleden sonra"
+  ],
+  "d": "Bu soru hikâyenin zaman unsurunu soruyor."
+ },
+ {
+  "q": "Ali, 10 Kasım sabahı okul bahçesinde arkadaşlarıyla saygı duruşunda bekledi.\n\nMetinde anlatılan olay nedir?",
+  "c": "Saygı duruşunda beklemesi",
+  "w": [
+   "Halk oyunu oynaması",
+   "Araştırma yapması",
+   "Anıları dinlemesi"
+  ],
+  "d": "Bu soru hikâyenin olay unsurunu soruyor."
+ },
+ {
+  "q": "Elif, 23 Nisan günü şehir meydanında halk oyunu oynadı.\n\nHikâyenin kişisi kimdir?",
+  "c": "Elif",
+  "w": [
+   "Zeynep",
+   "Deniz",
+   "Ece"
+  ],
+  "d": "Bu soru hikâyenin kişi unsurunu soruyor."
+ },
+ {
+  "q": "Elif, 23 Nisan günü şehir meydanında halk oyunu oynadı.\n\nOlay nerede geçmektedir?",
+  "c": "Şehir meydanında",
+  "w": [
+   "Sınıfta",
+   "Anıtkabir’de",
+   "Kütüphanede"
+  ],
+  "d": "Bu soru hikâyenin yer unsurunu soruyor."
+ },
+ {
+  "q": "Elif, 23 Nisan günü şehir meydanında halk oyunu oynadı.\n\nOlay ne zaman gerçekleşmiştir?",
+  "c": "23 Nisan günü",
+  "w": [
+   "10 Kasım sabahı",
+   "Ekim ayında",
+   "Akşam yemeğinden sonra"
+  ],
+  "d": "Bu soru hikâyenin zaman unsurunu soruyor."
+ },
+ {
+  "q": "Elif, 23 Nisan günü şehir meydanında halk oyunu oynadı.\n\nMetinde anlatılan olay nedir?",
+  "c": "Halk oyunu oynaması",
+  "w": [
+   "Pano hazırlaması",
+   "Araştırma yapması",
+   "Anıları dinlemesi"
+  ],
+  "d": "Bu soru hikâyenin olay unsurunu soruyor."
+ },
+ {
+  "q": "Deniz, geçen pazar Anıtkabir’de Atatürk’ün kitaplarını inceledi.\n\nHikâyenin kişisi kimdir?",
+  "c": "Deniz",
+  "w": [
+   "Ece",
+   "Elif",
+   "Ali"
+  ],
+  "d": "Bu soru hikâyenin kişi unsurunu soruyor."
+ },
+ {
+  "q": "Deniz, geçen pazar Anıtkabir’de Atatürk’ün kitaplarını inceledi.\n\nOlay nerede geçmektedir?",
+  "c": "Anıtkabir’de",
+  "w": [
+   "Evde",
+   "Şehir meydanında",
+   "Kütüphanede"
+  ],
+  "d": "Bu soru hikâyenin yer unsurunu soruyor."
+ },
+ {
+  "q": "Deniz, geçen pazar Anıtkabir’de Atatürk’ün kitaplarını inceledi.\n\nOlay ne zaman gerçekleşmiştir?",
+  "c": "Geçen pazar",
+  "w": [
+   "23 Nisan günü",
+   "Ekim ayında",
+   "Cuma öğleden sonra"
+  ],
+  "d": "Bu soru hikâyenin zaman unsurunu soruyor."
+ },
+ {
+  "q": "Deniz, geçen pazar Anıtkabir’de Atatürk’ün kitaplarını inceledi.\n\nMetinde anlatılan olay nedir?",
+  "c": "Kitapları incelemesi",
+  "w": [
+   "Saygı duruşunda beklemesi",
+   "Halk oyunu oynaması",
+   "Araştırma yapması"
+  ],
+  "d": "Bu soru hikâyenin olay unsurunu soruyor."
+ },
+ {
+  "q": "Ece, akşam yemeğinden sonra evde dedesinden Kurtuluş Savaşı anılarını dinledi.\n\nHikâyenin kişisi kimdir?",
+  "c": "Ece",
+  "w": [
+   "Ali",
+   "Deniz",
+   "Elif"
+  ],
+  "d": "Bu soru hikâyenin kişi unsurunu soruyor."
+ },
+ {
+  "q": "Ece, akşam yemeğinden sonra evde dedesinden Kurtuluş Savaşı anılarını dinledi.\n\nOlay nerede geçmektedir?",
+  "c": "Evde",
+  "w": [
+   "Şehir meydanında",
+   "Okul bahçesinde",
+   "Sınıfta"
+  ],
+  "d": "Bu soru hikâyenin yer unsurunu soruyor."
+ },
+ {
+  "q": "Ece, akşam yemeğinden sonra evde dedesinden Kurtuluş Savaşı anılarını dinledi.\n\nOlay ne zaman gerçekleşmiştir?",
+  "c": "Akşam yemeğinden sonra",
+  "w": [
+   "Ekim ayında",
+   "Geçen pazar",
+   "Cuma öğleden sonra"
+  ],
+  "d": "Bu soru hikâyenin zaman unsurunu soruyor."
+ },
+ {
+  "q": "Ece, akşam yemeğinden sonra evde dedesinden Kurtuluş Savaşı anılarını dinledi.\n\nMetinde anlatılan olay nedir?",
+  "c": "Anıları dinlemesi",
+  "w": [
+   "Halk oyunu oynaması",
+   "Kitapları incelemesi",
+   "Saygı duruşunda beklemesi"
+  ],
+  "d": "Bu soru hikâyenin olay unsurunu soruyor."
+ },
+ {
+  "q": "Mert, ekim ayında sınıfta Cumhuriyet konulu bir pano hazırladı.\n\nHikâyenin kişisi kimdir?",
+  "c": "Mert",
+  "w": [
+   "Ece",
+   "Elif",
+   "Ali"
+  ],
+  "d": "Bu soru hikâyenin kişi unsurunu soruyor."
+ },
+ {
+  "q": "Mert, ekim ayında sınıfta Cumhuriyet konulu bir pano hazırladı.\n\nOlay nerede geçmektedir?",
+  "c": "Sınıfta",
+  "w": [
+   "Anıtkabir’de",
+   "Evde",
+   "Okul bahçesinde"
+  ],
+  "d": "Bu soru hikâyenin yer unsurunu soruyor."
+ },
+ {
+  "q": "Mert, ekim ayında sınıfta Cumhuriyet konulu bir pano hazırladı.\n\nOlay ne zaman gerçekleşmiştir?",
+  "c": "Ekim ayında",
+  "w": [
+   "Geçen pazar",
+   "Cuma öğleden sonra",
+   "23 Nisan günü"
+  ],
+  "d": "Bu soru hikâyenin zaman unsurunu soruyor."
+ },
+ {
+  "q": "Mert, ekim ayında sınıfta Cumhuriyet konulu bir pano hazırladı.\n\nMetinde anlatılan olay nedir?",
+  "c": "Pano hazırlaması",
+  "w": [
+   "Araştırma yapması",
+   "Kitapları incelemesi",
+   "Saygı duruşunda beklemesi"
+  ],
+  "d": "Bu soru hikâyenin olay unsurunu soruyor."
+ },
+ {
+  "q": "Zeynep, cuma öğleden sonra kütüphanede Atatürk’ün çocukluğunu araştırdı.\n\nHikâyenin kişisi kimdir?",
+  "c": "Zeynep",
+  "w": [
+   "Ali",
+   "Deniz",
+   "Mert"
+  ],
+  "d": "Bu soru hikâyenin kişi unsurunu soruyor."
+ },
+ {
+  "q": "Zeynep, cuma öğleden sonra kütüphanede Atatürk’ün çocukluğunu araştırdı.\n\nOlay nerede geçmektedir?",
+  "c": "Kütüphanede",
+  "w": [
+   "Anıtkabir’de",
+   "Şehir meydanında",
+   "Okul bahçesinde"
+  ],
+  "d": "Bu soru hikâyenin yer unsurunu soruyor."
+ },
+ {
+  "q": "Zeynep, cuma öğleden sonra kütüphanede Atatürk’ün çocukluğunu araştırdı.\n\nOlay ne zaman gerçekleşmiştir?",
+  "c": "Cuma öğleden sonra",
+  "w": [
+   "Geçen pazar",
+   "Akşam yemeğinden sonra",
+   "10 Kasım sabahı"
+  ],
+  "d": "Bu soru hikâyenin zaman unsurunu soruyor."
+ },
+ {
+  "q": "Zeynep, cuma öğleden sonra kütüphanede Atatürk’ün çocukluğunu araştırdı.\n\nMetinde anlatılan olay nedir?",
+  "c": "Araştırma yapması",
+  "w": [
+   "Anıları dinlemesi",
+   "Kitapları incelemesi",
+   "Pano hazırlaması"
+  ],
+  "d": "Bu soru hikâyenin olay unsurunu soruyor."
+ }
+]

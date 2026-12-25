@@ -1,0 +1,2895 @@
+[
+ {
+  "k": "herkes",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "herkez",
+  "w": [
+   "hemencecik",
+   "ambar",
+   "çikolata"
+  ],
+  "d": "Doğru yazılışı “herkes” şeklindedir."
+ },
+ {
+  "k": "yalnız",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "yanlız",
+  "w": [
+   "maydanoz",
+   "pantolon",
+   "vejetaryen"
+  ],
+  "d": "Doğru yazılışı “yalnız” şeklindedir."
+ },
+ {
+  "k": "yanlış",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "yalnış",
+  "w": [
+   "hoparlör",
+   "lokanta",
+   "sandviç"
+  ],
+  "d": "Doğru yazılışı “yanlış” şeklindedir."
+ },
+ {
+  "k": "şoför",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "şöför",
+  "w": [
+   "profesör",
+   "yardım etmek",
+   "kravat"
+  ],
+  "d": "Doğru yazılışı “şoför” şeklindedir."
+ },
+ {
+  "k": "kirpik",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kiprik",
+  "w": [
+   "pilav",
+   "hafriyat",
+   "fayda"
+  ],
+  "d": "Doğru yazılışı “kirpik” şeklindedir."
+ },
+ {
+  "k": "kibrit",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kirbit",
+  "w": [
+   "tişört",
+   "sabretmek",
+   "kâğıt"
+  ],
+  "d": "Doğru yazılışı “kibrit” şeklindedir."
+ },
+ {
+  "k": "makine",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "makina",
+  "w": [
+   "gazete",
+   "egzoz",
+   "çarşamba"
+  ],
+  "d": "Doğru yazılışı “makine” şeklindedir."
+ },
+ {
+  "k": "orijinal",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "orjinal",
+  "w": [
+   "affetmek",
+   "egzoz",
+   "çikolata"
+  ],
+  "d": "Doğru yazılışı “orijinal” şeklindedir."
+ },
+ {
+  "k": "sürpriz",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "süpriz",
+  "w": [
+   "maydanoz",
+   "hissetmek",
+   "tren"
+  ],
+  "d": "Doğru yazılışı “sürpriz” şeklindedir."
+ },
+ {
+  "k": "tıraş",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "traş",
+  "w": [
+   "pembe",
+   "önsöz",
+   "fayda"
+  ],
+  "d": "Doğru yazılışı “tıraş” şeklindedir."
+ },
+ {
+  "k": "kravat",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kıravat",
+  "w": [
+   "çember",
+   "yadsımak",
+   "amblem"
+  ],
+  "d": "Doğru yazılışı “kravat” şeklindedir."
+ },
+ {
+  "k": "spor",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "sıpor",
+  "w": [
+   "ortaokul",
+   "herhangi",
+   "program"
+  ],
+  "d": "Doğru yazılışı “spor” şeklindedir."
+ },
+ {
+  "k": "tren",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "tiren",
+  "w": [
+   "her şey",
+   "antrenman",
+   "hoparlör"
+  ],
+  "d": "Doğru yazılışı “tren” şeklindedir."
+ },
+ {
+  "k": "maydanoz",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "maydonoz",
+  "w": [
+   "züccaciye",
+   "şemsiye",
+   "egzoz"
+  ],
+  "d": "Doğru yazılışı “maydanoz” şeklindedir."
+ },
+ {
+  "k": "poğaça",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "poaça",
+  "w": [
+   "fark etmek",
+   "mütevazı",
+   "ukala"
+  ],
+  "d": "Doğru yazılışı “poğaça” şeklindedir."
+ },
+ {
+  "k": "sandviç",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "sandöviç",
+  "w": [
+   "gardırop",
+   "akşamüstü",
+   "kerpeten"
+  ],
+  "d": "Doğru yazılışı “sandviç” şeklindedir."
+ },
+ {
+  "k": "egzoz",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "egzos",
+  "w": [
+   "kalp",
+   "kulübe",
+   "Başkomutan"
+  ],
+  "d": "Doğru yazılışı “egzoz” şeklindedir."
+ },
+ {
+  "k": "şemsiye",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "şemşiye",
+  "w": [
+   "zannetmek",
+   "herhangi",
+   "hapsetmek"
+  ],
+  "d": "Doğru yazılışı “şemsiye” şeklindedir."
+ },
+ {
+  "k": "tişört",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "tişort",
+  "w": [
+   "laboratuvar",
+   "Başkomutan",
+   "tahsil"
+  ],
+  "d": "Doğru yazılışı “tişört” şeklindedir."
+ },
+ {
+  "k": "pantolon",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "pantalon",
+  "w": [
+   "müracaat",
+   "kirli",
+   "istasyon"
+  ],
+  "d": "Doğru yazılışı “pantolon” şeklindedir."
+ },
+ {
+  "k": "eşofman",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "eşortman",
+  "w": [
+   "ayakkabı",
+   "tişört",
+   "amblem"
+  ],
+  "d": "Doğru yazılışı “eşofman” şeklindedir."
+ },
+ {
+  "k": "laboratuvar",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "laboratuar",
+  "w": [
+   "restoran",
+   "fayda",
+   "kitapçı"
+  ],
+  "d": "Doğru yazılışı “laboratuvar” şeklindedir."
+ },
+ {
+  "k": "kılavuz",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "klavuz",
+  "w": [
+   "kirli",
+   "ambar",
+   "metot"
+  ],
+  "d": "Doğru yazılışı “kılavuz” şeklindedir."
+ },
+ {
+  "k": "pilav",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "pilaf",
+  "w": [
+   "fayda",
+   "kravat",
+   "pantolon"
+  ],
+  "d": "Doğru yazılışı “pilav” şeklindedir."
+ },
+ {
+  "k": "kâğıt",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kağat",
+  "w": [
+   "akşamüstü",
+   "kirli",
+   "dakika"
+  ],
+  "d": "Doğru yazılışı “kâğıt” şeklindedir."
+ },
+ {
+  "k": "hoparlör",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "hoperlör",
+  "w": [
+   "mütevazı",
+   "kalp",
+   "şemsiye"
+  ],
+  "d": "Doğru yazılışı “hoparlör” şeklindedir."
+ },
+ {
+  "k": "orkestra",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "orkesta",
+  "w": [
+   "pilav",
+   "biçerdöver",
+   "kurdele"
+  ],
+  "d": "Doğru yazılışı “orkestra” şeklindedir."
+ },
+ {
+  "k": "program",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "proğram",
+  "w": [
+   "egzoz",
+   "sandviç",
+   "anaokulu"
+  ],
+  "d": "Doğru yazılışı “program” şeklindedir."
+ },
+ {
+  "k": "fotoğraf",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "fotograf",
+  "w": [
+   "istasyon",
+   "imambayıldı",
+   "ateist"
+  ],
+  "d": "Doğru yazılışı “fotoğraf” şeklindedir."
+ },
+ {
+  "k": "kamuflaj",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kamflaj",
+  "w": [
+   "mahalle",
+   "kibrit",
+   "karnabahar"
+  ],
+  "d": "Doğru yazılışı “kamuflaj” şeklindedir."
+ },
+ {
+  "k": "ambulans",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "anbulans",
+  "w": [
+   "eczane",
+   "birkaç",
+   "kamuflaj"
+  ],
+  "d": "Doğru yazılışı “ambulans” şeklindedir."
+ },
+ {
+  "k": "amblem",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "anblem",
+  "w": [
+   "müracaat",
+   "sandviç",
+   "kaybolmak"
+  ],
+  "d": "Doğru yazılışı “amblem” şeklindedir."
+ },
+ {
+  "k": "çarşamba",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "çarşanba",
+  "w": [
+   "ayakkabı",
+   "sonbahar",
+   "zannetmek"
+  ],
+  "d": "Doğru yazılışı “çarşamba” şeklindedir."
+ },
+ {
+  "k": "perşembe",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "perşenbe",
+  "w": [
+   "çikolata",
+   "brifing",
+   "mütevazı"
+  ],
+  "d": "Doğru yazılışı “perşembe” şeklindedir."
+ },
+ {
+  "k": "sonbahar",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "sombahar",
+  "w": [
+   "eşofman",
+   "kitapçı",
+   "istasyon"
+  ],
+  "d": "Doğru yazılışı “sonbahar” şeklindedir."
+ },
+ {
+  "k": "pembe",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "penbe",
+  "w": [
+   "darbe",
+   "züccaciye",
+   "gecekondu"
+  ],
+  "d": "Doğru yazılışı “pembe” şeklindedir."
+ },
+ {
+  "k": "saklambaç",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "saklanbaç",
+  "w": [
+   "pembe",
+   "grup",
+   "züccaciye"
+  ],
+  "d": "Doğru yazılışı “saklambaç” şeklindedir."
+ },
+ {
+  "k": "çember",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "çenber",
+  "w": [
+   "gecekondu",
+   "eşya",
+   "insan"
+  ],
+  "d": "Doğru yazılışı “çember” şeklindedir."
+ },
+ {
+  "k": "tembel",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "tenbel",
+  "w": [
+   "asfalt",
+   "seyretmek",
+   "ambar"
+  ],
+  "d": "Doğru yazılışı “tembel” şeklindedir."
+ },
+ {
+  "k": "ambar",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "anbar",
+  "w": [
+   "laboratuvar",
+   "hiçbir",
+   "tembel"
+  ],
+  "d": "Doğru yazılışı “ambar” şeklindedir."
+ },
+ {
+  "k": "kümbet",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "künbet",
+  "w": [
+   "seyretmek",
+   "şoför",
+   "menajer"
+  ],
+  "d": "Doğru yazılışı “kümbet” şeklindedir."
+ },
+ {
+  "k": "kumbara",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kunbara",
+  "w": [
+   "herhangi",
+   "aslanağzı",
+   "imambayıldı"
+  ],
+  "d": "Doğru yazılışı “kumbara” şeklindedir."
+ },
+ {
+  "k": "çöplük",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "çöblük",
+  "w": [
+   "yalnız",
+   "çember",
+   "fayda"
+  ],
+  "d": "Doğru yazılışı “çöplük” şeklindedir."
+ },
+ {
+  "k": "kitapçı",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kitabçı",
+  "w": [
+   "ukala",
+   "acente",
+   "birdenbire"
+  ],
+  "d": "Doğru yazılışı “kitapçı” şeklindedir."
+ },
+ {
+  "k": "birkaç",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "bir kaç",
+  "w": [
+   "çarşamba",
+   "restoran",
+   "maydanoz"
+  ],
+  "d": "Doğru yazılışı “birkaç” şeklindedir."
+ },
+ {
+  "k": "birçok",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "bir çok",
+  "w": [
+   "kalp",
+   "brifing",
+   "çikolata"
+  ],
+  "d": "Doğru yazılışı “birçok” şeklindedir."
+ },
+ {
+  "k": "hiçbir",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "hiç bir",
+  "w": [
+   "darbe",
+   "brifing",
+   "orkestra"
+  ],
+  "d": "Doğru yazılışı “hiçbir” şeklindedir."
+ },
+ {
+  "k": "herhangi",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "her hangi",
+  "w": [
+   "mahzun",
+   "darbe",
+   "sandviç"
+  ],
+  "d": "Doğru yazılışı “herhangi” şeklindedir."
+ },
+ {
+  "k": "pek çok",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "pekçok",
+  "w": [
+   "her şey",
+   "şemsiye",
+   "terk etmek"
+  ],
+  "d": "Doğru yazılışı “pek çok” şeklindedir."
+ },
+ {
+  "k": "her şey",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "herşey",
+  "w": [
+   "ıstırap",
+   "kumbara",
+   "fotoğraf"
+  ],
+  "d": "Doğru yazılışı “her şey” şeklindedir."
+ },
+ {
+  "k": "bir şey",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "birşey",
+  "w": [
+   "kirli",
+   "maydanoz",
+   "orkestra"
+  ],
+  "d": "Doğru yazılışı “bir şey” şeklindedir."
+ },
+ {
+  "k": "ya da",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "yada",
+  "w": [
+   "herkes",
+   "tembel",
+   "vejetaryen"
+  ],
+  "d": "Doğru yazılışı “ya da” şeklindedir."
+ },
+ {
+  "k": "hoş geldin",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "hoşgeldin",
+  "w": [
+   "hoparlör",
+   "lokanta",
+   "makine"
+  ],
+  "d": "Doğru yazılışı “hoş geldin” şeklindedir."
+ },
+ {
+  "k": "fark etmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "farketmek",
+  "w": [
+   "tişört",
+   "terk etmek",
+   "aferin"
+  ],
+  "d": "Doğru yazılışı “fark etmek” şeklindedir."
+ },
+ {
+  "k": "terk etmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "terketmek",
+  "w": [
+   "tembel",
+   "emretmek",
+   "mahalle"
+  ],
+  "d": "Doğru yazılışı “terk etmek” şeklindedir."
+ },
+ {
+  "k": "yardım etmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "yardımetmek",
+  "w": [
+   "lokanta",
+   "kurdele",
+   "amblem"
+  ],
+  "d": "Doğru yazılışı “yardım etmek” şeklindedir."
+ },
+ {
+  "k": "kaybolmak",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kayıp olmak",
+  "w": [
+   "kamuflaj",
+   "menajer",
+   "kerpeten"
+  ],
+  "d": "Doğru yazılışı “kaybolmak” şeklindedir."
+ },
+ {
+  "k": "hissetmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "his etmek",
+  "w": [
+   "lavabo",
+   "mahzun",
+   "anaokulu"
+  ],
+  "d": "Doğru yazılışı “hissetmek” şeklindedir."
+ },
+ {
+  "k": "affetmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "af etmek",
+  "w": [
+   "laboratuvar",
+   "saklambaç",
+   "orkestra"
+  ],
+  "d": "Doğru yazılışı “affetmek” şeklindedir."
+ },
+ {
+  "k": "reddetmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "red etmek",
+  "w": [
+   "kirli",
+   "aslanağzı",
+   "lavabo"
+  ],
+  "d": "Doğru yazılışı “reddetmek” şeklindedir."
+ },
+ {
+  "k": "seyretmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "seyir etmek",
+  "w": [
+   "kumbara",
+   "sezaryen",
+   "kibrit"
+  ],
+  "d": "Doğru yazılışı “seyretmek” şeklindedir."
+ },
+ {
+  "k": "şükretmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "şükür etmek",
+  "w": [
+   "hoş geldin",
+   "tren yolu",
+   "kulübe"
+  ],
+  "d": "Doğru yazılışı “şükretmek” şeklindedir."
+ },
+ {
+  "k": "sabretmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "sabır etmek",
+  "w": [
+   "çember",
+   "zımpara",
+   "makine"
+  ],
+  "d": "Doğru yazılışı “sabretmek” şeklindedir."
+ },
+ {
+  "k": "hapsetmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "hapis etmek",
+  "w": [
+   "tren yolu",
+   "Başkomutan",
+   "pilav"
+  ],
+  "d": "Doğru yazılışı “hapsetmek” şeklindedir."
+ },
+ {
+  "k": "zannetmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "zan etmek",
+  "w": [
+   "hanımeli",
+   "sezaryen",
+   "lokanta"
+  ],
+  "d": "Doğru yazılışı “zannetmek” şeklindedir."
+ },
+ {
+  "k": "emretmek",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "emir etmek",
+  "w": [
+   "çöplük",
+   "insan",
+   "hissetmek"
+  ],
+  "d": "Doğru yazılışı “emretmek” şeklindedir."
+ },
+ {
+  "k": "pazartesi",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "pazar ertesi",
+  "w": [
+   "ukala",
+   "yadsımak",
+   "parantez"
+  ],
+  "d": "Doğru yazılışı “pazartesi” şeklindedir."
+ },
+ {
+  "k": "hanımeli",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "hanım eli",
+  "w": [
+   "gökyüzü",
+   "hissetmek",
+   "her şey"
+  ],
+  "d": "Doğru yazılışı “hanımeli” şeklindedir."
+ },
+ {
+  "k": "aslanağzı",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "aslan ağzı",
+  "w": [
+   "şükretmek",
+   "darbe",
+   "affetmek"
+  ],
+  "d": "Doğru yazılışı “aslanağzı” şeklindedir."
+ },
+ {
+  "k": "kuşburnu",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kuş burnu",
+  "w": [
+   "ya da",
+   "sezaryen",
+   "müracaat"
+  ],
+  "d": "Doğru yazılışı “kuşburnu” şeklindedir."
+ },
+ {
+  "k": "biçerdöver",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "biçer döver",
+  "w": [
+   "insan",
+   "orijinal",
+   "gecekondu"
+  ],
+  "d": "Doğru yazılışı “biçerdöver” şeklindedir."
+ },
+ {
+  "k": "dedikodu",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "dedi kodu",
+  "w": [
+   "kontrol",
+   "pazartesi",
+   "her şey"
+  ],
+  "d": "Doğru yazılışı “dedikodu” şeklindedir."
+ },
+ {
+  "k": "gecekondu",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "gece kondu",
+  "w": [
+   "mahalle",
+   "istasyon",
+   "dakika"
+  ],
+  "d": "Doğru yazılışı “gecekondu” şeklindedir."
+ },
+ {
+  "k": "imambayıldı",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "imam bayıldı",
+  "w": [
+   "lokanta",
+   "eşofman",
+   "kaybolmak"
+  ],
+  "d": "Doğru yazılışı “imambayıldı” şeklindedir."
+ },
+ {
+  "k": "ayakkabı",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "ayak kabı",
+  "w": [
+   "orkestra",
+   "affetmek",
+   "kontrol"
+  ],
+  "d": "Doğru yazılışı “ayakkabı” şeklindedir."
+ },
+ {
+  "k": "önsöz",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "ön söz",
+  "w": [
+   "bir şey",
+   "eylül",
+   "hoş geldin"
+  ],
+  "d": "Doğru yazılışı “önsöz” şeklindedir."
+ },
+ {
+  "k": "başöğretmen",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "baş öğretmen",
+  "w": [
+   "mahzun",
+   "herkes",
+   "lavabo"
+  ],
+  "d": "Doğru yazılışı “başöğretmen” şeklindedir."
+ },
+ {
+  "k": "Başkomutan",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "Baş komutan",
+  "w": [
+   "mahalle",
+   "laboratuvar",
+   "ambulans"
+  ],
+  "d": "Doğru yazılışı “Başkomutan” şeklindedir."
+ },
+ {
+  "k": "ilkokul",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "ilk okul",
+  "w": [
+   "bodrum",
+   "ya da",
+   "lavabo"
+  ],
+  "d": "Doğru yazılışı “ilkokul” şeklindedir."
+ },
+ {
+  "k": "ortaokul",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "orta okul",
+  "w": [
+   "birçok",
+   "hafriyat",
+   "ağabey"
+  ],
+  "d": "Doğru yazılışı “ortaokul” şeklindedir."
+ },
+ {
+  "k": "anaokulu",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "ana okulu",
+  "w": [
+   "kılavuz",
+   "çikolata",
+   "karnabahar"
+  ],
+  "d": "Doğru yazılışı “anaokulu” şeklindedir."
+ },
+ {
+  "k": "akşamüstü",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "akşam üstü",
+  "w": [
+   "darbe",
+   "laboratuvar",
+   "kümbet"
+  ],
+  "d": "Doğru yazılışı “akşamüstü” şeklindedir."
+ },
+ {
+  "k": "birdenbire",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "birden bire",
+  "w": [
+   "kitapçı",
+   "çarşamba",
+   "orijinal"
+  ],
+  "d": "Doğru yazılışı “birdenbire” şeklindedir."
+ },
+ {
+  "k": "hemencecik",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "hemen cecik",
+  "w": [
+   "tembel",
+   "kerpeten",
+   "çember"
+  ],
+  "d": "Doğru yazılışı “hemencecik” şeklindedir."
+ },
+ {
+  "k": "yeryüzü",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "yer yüzü",
+  "w": [
+   "kurdele",
+   "dakika",
+   "ambar"
+  ],
+  "d": "Doğru yazılışı “yeryüzü” şeklindedir."
+ },
+ {
+  "k": "gökyüzü",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "gök yüzü",
+  "w": [
+   "züccaciye",
+   "perşembe",
+   "kibrit"
+  ],
+  "d": "Doğru yazılışı “gökyüzü” şeklindedir."
+ },
+ {
+  "k": "ağabey",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "abey",
+  "w": [
+   "şoför",
+   "orkestra",
+   "tahsil"
+  ],
+  "d": "Doğru yazılışı “ağabey” şeklindedir."
+ },
+ {
+  "k": "eylül",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "eylul",
+  "w": [
+   "pembe",
+   "hafriyat",
+   "her şey"
+  ],
+  "d": "Doğru yazılışı “eylül” şeklindedir."
+ },
+ {
+  "k": "kirli",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kirlli",
+  "w": [
+   "terk etmek",
+   "orijinal",
+   "zannetmek"
+  ],
+  "d": "Doğru yazılışı “kirli” şeklindedir."
+ },
+ {
+  "k": "mahalle",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "mahale",
+  "w": [
+   "terk etmek",
+   "ayakkabı",
+   "parantez"
+  ],
+  "d": "Doğru yazılışı “mahalle” şeklindedir."
+ },
+ {
+  "k": "dakika",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "dakka",
+  "w": [
+   "şükretmek",
+   "hemencecik",
+   "pazartesi"
+  ],
+  "d": "Doğru yazılışı “dakika” şeklindedir."
+ },
+ {
+  "k": "eczane",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "ezcane",
+  "w": [
+   "zımpara",
+   "fayda",
+   "perşembe"
+  ],
+  "d": "Doğru yazılışı “eczane” şeklindedir."
+ },
+ {
+  "k": "insan",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "insaan",
+  "w": [
+   "sandviç",
+   "dakika",
+   "kaparo"
+  ],
+  "d": "Doğru yazılışı “insan” şeklindedir."
+ },
+ {
+  "k": "kulübe",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "külübe",
+  "w": [
+   "sezaryen",
+   "fayda",
+   "parantez"
+  ],
+  "d": "Doğru yazılışı “kulübe” şeklindedir."
+ },
+ {
+  "k": "lokanta",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "lokonta",
+  "w": [
+   "perşembe",
+   "ukala",
+   "tembel"
+  ],
+  "d": "Doğru yazılışı “lokanta” şeklindedir."
+ },
+ {
+  "k": "acente",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "acenta",
+  "w": [
+   "tahsil",
+   "reçete",
+   "kirpik"
+  ],
+  "d": "Doğru yazılışı “acente” şeklindedir."
+ },
+ {
+  "k": "antrenman",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "antreman",
+  "w": [
+   "ıstırap",
+   "hiçbir",
+   "yalnız"
+  ],
+  "d": "Doğru yazılışı “antrenman” şeklindedir."
+ },
+ {
+  "k": "aferin",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "aferim",
+  "w": [
+   "tembel",
+   "birkaç",
+   "saklambaç"
+  ],
+  "d": "Doğru yazılışı “aferin” şeklindedir."
+ },
+ {
+  "k": "asfalt",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "asvalt",
+  "w": [
+   "kurdele",
+   "ambulans",
+   "sandviç"
+  ],
+  "d": "Doğru yazılışı “asfalt” şeklindedir."
+ },
+ {
+  "k": "ateist",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "atayist",
+  "w": [
+   "hemencecik",
+   "sezaryen",
+   "tren yolu"
+  ],
+  "d": "Doğru yazılışı “ateist” şeklindedir."
+ },
+ {
+  "k": "bodrum",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "bodurum",
+  "w": [
+   "mahzun",
+   "program",
+   "poğaça"
+  ],
+  "d": "Doğru yazılışı “bodrum” şeklindedir."
+ },
+ {
+  "k": "brifing",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "birifing",
+  "w": [
+   "hapsetmek",
+   "pek çok",
+   "biçerdöver"
+  ],
+  "d": "Doğru yazılışı “brifing” şeklindedir."
+ },
+ {
+  "k": "çikolata",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "çukulata",
+  "w": [
+   "kravat",
+   "hoparlör",
+   "profesör"
+  ],
+  "d": "Doğru yazılışı “çikolata” şeklindedir."
+ },
+ {
+  "k": "darbe",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "darpe",
+  "w": [
+   "kabine",
+   "orijinal",
+   "egzoz"
+  ],
+  "d": "Doğru yazılışı “darbe” şeklindedir."
+ },
+ {
+  "k": "değil",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "deyil",
+  "w": [
+   "inisiyatif",
+   "hemencecik",
+   "profesör"
+  ],
+  "d": "Doğru yazılışı “değil” şeklindedir."
+ },
+ {
+  "k": "dinozor",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "dinazor",
+  "w": [
+   "restoran",
+   "ya da",
+   "biçerdöver"
+  ],
+  "d": "Doğru yazılışı “dinozor” şeklindedir."
+ },
+ {
+  "k": "entelektüel",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "entellektüel",
+  "w": [
+   "kabine",
+   "reçete",
+   "ukala"
+  ],
+  "d": "Doğru yazılışı “entelektüel” şeklindedir."
+ },
+ {
+  "k": "eşya",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "eşşa",
+  "w": [
+   "lavabo",
+   "profesör",
+   "hapsetmek"
+  ],
+  "d": "Doğru yazılışı “eşya” şeklindedir."
+ },
+ {
+  "k": "fayda",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "fayida",
+  "w": [
+   "şarj",
+   "pazartesi",
+   "ya da"
+  ],
+  "d": "Doğru yazılışı “fayda” şeklindedir."
+ },
+ {
+  "k": "gazete",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "gastete",
+  "w": [
+   "istasyon",
+   "pembe",
+   "entelektüel"
+  ],
+  "d": "Doğru yazılışı “gazete” şeklindedir."
+ },
+ {
+  "k": "gardırop",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "gardrop",
+  "w": [
+   "amblem",
+   "bodrum",
+   "inisiyatif"
+  ],
+  "d": "Doğru yazılışı “gardırop” şeklindedir."
+ },
+ {
+  "k": "grup",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "gurup",
+  "w": [
+   "anaokulu",
+   "tişört",
+   "şükretmek"
+  ],
+  "d": "Doğru yazılışı “grup” şeklindedir."
+ },
+ {
+  "k": "hafriyat",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "harfiyat",
+  "w": [
+   "gazete",
+   "tişört",
+   "terk etmek"
+  ],
+  "d": "Doğru yazılışı “hafriyat” şeklindedir."
+ },
+ {
+  "k": "ıstırap",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "ızdırap",
+  "w": [
+   "Başkomutan",
+   "amblem",
+   "ambar"
+  ],
+  "d": "Doğru yazılışı “ıstırap” şeklindedir."
+ },
+ {
+  "k": "inisiyatif",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "insiyatif",
+  "w": [
+   "kulübe",
+   "saklambaç",
+   "zannetmek"
+  ],
+  "d": "Doğru yazılışı “inisiyatif” şeklindedir."
+ },
+ {
+  "k": "istasyon",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "istasiyon",
+  "w": [
+   "pembe",
+   "kerpeten",
+   "kaybolmak"
+  ],
+  "d": "Doğru yazılışı “istasyon” şeklindedir."
+ },
+ {
+  "k": "kabine",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kabina",
+  "w": [
+   "kâğıt",
+   "brifing",
+   "menajer"
+  ],
+  "d": "Doğru yazılışı “kabine” şeklindedir."
+ },
+ {
+  "k": "kalp",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kalb",
+  "w": [
+   "kumbara",
+   "hissetmek",
+   "gardırop"
+  ],
+  "d": "Doğru yazılışı “kalp” şeklindedir."
+ },
+ {
+  "k": "kaparo",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kapora",
+  "w": [
+   "restoran",
+   "darbe",
+   "ağabey"
+  ],
+  "d": "Doğru yazılışı “kaparo” şeklindedir."
+ },
+ {
+  "k": "karnabahar",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "karnıbahar",
+  "w": [
+   "eşya",
+   "bir şey",
+   "eczane"
+  ],
+  "d": "Doğru yazılışı “karnabahar” şeklindedir."
+ },
+ {
+  "k": "kerpeten",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kerpetin",
+  "w": [
+   "akşamüstü",
+   "pilav",
+   "kulübe"
+  ],
+  "d": "Doğru yazılışı “kerpeten” şeklindedir."
+ },
+ {
+  "k": "kontrol",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kontrül",
+  "w": [
+   "kirpik",
+   "ağabey",
+   "kalp"
+  ],
+  "d": "Doğru yazılışı “kontrol” şeklindedir."
+ },
+ {
+  "k": "kurdele",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "kordela",
+  "w": [
+   "hafriyat",
+   "kirpik",
+   "asfalt"
+  ],
+  "d": "Doğru yazılışı “kurdele” şeklindedir."
+ },
+ {
+  "k": "lavabo",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "lağabo",
+  "w": [
+   "yeryüzü",
+   "sezaryen",
+   "önsöz"
+  ],
+  "d": "Doğru yazılışı “lavabo” şeklindedir."
+ },
+ {
+  "k": "mahzun",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "mahsun",
+  "w": [
+   "restoran",
+   "egzoz",
+   "fotoğraf"
+  ],
+  "d": "Doğru yazılışı “mahzun” şeklindedir."
+ },
+ {
+  "k": "menajer",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "menejer",
+  "w": [
+   "affetmek",
+   "orkestra",
+   "laboratuvar"
+  ],
+  "d": "Doğru yazılışı “menajer” şeklindedir."
+ },
+ {
+  "k": "metot",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "metod",
+  "w": [
+   "hanımeli",
+   "kuşburnu",
+   "kravat"
+  ],
+  "d": "Doğru yazılışı “metot” şeklindedir."
+ },
+ {
+  "k": "müracaat",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "müracat",
+  "w": [
+   "hiçbir",
+   "kuşburnu",
+   "perşembe"
+  ],
+  "d": "Doğru yazılışı “müracaat” şeklindedir."
+ },
+ {
+  "k": "mütevazı",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "mütevazi",
+  "w": [
+   "fayda",
+   "pazartesi",
+   "darbe"
+  ],
+  "d": "Doğru yazılışı “mütevazı” şeklindedir."
+ },
+ {
+  "k": "parantez",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "parentez",
+  "w": [
+   "tembel",
+   "vejetaryen",
+   "restoran"
+  ],
+  "d": "Doğru yazılışı “parantez” şeklindedir."
+ },
+ {
+  "k": "profesör",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "profösör",
+  "w": [
+   "metot",
+   "hemencecik",
+   "kılavuz"
+  ],
+  "d": "Doğru yazılışı “profesör” şeklindedir."
+ },
+ {
+  "k": "reçete",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "reçate",
+  "w": [
+   "dedikodu",
+   "poğaça",
+   "hiçbir"
+  ],
+  "d": "Doğru yazılışı “reçete” şeklindedir."
+ },
+ {
+  "k": "restoran",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "restorant",
+  "w": [
+   "fayda",
+   "tişört",
+   "aslanağzı"
+  ],
+  "d": "Doğru yazılışı “restoran” şeklindedir."
+ },
+ {
+  "k": "sezaryen",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "sezeryan",
+  "w": [
+   "kirpik",
+   "kılavuz",
+   "pazartesi"
+  ],
+  "d": "Doğru yazılışı “sezaryen” şeklindedir."
+ },
+ {
+  "k": "şarj",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "şarz",
+  "w": [
+   "laboratuvar",
+   "kaybolmak",
+   "şemsiye"
+  ],
+  "d": "Doğru yazılışı “şarj” şeklindedir."
+ },
+ {
+  "k": "tahsil",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "tasil",
+  "w": [
+   "hanımeli",
+   "amblem",
+   "kabine"
+  ],
+  "d": "Doğru yazılışı “tahsil” şeklindedir."
+ },
+ {
+  "k": "tren yolu",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "trenyolu",
+  "w": [
+   "yanlış",
+   "ağabey",
+   "entelektüel"
+  ],
+  "d": "Doğru yazılışı “tren yolu” şeklindedir."
+ },
+ {
+  "k": "ukala",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "ukela",
+  "w": [
+   "aslanağzı",
+   "perşembe",
+   "spor"
+  ],
+  "d": "Doğru yazılışı “ukala” şeklindedir."
+ },
+ {
+  "k": "vejetaryen",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "vejeteryan",
+  "w": [
+   "şarj",
+   "şükretmek",
+   "fotoğraf"
+  ],
+  "d": "Doğru yazılışı “vejetaryen” şeklindedir."
+ },
+ {
+  "k": "yadsımak",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "yatsımak",
+  "w": [
+   "kumbara",
+   "hanımeli",
+   "tren"
+  ],
+  "d": "Doğru yazılışı “yadsımak” şeklindedir."
+ },
+ {
+  "k": "zımpara",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "zumpara",
+  "w": [
+   "hiçbir",
+   "ya da",
+   "ortaokul"
+  ],
+  "d": "Doğru yazılışı “zımpara” şeklindedir."
+ },
+ {
+  "k": "züccaciye",
+  "q": "Hangisinin yazımı yanlıştır?",
+  "c": "züccaciyye",
+  "w": [
+   "ilkokul",
+   "tahsil",
+   "hoş geldin"
+  ],
+  "d": "Doğru yazılışı “züccaciye” şeklindedir."
+ },
+ {
+  "k": "Adana",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Adana’ya",
+  "w": [
+   "adana’ya",
+   "Adanaya",
+   "Adana ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Adıyaman",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Adıyaman’a",
+  "w": [
+   "adıyaman’a",
+   "Adıyamana",
+   "Adıyaman a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Afyonkarahisar",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Afyonkarahisar’a",
+  "w": [
+   "afyonkarahisar’a",
+   "Afyonkarahisara",
+   "Afyonkarahisar a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ağrı",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ağrı’ya",
+  "w": [
+   "ağrı’ya",
+   "Ağrıya",
+   "Ağrı ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Amasya",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Amasya’ya",
+  "w": [
+   "amasya’ya",
+   "Amasyaya",
+   "Amasya ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ankara",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ankara’ya",
+  "w": [
+   "ankara’ya",
+   "Ankaraya",
+   "Ankara ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Antalya",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Antalya’ya",
+  "w": [
+   "antalya’ya",
+   "Antalyaya",
+   "Antalya ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Artvin",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Artvin’e",
+  "w": [
+   "artvin’e",
+   "Artvine",
+   "Artvin e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Aydın",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Aydın’a",
+  "w": [
+   "aydın’a",
+   "Aydına",
+   "Aydın a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Balıkesir",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Balıkesir’e",
+  "w": [
+   "balıkesir’e",
+   "Balıkesire",
+   "Balıkesir e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Bilecik",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Bilecik’e",
+  "w": [
+   "bilecik’e",
+   "Bilecike",
+   "Bilecik e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Bingöl",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Bingöl’e",
+  "w": [
+   "bingöl’e",
+   "Bingöle",
+   "Bingöl e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Bitlis",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Bitlis’e",
+  "w": [
+   "bitlis’e",
+   "Bitlise",
+   "Bitlis e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Bolu",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Bolu’ya",
+  "w": [
+   "bolu’ya",
+   "Boluya",
+   "Bolu ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Burdur",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Burdur’a",
+  "w": [
+   "burdur’a",
+   "Burdura",
+   "Burdur a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Bursa",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Bursa’ya",
+  "w": [
+   "bursa’ya",
+   "Bursaya",
+   "Bursa ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Çanakkale",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Çanakkale’ye",
+  "w": [
+   "çanakkale’ye",
+   "Çanakkaleye",
+   "Çanakkale ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Çankırı",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Çankırı’ya",
+  "w": [
+   "çankırı’ya",
+   "Çankırıya",
+   "Çankırı ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Çorum",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Çorum’a",
+  "w": [
+   "çorum’a",
+   "Çoruma",
+   "Çorum a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Denizli",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Denizli’ye",
+  "w": [
+   "denizli’ye",
+   "Denizliye",
+   "Denizli ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Diyarbakır",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Diyarbakır’a",
+  "w": [
+   "diyarbakır’a",
+   "Diyarbakıra",
+   "Diyarbakır a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Edirne",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Edirne’ye",
+  "w": [
+   "edirne’ye",
+   "Edirneye",
+   "Edirne ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Elazığ",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Elazığ’a",
+  "w": [
+   "elazığ’a",
+   "Elazığa",
+   "Elazığ a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Erzincan",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Erzincan’a",
+  "w": [
+   "erzincan’a",
+   "Erzincana",
+   "Erzincan a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Erzurum",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Erzurum’a",
+  "w": [
+   "erzurum’a",
+   "Erzuruma",
+   "Erzurum a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Eskişehir",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Eskişehir’e",
+  "w": [
+   "eskişehir’e",
+   "Eskişehire",
+   "Eskişehir e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Gaziantep",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Gaziantep’e",
+  "w": [
+   "gaziantep’e",
+   "Gaziantepe",
+   "Gaziantep e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Giresun",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Giresun’a",
+  "w": [
+   "giresun’a",
+   "Giresuna",
+   "Giresun a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Gümüşhane",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Gümüşhane’ye",
+  "w": [
+   "gümüşhane’ye",
+   "Gümüşhaneye",
+   "Gümüşhane ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Hakkâri",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Hakkâri’ye",
+  "w": [
+   "hakkâri’ye",
+   "Hakkâriye",
+   "Hakkâri ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Hatay",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Hatay’a",
+  "w": [
+   "hatay’a",
+   "Hataya",
+   "Hatay a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Isparta",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Isparta’ya",
+  "w": [
+   "ısparta’ya",
+   "Ispartaya",
+   "Isparta ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Mersin",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Mersin’e",
+  "w": [
+   "mersin’e",
+   "Mersine",
+   "Mersin e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "İstanbul",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "İstanbul’a",
+  "w": [
+   "istanbul’a",
+   "İstanbula",
+   "İstanbul a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "İzmir",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "İzmir’e",
+  "w": [
+   "izmir’e",
+   "İzmire",
+   "İzmir e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kars",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kars’a",
+  "w": [
+   "kars’a",
+   "Karsa",
+   "Kars a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kastamonu",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kastamonu’ya",
+  "w": [
+   "kastamonu’ya",
+   "Kastamonuya",
+   "Kastamonu ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kayseri",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kayseri’ye",
+  "w": [
+   "kayseri’ye",
+   "Kayseriye",
+   "Kayseri ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kırklareli",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kırklareli’ye",
+  "w": [
+   "kırklareli’ye",
+   "Kırklareliye",
+   "Kırklareli ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kırşehir",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kırşehir’e",
+  "w": [
+   "kırşehir’e",
+   "Kırşehire",
+   "Kırşehir e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kocaeli",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kocaeli’ye",
+  "w": [
+   "kocaeli’ye",
+   "Kocaeliye",
+   "Kocaeli ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Konya",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Konya’ya",
+  "w": [
+   "konya’ya",
+   "Konyaya",
+   "Konya ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kütahya",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kütahya’ya",
+  "w": [
+   "kütahya’ya",
+   "Kütahyaya",
+   "Kütahya ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Malatya",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Malatya’ya",
+  "w": [
+   "malatya’ya",
+   "Malatyaya",
+   "Malatya ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Manisa",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Manisa’ya",
+  "w": [
+   "manisa’ya",
+   "Manisaya",
+   "Manisa ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kahramanmaraş",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kahramanmaraş’a",
+  "w": [
+   "kahramanmaraş’a",
+   "Kahramanmaraşa",
+   "Kahramanmaraş a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Mardin",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Mardin’e",
+  "w": [
+   "mardin’e",
+   "Mardine",
+   "Mardin e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Muğla",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Muğla’ya",
+  "w": [
+   "muğla’ya",
+   "Muğlaya",
+   "Muğla ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Muş",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Muş’a",
+  "w": [
+   "muş’a",
+   "Muşa",
+   "Muş a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Nevşehir",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Nevşehir’e",
+  "w": [
+   "nevşehir’e",
+   "Nevşehire",
+   "Nevşehir e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Niğde",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Niğde’ye",
+  "w": [
+   "niğde’ye",
+   "Niğdeye",
+   "Niğde ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ordu",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ordu’ya",
+  "w": [
+   "ordu’ya",
+   "Orduya",
+   "Ordu ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Rize",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Rize’ye",
+  "w": [
+   "rize’ye",
+   "Rizeye",
+   "Rize ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Sakarya",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Sakarya’ya",
+  "w": [
+   "sakarya’ya",
+   "Sakaryaya",
+   "Sakarya ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Samsun",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Samsun’a",
+  "w": [
+   "samsun’a",
+   "Samsuna",
+   "Samsun a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Siirt",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Siirt’e",
+  "w": [
+   "siirt’e",
+   "Siirte",
+   "Siirt e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Sinop",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Sinop’a",
+  "w": [
+   "sinop’a",
+   "Sinopa",
+   "Sinop a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Sivas",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Sivas’a",
+  "w": [
+   "sivas’a",
+   "Sivasa",
+   "Sivas a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Tekirdağ",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Tekirdağ’a",
+  "w": [
+   "tekirdağ’a",
+   "Tekirdağa",
+   "Tekirdağ a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Tokat",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Tokat’a",
+  "w": [
+   "tokat’a",
+   "Tokata",
+   "Tokat a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Trabzon",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Trabzon’a",
+  "w": [
+   "trabzon’a",
+   "Trabzona",
+   "Trabzon a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Tunceli",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Tunceli’ye",
+  "w": [
+   "tunceli’ye",
+   "Tunceliye",
+   "Tunceli ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Şanlıurfa",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Şanlıurfa’ya",
+  "w": [
+   "şanlıurfa’ya",
+   "Şanlıurfaya",
+   "Şanlıurfa ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Uşak",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Uşak’a",
+  "w": [
+   "uşak’a",
+   "Uşaka",
+   "Uşak a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Van",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Van’a",
+  "w": [
+   "van’a",
+   "Vana",
+   "Van a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Yozgat",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Yozgat’a",
+  "w": [
+   "yozgat’a",
+   "Yozgata",
+   "Yozgat a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Zonguldak",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Zonguldak’a",
+  "w": [
+   "zonguldak’a",
+   "Zonguldaka",
+   "Zonguldak a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Aksaray",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Aksaray’a",
+  "w": [
+   "aksaray’a",
+   "Aksaraya",
+   "Aksaray a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Bayburt",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Bayburt’a",
+  "w": [
+   "bayburt’a",
+   "Bayburta",
+   "Bayburt a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Karaman",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Karaman’a",
+  "w": [
+   "karaman’a",
+   "Karamana",
+   "Karaman a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kırıkkale",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kırıkkale’ye",
+  "w": [
+   "kırıkkale’ye",
+   "Kırıkkaleye",
+   "Kırıkkale ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Batman",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Batman’a",
+  "w": [
+   "batman’a",
+   "Batmana",
+   "Batman a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Şırnak",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Şırnak’a",
+  "w": [
+   "şırnak’a",
+   "Şırnaka",
+   "Şırnak a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Bartın",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Bartın’a",
+  "w": [
+   "bartın’a",
+   "Bartına",
+   "Bartın a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ardahan",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ardahan’a",
+  "w": [
+   "ardahan’a",
+   "Ardahana",
+   "Ardahan a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Iğdır",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Iğdır’a",
+  "w": [
+   "ığdır’a",
+   "Iğdıra",
+   "Iğdır a"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Yalova",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Yalova’ya",
+  "w": [
+   "yalova’ya",
+   "Yalovaya",
+   "Yalova ya"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Karabük",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Karabük’e",
+  "w": [
+   "karabük’e",
+   "Karabüke",
+   "Karabük e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kilis",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kilis’e",
+  "w": [
+   "kilis’e",
+   "Kilise",
+   "Kilis e"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Osmaniye",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Osmaniye’ye",
+  "w": [
+   "osmaniye’ye",
+   "Osmaniyeye",
+   "Osmaniye ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Düzce",
+  "q": "“Yaz tatilinde ___ gideceğiz.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Düzce’ye",
+  "w": [
+   "düzce’ye",
+   "Düzceye",
+   "Düzce ye"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ayşe",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ayşe’nin",
+  "w": [
+   "ayşe’nin",
+   "Ayşenin",
+   "Ayşe nin"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Mehmet",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Mehmet’in",
+  "w": [
+   "mehmet’in",
+   "Mehmetin",
+   "Mehmet in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Zeynep",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Zeynep’in",
+  "w": [
+   "zeynep’in",
+   "Zeynepin",
+   "Zeynep in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Mustafa",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Mustafa’nın",
+  "w": [
+   "mustafa’nın",
+   "Mustafanın",
+   "Mustafa nın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Elif",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Elif’in",
+  "w": [
+   "elif’in",
+   "Elifin",
+   "Elif in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ahmet",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ahmet’in",
+  "w": [
+   "ahmet’in",
+   "Ahmetin",
+   "Ahmet in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Defne",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Defne’nin",
+  "w": [
+   "defne’nin",
+   "Defnenin",
+   "Defne nin"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kerem",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kerem’in",
+  "w": [
+   "kerem’in",
+   "Keremin",
+   "Kerem in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ece",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ece’nin",
+  "w": [
+   "ece’nin",
+   "Ecenin",
+   "Ece nin"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Burak",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Burak’ın",
+  "w": [
+   "burak’ın",
+   "Burakın",
+   "Burak ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Selin",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Selin’in",
+  "w": [
+   "selin’in",
+   "Selinin",
+   "Selin in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Onur",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Onur’un",
+  "w": [
+   "onur’un",
+   "Onurun",
+   "Onur un"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Melis",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Melis’in",
+  "w": [
+   "melis’in",
+   "Melisin",
+   "Melis in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Tuna",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Tuna’nın",
+  "w": [
+   "tuna’nın",
+   "Tunanın",
+   "Tuna nın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Asya",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Asya’nın",
+  "w": [
+   "asya’nın",
+   "Asyanın",
+   "Asya nın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Berk",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Berk’in",
+  "w": [
+   "berk’in",
+   "Berkin",
+   "Berk in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Nil",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Nil’in",
+  "w": [
+   "nil’in",
+   "Nilin",
+   "Nil in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Emre",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Emre’nin",
+  "w": [
+   "emre’nin",
+   "Emrenin",
+   "Emre nin"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Pınar",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Pınar’ın",
+  "w": [
+   "pınar’ın",
+   "Pınarın",
+   "Pınar ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Doruk",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Doruk’un",
+  "w": [
+   "doruk’un",
+   "Dorukun",
+   "Doruk un"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Gizem",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Gizem’in",
+  "w": [
+   "gizem’in",
+   "Gizemin",
+   "Gizem in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Barış",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Barış’ın",
+  "w": [
+   "barış’ın",
+   "Barışın",
+   "Barış ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ceren",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ceren’in",
+  "w": [
+   "ceren’in",
+   "Cerenin",
+   "Ceren in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Yusuf",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Yusuf’un",
+  "w": [
+   "yusuf’un",
+   "Yusufun",
+   "Yusuf un"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Derya",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Derya’nın",
+  "w": [
+   "derya’nın",
+   "Deryanın",
+   "Derya nın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Umut",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Umut’un",
+  "w": [
+   "umut’un",
+   "Umutun",
+   "Umut un"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Lale",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Lale’nin",
+  "w": [
+   "lale’nin",
+   "Lalenin",
+   "Lale nin"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Ozan",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Ozan’ın",
+  "w": [
+   "ozan’ın",
+   "Ozanın",
+   "Ozan ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Sude",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Sude’nin",
+  "w": [
+   "sude’nin",
+   "Sudenin",
+   "Sude nin"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Kaan",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Kaan’ın",
+  "w": [
+   "kaan’ın",
+   "Kaanın",
+   "Kaan ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "İrem",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "İrem’in",
+  "w": [
+   "irem’in",
+   "İremin",
+   "İrem in"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Furkan",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Furkan’ın",
+  "w": [
+   "furkan’ın",
+   "Furkanın",
+   "Furkan ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Aslı",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Aslı’nın",
+  "w": [
+   "aslı’nın",
+   "Aslının",
+   "Aslı nın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Tolga",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Tolga’nın",
+  "w": [
+   "tolga’nın",
+   "Tolganın",
+   "Tolga nın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Buse",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Buse’nin",
+  "w": [
+   "buse’nin",
+   "Busenin",
+   "Buse nin"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Serkan",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Serkan’ın",
+  "w": [
+   "serkan’ın",
+   "Serkanın",
+   "Serkan ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Yağmur",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Yağmur’un",
+  "w": [
+   "yağmur’un",
+   "Yağmurun",
+   "Yağmur un"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Çınar",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Çınar’ın",
+  "w": [
+   "çınar’ın",
+   "Çınarın",
+   "Çınar ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Gül",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Gül’ün",
+  "w": [
+   "gül’ün",
+   "Gülün",
+   "Gül ün"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ },
+ {
+  "k": "Okan",
+  "q": "“___ defteri masanın üstünde.” cümlesindeki boşluğa hangisi doğru yazılmıştır?",
+  "c": "Okan’ın",
+  "w": [
+   "okan’ın",
+   "Okanın",
+   "Okan ın"
+  ],
+  "d": "Özel adlar büyük harfle başlar, aldıkları çekim ekleri kesme işaretiyle ayrılır."
+ }
+]
