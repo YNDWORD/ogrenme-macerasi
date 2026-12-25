@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oyun Adası | Öğrenme Maceraları</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',sans-serif;background:linear-gradient(#7fd0f5,#fff3c4) fixed;color:#16305c}main{max-width:720px;margin:auto;padding:16px}h1{text-align:center;margin:8px 0}a,button{font:inherit}.back{display:inline-block;background:#fff;border-radius:14px;padding:8px 14px;color:#16305c;text-decoration:none;font-weight:bold}button{display:block;width:100%;margin:10px 0;padding:15px;border:3px solid #fff;border-radius:18px;background:#16305c;color:#fff;font-weight:bold;font-size:18px;cursor:pointer}.box{background:#fff;border-radius:22px;padding:18px}#q{white-space:pre-line;font-size:20px;line-height:1.5}.a{background:#eef3ff;color:#16305c;text-align:left}.a.ok{background:#bff0c4}.a.no{background:#ffd0d0}</style></head>
+<body><main><a class="back" href="../turkce.html">← Türkçe</a><h1>🎲 Oyun Adası</h1><p style="text-align:center">1. Tema: Oyun Dünyası</p><div id="app"></div></main>
+<script>
+const G={'kelime-avcilari':'🔎 Kelime Avcıları','paragraf-kasifleri':'🧭 Paragraf Kaşifleri','noktalama-kahramanlari':'🦸 Noktalama Kahramanları'},N=20,app=document.getElementById('app');
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(t,x,p,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;p.appendChild(e);return e};
+const load=k=>{try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+function menu(){app.innerHTML='';for(const id in G)el('button',G[id],app).onclick=()=>start(id)}
+async function start(id){
+ app.textContent='Sorular hazırlanıyor...';let pool;
+ try{const r=await fetch('oyun-adasi/'+id+'.json',{cache:'no-cache'});if(!r.ok)throw 0;pool=await r.json()}catch(e){menu();el('p','Sorular yüklenemedi. Lütfen tekrar dene.',app);return}
+ const key='oyunAdasi.'+id;let used=load(key);
+ const par=x=>x.q.split('\n\n')[0],test=[];
+ const fill=list=>{for(const x of mix(list)){if(test.length<N&&!test.some(y=>par(y)===par(x)))test.push(x)}};
+ fill(pool.filter(x=>!used.includes(x.q)));
+ if(test.length<N){used=[];save(key,used);fill(pool)}
+ let i=0,score=0;
+ function show(){
+  app.innerHTML='';const b=el('div','',app,'box'),t=test[i];
+  el('b',G[id]+': '+(i+1)+' / '+test.length,b);el('p',t.q,b).id='q';
+  const btn=mix([t.c,...t.w]).map(o=>el('button',o,b,'a'));
+  btn.forEach(x=>x.onclick=()=>{
+   btn.forEach(y=>{y.disabled=true;if(y.textContent===t.c)y.classList.add('ok')});
+   if(x.textContent===t.c)score++;else x.classList.add('no');
+   if(!used.includes(t.q)){used.push(t.q);save(key,used)}
+   el('p',(x.textContent===t.c?'⭐ Harika! ':'Bu kez olmadı. ')+t.d,b);
+   el('button',i+1<test.length?'Sonraki soru':'Sonucu gör',b).onclick=()=>{++i<test.length?show():end()};
+  });
+ }
+ function end(){app.innerHTML='';const b=el('div','',app,'box');el('h2','🏆 '+test.length+' soruda '+score+' doğru',b);el('button','Yeni test',b).onclick=()=>start(id);el('button','Oyun seç',b).onclick=menu}
+ show();
+}
+menu();
+</script></body></html>
