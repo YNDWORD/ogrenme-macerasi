@@ -10,7 +10,7 @@ const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 function menu(){app.innerHTML='';for(const id in G)el('button',G[id],app).onclick=()=>start(id)}
 async function start(id){
  app.textContent='Sorular hazırlanıyor...';let pool;
- try{const r=await fetch('oyun-adasi/'+id+'.json',{cache:'no-cache'});if(!r.ok)throw 0;pool=await r.json()}catch(e){menu();el('p','Sorular yüklenemedi. Lütfen tekrar dene.',app);return}
+ try{const r=await fetch('oyun-adasi/'+id+'.json',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);pool=await r.json()}catch(e){menu();const m=el('p',location.protocol==='file:'?'⚠️ Sayfa bilgisayardaki dosyadan açıldı. Sorular yalnızca internetteki sitede (GitHub Pages) yüklenir.':'⚠️ Soru dosyası yüklenemedi: turkce/oyun-adasi/'+id+'.json ('+e.message+'). Dosyanın GitHub’da bu yolda olduğunu kontrol et.',app,'box');app.prepend(m);return}
  const key='oyunAdasi.'+id;let used=load(key);
  const par=x=>x.q.split('\n\n')[0],test=[];
  const fill=list=>{for(const x of mix(list)){if(test.length<N&&!test.some(y=>par(y)===par(x)))test.push(x)}};
