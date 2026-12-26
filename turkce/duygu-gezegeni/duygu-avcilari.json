@@ -1,1 +1,2932 @@
-
+[
+ {
+  "q": "Uzun zamandır beklediği bisiklete kavuştu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Özlem",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Takımı son dakikada gol attı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Tatilin başladığını öğrendi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Korku",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Yavru kuşlar sağ salim yumurtadan çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Korku",
+   "Üzüntü",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "En yakın arkadaşı aynı sınıfa verildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Kaybolan kedisi eve döndü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Üzüntü",
+   "Özlem",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Ektiği çiçek ilk kez açtı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Özlem",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Sevdiği yemek sofraya geldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Yarışma biletini kazandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Korku",
+   "Özlem",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Kar yağınca kardan adam yapabileceğini gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Korku",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu sevinç duygusudur."
+ },
+ {
+  "q": "Sevdiği kalem kırıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Sevinç",
+   "Gurur",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Arkadaşı başka bir şehre taşınıyor.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Balonu gökyüzüne uçup gitti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Minnet",
+   "Heyecan",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Piknik iptal edildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Minnet",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Akvaryumdaki balığı öldü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Emek verdiği resim yırtıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Merak",
+   "Minnet",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Takımı finali kaybetti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Kardeşi hastalanıp yatağa düştü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Büyüdüğü evin yıkıldığını gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Doğum gününe en sevdiği kişi gelemedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu üzüntü duygusudur."
+ },
+ {
+  "q": "Karanlıkta tuhaf bir ses duydu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Büyük bir köpek havlayarak üzerine koştu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Sevinç",
+   "Minnet",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Gök gürültüsüyle camlar sallandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Kalabalıkta annesini göremedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Utanç",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Merdivende ayağı kayar gibi oldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Odasında kocaman bir örümcek gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Sevinç",
+   "Utanç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Deprem sırasında avize sallandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Sandal dalgalarla yalpalamaya başladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Sevinç",
+   "Özlem",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu korku duygusudur."
+ },
+ {
+  "q": "Kulesini biri bilerek yıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Sevinç",
+   "Minnet",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Sırasını başkası zorla aldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Gurur",
+   "Sevinç",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Yapmadığı bir şeyle suçlandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Sevinç",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Günlüğü izinsiz okundu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Parka çöp atan birini gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Merak",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Küçük bir çocukla alay edildiğine tanık oldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Sözü üst üste kesildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Sevinç",
+   "Korku",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Eşyası izinsiz alınıp bozuldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu öfke duygusudur."
+ },
+ {
+  "q": "Kapıyı açınca yıllardır görmediği dayısını buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu şaşkınlık duygusudur."
+ },
+ {
+  "q": "Boş sandığı kutudan yavru tavşan çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Özlem",
+   "Utanç",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu şaşkınlık duygusudur."
+ },
+ {
+  "q": "Yazın ortasında dolu yağdı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu şaşkınlık duygusudur."
+ },
+ {
+  "q": "Sessiz arkadaşı sahnede harika şarkı söyledi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu şaşkınlık duygusudur."
+ },
+ {
+  "q": "Cebinde hiç hatırlamadığı bir not buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Gurur",
+   "Özlem",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu şaşkınlık duygusudur."
+ },
+ {
+  "q": "Sınıfa girince herkes “Sürpriz!” diye bağırdı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Minnet",
+   "Utanç",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu şaşkınlık duygusudur."
+ },
+ {
+  "q": "Dedesinin bir zamanlar pilot olduğunu öğrendi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Öfke",
+   "Utanç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu şaşkınlık duygusudur."
+ },
+ {
+  "q": "Sahnede şiirin ortasını unuttu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Gurur",
+   "Özlem",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu utanç duygusudur."
+ },
+ {
+  "q": "Yanlışlıkla başkasının annesine “anne” dedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Gurur",
+   "Sevinç",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu utanç duygusudur."
+ },
+ {
+  "q": "Herkesin önünde ayağı takılıp düştü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu utanç duygusudur."
+ },
+ {
+  "q": "Söylediği yalan ortaya çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Minnet",
+   "Merak",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu utanç duygusudur."
+ },
+ {
+  "q": "Arkadaşını haksız yere suçladığını anladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu utanç duygusudur."
+ },
+ {
+  "q": "Üstüne meyve suyu dökülmüş halde derse girdi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Gurur",
+   "Özlem",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu utanç duygusudur."
+ },
+ {
+  "q": "Kardeşine okumayı kendisi öğretti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Üzüntü",
+   "Utanç",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu gurur duygusudur."
+ },
+ {
+  "q": "Aylarca çalıştığı parçayı hatasız çaldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Utanç",
+   "Merak",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu gurur duygusudur."
+ },
+ {
+  "q": "Ablası üniversiteyi birincilikle bitirdi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Öfke",
+   "Üzüntü",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu gurur duygusudur."
+ },
+ {
+  "q": "Yaptığı kuş evine serçeler yerleşti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Merak",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu gurur duygusudur."
+ },
+ {
+  "q": "Sınıfının hazırladığı sergi çok beğenildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Öfke",
+   "Korku",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu gurur duygusudur."
+ },
+ {
+  "q": "İlk kez tek başına yemek pişirdi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Öfke",
+   "Merak",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu gurur duygusudur."
+ },
+ {
+  "q": "Kilitli eski bir sandık buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Gurur",
+   "Utanç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu merak duygusudur."
+ },
+ {
+  "q": "Komşunun bahçesinden değişik sesler geliyordu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Özlem",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu merak duygusudur."
+ },
+ {
+  "q": "Hikâye en heyecanlı yerinde yarım kaldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Özlem",
+   "Öfke",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu merak duygusudur."
+ },
+ {
+  "q": "Üzerinde adı yazan kapalı bir zarf gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Minnet",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu merak duygusudur."
+ },
+ {
+  "q": "Karıncaların yiyeceği nereye taşıdığını düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Öfke",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu merak duygusudur."
+ },
+ {
+  "q": "Gökyüzünde daha önce görmediği bir ışık fark etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Utanç",
+   "Özlem",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu merak duygusudur."
+ },
+ {
+  "q": "Köydeki ninesini aylardır görmedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Utanç",
+   "Şaşkınlık",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu özlem duygusudur."
+ },
+ {
+  "q": "Eski okulunun fotoğraflarına uzun uzun baktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Korku",
+   "Merak",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu özlem duygusudur."
+ },
+ {
+  "q": "Yaz arkadaşlarını kış günü hatırladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Öfke",
+   "Utanç",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu özlem duygusudur."
+ },
+ {
+  "q": "Uzakta çalışan babasının atkısını kokladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Korku",
+   "Merak",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu özlem duygusudur."
+ },
+ {
+  "q": "Taşınmadan önceki sokağını rüyasında gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Korku",
+   "Öfke",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu özlem duygusudur."
+ },
+ {
+  "q": "Askerdeki ağabeyinin odasında oturdu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Şaşkınlık",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu özlem duygusudur."
+ },
+ {
+  "q": "Yağmurda bir yabancı şemsiyesini paylaştı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Üzüntü",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu minnet duygusudur."
+ },
+ {
+  "q": "Öğretmeni anlamadığı konuyu sabırla yeniden anlattı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu minnet duygusudur."
+ },
+ {
+  "q": "Kaybettiği cüzdanı biri getirip teslim etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Utanç",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu minnet duygusudur."
+ },
+ {
+  "q": "Hastayken arkadaşı ders notlarını getirdi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Utanç",
+   "Üzüntü",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu minnet duygusudur."
+ },
+ {
+  "q": "Komşusu kedisine tatil boyunca baktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Utanç",
+   "Merak",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu minnet duygusudur."
+ },
+ {
+  "q": "Dedesi kırılan oyuncağını onardı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Merak",
+   "Üzüntü",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu minnet duygusudur."
+ },
+ {
+  "q": "Mektup arkadaşından cevap geldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Üzüntü",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Yeni kardeşini ilk kez kucağına aldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Korku",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Okul takımına seçildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Babası işten erken gelip onu parka götürdü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Korku",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Diktiği domates kızardı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Üzüntü",
+   "Utanç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Lunapark gezisine gideceklerini duydu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "En sevdiği kitap suya düştü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Kuşu kafesten kaçıp geri dönmedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Merak",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Arkadaşıyla küs ayrıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Merak",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Hasta olduğu için geziye katılamadı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Kumdan kalesini dalga yıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Sevdiği dizi bitip oyuncular veda etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Gece perdede kocaman bir gölge gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Sevinç",
+   "Özlem",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Asansör iki kat arasında kaldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Utanç",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Ormanda yolunu kaybetti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Mutfakta tavadan alev yükseldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Yüksek bir köprüde tahtalar gıcırdadı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Utanç",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Arılar etrafında dönmeye başladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Utanç",
+   "Sevinç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Kendi diktiği fidanın boyunu geçtiğini gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Korku",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Kardeşi ona bakarak ayakkabısını bağlamayı öğrendi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Utanç",
+   "Üzüntü",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Yazdığı öykü okul dergisinde çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Merak",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Annesi mahallede ödül aldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Öfke",
+   "Korku",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Zor bulmacayı yardımsız çözdü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Merak",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Takım arkadaşlarıyla temizlik ödülü kazandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Üzüntü",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Kapının altından renkli bir kâğıt atıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Öğretmen yarın büyük bir haber vereceğini söyledi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Utanç",
+   "Özlem",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Toprakta tanımadığı bir tohum buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Gurur",
+   "Utanç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Dedesinin kilitli çekmecesini fark etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Utanç",
+   "Gurur",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Gece öten kuşun nasıl bir şey olduğunu düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Öfke",
+   "Minnet",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Kutunun içinden tıkırtılar geliyordu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Yurt dışındaki teyzesinin sesini telefonda duydu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Merak",
+   "Utanç",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Eski bahçelerindeki erik ağacını düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Utanç",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Yazın oynadığı sahilin fotoğrafını öptü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Merak",
+   "Öfke",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Mezun olan ablasının boş yatağına baktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Şaşkınlık",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Ninesinin yaptığı reçelin kokusunu hatırladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Merak",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Başka okula giden sıra arkadaşını andı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Korku",
+   "Öfke",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Aylardır istediği kitabı hediye aldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Özlem",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Yağmur dinince bahçeye çıkabildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Hastanedeki dedesi eve döndü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Korku",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Gezi için izin kâğıdı imzalandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Korku",
+   "Üzüntü",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Kumbarası sonunda doldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Sınavdan beklediğinden iyi not aldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Üzüntü",
+   "Özlem",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Sahilde pırıl pırıl bir taş buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Özlem",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Kuzeni bir hafta kalmaya geldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Yeni ayakkabıları tam ayağına oldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Korku",
+   "Özlem",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Okul gezisinde arkadaşının yanına oturdu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Korku",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Bahçede ilk kardeleni gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Korku",
+   "Utanç",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Annesi sevdiği keki yaptı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Kayıp oyuncağını koltuğun altında buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Üzüntü",
+   "Özlem",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Sınıfça oynadıkları oyunu kazandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Üzüntü",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Babası uçurtma alacağını söyledi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Utanç",
+   "Korku",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Sevdiği öğretmeni emekli oluyor.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Merak",
+   "Minnet",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Saksıdaki fidesi kurudu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Arkadaşı onu oyuna çağırmadı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Kumbarasındaki parayı kaybetti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Yaz tatilinin son günü geldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Dedesinin eski saati bozuldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Merak",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Gezi günü ateşlendi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Sevinç",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Albümdeki fotoğraflar ıslandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Merak",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Yaralı bir kuş gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Takımdan ayrılmak zorunda kaldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Merak",
+   "Gurur",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "En yakın arkadaşı ona küstü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Sevinç",
+   "Heyecan",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Dondurması yere düştü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Sevdiği park kapatıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Sevinç",
+   "Minnet",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Yaptığı maket ezildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Sevinç",
+   "Gurur",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Mektubuna hiç cevap gelmedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Heyecan"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Evde yalnızken kapı hızla çarptı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Utanç",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Bisikletin freni tutmadı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Utanç",
+   "Minnet",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Havuzun derin yerine kaydı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Elektrikler birden kesildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Yolda üstüne doğru hızlı bir araba geldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Sevinç",
+   "Utanç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Ayağının yanından bir yılan geçti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Minnet",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Kayalıkların kenarında dengesi bozuldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Dolabın içinden hışırtı duydu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Sevinç",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Aşı sırasını beklerken iğneyi gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Teknede fırtınaya yakalandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Utanç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Kalabalık çarşıda babasının elini kaybetti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Gece camın tıklatıldığını işitti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Utanç",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Koşarken önüne bir çukur çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Mum devrilip örtü tutuştu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Minnet",
+   "Utanç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Yüksekteki dalda mahsur kaldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Arkadaşı sırrını herkese anlattı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Minnet",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Oyunda biri hile yaptı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Gurur",
+   "Merak",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Kardeşi ödevini karaladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Birinin kediye taş attığını gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Korku",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Sözünü tutmayan biri onu saatlerce bekletti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Gurur",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Yeni boyadığı duvara çamur sürüldü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Sevinç",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Adıyla alay edildi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Fidanların bilerek kırıldığını gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Minnet",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Sıraya kaynak yapanlar oldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Merak",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Arkadaşına haksız ceza verildiğini gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Bisikletinin lastiği bilerek patlatıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Gurur",
+   "Sevinç",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Kütüphane kitabı yırtılmış geri geldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Merak",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Kumdan kalesine tekme atıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Merak",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Onu dinlemeden suçladılar.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Merak",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Birisi çantasını karıştırdı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Merak",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Kışın bahçede kelebek gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Özlem",
+   "Minnet",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Küçük kardeşi birden tam bir cümle kurdu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Pazardan aldığı domates kalp şeklindeydi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Öfke",
+   "Gurur",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Kedisinin kapıyı açtığını gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Özlem",
+   "Utanç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Yıllar önce kaybettiği yüzük kitaptan düştü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Öfke",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Öğretmeniyle tatilde başka şehirde karşılaştı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Öfke",
+   "Özlem",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Kurumuş sandığı dal çiçek açtı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Minnet",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Tek yumurtadan iki sarı çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Minnet",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Papağan adını söyledi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Özlem",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Sihirbaz kulağından para çıkardı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Sabah her yeri sisten göremedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Minnet",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Ninesinin bisiklete bindiğini gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Gurur",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Kapıda kocaman bir koli buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Arkadaşı saçını maviye boyamıştı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Gurur",
+   "Öfke",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Gündüz vakti gökyüzünde ayı gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Özlem",
+   "Gurur",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Öğretmene yanlışlıkla “baba” dedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Ters giydiği kazağı herkes fark etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Merak",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Sırada uyuyakalıp horladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Başkasının çantasını kendisinin sandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Gurur",
+   "Merak",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Kopya çekmeyi düşünürken göz göze geldi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Misafirin yanında bardağı devirdi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Merak",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Selam verdiği kişinin yabancı olduğunu anladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Merak",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Verdiği sözü unuttuğu yüzüne söylendi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Kırdığı vazoyu sakladığı anlaşıldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Arkadaşıyla alay ettiğini öğretmeni duydu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Şarkıda yanlış yerde tek başına bağırdı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Sevinç",
+   "Minnet",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Karnı sessiz sınıfta guruldadı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Sevinç",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Cevabı yanlış bildiğini iddia edip haksız çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Merak",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Pijama üstüyle kapıyı açtı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Aynaya bakınca yüzündeki boyayı geç fark etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Merak",
+   "Özlem",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Yardım ettiği arkadaşı dersi anladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Merak",
+   "Utanç",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Ailesine ilk kez kahvaltı hazırladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Korku",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Korkusunu yenip sahneye çıktı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Utanç",
+   "Üzüntü",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Satrançta turnuva madalyası aldı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Merak",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Babasının yaptığı köprüden geçti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Öfke",
+   "Korku",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Sınıf kitaplığını tek başına düzenledi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Merak",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Yaralı kediyi iyileştirip büyüttü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Üzüntü",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Halk oyunu ekibi alkış yağmuruna tutuldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Utanç",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Bahçedeki izlerin kime ait olduğunu düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Utanç",
+   "Özlem",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Eski bir haritada çarpı işareti gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Gurur",
+   "Utanç",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Müzedeki garip aletin işlevini düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Utanç",
+   "Gurur",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Ablasının fısıltıyla konuştuğunu duydu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Öfke",
+   "Minnet",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Gazetede yarım kalmış bir bilmece buldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Kapalı hediye paketini salladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Arıların balı nasıl yaptığını düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Minnet",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Yeni komşunun kim olduğunu öğrenmek istedi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Gurur",
+   "Utanç",
+   "Özlem"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Tatildeyken evdeki köpeğini düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Şaşkınlık",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Ayrıldığı köyün türküsünü duydu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Merak",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Eski defterinde arkadaşının yazısını gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Korku",
+   "Öfke",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Kışın yazlık evin balkonunu hayal etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Merak",
+   "Şaşkınlık",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Gurbetteki amcasına kart yazdı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Öfke",
+   "Merak",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Büyüyünce küçülen ilk forması eline geçti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Utanç",
+   "Merak",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Dedesinin anlattığı masalları hatırladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Utanç",
+   "Merak",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Uzaktaki kuzeninin odasını düşündü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Merak",
+   "Şaşkınlık",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Ağır çantasını taşımasına biri yardım etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Korku",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Doktor kedisini iyileştirdi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Annesi gece boyu başında bekledi.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Korku",
+   "Merak",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Arkadaşı kalemini onunla paylaştı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Öfke",
+   "Utanç",
+   "Korku"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "İtfaiyeci ağaçtaki yavruyu kurtardı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Üzüntü",
+   "Utanç",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Şoför unuttuğu çantayı sakladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Merak",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Komşu teyze yağmurda çamaşırlarını topladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Üzüntü",
+   "Merak",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Ağabeyi bisiklet sürmeyi sabırla öğretti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Öfke",
+   "Utanç",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Sevdiği amcası sürpriz yaptı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Özlem",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Bahçeye salıncak kuruldu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Sevinç” duygusudur."
+ },
+ {
+  "q": "Sevdiği bardak çatladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Heyecan",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Arkadaşının ağladığını gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Üzüntü",
+  "w": [
+   "Sevinç",
+   "Minnet",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Üzüntü” duygusudur."
+ },
+ {
+  "q": "Hızla dönen kapıya sıkıştı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Utanç",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Dik yokuşta kaykayı hızlandı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Utanç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Korku” duygusudur."
+ },
+ {
+  "q": "Biri onun resmine kendi adını yazdı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Merak",
+   "Korku",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Uyarılara rağmen göle atık döküldü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Öfke",
+  "w": [
+   "Merak",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu durumda en beklenen duygu “Öfke” duygusudur."
+ },
+ {
+  "q": "Saksıda mantar bittiğini gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Özlem",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Sınıfın duvarları bir gecede boyanmıştı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Minnet",
+   "Özlem",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Şaşkınlık” duygusudur."
+ },
+ {
+  "q": "Adını yanlış duyup ödüle fırladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Sevinç",
+   "Gurur",
+   "Merak"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Kalabalıkta sesi çatladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Utanç” duygusudur."
+ },
+ {
+  "q": "Dedesine telefon kullanmayı öğretti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Üzüntü",
+   "Merak",
+   "Öfke"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Yarışı sakatlanmadan tamamladı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Gurur",
+  "w": [
+   "Merak",
+   "Üzüntü",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Gurur” duygusudur."
+ },
+ {
+  "q": "Duvardaki küçük kapıyı fark etti.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Minnet",
+   "Utanç",
+   "Gurur"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Şişenin içinde bir not gördü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Merak",
+  "w": [
+   "Öfke",
+   "Gurur",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Merak” duygusudur."
+ },
+ {
+  "q": "Eski evinin anahtarını avucunda tuttu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Utanç",
+   "Merak",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Yaz gecelerindeki cırcır böceği sesini andı.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Özlem",
+  "w": [
+   "Utanç",
+   "Merak",
+   "Şaşkınlık"
+  ],
+  "d": "Bu durumda en beklenen duygu “Özlem” duygusudur."
+ },
+ {
+  "q": "Yolunu kaybedince bir amca evine götürdü.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Merak",
+   "Utanç",
+   "Üzüntü"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "Arkadaşı onu haksız suçlamaya karşı savundu.\n\nBu kişi en çok hangi duyguyu yaşar?",
+  "c": "Minnet",
+  "w": [
+   "Üzüntü",
+   "Merak",
+   "Utanç"
+  ],
+  "d": "Bu durumda en beklenen duygu “Minnet” duygusudur."
+ },
+ {
+  "q": "“Etekleri zil çalmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Sevinç",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu söz “Sevinç” duygusunu anlatır."
+ },
+ {
+  "q": "“Ağzı kulaklarına varmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Sevinç",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu söz “Sevinç” duygusunu anlatır."
+ },
+ {
+  "q": "“İçi içine sığmamak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Sevinç",
+  "w": [
+   "Özlem",
+   "Korku",
+   "Öfke"
+  ],
+  "d": "Bu söz “Sevinç” duygusunu anlatır."
+ },
+ {
+  "q": "“Dünyalar onun olmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Korku",
+   "Özlem"
+  ],
+  "d": "Bu söz “Sevinç” duygusunu anlatır."
+ },
+ {
+  "q": "“Sevinçten havalara uçmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Sevinç",
+  "w": [
+   "Öfke",
+   "Üzüntü",
+   "Korku"
+  ],
+  "d": "Bu söz “Sevinç” duygusunu anlatır."
+ },
+ {
+  "q": "“İçi burkulmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Üzüntü",
+  "w": [
+   "Sevinç",
+   "Heyecan",
+   "Minnet"
+  ],
+  "d": "Bu söz “Üzüntü” duygusunu anlatır."
+ },
+ {
+  "q": "“Boynu bükük kalmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Heyecan",
+   "Sevinç"
+  ],
+  "d": "Bu söz “Üzüntü” duygusunu anlatır."
+ },
+ {
+  "q": "“Yüreği sızlamak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Heyecan"
+  ],
+  "d": "Bu söz “Üzüntü” duygusunu anlatır."
+ },
+ {
+  "q": "“Gözleri dolmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu söz “Üzüntü” duygusunu anlatır."
+ },
+ {
+  "q": "“Dünyası başına yıkılmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Üzüntü",
+  "w": [
+   "Gurur",
+   "Heyecan",
+   "Merak"
+  ],
+  "d": "Bu söz “Üzüntü” duygusunu anlatır."
+ },
+ {
+  "q": "“Ödü kopmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Utanç",
+   "Sevinç"
+  ],
+  "d": "Bu söz “Korku” duygusunu anlatır."
+ },
+ {
+  "q": "“Dizlerinin bağı çözülmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Özlem",
+   "Utanç"
+  ],
+  "d": "Bu söz “Korku” duygusunu anlatır."
+ },
+ {
+  "q": "“Yüreği ağzına gelmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Korku",
+  "w": [
+   "Gurur",
+   "Minnet",
+   "Sevinç"
+  ],
+  "d": "Bu söz “Korku” duygusunu anlatır."
+ },
+ {
+  "q": "“Kanı donmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Korku",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Utanç"
+  ],
+  "d": "Bu söz “Korku” duygusunu anlatır."
+ },
+ {
+  "q": "“Tüyleri diken diken olmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Korku",
+  "w": [
+   "Özlem",
+   "Sevinç",
+   "Gurur"
+  ],
+  "d": "Bu söz “Korku” duygusunu anlatır."
+ },
+ {
+  "q": "“Tepesi atmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Minnet",
+   "Sevinç"
+  ],
+  "d": "Bu söz “Öfke” duygusunu anlatır."
+ },
+ {
+  "q": "“Küplere binmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu söz “Öfke” duygusunu anlatır."
+ },
+ {
+  "q": "“Burnundan solumak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Merak"
+  ],
+  "d": "Bu söz “Öfke” duygusunu anlatır."
+ },
+ {
+  "q": "“Kan beynine sıçramak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Öfke",
+  "w": [
+   "Minnet",
+   "Sevinç",
+   "Merak"
+  ],
+  "d": "Bu söz “Öfke” duygusunu anlatır."
+ },
+ {
+  "q": "“Ateş püskürmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Öfke",
+  "w": [
+   "Korku",
+   "Sevinç",
+   "Minnet"
+  ],
+  "d": "Bu söz “Öfke” duygusunu anlatır."
+ },
+ {
+  "q": "“Ağzı açık kalmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Gurur",
+   "Utanç",
+   "Özlem"
+  ],
+  "d": "Bu söz “Şaşkınlık” duygusunu anlatır."
+ },
+ {
+  "q": "“Küçük dilini yutmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Minnet"
+  ],
+  "d": "Bu söz “Şaşkınlık” duygusunu anlatır."
+ },
+ {
+  "q": "“Parmak ısırmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Öfke",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu söz “Şaşkınlık” duygusunu anlatır."
+ },
+ {
+  "q": "“Gözlerine inanamamak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Gurur",
+   "Özlem",
+   "Minnet"
+  ],
+  "d": "Bu söz “Şaşkınlık” duygusunu anlatır."
+ },
+ {
+  "q": "“Donup kalmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Şaşkınlık",
+  "w": [
+   "Minnet",
+   "Öfke",
+   "Gurur"
+  ],
+  "d": "Bu söz “Şaşkınlık” duygusunu anlatır."
+ },
+ {
+  "q": "“Yerin dibine girmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Utanç",
+  "w": [
+   "Özlem",
+   "Minnet",
+   "Gurur"
+  ],
+  "d": "Bu söz “Utanç” duygusunu anlatır."
+ },
+ {
+  "q": "“Yüzü kızarmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Utanç",
+  "w": [
+   "Gurur",
+   "Merak",
+   "Minnet"
+  ],
+  "d": "Bu söz “Utanç” duygusunu anlatır."
+ },
+ {
+  "q": "“Başını öne eğmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Utanç",
+  "w": [
+   "Minnet",
+   "Gurur",
+   "Sevinç"
+  ],
+  "d": "Bu söz “Utanç” duygusunu anlatır."
+ },
+ {
+  "q": "“Yüzüne bakamamak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Utanç",
+  "w": [
+   "Sevinç",
+   "Özlem",
+   "Gurur"
+  ],
+  "d": "Bu söz “Utanç” duygusunu anlatır."
+ },
+ {
+  "q": "“Göğsü kabarmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Gurur",
+  "w": [
+   "Korku",
+   "Üzüntü",
+   "Merak"
+  ],
+  "d": "Bu söz “Gurur” duygusunu anlatır."
+ },
+ {
+  "q": "“Koltukları kabarmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Gurur",
+  "w": [
+   "Utanç",
+   "Öfke",
+   "Korku"
+  ],
+  "d": "Bu söz “Gurur” duygusunu anlatır."
+ },
+ {
+  "q": "“Başı göğe ermek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Gurur",
+  "w": [
+   "Üzüntü",
+   "Utanç",
+   "Merak"
+  ],
+  "d": "Bu söz “Gurur” duygusunu anlatır."
+ },
+ {
+  "q": "“Aklı takılmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Merak",
+  "w": [
+   "Utanç",
+   "Gurur",
+   "Minnet"
+  ],
+  "d": "Bu söz “Merak” duygusunu anlatır."
+ },
+ {
+  "q": "“Kulak kabartmak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Merak",
+  "w": [
+   "Minnet",
+   "Öfke",
+   "Özlem"
+  ],
+  "d": "Bu söz “Merak” duygusunu anlatır."
+ },
+ {
+  "q": "“İçi içini kemirmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Merak",
+  "w": [
+   "Özlem",
+   "Minnet",
+   "Öfke"
+  ],
+  "d": "Bu söz “Merak” duygusunu anlatır."
+ },
+ {
+  "q": "“Burnunda tütmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Özlem",
+  "w": [
+   "Merak",
+   "Şaşkınlık",
+   "Utanç"
+  ],
+  "d": "Bu söz “Özlem” duygusunu anlatır."
+ },
+ {
+  "q": "“Gözünde tütmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Özlem",
+  "w": [
+   "Öfke",
+   "Utanç",
+   "Korku"
+  ],
+  "d": "Bu söz “Özlem” duygusunu anlatır."
+ },
+ {
+  "q": "“Hasret çekmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Özlem",
+  "w": [
+   "Öfke",
+   "Korku",
+   "Merak"
+  ],
+  "d": "Bu söz “Özlem” duygusunu anlatır."
+ },
+ {
+  "q": "“Yolunu gözlemek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Özlem",
+  "w": [
+   "Şaşkınlık",
+   "Öfke",
+   "Utanç"
+  ],
+  "d": "Bu söz “Özlem” duygusunu anlatır."
+ },
+ {
+  "q": "“Elinden öpmek” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Minnet",
+  "w": [
+   "Öfke",
+   "Üzüntü",
+   "Merak"
+  ],
+  "d": "Bu söz “Minnet” duygusunu anlatır."
+ },
+ {
+  "q": "“Gönül borcu duymak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Minnet",
+  "w": [
+   "Korku",
+   "Merak",
+   "Utanç"
+  ],
+  "d": "Bu söz “Minnet” duygusunu anlatır."
+ },
+ {
+  "q": "“İyiliğini unutmamak” sözü en çok hangi duyguyla ilgilidir?",
+  "c": "Minnet",
+  "w": [
+   "Merak",
+   "Korku",
+   "Utanç"
+  ],
+  "d": "Bu söz “Minnet” duygusunu anlatır."
+ }
+]

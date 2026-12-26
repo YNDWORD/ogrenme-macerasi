@@ -1,0 +1,2522 @@
+[
+ {
+  "q": "Ayşe pencereden bakıp montunu ve atkısını aldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dışarısı soğuktur.",
+  "w": [
+   "Ayşe uyuyacaktır.",
+   "Hava çok sıcaktır.",
+   "Okul tatildir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dışarısı soğuktur."
+ },
+ {
+  "q": "Mutfaktan mis gibi koku geliyor, fırının zili çalıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Fırında pişen yiyecek hazırdır.",
+  "w": [
+   "Buzdolabı bozulmuştur.",
+   "Evde bütün gün hiç kimse yemek yapmamıştır.",
+   "Kapıya misafir gelmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Fırında pişen yiyecek hazırdır."
+ },
+ {
+  "q": "Efe’nin ayakkabıları çamur içindeydi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Çamurlu bir yerde yürümüştür.",
+  "w": [
+   "Sabahtan akşama kadar evde oturmuştur.",
+   "Yeni ayakkabı almıştır.",
+   "Denizde yüzmüştür."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Çamurlu bir yerde yürümüştür."
+ },
+ {
+  "q": "Sokaktaki herkes şemsiyesini kapattı, gökkuşağı belirdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yağmur dinmiştir.",
+  "w": [
+   "Kar fırtınası başlamıştır.",
+   "Gece olmuştur.",
+   "Elektrikler kesilmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yağmur dinmiştir."
+ },
+ {
+  "q": "Selin esniyor, gözlerini ovuşturuyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Uykusu gelmiştir.",
+  "w": [
+   "Çok acıkmıştır.",
+   "Koşuya hazırlanıyordur.",
+   "Şarkı söyleyecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Uykusu gelmiştir."
+ },
+ {
+  "q": "Bahçedeki yapraklar sarardı, leylekler yuvalarından ayrıldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sonbahar gelmiştir.",
+  "w": [
+   "Yaz yeni başlamıştır.",
+   "Kış bitmiştir.",
+   "Ağaçlar çiçek açmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sonbahar gelmiştir."
+ },
+ {
+  "q": "Can sahneye çıkmadan önce ellerini ovuşturup derin nefes aldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Heyecanlıdır.",
+  "w": [
+   "Uykuludur.",
+   "Çok sıkılmıştır.",
+   "Oyun oynamak istemiyordur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Heyecanlıdır."
+ },
+ {
+  "q": "Kedi boş kabının başında durmadan miyavlıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Karnı açtır.",
+  "w": [
+   "Uyumak üzeredir.",
+   "Yeni yemek yemiştir.",
+   "Yıkanmak istiyordur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Karnı açtır."
+ },
+ {
+  "q": "Sınıfta balonlar, pastada on bir mum vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir doğum günü kutlanacaktır.",
+  "w": [
+   "Sınav yapılacaktır.",
+   "Sınıf boyanacaktır.",
+   "Okulun salonunda kitap fuarı kurulacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir doğum günü kutlanacaktır."
+ },
+ {
+  "q": "Ali valizine mayo, terlik ve güneş kremi koydu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Deniz tatiline gidecektir.",
+  "w": [
+   "Kayak yapacaktır.",
+   "Okula gidecektir.",
+   "Ormanda kar temizleyecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Deniz tatiline gidecektir."
+ },
+ {
+  "q": "Nine, torununun fotoğrafına bakıp iç çekti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Torununu özlemiştir.",
+  "w": [
+   "Torununa kızgındır.",
+   "Fotoğrafı ilk kez görmüştür.",
+   "Yemek yapmak istiyordur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Torununu özlemiştir."
+ },
+ {
+  "q": "Deniz kitabın son sayfasını kapatınca bir süre gülümseyerek oturdu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kitabın sonunu beğenmiştir.",
+  "w": [
+   "Kitabı hiç okumamıştır.",
+   "Kitaptan çok korkmuştur.",
+   "Kitabını kaybetmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kitabın sonunu beğenmiştir."
+ },
+ {
+  "q": "Ece arkadaşının yanına oturup sessizce mendil uzattı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Arkadaşı üzgündür.",
+  "w": [
+   "Arkadaşı yarış kazanmıştır.",
+   "Ece ondan para istemektedir.",
+   "İkisi oyun kurmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Arkadaşı üzgündür."
+ },
+ {
+  "q": "Sabah bütün çatılar ve arabalar bembeyazdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gece kar yağmıştır.",
+  "w": [
+   "Herkes boya yapmıştır.",
+   "Hava çok ısınmıştır.",
+   "Sel olmuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gece kar yağmıştır."
+ },
+ {
+  "q": "Mert zil çalınca çantasını bile toplamadan bahçeye fırladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Teneffüsü sabırsızlıkla beklemiştir.",
+  "w": [
+   "Derste uyuyakalmıştır.",
+   "Bahçeye çıkmaktan çok korktuğu için oyalanmıştır.",
+   "Okula yeni gelmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Teneffüsü sabırsızlıkla beklemiştir."
+ },
+ {
+  "q": "Kütüphanedeki görevli parmağını dudağına götürdü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sessiz olunmasını istemektedir.",
+  "w": [
+   "Şarkı söylenmesini istemektedir.",
+   "Dişi ağrımaktadır.",
+   "Kapıyı kapattırmak istemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sessiz olunmasını istemektedir."
+ },
+ {
+  "q": "Babam benzin göstergesine bakıp ilk istasyona yöneldi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Arabanın yakıtı azalmıştır.",
+  "w": [
+   "Arabanın arka lastiği yolda patlamıştır.",
+   "Yolculuk bitmiştir.",
+   "Arabayı satacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Arabanın yakıtı azalmıştır."
+ },
+ {
+  "q": "Zeynep dondurmasını hızla yiyor, damlaları yalıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dondurma erimektedir.",
+  "w": [
+   "Dondurma taş gibidir.",
+   "Hava buz gibidir.",
+   "Zeynep dondurmayı sevmemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dondurma erimektedir."
+ },
+ {
+  "q": "Ormandaki ağaçların arasından ince bir duman yükseliyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Orada ateş yanıyor olabilir.",
+  "w": [
+   "Orada kar yağmaktadır.",
+   "Oradaki ağaçların tamamı yeni dikilmiştir.",
+   "Kuşlar göç etmektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Orada ateş yanıyor olabilir."
+ },
+ {
+  "q": "Oyuncular birbirine sarıldı, tribünler ayağa kalktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Takım sevindirici bir başarı kazanmıştır.",
+  "w": [
+   "Maç iptal edilmiştir.",
+   "Stat boşaltılacaktır.",
+   "Oyuncular birbirine küsmüştür."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Takım sevindirici bir başarı kazanmıştır."
+ },
+ {
+  "q": "Ablam gözlüğünü takmadan yazıyı okuyamadı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gözlüğe ihtiyacı vardır.",
+  "w": [
+   "Harfleri henüz hiç öğrenmemiştir.",
+   "Yazı silinmiştir.",
+   "Uykusu gelmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gözlüğe ihtiyacı vardır."
+ },
+ {
+  "q": "Kapının önünde iki küçük çizme ve ıslak bir şemsiye duruyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Eve yağmurdan bir çocuk gelmiştir.",
+  "w": [
+   "Evde kimse yoktur.",
+   "Evde yaz tatili hazırlığı yapılmaktadır.",
+   "Ayakkabıcı açılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Eve yağmurdan bir çocuk gelmiştir."
+ },
+ {
+  "q": "Dedem saksılara her sabah bakıp yaprakları tek tek siliyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bitkilerine özen göstermektedir.",
+  "w": [
+   "Bitkilerden rahatsız olmaktadır.",
+   "Saksıları satacaktır.",
+   "Bahçesi yoktur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bitkilerine özen göstermektedir."
+ },
+ {
+  "q": "Sınıfa giren Ali’nin dizleri yara bandıyla kaplıydı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Düşüp dizlerini incitmiştir.",
+  "w": [
+   "Yeni pantolon almıştır.",
+   "Resim dersinden gelmiştir.",
+   "Yüzme öğrenmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Düşüp dizlerini incitmiştir."
+ },
+ {
+  "q": "Otobüs durağındakiler sık sık saate bakıp ileriyi gözlüyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Otobüs gecikmiştir.",
+  "w": [
+   "Durak boyanmaktadır.",
+   "Herkes yürüyüş yapmaktadır.",
+   "Otobüs az önce kalkmamıştır, durmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Otobüs gecikmiştir."
+ },
+ {
+  "q": "Buse valizinden deniz kabukları çıkarıp masaya dizdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Deniz kıyısında bulunmuştur.",
+  "w": [
+   "Dağda kayak yapmıştır.",
+   "Ormanda kamp kurmamıştır, evdedir.",
+   "Pazarda balık satmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Deniz kıyısında bulunmuştur."
+ },
+ {
+  "q": "Komşunun penceresinde haftalardır ışık yanmıyor, gazeteler kapıda birikiyor.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Komşu bir süredir evde değildir.",
+  "w": [
+   "Komşu parti vermektedir.",
+   "Komşunun evine yeni biri taşınmıştır.",
+   "Komşu gazeteci olmuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Komşu bir süredir evde değildir."
+ },
+ {
+  "q": "Kardeşim tabağındaki ıspanağı kenara itip ekmek yedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ispanağı pek sevmemektedir.",
+  "w": [
+   "Ispanağa bayılmaktadır.",
+   "Ekmek bayattır.",
+   "Akşam yemeği henüz hiç pişmemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ispanağı pek sevmemektedir."
+ },
+ {
+  "q": "Öğretmen tahtaya “Yarın fidanlar gelecek.” yazınca herkes eski kıyafet konuştu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Toprakla çalışacakları için hazırlanmaktadırlar.",
+  "w": [
+   "Okul bahçesinde defile düzenleyeceklerdir.",
+   "Okul tatil edilecektir.",
+   "Sınav yapılacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Toprakla çalışacakları için hazırlanmaktadırlar."
+ },
+ {
+  "q": "Köpek kapıda bekliyor, anahtar sesini duyunca kuyruğunu sallıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sahibinin gelmesine sevinmektedir.",
+  "w": [
+   "Kapıdan korkmaktadır.",
+   "Uyumak istemektedir.",
+   "Anahtarı saklamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sahibinin gelmesine sevinmektedir."
+ },
+ {
+  "q": "Derya’nın parmaklarında mavi ve yeşil lekeler vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Boya ile uğraşmıştır.",
+  "w": [
+   "Hamur yoğurmuştur.",
+   "Kar topu oynamıştır.",
+   "Ellerini az önce yıkamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Boya ile uğraşmıştır."
+ },
+ {
+  "q": "Pazarcı tezgâhını toplarken sebzelerin fiyatını yarıya indirdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Elindekileri gitmeden satmak istemektedir.",
+  "w": [
+   "Kendisi de tezgâhlardan sebze almaya gelmiştir.",
+   "Pazar yeni açılmıştır.",
+   "Sebzeler tükenmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Elindekileri gitmeden satmak istemektedir."
+ },
+ {
+  "q": "Kerem telefonda “Sesin çok uzaktan geliyor.” diye bağırdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Konuşmayı iyi duyamamaktadır.",
+  "w": [
+   "Karşısındaki yanında oturmaktadır.",
+   "Telefonu kapalıdır.",
+   "Şarkı yarışmasına katılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Konuşmayı iyi duyamamaktadır."
+ },
+ {
+  "q": "Salondaki ışıklar söndü, perde yavaşça açıldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gösteri başlamak üzeredir.",
+  "w": [
+   "Temizlik bitmiştir.",
+   "Salondaki herkes evine dönmeye başlamıştır.",
+   "Gündüz olmuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gösteri başlamak üzeredir."
+ },
+ {
+  "q": "Annem çantama fazladan bir kazak koyup gece serin olacağını söyledi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Akşam üşümemi istememektedir.",
+  "w": [
+   "Kazağı atmak istemektedir.",
+   "Yazın en sıcak gecesi beklenmektedir.",
+   "Geziyi iptal etmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Akşam üşümemi istememektedir."
+ },
+ {
+  "q": "Ağacın altındaki kirazların çoğu gagalanmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kuşlar kirazlardan yemiştir.",
+  "w": [
+   "Kirazlar hiç olgunlaşmamıştır.",
+   "Ağaç kesilmiştir.",
+   "Kar yağmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kuşlar kirazlardan yemiştir."
+ },
+ {
+  "q": "Kuşlar bir anda havalandı, kedi çalıların arasında çömelmişti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kedi kuşlara yaklaşmaktadır.",
+  "w": [
+   "Kuşlar uyumaktadır.",
+   "Kedi süt içmektedir.",
+   "Bahçedeki çalılar bu sabah yeni dikilmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kedi kuşlara yaklaşmaktadır."
+ },
+ {
+  "q": "Annem pencereleri açtı, mutfaktaki dumanı havluyla dağıttı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ocakta bir şey yanmıştır.",
+  "w": [
+   "Mutfak boyanacaktır.",
+   "Kışlık perdeler takılacaktır.",
+   "Yemek henüz alınmamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ocakta bir şey yanmıştır."
+ },
+ {
+  "q": "Yiğit her cümlede burnunu çekiyor, boğazını tutuyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Üşütmüş olabilir.",
+  "w": [
+   "Koşu yarışı kazanmıştır.",
+   "Çok iyi uyumuştur.",
+   "Şarkı provasına hazırdır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Üşütmüş olabilir."
+ },
+ {
+  "q": "Sahilde herkes havlusunu toplarken gökyüzü karardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yağmur yağacağını düşünmektedirler.",
+  "w": [
+   "Güneş yeni doğmaktadır.",
+   "Deniz donmuştur.",
+   "Havlu satışı başlamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yağmur yağacağını düşünmektedirler."
+ },
+ {
+  "q": "Esra hediye paketini açınca ağzı açık kaldı, sonra sarıldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Hediyeye çok sevinmiştir.",
+  "w": [
+   "Hediyeyi açınca hiç beğenmemiştir.",
+   "Paket boş çıkmıştır.",
+   "Esra uyuyakalmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Hediyeye çok sevinmiştir."
+ },
+ {
+  "q": "Bakkal amca camına “Öğleden sonra kapalıyız.” yazısını astı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir süre alışveriş yapılamayacaktır.",
+  "w": [
+   "Dükkân yeni açılmıştır.",
+   "Dükkândaki fiyatlar yarıya indirilmiştir.",
+   "Camlar silinecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir süre alışveriş yapılamayacaktır."
+ },
+ {
+  "q": "Ozan topu sektirmeyi bırakıp camdaki çatlağa baktı, yüzü kızardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Topu cama çarpmış olabilir.",
+  "w": [
+   "Maçta başarılı olup yeni bir top kazanmıştır.",
+   "Camı silmeyi bitirmiştir.",
+   "Maça geç kalmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Topu cama çarpmış olabilir."
+ },
+ {
+  "q": "Bahçedeki karın üzerinde küçük pati izleri vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Oradan bir hayvan geçmiştir.",
+  "w": [
+   "Bir araba park etmiştir.",
+   "Kar hiç yağmamıştır.",
+   "Bahçe sulanmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Oradan bir hayvan geçmiştir."
+ },
+ {
+  "q": "Müzik açılınca ninem ayağıyla tempo tutmaya başladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Müzik hoşuna gitmiştir.",
+  "w": [
+   "Müzikten rahatsız olmuştur.",
+   "Ayakkabısı sıkmaktadır.",
+   "Uykuya dalmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Müzik hoşuna gitmiştir."
+ },
+ {
+  "q": "Ceren takvimdeki günlerin üstünü tek tek çiziyor, gülümsüyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sevindiği bir günü beklemektedir.",
+  "w": [
+   "Duvardaki eski takvimi atmak istemektedir.",
+   "Hiçbir planı yoktur.",
+   "Matematik çalışmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sevindiği bir günü beklemektedir."
+ },
+ {
+  "q": "İtfaiye aracı geçince sokaktaki herkes dumanın geldiği yöne baktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir yerde yangın çıkmış olabilir.",
+  "w": [
+   "Sokaktaki bayram töreni az önce bitmiştir.",
+   "Araç yıkanacaktır.",
+   "Sokakta konser vardır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir yerde yangın çıkmış olabilir."
+ },
+ {
+  "q": "Umut dişini tutuyor, yemeğin yalnız yumuşak kısmını yiyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dişi ağrımaktadır.",
+  "w": [
+   "Yemeği çok acıkmadan yemiştir.",
+   "Yeni diş fırçası almıştır.",
+   "Spor yapmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dişi ağrımaktadır."
+ },
+ {
+  "q": "Sıradaki herkesin elinde kitap, masada bir yazar ve kalem vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "İmza günü düzenlenmektedir.",
+  "w": [
+   "Kütüphane başka bir binaya taşınmaktadır.",
+   "Sınav dağıtılmaktadır.",
+   "Kalem satılmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: İmza günü düzenlenmektedir."
+ },
+ {
+  "q": "Babam eve dönünce ayakkabılarını çıkarıp koltuğa yığıldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yorucu bir gün geçirmiştir.",
+  "w": [
+   "Güne yeni başlamıştır.",
+   "Koşuya çıkacaktır.",
+   "Misafirliğe gitmek üzeredir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yorucu bir gün geçirmiştir."
+ },
+ {
+  "q": "Fidanların dibindeki toprak koyu ve ıslaktı, kenarda boş kova duruyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Fidanlar az önce sulanmıştır.",
+  "w": [
+   "Fidanlar sökülecektir.",
+   "Haftalardır yağmur yağmamış, su verilmemiştir.",
+   "Kova satın alınacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Fidanlar az önce sulanmıştır."
+ },
+ {
+  "q": "Melike sunumdan sonra derin bir nefes alıp gülümsedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Rahatlamıştır.",
+  "w": [
+   "Daha da gerilmiştir.",
+   "Sunumu unutmuştur.",
+   "Arkadaşına kızmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Rahatlamıştır."
+ },
+ {
+  "q": "Mahalledeki fırının önünde sabah erkenden uzun bir kuyruk oluşmuştu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Taze ekmek almak isteyenler çoktur.",
+  "w": [
+   "Fırın kapanmıştır.",
+   "Herkes otobüs beklemektedir.",
+   "Fırında kitap satılmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Taze ekmek almak isteyenler çoktur."
+ },
+ {
+  "q": "Aslı, elindeki haritayı bir o yana bir bu yana çevirip çevresine bakındı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yolunu bulmakta zorlanmaktadır.",
+  "w": [
+   "Resim sergisi açacaktır.",
+   "Evine yeni varmıştır.",
+   "Elindeki eski haritayı satmak istemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yolunu bulmakta zorlanmaktadır."
+ },
+ {
+  "q": "Gece boyunca süren rüzgârdan sonra bahçe dallarla doluydu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Rüzgâr çok kuvvetli esmiştir.",
+  "w": [
+   "Ağaçlar yeni dikilmiştir.",
+   "Bahçıvan hiç uyumamıştır, dal taşımıştır.",
+   "Hava çok durgundur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Rüzgâr çok kuvvetli esmiştir."
+ },
+ {
+  "q": "Sinemadan çıkan çocuklar aynı sahneyi gülerek canlandırıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Filmi eğlenceli bulmuşlardır.",
+  "w": [
+   "Gösterilen filmden çok sıkılmışlardır.",
+   "Film başlamamıştır.",
+   "Salonda uyumuşlardır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Filmi eğlenceli bulmuşlardır."
+ },
+ {
+  "q": "Hakan, telefonu her çaldığında koşup ekrana bakıyor, sonra iç çekiyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Beklediği bir arama vardır.",
+  "w": [
+   "Telefondan korkmaktadır.",
+   "Kimseyle konuşmak istememektedir.",
+   "Telefonu bozuktur, hiç çalmamaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Beklediği bir arama vardır."
+ },
+ {
+  "q": "Öğretmen sınıfa girince fısıltılar kesildi, herkes sırasına geçti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ders başlamak üzeredir.",
+  "w": [
+   "Okul dağılmıştır.",
+   "Teneffüs yeni başlamıştır.",
+   "Sınıf boştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ders başlamak üzeredir."
+ },
+ {
+  "q": "Masada haritalar, güneş şapkaları ve üç bilet duruyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir geziye hazırlanılmaktadır.",
+  "w": [
+   "Uzun bir kış uykusuna yatılacaktır.",
+   "Evde boya yapılacaktır.",
+   "Misafirler gitmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir geziye hazırlanılmaktadır."
+ },
+ {
+  "q": "Küçük Bora, salondaki vazonun parçalarını halının altına itiyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Vazonun kırıldığını gizlemeye çalışmaktadır.",
+  "w": [
+   "Halıyı yıkamaktadır.",
+   "Yeni vazo almaktadır.",
+   "Saklambaç oynamayı öğretmektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Vazonun kırıldığını gizlemeye çalışmaktadır."
+ },
+ {
+  "q": "Kahvaltıda annem kısık sesle konuşuyor, kardeşimin odasını gösteriyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kardeşim hâlâ uyumaktadır.",
+  "w": [
+   "Kardeşim okula gitmiştir.",
+   "Annem şarkı söylemektedir.",
+   "Kahvaltı bitmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kardeşim hâlâ uyumaktadır."
+ },
+ {
+  "q": "Parktaki banklarda “Dikkat, ıslak boya” yazıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Banklar yeni boyanmıştır.",
+  "w": [
+   "Parktaki eski banklar kaldırılacaktır.",
+   "Park kapatılmıştır.",
+   "Yağmur yağmamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Banklar yeni boyanmıştır."
+ },
+ {
+  "q": "Ninem iğneyi ışığa tutup gözlerini kısarak defalarca denedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "İpliği geçirmekte zorlanmaktadır.",
+  "w": [
+   "Dikişi bitirmiştir.",
+   "Lambayı onarmaktadır.",
+   "Işığın altında uyumaya çalışmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: İpliği geçirmekte zorlanmaktadır."
+ },
+ {
+  "q": "Koşudan dönen Emre art arda iki bardak su içti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Çok susamıştır.",
+  "w": [
+   "Üşümüştür.",
+   "Uykusu gelmiştir.",
+   "Yemeği beğenmemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Çok susamıştır."
+ },
+ {
+  "q": "Kütüphaneden aldığı kitabı Lina iki gecede bitirdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kitabı sürükleyici bulmuştur.",
+  "w": [
+   "Kitabı kaybetmiştir.",
+   "Okumayı sevmemektedir.",
+   "Kitabın sayfalarının boş olduğunu görmüştür."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kitabı sürükleyici bulmuştur."
+ },
+ {
+  "q": "Takım arkadaşları Ege’yi omuzlarında sahadan çıkardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ege maçta büyük başarı göstermiştir.",
+  "w": [
+   "Ege maça gelmemiştir.",
+   "Ege hakemdir.",
+   "Takım kavga etmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ege maçta büyük başarı göstermiştir."
+ },
+ {
+  "q": "Apartmanın girişine “Asansör bakımdadır.” kâğıdı yapıştırılmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir süre merdiven kullanılacaktır.",
+  "w": [
+   "Apartman birkaç gün içinde boşaltılacaktır.",
+   "Yeni kat yapılacaktır.",
+   "Merdivenler kapalıdır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir süre merdiven kullanılacaktır."
+ },
+ {
+  "q": "Sokaktaki çocuklar camdan bakıp botlarını ve eldivenlerini aradı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Karda oynamak istemektedirler.",
+  "w": [
+   "Denize gireceklerdir.",
+   "Kuruyan bahçeyi hep birlikte sulayacaklardır.",
+   "Ders çalışacaklardır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Karda oynamak istemektedirler."
+ },
+ {
+  "q": "Serkan amca tarlasına bakıp gökyüzündeki bulutlara gülümsedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ekinleri için yağmur beklemektedir.",
+  "w": [
+   "Güneşin ekinleri iyice kavurmasını istemektedir.",
+   "Tarlayı satmıştır.",
+   "Hasadı kışın yapacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ekinleri için yağmur beklemektedir."
+ },
+ {
+  "q": "Deniz, adı okununca yanındakine dönüp “Ben mi?” dedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Seçilmeyi beklememektedir.",
+  "w": [
+   "Sonucu önceden bilmektedir.",
+   "Adını unutmuştur.",
+   "Salondan çıkmak istemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Seçilmeyi beklememektedir."
+ },
+ {
+  "q": "Evde herkes anahtar arıyor, babam saate bakıp duruyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Babam bir yere yetişmek zorundadır.",
+  "w": [
+   "Bugün kimsenin işi yoktur.",
+   "Anahtar yeni yaptırılmıştır.",
+   "Saat satın alınacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Babam bir yere yetişmek zorundadır."
+ },
+ {
+  "q": "Zeynep, arkadaşının yeni kesilmiş saçını görünce “Yepyeni biri olmuşsun!” dedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Arkadaşının görünüşü değişmiştir.",
+  "w": [
+   "Arkadaşı okula bu hafta yeni gelmiştir.",
+   "Zeynep onu tanımamaktadır.",
+   "Arkadaşı hiç değişmemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Arkadaşının görünüşü değişmiştir."
+ },
+ {
+  "q": "Gül fidanlarının yaprakları delik deşikti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Böcekler yaprakları yemiş olabilir.",
+  "w": [
+   "Fidanlar yeni dikilmiş ve sapasağlamdır.",
+   "Bahçeye kar yağmıştır.",
+   "Güller toplanıp satılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Böcekler yaprakları yemiş olabilir."
+ },
+ {
+  "q": "Babaannem hırkasını giyip sobaya odun attı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Üşümektedir.",
+  "w": [
+   "Sıcaktan bunalmıştır.",
+   "Pikniğe gitmektedir.",
+   "Sobayı satacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Üşümektedir."
+ },
+ {
+  "q": "Sınıfın camları buğulanmış, herkes montunu asmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dışarısı içeriden soğuktur.",
+  "w": [
+   "Okulda yaz tatili hazırlığı yapılmaktadır.",
+   "Camlar boyanmıştır.",
+   "Sınıf boşaltılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dışarısı içeriden soğuktur."
+ },
+ {
+  "q": "Kuzey aynaya bakıp kravatını üçüncü kez düzeltti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Görünüşüne önem verdiği bir yere gidecektir.",
+  "w": [
+   "Birazdan pijamasını giyip uyumaya hazırlanmaktadır.",
+   "Kravatı atacaktır.",
+   "Aynayı onaracaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Görünüşüne önem verdiği bir yere gidecektir."
+ },
+ {
+  "q": "Otobüste herkes öne doğru savruldu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Otobüs ani fren yapmıştır.",
+  "w": [
+   "Otobüs durakta beklemektedir.",
+   "Yolcular uyumuştur.",
+   "Otobüs boştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Otobüs ani fren yapmıştır."
+ },
+ {
+  "q": "Meyve tabağında yalnız çekirdekler ve saplar kalmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Meyveler yenmiştir.",
+  "w": [
+   "Meyveler henüz yıkanmamıştır.",
+   "Tabak yeni alınmıştır.",
+   "Kimse meyve sevmemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Meyveler yenmiştir."
+ },
+ {
+  "q": "Nehir, sorulan soruyu duyunca pencereden gözünü ayırıp “Efendim?” dedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dersi o an dinlememektedir.",
+  "w": [
+   "Soruyu çoktan cevaplamıştır.",
+   "Pencereyi silmektedir.",
+   "Sınıfa yeni girmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dersi o an dinlememektedir."
+ },
+ {
+  "q": "Komşunun balkonunda minik tulumlar asılıydı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Evde bir bebek olabilir.",
+  "w": [
+   "Komşu taşınmıştır.",
+   "Evde yalnız yaşlılar vardır.",
+   "Balkon boyanmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Evde bir bebek olabilir."
+ },
+ {
+  "q": "Doruk sabahtan beri saati sorup kapıya bakıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Birinin gelmesini beklemektedir.",
+  "w": [
+   "Uyumak istemektedir.",
+   "Saat okumayı öğrenmektedir.",
+   "Kapıyı boyayacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Birinin gelmesini beklemektedir."
+ },
+ {
+  "q": "Manavın önündeki kaldırım yeni yıkanmış, hâlâ ıslaktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Manav dükkânını temizlemiştir.",
+  "w": [
+   "Şehre günlerdir aralıksız yağmur yağmaktadır.",
+   "Manav kapalıdır.",
+   "Kaldırım sökülecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Manav dükkânını temizlemiştir."
+ },
+ {
+  "q": "Arda’nın defterinin kenarları rokete ve gezegene benzeyen çizimlerle doluydu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Uzaya ilgi duymaktadır.",
+  "w": [
+   "Defteri hiç kullanmamıştır.",
+   "Denizcilik kursuna gitmektedir.",
+   "Resim yapmaktan nefret etmektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Uzaya ilgi duymaktadır."
+ },
+ {
+  "q": "Konserden sonra Melisa’nın sesi kısılmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Konserde yüksek sesle eşlik etmiştir.",
+  "w": [
+   "Konser başından sonuna kadar uyumuştur.",
+   "Hiç konuşmamıştır.",
+   "Konsere gitmemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Konserde yüksek sesle eşlik etmiştir."
+ },
+ {
+  "q": "Marketin raflarında şemsiyelerin yerine plaj topları dizilmişti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yaz mevsimi yaklaşmaktadır.",
+  "w": [
+   "Kış bastırmıştır.",
+   "Market kapanacaktır.",
+   "Okullar uzun tatilden sonra yeni açılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yaz mevsimi yaklaşmaktadır."
+ },
+ {
+  "q": "Dayım eve elinde alçılı koluyla geldi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kolunu incitmiştir.",
+  "w": [
+   "Duvar boyamıştır.",
+   "Yeni saat almıştır.",
+   "Yüzme yarışına girecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kolunu incitmiştir."
+ },
+ {
+  "q": "Pınar, yemeğin tadına bakınca hemen bir bardak su istedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yemek acı ya da tuzlu gelmiştir.",
+  "w": [
+   "Yemek çok lezzetsiz olduğu hâlde bayılmıştır.",
+   "Pınar üşümüştür.",
+   "Yemek henüz pişmemiş gibi soğuktur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yemek acı ya da tuzlu gelmiştir."
+ },
+ {
+  "q": "Müzenin kapısında görevliler büyük çantaları emanete alıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Eserlerin korunmasına dikkat edilmektedir.",
+  "w": [
+   "Müzede çanta satılmaktadır.",
+   "Müze taşınmaktadır.",
+   "Ziyaretçiler yolculuğa çıkacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Eserlerin korunmasına dikkat edilmektedir."
+ },
+ {
+  "q": "Bilge, kardeşinin uyuduğu odanın kapısını yavaşça çekti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kardeşini uyandırmak istememektedir.",
+  "w": [
+   "Kardeşiyle odada gürültülü bir oyun oynayacaktır.",
+   "Kapı kırıktır.",
+   "Odada müzik dinlenecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kardeşini uyandırmak istememektedir."
+ },
+ {
+  "q": "Sahildeki kumdan kalenin yerinde düz bir kumsal vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dalgalar kaleyi yıkmış olabilir.",
+  "w": [
+   "Kale taştan yapılmıştır.",
+   "O gün kumsala hiç kimse gelmemiştir.",
+   "Deniz çekilip kurumuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dalgalar kaleyi yıkmış olabilir."
+ },
+ {
+  "q": "Okulun bahçesinde sandalyeler diziliyor, bayraklar asılıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir tören hazırlığı yapılmaktadır.",
+  "w": [
+   "Okul taşınmaktadır.",
+   "Bahçede temizlik bitmiştir, herkes gitmiştir.",
+   "Sandalyeler onarılacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir tören hazırlığı yapılmaktadır."
+ },
+ {
+  "q": "Tolga bisikletini iterek eve döndü, ön lastik yamyassıydı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Lastiği patlamıştır.",
+  "w": [
+   "Bisikleti yeni almıştır.",
+   "Yarışı birinci bitirmiştir.",
+   "Yürümeyi daha çok sevdiği için bisiklet almamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Lastiği patlamıştır."
+ },
+ {
+  "q": "Annem alışveriş listesinin başına “un, yumurta, mum” yazdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Doğum günü pastası yapılabilir.",
+  "w": [
+   "Hafta sonu evde boya badana yapılacaktır.",
+   "Balık tutulacaktır.",
+   "Bahçeye fidan dikilecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Doğum günü pastası yapılabilir."
+ },
+ {
+  "q": "Kedimiz veteriner çantasını görünce yatağın altına kaçtı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Veterinere gitmek istememektedir.",
+  "w": [
+   "Gezmeye bayılmaktadır.",
+   "Acıktığını anlatmaktadır.",
+   "Çantayla oynamak istemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Veterinere gitmek istememektedir."
+ },
+ {
+  "q": "Sude’nin kitabının arasından kurumuş bir yaprak düştü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yaprağı daha önce oraya koymuştur.",
+  "w": [
+   "Kitap ağaçta yetişmiştir.",
+   "Yaprak daldan az önce kendiliğinden kopmuştur.",
+   "Kitap hiç açılmamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yaprağı daha önce oraya koymuştur."
+ },
+ {
+  "q": "Mahallede herkes elinde kovayla çeşmeye gidiyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Evlerde su kesilmiş olabilir.",
+  "w": [
+   "Sel basmıştır.",
+   "Mahalledeki herkes çeşmede balık tutacaktır.",
+   "Çeşme yıkılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Evlerde su kesilmiş olabilir."
+ },
+ {
+  "q": "Hakem düdüğünü üç kez uzun uzun çaldı, oyuncular el sıkıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Maç sona ermiştir.",
+  "w": [
+   "Maç yeni başlamaktadır.",
+   "Oyuncu değişikliği yapılmaktadır.",
+   "Hakem sahadan korkmuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Maç sona ermiştir."
+ },
+ {
+  "q": "Ece sınavdan çıkınca “Keşke son soruyu bir daha okusaydım.” dedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Son soruda hata yaptığını düşünmektedir.",
+  "w": [
+   "Sınavın hepsini boş bırakmıştır.",
+   "Sınav ertelenmiştir.",
+   "Son soruyu çok kolay bulup memnun kalmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Son soruda hata yaptığını düşünmektedir."
+ },
+ {
+  "q": "Yaşlı adam parktaki boş salıncağa uzun uzun bakıp gülümsedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Güzel bir anıyı hatırlıyor olabilir.",
+  "w": [
+   "Salıncağı sökecektir.",
+   "Parka kızgındır.",
+   "Parktaki salıncağa hiç dikkat etmemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Güzel bir anıyı hatırlıyor olabilir."
+ },
+ {
+  "q": "Sabah kapının önünde sütün yanında sıcak bir ekmek vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Biri erken saatte bırakmıştır.",
+  "w": [
+   "Ekmek haftalardır oradadır.",
+   "Evde fırın kurulmuştur.",
+   "Süt dökülmüştür."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Biri erken saatte bırakmıştır."
+ },
+ {
+  "q": "Yağız’ın pantolonunun paçaları sırılsıklamdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Su birikintilerine basmış olabilir.",
+  "w": [
+   "Pantolonu ütülemiştir.",
+   "Bütün gün kupkuru bir yerde oturmuştur.",
+   "Yeni ayakkabı boyamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Su birikintilerine basmış olabilir."
+ },
+ {
+  "q": "Kütüphane görevlisi, Ali’ye tarihi geçmiş bir kart uzattı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kartın yenilenmesi gerekmektedir.",
+  "w": [
+   "Ali ödül kazanmıştır.",
+   "Kütüphane kapanmıştır.",
+   "Kart bugüne kadar bir kez bile kullanılmamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kartın yenilenmesi gerekmektedir."
+ },
+ {
+  "q": "Fırtınadan sonra balıkçılar ağlarını tek tek gözden geçirdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ağların zarar görmüş olabileceğini düşünmektedirler.",
+  "w": [
+   "Balıkçılığı bırakacaklardır.",
+   "Fırtınadan hemen sonra yepyeni ağlar satın almışlardır.",
+   "Fırtına hiç kopmamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ağların zarar görmüş olabileceğini düşünmektedirler."
+ },
+ {
+  "q": "Derin, ödül töreninde adını duyunca ellerini yüzüne kapatıp ağlamaya başladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Mutluluktan ağlamaktadır.",
+  "w": [
+   "Törenden sıkılmıştır.",
+   "Adını yanlış okudukları için kızmıştır.",
+   "Gözüne toz kaçtığı için eve gitmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Mutluluktan ağlamaktadır."
+ },
+ {
+  "q": "Evin her köşesinde koliler vardı, duvarlar boşalmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Aile taşınmaya hazırlanmaktadır.",
+  "w": [
+   "Evde bayram temizliği bitmiştir.",
+   "Yeni resimler asılmıştır.",
+   "Misafir ağırlanmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Aile taşınmaya hazırlanmaktadır."
+ },
+ {
+  "q": "Ninem pencereye yaklaşan bulutları görünce çamaşırları topladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yağmur yağacağını tahmin etmiştir.",
+  "w": [
+   "Güneşin daha da açacağını düşünmüştür.",
+   "Çamaşırları yıkayacaktır.",
+   "Pencereyi boyayacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yağmur yağacağını tahmin etmiştir."
+ },
+ {
+  "q": "Cem, arkadaşının yere düşen kalemlerini daha o istemeden toplamaya başladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yardımsever biridir.",
+  "w": [
+   "Kalemleri kendine almak istemektedir.",
+   "Arkadaşına kızgındır.",
+   "Kırtasiye açacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yardımsever biridir."
+ },
+ {
+  "q": "Tahtada yarım kalmış bir cümle, masada açık bir kitap vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ders az önce yarıda kalmıştır.",
+  "w": [
+   "Sınıfa haftalardır kimse girmemiştir.",
+   "Kitap satışa çıkacaktır.",
+   "Tahta yeni takılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ders az önce yarıda kalmıştır."
+ },
+ {
+  "q": "İrem, dedesinin yanında yüksek sesle ve tane tane konuşuyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dedesi zor işitiyor olabilir.",
+  "w": [
+   "Dedesi uyumaktadır.",
+   "İrem şiir yarışmasındadır.",
+   "Dedesi çok uzaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dedesi zor işitiyor olabilir."
+ },
+ {
+  "q": "Bahçıvan hortumu bırakıp kovaya su doldurmaya başladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Hortumda bir sorun olabilir.",
+  "w": [
+   "Bahçe sulanmayacaktır.",
+   "Yağmur bastırmıştır.",
+   "Bahçıvan balık besleyecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Hortumda bir sorun olabilir."
+ },
+ {
+  "q": "Lokantanın kapısında uzun bir sıra, içeride boş masa yoktu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Lokanta çok rağbet görmektedir.",
+  "w": [
+   "Lokanta iflas etmiştir.",
+   "Yemekler hiç beğenilmemektedir.",
+   "Lokanta tadilattadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Lokanta çok rağbet görmektedir."
+ },
+ {
+  "q": "Ayaz’ın parmakları klavyede duruyor, gözleri boş sayfaya bakıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ne yazacağını düşünmektedir.",
+  "w": [
+   "Yazısını çoktan bitirmiştir.",
+   "Bilgisayarı satacaktır.",
+   "Uyuyarak film izlemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ne yazacağını düşünmektedir."
+ },
+ {
+  "q": "Sokak lambaları tek tek yanmaya başladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Akşam olmaktadır.",
+  "w": [
+   "Sabah olmaktadır.",
+   "Öğle vaktidir.",
+   "Elektrikler kesilmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Akşam olmaktadır."
+ },
+ {
+  "q": "Elif, kırılan oyuncağı kardeşine göstermeden önce tamir etmeye çalıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kardeşinin üzülmesini istememektedir.",
+  "w": [
+   "Oyuncağı atmak istemektedir.",
+   "Kardeşini üzüp ağlatmayı planlamaktadır.",
+   "Oyuncak yeni ve sağlamdır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kardeşinin üzülmesini istememektedir."
+ },
+ {
+  "q": "Gazetenin ilk sayfasında okulumuzun fotoğrafı vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Okulla ilgili bir haber yapılmıştır.",
+  "w": [
+   "Okul satılığa çıkarılmıştır.",
+   "Gazetenin basımına bir süredir ara verilmiştir.",
+   "Fotoğraf makinesi bozuktur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Okulla ilgili bir haber yapılmıştır."
+ },
+ {
+  "q": "Kamp alanında sabah herkesin kolunda küçük kızarıklıklar vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gece sivrisinek ısırmış olabilir.",
+  "w": [
+   "Kamptaki herkes kolunu kırmızıya boyamıştır.",
+   "Kamp iptal edilmiştir.",
+   "Gece kar yağmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gece sivrisinek ısırmış olabilir."
+ },
+ {
+  "q": "Halam, elindeki fotoğrafa bakarken sesi titreyerek konuştu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Duygulanmıştır.",
+  "w": [
+   "Fotoğrafla hiç ilgilenmemektedir.",
+   "Koşudan yeni gelmiştir.",
+   "Şarkı söylemeyi öğretmektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Duygulanmıştır."
+ },
+ {
+  "q": "Ali sabah perdeyi açınca gözlerini kıstı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Dışarısı çok aydınlıktır.",
+  "w": [
+   "Gece henüz bitmemiş, her yer karanlıktır.",
+   "Perde yırtılmıştır.",
+   "Ali acıkmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Dışarısı çok aydınlıktır."
+ },
+ {
+  "q": "Ayşe çorbasını üfleye üfleye içiyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Çorba sıcaktır.",
+  "w": [
+   "Çorba dolaptan yeni çıkmış, buz gibidir.",
+   "Kâse kırılmıştır.",
+   "Ayşe uyumaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Çorba sıcaktır."
+ },
+ {
+  "q": "Kapıda bekleyen çocukların elinde çiçek ve kart vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Birini kutlayacaklardır.",
+  "w": [
+   "Çiçekçi dükkânı açıp satış yapacaklardır.",
+   "Ders çalışacaklardır.",
+   "Parkı temizleyeceklerdir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Birini kutlayacaklardır."
+ },
+ {
+  "q": "Dedem radyonun sesini açıp herkesten sessizlik istedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Önemsediği bir yayın vardır.",
+  "w": [
+   "Evdekilerin yüksek sesle şarkı söylemesini istemektedir.",
+   "Radyoyu satacaktır.",
+   "Uykuya dalmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Önemsediği bir yayın vardır."
+ },
+ {
+  "q": "Mina’nın çantasından mayo ve bone çıktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yüzmeye gitmiş olabilir.",
+  "w": [
+   "Karlı dağda kayak dersine katılmış olabilir.",
+   "Müze gezmiştir.",
+   "Kek pişirmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yüzmeye gitmiş olabilir."
+ },
+ {
+  "q": "Tavandan damlayan suyun altına leğen koyduk.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Çatıda bir sızıntı vardır.",
+  "w": [
+   "Evin çatısı yeni onarılmış ve sapasağlamdır.",
+   "Leğen satılıktır.",
+   "Hava çok kuraktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Çatıda bir sızıntı vardır."
+ },
+ {
+  "q": "Berk kitabın arasına bir ayraç koyup ışığı söndürdü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sonra okumayı sürdürecektir.",
+  "w": [
+   "Kitabı bir daha hiç açmamaya karar vermiştir.",
+   "Kitabı yırtmıştır.",
+   "Yeni uyanmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sonra okumayı sürdürecektir."
+ },
+ {
+  "q": "Annem telefonda “Birazdan oradayız, başlamayın!” dedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir yere geç kalmaktadırlar.",
+  "w": [
+   "Evden hiçbir yere çıkmayacaklarını anlatmaktadır.",
+   "Telefonu bozulmuştur.",
+   "Yemek yemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir yere geç kalmaktadırlar."
+ },
+ {
+  "q": "Parkın girişindeki fidanların her birinde bir isim etiketi vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Fidanları dikenler belli olsun istenmiştir.",
+  "w": [
+   "Fidanların hepsi yarın sabah sökülüp atılacaktır.",
+   "Etiketler süs için satılmaktadır.",
+   "Park kapanmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Fidanları dikenler belli olsun istenmiştir."
+ },
+ {
+  "q": "Can, düşen arkadaşını görünce topu bırakıp yanına koştu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Arkadaşını önemsemektedir.",
+  "w": [
+   "Maçı kazanmaktan başka hiçbir şey düşünmemektedir.",
+   "Topu kaybetmiştir.",
+   "Yorulmuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Arkadaşını önemsemektedir."
+ },
+ {
+  "q": "Sınıfın panosunda yalnız raptiyeler kalmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Asılanlar kaldırılmıştır.",
+  "w": [
+   "Panoya az önce onlarca yeni resim asılmıştır.",
+   "Pano boyanmıştır.",
+   "Sınıf yeni açılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Asılanlar kaldırılmıştır."
+ },
+ {
+  "q": "Halam valizine kalın çoraplar ve atkı koydu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Soğuk bir yere gidecektir.",
+  "w": [
+   "Sıcak bir sahilde denize girmeye hazırlanmaktadır.",
+   "Valizi atacaktır.",
+   "Spor yapacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Soğuk bir yere gidecektir."
+ },
+ {
+  "q": "Köfteler tabakta duruyor, kedi dudaklarını yalıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kedi köfte yemiş olabilir.",
+  "w": [
+   "Kedi bütün gün uyumuş ve mutfağa hiç girmemiştir.",
+   "Köfteler çiğdir.",
+   "Tabak boştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kedi köfte yemiş olabilir."
+ },
+ {
+  "q": "Yaren sahne arkasında metnini fısıldayarak tekrarlıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sırasının gelmesine hazırlanmaktadır.",
+  "w": [
+   "Gösteri çoktan bitmiş, evine dönmek üzeredir.",
+   "Metni yeni yazmaktadır.",
+   "Uykusunda konuşmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sırasının gelmesine hazırlanmaktadır."
+ },
+ {
+  "q": "Küçük çocuk, bakkalın yanlışlıkla fazla verdiği parayı fark edip geri götürdü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Çocuk dürüsttür.",
+  "w": [
+   "Çocuk fazla parayı kendine saklamayı tercih etmiştir.",
+   "Bakkal kapanmıştır.",
+   "Para sahtedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Çocuk dürüsttür."
+ },
+ {
+  "q": "Serkan haritada gidilecek yerleri kırmızı kalemle işaretledi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir yolculuk planlamaktadır.",
+  "w": [
+   "Yolculuktan döneli aylar olmuş, haritayı atacaktır.",
+   "Resim yarışmasındadır.",
+   "Ders anlatmayı bitirmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir yolculuk planlamaktadır."
+ },
+ {
+  "q": "Ağacın altında buruşturulmuş kâğıtlar ve boş şişeler vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Biri çevreyi kirletmiştir.",
+  "w": [
+   "Görevliler ağacın altını az önce tertemiz yapmıştır.",
+   "Ağaç şişe vermiştir.",
+   "Kar yağmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Biri çevreyi kirletmiştir."
+ },
+ {
+  "q": "Elif’in ninesi yün yumağını kucağına alıp şişleri eline aldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Örgü örecektir.",
+  "w": [
+   "Bahçeyi sulamak için hazırlık yapmaktadır.",
+   "Yemek yiyecektir.",
+   "Kitap okuyacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Örgü örecektir."
+ },
+ {
+  "q": "Stadın önünde aynı renkte atkılar takmış kalabalık toplandı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bir maç oynanacaktır.",
+  "w": [
+   "Kütüphanede sessiz okuma saati başlayacaktır.",
+   "Okullar tatil edilmiştir.",
+   "Pazar kurulacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bir maç oynanacaktır."
+ },
+ {
+  "q": "Onur, saatini kurup erkenden yatağa girdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sabah erken kalkması gerekmektedir.",
+  "w": [
+   "Yarın öğlene kadar uyumayı planlamaktadır.",
+   "Saati bozulmuştur.",
+   "Hiç uykusu yoktur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sabah erken kalkması gerekmektedir."
+ },
+ {
+  "q": "Fırıncının yüzü ve önlüğü bembeyazdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Unla çalışmıştır.",
+  "w": [
+   "Duvarları kömürle boyamayı yeni bitirmiştir.",
+   "Denizden çıkmıştır.",
+   "Uyuyakalmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Unla çalışmıştır."
+ },
+ {
+  "q": "Lale, bahçedeki yuvaya uzaktan bakıyor, parmak ucunda yürüyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kuşları ürkütmek istememektedir.",
+  "w": [
+   "Kuşları gürültüyle kaçırmaya çalışmaktadır.",
+   "Ayağı uyuşmuştur.",
+   "Yuvayı satacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kuşları ürkütmek istememektedir."
+ },
+ {
+  "q": "Sokaktaki arabaların üzeri sapsarı bir tozla kaplıydı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Havada toz ya da polen vardır.",
+  "w": [
+   "Bütün arabalar sabah yıkanıp parlatılmıştır.",
+   "Arabalar yeni alınmıştır.",
+   "Gece sel olmuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Havada toz ya da polen vardır."
+ },
+ {
+  "q": "Kerem, soruyu duyunca gözlerini kaçırıp defterini karıştırdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Cevabı bilmiyor olabilir.",
+  "w": [
+   "Cevabı herkesten önce söylemek için sabırsızlanmaktadır.",
+   "Defteri yenidir.",
+   "Ders bitmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Cevabı bilmiyor olabilir."
+ },
+ {
+  "q": "Evde balonlar sönmüş, masada boş pasta tabağı kalmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kutlama sona ermiştir.",
+  "w": [
+   "Kutlama için konuklar henüz gelmemiştir.",
+   "Evde sınav vardır.",
+   "Pasta yeni pişecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kutlama sona ermiştir."
+ },
+ {
+  "q": "Gül, yeni komşunun kapısına bir tabak börek götürdü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Onlara “hoş geldiniz” demek istemiştir.",
+  "w": [
+   "Komşuyla hiçbir zaman tanışmak istememektedir.",
+   "Börek satmaktadır.",
+   "Tabak aramaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Onlara “hoş geldiniz” demek istemiştir."
+ },
+ {
+  "q": "Babam arabayı kenara çekip haritaya ve tabelalara baktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yoldan emin değildir.",
+  "w": [
+   "Gideceği yere varmış ve eşyalarını indirmektedir.",
+   "Araba yıkayacaktır.",
+   "Uykuya dalacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yoldan emin değildir."
+ },
+ {
+  "q": "Sınıfa giren öğretmenin elinde bir saksı ve tohum paketi vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ekim etkinliği yapılacaktır.",
+  "w": [
+   "Sınıfta yazılı sınav kâğıtları dağıtılacaktır.",
+   "Sınıf taşınacaktır.",
+   "Müzik dinlenecektir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ekim etkinliği yapılacaktır."
+ },
+ {
+  "q": "Asya sunum sırası yaklaştıkça suyunu yudumlayıp ayağını sallıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gergindir.",
+  "w": [
+   "Son derece rahat ve umursamaz bir hâldedir.",
+   "Dans dersindedir.",
+   "Uyumak üzeredir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gergindir."
+ },
+ {
+  "q": "Mahalledeki herkes elinde fenerle dışarı çıktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Elektrik kesilmiş olabilir.",
+  "w": [
+   "Öğle güneşinin keyfini çıkarmak istemişlerdir.",
+   "Balık tutacaklardır.",
+   "Pazar alışverişi yapacaklardır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Elektrik kesilmiş olabilir."
+ },
+ {
+  "q": "Köpeğimiz tasmasını ağzına alıp kapının önüne oturdu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gezmeye çıkmak istemektedir.",
+  "w": [
+   "Evde kalıp saatlerce uyumak istemektedir.",
+   "Karnı toktur.",
+   "Tasmayı saklayacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gezmeye çıkmak istemektedir."
+ },
+ {
+  "q": "Zehra defterindeki yazıyı silip üçüncü kez yeniden yazdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Daha güzel olmasını istemektedir.",
+  "w": [
+   "Yazının nasıl göründüğünü hiç önemsememektedir.",
+   "Defteri satacaktır.",
+   "Kalemi yoktur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Daha güzel olmasını istemektedir."
+ },
+ {
+  "q": "Hastane bahçesinde bir adam elinde oyuncakla gülümseyerek telefon ediyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Güzel bir haber almış olabilir.",
+  "w": [
+   "Çok üzücü bir haberi yakınlarına anlatmaktadır.",
+   "Oyuncak satmaktadır.",
+   "Yolunu kaybetmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Güzel bir haber almış olabilir."
+ },
+ {
+  "q": "Ormandaki levhada “Ateş yakmak yasaktır” yazıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yangın tehlikesine karşı önlem alınmıştır.",
+  "w": [
+   "Ziyaretçilerin her yerde ateş yakması istenmektedir.",
+   "Orman satılıktır.",
+   "Levha süs içindir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yangın tehlikesine karşı önlem alınmıştır."
+ },
+ {
+  "q": "Poyraz, kardeşinin boyu yetmeyince kitabı raftan indirip ona verdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kardeşine yardım etmiştir.",
+  "w": [
+   "Kardeşinin kitaba ulaşmasını engellemiştir.",
+   "Rafı sökmüştür.",
+   "Kitabı saklamıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kardeşine yardım etmiştir."
+ },
+ {
+  "q": "Selin, pencerenin önündeki saksıyı güneş gören köşeye taşıdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bitkinin ışık almasını istemektedir.",
+  "w": [
+   "Bitkiyi karanlıkta bırakıp kurutmak istemektedir.",
+   "Saksıyı satacaktır.",
+   "Perdeyi yıkayacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bitkinin ışık almasını istemektedir."
+ },
+ {
+  "q": "Mert’in yanakları al al, nefes nefese eve girdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Koşmuş olabilir.",
+  "w": [
+   "Saatlerdir koltukta kıpırdamadan oturmaktadır.",
+   "Yeni uyanmıştır.",
+   "Resim yapmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Koşmuş olabilir."
+ },
+ {
+  "q": "Kütüphanenin rafında bizim sıradaki herkesin beklediği kitap artık yoktu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Biri ödünç almıştır.",
+  "w": [
+   "Kitabı bugüne kadar hiç kimse merak etmemiştir.",
+   "Kütüphane yıkılmıştır.",
+   "Raf yeni takılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Biri ödünç almıştır."
+ },
+ {
+  "q": "Teyzem mutfakta kavanozları kaynatıp domatesleri doğradı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Kışlık hazırlık yapmaktadır.",
+  "w": [
+   "Mutfak dolaplarını söküp atmaya hazırlanmaktadır.",
+   "Bahçeye tohum ekecektir.",
+   "Cam satacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Kışlık hazırlık yapmaktadır."
+ },
+ {
+  "q": "Ege, telefonuna gelen mesajı okuyunca yerinden fırlayıp dans etti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Güzel bir haber almıştır.",
+  "w": [
+   "Canını çok sıkan üzücü bir haberle karşılaşmıştır.",
+   "Uykusu gelmiştir.",
+   "Telefonu kapanmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Güzel bir haber almıştır."
+ },
+ {
+  "q": "Sabah göl kenarında ince bir buz tabakası vardı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gece hava çok soğumuştur.",
+  "w": [
+   "Gece boyunca bunaltıcı bir sıcak yaşanmıştır.",
+   "Göl kurumuştur.",
+   "Balıkçılar boya yapmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gece hava çok soğumuştur."
+ },
+ {
+  "q": "Naz, kırık sandalyeyi görünce üstüne “Oturmayın” notu yapıştırdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Birinin düşmesini önlemek istemiştir.",
+  "w": [
+   "Herkesin o sandalyeye oturup denemesini istemiştir.",
+   "Sandalyeyi boyamıştır.",
+   "Not satmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Birinin düşmesini önlemek istemiştir."
+ },
+ {
+  "q": "Konuklar ayakkabılarını giyerken annem tabaklara börek sarıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Misafirler gitmek üzeredir.",
+  "w": [
+   "Misafirler daha yeni gelmiş, yemeğe oturacaktır.",
+   "Evde kimse yoktur.",
+   "Börek pişmemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Misafirler gitmek üzeredir."
+ },
+ {
+  "q": "Deniz’in çalışma masasında boş kahve fincanları ve açık kitaplar vardı; lambası hâlâ yanıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Biri geç saate kadar çalışmıştır.",
+  "w": [
+   "Masaya günlerdir hiç kimse yaklaşmamıştır.",
+   "Deniz tatile çıkmıştır.",
+   "Lamba bozuktur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Biri geç saate kadar çalışmıştır."
+ },
+ {
+  "q": "Sokakta davul sesi duyulunca herkes balkona çıktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sesin nedenini görmek istemişlerdir.",
+  "w": [
+   "Sesi duymamak için içeri saklanmaya çalışmışlardır.",
+   "Balkonlar boyanacaktır.",
+   "Herkes uyuyacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sesin nedenini görmek istemişlerdir."
+ },
+ {
+  "q": "Burak, arkadaşı konuşurken telefonunu cebine koyup ona döndü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Onu dikkatle dinlemek istemektedir.",
+  "w": [
+   "Konuşmadan sıkılıp oradan uzaklaşmak istemektedir.",
+   "Telefonunu kaybetmiştir.",
+   "Uyuyacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Onu dikkatle dinlemek istemektedir."
+ },
+ {
+  "q": "Bahçedeki salıncağın zinciri paslanmış, çevresinde otlar boy vermişti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Uzun süredir kullanılmamaktadır.",
+  "w": [
+   "Her gün onlarca çocuk tarafından kullanılmaktadır.",
+   "Dün kurulmuştur.",
+   "Bahçe yeni biçilmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Uzun süredir kullanılmamaktadır."
+ },
+ {
+  "q": "Nine, torununa “Hırkanı al, akşam üşürsün.” dedi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Torununu düşünmektedir.",
+  "w": [
+   "Torununun soğukta hasta olmasını umursamamaktadır.",
+   "Hırkayı satacaktır.",
+   "Yaz sıcağından yakınmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Torununu düşünmektedir."
+ },
+ {
+  "q": "Okul servisinin şoförü kapıda bekleyip sürekli korna çaldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Birinin geciktiğini düşünmektedir.",
+  "w": [
+   "Bütün öğrenciler yerine oturmuş, yola çıkılmıştır.",
+   "Servis bozulmuştur.",
+   "Okul tatildir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Birinin geciktiğini düşünmektedir."
+ },
+ {
+  "q": "Ceren, sınıf arkadaşının beslenmesini unuttuğunu görünce sandviçini ikiye böldü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Paylaşmayı sevmektedir.",
+  "w": [
+   "Arkadaşının aç kalmasını hiç önemsememektedir.",
+   "Sandviçi beğenmemiştir.",
+   "Yemek satmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Paylaşmayı sevmektedir."
+ },
+ {
+  "q": "Ahmet Amca dükkânın kepengini indirip ışıkları söndürdü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "İş gününü bitirmiştir.",
+  "w": [
+   "Dükkânı sabah ilk kez müşterilere açmaktadır.",
+   "Vitrin süslemektedir.",
+   "Mal almaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: İş gününü bitirmiştir."
+ },
+ {
+  "q": "Ekrandaki maçı izleyen dayım birden ayağa fırlayıp ellerini havaya kaldırdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Tuttuğu takım gol atmıştır.",
+  "w": [
+   "Tuttuğu takım son dakikada kalesinde gol görmüştür.",
+   "Televizyon bozulmuştur.",
+   "Uykusu açılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Tuttuğu takım gol atmıştır."
+ },
+ {
+  "q": "Yusuf, ödevinin üzerine su dökülünce sayfaları tek tek güneşe serdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ödevini kurtarmaya çalışmaktadır.",
+  "w": [
+   "Ödevini bir daha görmemek için atmak istemektedir.",
+   "Çamaşır asmaktadır.",
+   "Resim satmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ödevini kurtarmaya çalışmaktadır."
+ },
+ {
+  "q": "Gemi limana yaklaşırken iskeledeki kadın el sallayıp gözlerini siliyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sevdiği birine kavuşacak olabilir.",
+  "w": [
+   "Gemideki hiç kimseyi tanımadığı için sıkılmaktadır.",
+   "Balık satmaktadır.",
+   "Gemiyi boyayacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sevdiği birine kavuşacak olabilir."
+ },
+ {
+  "q": "Tiyatro salonunda ışıklar yandı, seyirciler uzun süre alkışladı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Oyun beğenilerek bitmiştir.",
+  "w": [
+   "Oyun henüz başlamamış, salon boş kalmıştır.",
+   "Elektrik kesilmiştir.",
+   "Seyirciler kızmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Oyun beğenilerek bitmiştir."
+ },
+ {
+  "q": "Aylin, yeni aldığı ayakkabıyı çıkarıp topuğuna yara bandı yapıştırdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Ayakkabı ayağını vurmuştur.",
+  "w": [
+   "Ayakkabı ayağına son derece rahat gelmiştir.",
+   "Koşuda birinci olmuştur.",
+   "Ayakkabı kaybolmuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Ayakkabı ayağını vurmuştur."
+ },
+ {
+  "q": "Kapıcı merdivene “Dikkat, kaygan zemin” levhası koydu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Merdiven silinmiştir.",
+  "w": [
+   "Merdiven basamakları kupkuru ve tozla kaplıdır.",
+   "Bina taşınmaktadır.",
+   "Levha süstür."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Merdiven silinmiştir."
+ },
+ {
+  "q": "Kuzey, dedesinin anlattığı hikâyeyi ağzı açık dinliyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Hikâye çok ilgisini çekmiştir.",
+  "w": [
+   "Hikâyeden sıkıldığı için esneyip durmaktadır.",
+   "Dişi ağrımaktadır.",
+   "Uyuyakalmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Hikâye çok ilgisini çekmiştir."
+ },
+ {
+  "q": "Tarlada biçerdöverler çalışıyor, römorklar buğdayla doluyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Hasat zamanıdır.",
+  "w": [
+   "Tohumlar toprağa daha yeni ekilmektedir.",
+   "Tarla su altındadır.",
+   "Kış ortasıdır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Hasat zamanıdır."
+ },
+ {
+  "q": "Pelin, saksıdaki toprağı parmağıyla yoklayıp sürahiyi geri koydu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Toprak hâlâ nemlidir.",
+  "w": [
+   "Toprak kupkuru olduğu için bol su verecektir.",
+   "Sürahi boştur.",
+   "Saksı kırılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Toprak hâlâ nemlidir."
+ },
+ {
+  "q": "Müdür Bey zili beklemeden herkesi salona çağırdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Önemli bir duyuru olabilir.",
+  "w": [
+   "Öğrencilerin hemen evlerine dağılmasını istemektedir.",
+   "Zil satılacaktır.",
+   "Salon yıkılacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Önemli bir duyuru olabilir."
+ },
+ {
+  "q": "Mahallenin fırını bu sabah açılmadı, kapıya bir not asılmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Fırıncının bir engeli çıkmış olabilir.",
+  "w": [
+   "Fırın her zamankinden erken saatte ekmek satmaktadır.",
+   "Ekmekler bedavadır.",
+   "Kapı yenidir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Fırıncının bir engeli çıkmış olabilir."
+ },
+ {
+  "q": "Ela, hediyesini paketlerken arkadaşının en sevdiği renkte kâğıt seçti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Arkadaşını mutlu etmek istemektedir.",
+  "w": [
+   "Arkadaşının hediyeyi hiç beğenmemesini istemektedir.",
+   "Kâğıt satacaktır.",
+   "Odasını boyayacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Arkadaşını mutlu etmek istemektedir."
+ },
+ {
+  "q": "Emre, sabah aynada saçının bir yanının havaya kalktığını gördü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "O yanının üzerine yatmıştır.",
+  "w": [
+   "Berberden az önce özenle taranmış olarak çıkmıştır.",
+   "Yüzmektedir.",
+   "Şapka satmaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: O yanının üzerine yatmıştır."
+ },
+ {
+  "q": "Masadaki mumlar eriyip iyice kısalmıştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Uzun süre yanmışlardır.",
+  "w": [
+   "Mumlar paketinden henüz hiç çıkarılmamıştır.",
+   "Mumlar ıslanmıştır.",
+   "Masa yenidir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Uzun süre yanmışlardır."
+ },
+ {
+  "q": "Gökçe, kardeşinin çizdiği resmi buzdolabının kapağına astı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Resme değer vermiştir.",
+  "w": [
+   "Resmi hiç kimsenin görmesini istememektedir.",
+   "Dolabı satacaktır.",
+   "Kardeşine kızmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Resme değer vermiştir."
+ },
+ {
+  "q": "Köy yolunda koyunlar ağıla dönüyor, güneş tepenin ardına iniyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Akşam olmaktadır.",
+  "w": [
+   "Gün yeni doğmakta, sürü otlağa çıkmaktadır.",
+   "Gece yarısıdır.",
+   "Öğle vaktidir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Akşam olmaktadır."
+ },
+ {
+  "q": "Tuna, merdivenleri çıkarken her basamakta durup soluklandı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yorgun düşmüştür.",
+  "w": [
+   "Merdivenleri koşarak çıkacak kadar dinçtir.",
+   "Basamakları boyamaktadır.",
+   "Saklambaç oynamaktadır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yorgun düşmüştür."
+ },
+ {
+  "q": "Annem, komşunun verdiği tabağı boş göndermemek için sütlaç yaptı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Komşuluk inceliği göstermektedir.",
+  "w": [
+   "Komşunun tabağını geri vermemeye karar vermiştir.",
+   "Sütlaç satacaktır.",
+   "Tabak kırılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Komşuluk inceliği göstermektedir."
+ },
+ {
+  "q": "Sınıfın penceresine vuran dalda küçücük tomurcuklar belirmişti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Bahar yaklaşmaktadır.",
+  "w": [
+   "Ağaçlar yapraklarını dökmeye yeni başlamıştır.",
+   "Kar yağmaktadır.",
+   "Dal kurumuştur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Bahar yaklaşmaktadır."
+ },
+ {
+  "q": "Kaan, sırada beklerken ayakta duramayan yaşlı teyzeye yerini verdi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Düşünceli bir çocuktur.",
+  "w": [
+   "Sırasını hiç kimseye kaptırmamaya özen göstermektedir.",
+   "Teyzeye kızmıştır.",
+   "Sıradan sıkılmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Düşünceli bir çocuktur."
+ },
+ {
+  "q": "Akvaryumun suyu bulanmış, camı yeşillenmişti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Temizlenme zamanı gelmiştir.",
+  "w": [
+   "Akvaryum az önce pırıl pırıl yıkanmıştır.",
+   "Balıklar uçmuştur.",
+   "Cam boyanacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Temizlenme zamanı gelmiştir."
+ },
+ {
+  "q": "Dilan, telefonda arkadaşının adresini avucunun içine yazdı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Yanında kâğıt bulamamıştır.",
+  "w": [
+   "Adresi aklında tutmak için hiç uğraşmak istememiş, silmiştir.",
+   "Resim yapmaktadır.",
+   "Telefonu satmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Yanında kâğıt bulamamıştır."
+ },
+ {
+  "q": "İstasyonda insanlar valizleriyle peronun kenarına yaklaştı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Tren gelmek üzeredir.",
+  "w": [
+   "Bütün seferler iptal edilmiş, herkes evine dönmektedir.",
+   "Valizler satılıktır.",
+   "Peron boyanacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Tren gelmek üzeredir."
+ },
+ {
+  "q": "Cansu, ödevini bitirmeden tabletine uzanmadı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sorumluluk sahibidir.",
+  "w": [
+   "Ödevlerini her zaman son güne bırakmayı sevmektedir.",
+   "Tableti bozuktur.",
+   "Ödevi yoktur."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sorumluluk sahibidir."
+ },
+ {
+  "q": "Bahçedeki kovanın içi gece boyunca suyla dolmuştu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Gece yağmur yağmıştır.",
+  "w": [
+   "Hava haftalardır kupkuru ve güneşlidir.",
+   "Kova deliktir.",
+   "Bahçe boyanmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Gece yağmur yağmıştır."
+ },
+ {
+  "q": "Halil Usta, tahtayı ölçüp üzerine kalemle çizgi çekti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Tahtayı kesmeye hazırlanmaktadır.",
+  "w": [
+   "Tahtayı hiç kullanmadan sobada yakacaktır.",
+   "Mektup yazmaktadır.",
+   "Resim satacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Tahtayı kesmeye hazırlanmaktadır."
+ },
+ {
+  "q": "Minik kardeşim esneyip oyuncak ayısına sarıldı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Uyumak istemektedir.",
+  "w": [
+   "Saatlerce koşup oynamaya hazırlanmaktadır.",
+   "Acıkmıştır.",
+   "Ayıyı atacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Uyumak istemektedir."
+ },
+ {
+  "q": "Sergide bir resmin önünde herkes uzun uzun duruyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Resim ilgi çekmiştir.",
+  "w": [
+   "Ziyaretçiler resmi hiç fark etmeden geçip gitmiştir.",
+   "Sergi kapanmıştır.",
+   "Duvar çökmüştür."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Resim ilgi çekmiştir."
+ },
+ {
+  "q": "Ada, arkadaşına kırıcı bir söz söyledikten sonra gece uyuyamadı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Pişmanlık duymaktadır.",
+  "w": [
+   "Söylediği sözle gurur duyup rahatlamıştır.",
+   "Çok yorulmuştur.",
+   "Korku filmi izlemiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Pişmanlık duymaktadır."
+ },
+ {
+  "q": "Manav, karpuzların üstüne ıslak çuvallar örttü.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Güneşten korumak istemektedir.",
+  "w": [
+   "Karpuzların sıcakta iyice kızmasını beklemektedir.",
+   "Çuval satmaktadır.",
+   "Kar yağacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Güneşten korumak istemektedir."
+ },
+ {
+  "q": "Barış, maç bitince rakip takımın oyuncularının elini sıktı.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Sporcu gibi davranmıştır.",
+  "w": [
+   "Rakiplerine küsüp onlarla hiç konuşmak istememiştir.",
+   "Maç oynanmamıştır.",
+   "Elini incitmiştir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Sporcu gibi davranmıştır."
+ },
+ {
+  "q": "Sabah bahçedeki örümcek ağında minik su damlaları parlıyordu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Havada nem vardır.",
+  "w": [
+   "Günlerdir çöl gibi kuru bir hava yaşanmaktadır.",
+   "Örümcek yüzmektedir.",
+   "Ağ boyanmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Havada nem vardır."
+ },
+ {
+  "q": "Yiğit, sesini duyurabilmek için ellerini ağzının iki yanına koydu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Uzaktaki birine seslenmektedir.",
+  "w": [
+   "Kimsenin duymaması için fısıldamaya çalışmaktadır.",
+   "Dişi ağrımaktadır.",
+   "Yemek yemektedir."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Uzaktaki birine seslenmektedir."
+ },
+ {
+  "q": "Dayım, tatilden dönünce ilk iş saksılara koştu.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Çiçeklerini merak etmiştir.",
+  "w": [
+   "Evde hiç bitkisi olmadığı için rahat davranmıştır.",
+   "Saksıları atacaktır.",
+   "Toprak satacaktır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Çiçeklerini merak etmiştir."
+ },
+ {
+  "q": "Sokağın köşesine “Yavaş, okul var” levhası yeni dikildi.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Çocukların güvenliği düşünülmüştür.",
+  "w": [
+   "Araçların okul önünde daha hızlı geçmesi istenmektedir.",
+   "Okul yıkılacaktır.",
+   "Yol kapanmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Çocukların güvenliği düşünülmüştür."
+ },
+ {
+  "q": "Hira, kitaptaki üzücü bölümü okurken burnunu çekti.\n\nBu parçadan hangisi çıkarılabilir?",
+  "c": "Duygulanmıştır.",
+  "w": [
+   "Okuduklarını çok komik bulup kahkaha atmıştır.",
+   "Kitabı kapatmıştır.",
+   "Acıkmıştır."
+  ],
+  "d": "İpuçları birlikte düşünülünce: Duygulanmıştır."
+ },
+ {
+  "q": "“Dışarısı soğuktur.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ayşe pencereden bakıp montunu ve atkısını aldı.",
+  "w": [
+   "Esra hediye paketini açınca ağzı açık kaldı, sonra sarıldı.",
+   "Konserden sonra Melisa’nın sesi kısılmıştı.",
+   "Sınıfın panosunda yalnız raptiyeler kalmıştı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ayşe pencereden bakıp montunu ve atkısını aldı."
+ },
+ {
+  "q": "“Fırında pişen yiyecek hazırdır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Mutfaktan mis gibi koku geliyor, fırının zili çalıyordu.",
+  "w": [
+   "Melike sunumdan sonra derin bir nefes alıp gülümsedi.",
+   "Sude’nin kitabının arasından kurumuş bir yaprak düştü.",
+   "Lale, bahçedeki yuvaya uzaktan bakıyor, parmak ucunda yürüyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Mutfaktan mis gibi koku geliyor, fırının zili çalıyordu."
+ },
+ {
+  "q": "“Çamurlu bir yerde yürümüştür.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Efe’nin ayakkabıları çamur içindeydi.",
+  "w": [
+   "Ninem iğneyi ışığa tutup gözlerini kısarak defalarca denedi.",
+   "Ninem pencereye yaklaşan bulutları görünce çamaşırları topladı.",
+   "Hastane bahçesinde bir adam elinde oyuncakla gülümseyerek telefon ediyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Efe’nin ayakkabıları çamur içindeydi."
+ },
+ {
+  "q": "“Yağmur dinmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Sokaktaki herkes şemsiyesini kapattı, gökkuşağı belirdi.",
+  "w": [
+   "Babaannem hırkasını giyip sobaya odun attı.",
+   "Halam, elindeki fotoğrafa bakarken sesi titreyerek konuştu.",
+   "Deniz’in çalışma masasında boş kahve fincanları ve açık kitaplar vardı; lambası hâlâ yanıyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Sokaktaki herkes şemsiyesini kapattı, gökkuşağı belirdi."
+ },
+ {
+  "q": "“Uykusu gelmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Selin esniyor, gözlerini ovuşturuyordu.",
+  "w": [
+   "Marketin raflarında şemsiyelerin yerine plaj topları dizilmişti.",
+   "Sınıfın panosunda yalnız raptiyeler kalmıştı.",
+   "Tiyatro salonunda ışıklar yandı, seyirciler uzun süre alkışladı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Selin esniyor, gözlerini ovuşturuyordu."
+ },
+ {
+  "q": "“Sonbahar gelmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Bahçedeki yapraklar sarardı, leylekler yuvalarından ayrıldı.",
+  "w": [
+   "Mahallede herkes elinde kovayla çeşmeye gidiyordu.",
+   "Lale, bahçedeki yuvaya uzaktan bakıyor, parmak ucunda yürüyordu.",
+   "Efe’nin ayakkabıları çamur içindeydi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Bahçedeki yapraklar sarardı, leylekler yuvalarından ayrıldı."
+ },
+ {
+  "q": "“Heyecanlıdır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Can sahneye çıkmadan önce ellerini ovuşturup derin nefes aldı.",
+  "w": [
+   "Cem, arkadaşının yere düşen kalemlerini daha o istemeden toplamaya başladı.",
+   "Hastane bahçesinde bir adam elinde oyuncakla gülümseyerek telefon ediyordu.",
+   "Sabah bütün çatılar ve arabalar bembeyazdı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Can sahneye çıkmadan önce ellerini ovuşturup derin nefes aldı."
+ },
+ {
+  "q": "“Karnı açtır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Kedi boş kabının başında durmadan miyavlıyordu.",
+  "w": [
+   "Ali sabah perdeyi açınca gözlerini kıstı.",
+   "Deniz’in çalışma masasında boş kahve fincanları ve açık kitaplar vardı; lambası hâlâ yanıyordu.",
+   "Otobüs durağındakiler sık sık saate bakıp ileriyi gözlüyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Kedi boş kabının başında durmadan miyavlıyordu."
+ },
+ {
+  "q": "“Bir doğum günü kutlanacaktır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Sınıfta balonlar, pastada on bir mum vardı.",
+  "w": [
+   "Halam valizine kalın çoraplar ve atkı koydu.",
+   "Tiyatro salonunda ışıklar yandı, seyirciler uzun süre alkışladı.",
+   "Ağacın altındaki kirazların çoğu gagalanmıştı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Sınıfta balonlar, pastada on bir mum vardı."
+ },
+ {
+  "q": "“Deniz tatiline gidecektir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ali valizine mayo, terlik ve güneş kremi koydu.",
+  "w": [
+   "Sokaktaki arabaların üzeri sapsarı bir tozla kaplıydı.",
+   "Efe’nin ayakkabıları çamur içindeydi.",
+   "İtfaiye aracı geçince sokaktaki herkes dumanın geldiği yöne baktı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ali valizine mayo, terlik ve güneş kremi koydu."
+ },
+ {
+  "q": "“Torununu özlemiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Nine, torununun fotoğrafına bakıp iç çekti.",
+  "w": [
+   "Ormandaki levhada “Ateş yakmak yasaktır” yazıyordu.",
+   "Sabah bütün çatılar ve arabalar bembeyazdı.",
+   "Öğretmen sınıfa girince fısıltılar kesildi, herkes sırasına geçti."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Nine, torununun fotoğrafına bakıp iç çekti."
+ },
+ {
+  "q": "“Kitabın sonunu beğenmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Deniz kitabın son sayfasını kapatınca bir süre gülümseyerek oturdu.",
+  "w": [
+   "Sokakta davul sesi duyulunca herkes balkona çıktı.",
+   "Otobüs durağındakiler sık sık saate bakıp ileriyi gözlüyordu.",
+   "Serkan amca tarlasına bakıp gökyüzündeki bulutlara gülümsedi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Deniz kitabın son sayfasını kapatınca bir süre gülümseyerek oturdu."
+ },
+ {
+  "q": "“Arkadaşı üzgündür.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ece arkadaşının yanına oturup sessizce mendil uzattı.",
+  "w": [
+   "Aylin, yeni aldığı ayakkabıyı çıkarıp topuğuna yara bandı yapıştırdı.",
+   "Ağacın altındaki kirazların çoğu gagalanmıştı.",
+   "Komşunun balkonunda minik tulumlar asılıydı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ece arkadaşının yanına oturup sessizce mendil uzattı."
+ },
+ {
+  "q": "“Gece kar yağmıştır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Sabah bütün çatılar ve arabalar bembeyazdı.",
+  "w": [
+   "Sokaktaki herkes şemsiyesini kapattı, gökkuşağı belirdi.",
+   "İtfaiye aracı geçince sokaktaki herkes dumanın geldiği yöne baktı.",
+   "Okulun bahçesinde sandalyeler diziliyor, bayraklar asılıyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Sabah bütün çatılar ve arabalar bembeyazdı."
+ },
+ {
+  "q": "“Sessiz olunmasını istemektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Kütüphanedeki görevli parmağını dudağına götürdü.",
+  "w": [
+   "Buse valizinden deniz kabukları çıkarıp masaya dizdi.",
+   "Serkan amca tarlasına bakıp gökyüzündeki bulutlara gülümsedi.",
+   "Sokak lambaları tek tek yanmaya başladı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Kütüphanedeki görevli parmağını dudağına götürdü."
+ },
+ {
+  "q": "“Arabanın yakıtı azalmıştır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Babam benzin göstergesine bakıp ilk istasyona yöneldi.",
+  "w": [
+   "Kuşlar bir anda havalandı, kedi çalıların arasında çömelmişti.",
+   "Komşunun balkonunda minik tulumlar asılıydı.",
+   "Berk kitabın arasına bir ayraç koyup ışığı söndürdü."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Babam benzin göstergesine bakıp ilk istasyona yöneldi."
+ },
+ {
+  "q": "“Dondurma erimektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Zeynep dondurmasını hızla yiyor, damlaları yalıyordu.",
+  "w": [
+   "Umut dişini tutuyor, yemeğin yalnız yumuşak kısmını yiyordu.",
+   "Okulun bahçesinde sandalyeler diziliyor, bayraklar asılıyordu.",
+   "Elif’in ninesi yün yumağını kucağına alıp şişleri eline aldı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Zeynep dondurmasını hızla yiyor, damlaları yalıyordu."
+ },
+ {
+  "q": "“Orada ateş yanıyor olabilir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ormandaki ağaçların arasından ince bir duman yükseliyordu.",
+  "w": [
+   "Masada haritalar, güneş şapkaları ve üç bilet duruyordu.",
+   "Kütüphane görevlisi, Ali’ye tarihi geçmiş bir kart uzattı.",
+   "Asya sunum sırası yaklaştıkça suyunu yudumlayıp ayağını sallıyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ormandaki ağaçların arasından ince bir duman yükseliyordu."
+ },
+ {
+  "q": "“Takım sevindirici bir başarı kazanmıştır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Oyuncular birbirine sarıldı, tribünler ayağa kalktı.",
+  "w": [
+   "Deniz, adı okununca yanındakine dönüp “Ben mi?” dedi.",
+   "Sokak lambaları tek tek yanmaya başladı.",
+   "Ege, telefonuna gelen mesajı okuyunca yerinden fırlayıp dans etti."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Oyuncular birbirine sarıldı, tribünler ayağa kalktı."
+ },
+ {
+  "q": "“Gözlüğe ihtiyacı vardır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ablam gözlüğünü takmadan yazıyı okuyamadı.",
+  "w": [
+   "Doruk sabahtan beri saati sorup kapıya bakıyordu.",
+   "Berk kitabın arasına bir ayraç koyup ışığı söndürdü.",
+   "Ahmet Amca dükkânın kepengini indirip ışıkları söndürdü."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ablam gözlüğünü takmadan yazıyı okuyamadı."
+ },
+ {
+  "q": "“Eve yağmurdan bir çocuk gelmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Kapının önünde iki küçük çizme ve ıslak bir şemsiye duruyordu.",
+  "w": [
+   "Tolga bisikletini iterek eve döndü, ön lastik yamyassıydı.",
+   "Elif’in ninesi yün yumağını kucağına alıp şişleri eline aldı.",
+   "Mahallenin fırını bu sabah açılmadı, kapıya bir not asılmıştı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Kapının önünde iki küçük çizme ve ıslak bir şemsiye duruyordu."
+ },
+ {
+  "q": "“Bitkilerine özen göstermektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Dedem saksılara her sabah bakıp yaprakları tek tek siliyordu.",
+  "w": [
+   "Fırtınadan sonra balıkçılar ağlarını tek tek gözden geçirdi.",
+   "Asya sunum sırası yaklaştıkça suyunu yudumlayıp ayağını sallıyordu.",
+   "Ali valizine mayo, terlik ve güneş kremi koydu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Dedem saksılara her sabah bakıp yaprakları tek tek siliyordu."
+ },
+ {
+  "q": "“Düşüp dizlerini incitmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Sınıfa giren Ali’nin dizleri yara bandıyla kaplıydı.",
+  "w": [
+   "Elif, kırılan oyuncağı kardeşine göstermeden önce tamir etmeye çalıştı.",
+   "Ege, telefonuna gelen mesajı okuyunca yerinden fırlayıp dans etti.",
+   "Ablam gözlüğünü takmadan yazıyı okuyamadı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Sınıfa giren Ali’nin dizleri yara bandıyla kaplıydı."
+ },
+ {
+  "q": "“Otobüs gecikmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Otobüs durağındakiler sık sık saate bakıp ileriyi gözlüyordu.",
+  "w": [
+   "Annem telefonda “Birazdan oradayız, başlamayın!” dedi.",
+   "Ahmet Amca dükkânın kepengini indirip ışıkları söndürdü.",
+   "Pazarcı tezgâhını toplarken sebzelerin fiyatını yarıya indirdi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Otobüs durağındakiler sık sık saate bakıp ileriyi gözlüyordu."
+ },
+ {
+  "q": "“Deniz kıyısında bulunmuştur.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Buse valizinden deniz kabukları çıkarıp masaya dizdi.",
+  "w": [
+   "Stadın önünde aynı renkte atkılar takmış kalabalık toplandı.",
+   "Mahallenin fırını bu sabah açılmadı, kapıya bir not asılmıştı.",
+   "Ozan topu sektirmeyi bırakıp camdaki çatlağa baktı, yüzü kızardı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Buse valizinden deniz kabukları çıkarıp masaya dizdi."
+ },
+ {
+  "q": "“Komşu bir süredir evde değildir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Komşunun penceresinde haftalardır ışık yanmıyor, gazeteler kapıda birikiyor.",
+  "w": [
+   "Mahalledeki herkes elinde fenerle dışarı çıktı.",
+   "Ali valizine mayo, terlik ve güneş kremi koydu.",
+   "Aslı, elindeki haritayı bir o yana bir bu yana çevirip çevresine bakındı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Komşunun penceresinde haftalardır ışık yanmıyor, gazeteler kapıda birikiyor."
+ },
+ {
+  "q": "“Ispanağı pek sevmemektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Kardeşim tabağındaki ıspanağı kenara itip ekmek yedi.",
+  "w": [
+   "Sabah göl kenarında ince bir buz tabakası vardı.",
+   "Ablam gözlüğünü takmadan yazıyı okuyamadı.",
+   "Kütüphaneden aldığı kitabı Lina iki gecede bitirdi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Kardeşim tabağındaki ıspanağı kenara itip ekmek yedi."
+ },
+ {
+  "q": "“Toprakla çalışacakları için hazırlanmaktadırlar.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Öğretmen tahtaya “Yarın fidanlar gelecek.” yazınca herkes eski kıyafet konuştu.",
+  "w": [
+   "Ekrandaki maçı izleyen dayım birden ayağa fırlayıp ellerini havaya kaldırdı.",
+   "Pazarcı tezgâhını toplarken sebzelerin fiyatını yarıya indirdi.",
+   "Kuzey aynaya bakıp kravatını üçüncü kez düzeltti."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Öğretmen tahtaya “Yarın fidanlar gelecek.” yazınca herkes eski kıyafet konuştu."
+ },
+ {
+  "q": "“Sahibinin gelmesine sevinmektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Köpek kapıda bekliyor, anahtar sesini duyunca kuyruğunu sallıyordu.",
+  "w": [
+   "Ela, hediyesini paketlerken arkadaşının en sevdiği renkte kâğıt seçti.",
+   "Ozan topu sektirmeyi bırakıp camdaki çatlağa baktı, yüzü kızardı.",
+   "Pınar, yemeğin tadına bakınca hemen bir bardak su istedi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Köpek kapıda bekliyor, anahtar sesini duyunca kuyruğunu sallıyordu."
+ },
+ {
+  "q": "“Boya ile uğraşmıştır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Derya’nın parmaklarında mavi ve yeşil lekeler vardı.",
+  "w": [
+   "Nine, torununun fotoğrafına bakıp iç çekti.",
+   "Aslı, elindeki haritayı bir o yana bir bu yana çevirip çevresine bakındı.",
+   "Ece sınavdan çıkınca “Keşke son soruyu bir daha okusaydım.” dedi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Derya’nın parmaklarında mavi ve yeşil lekeler vardı."
+ },
+ {
+  "q": "“Elindekileri gitmeden satmak istemektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Pazarcı tezgâhını toplarken sebzelerin fiyatını yarıya indirdi.",
+  "w": [
+   "Kapının önünde iki küçük çizme ve ıslak bir şemsiye duruyordu.",
+   "Kütüphaneden aldığı kitabı Lina iki gecede bitirdi.",
+   "İrem, dedesinin yanında yüksek sesle ve tane tane konuşuyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Pazarcı tezgâhını toplarken sebzelerin fiyatını yarıya indirdi."
+ },
+ {
+  "q": "“Gösteri başlamak üzeredir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Salondaki ışıklar söndü, perde yavaşça açıldı.",
+  "w": [
+   "Bahçedeki karın üzerinde küçük pati izleri vardı.",
+   "Pınar, yemeğin tadına bakınca hemen bir bardak su istedi.",
+   "Yaren sahne arkasında metnini fısıldayarak tekrarlıyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Salondaki ışıklar söndü, perde yavaşça açıldı."
+ },
+ {
+  "q": "“Akşam üşümemi istememektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Annem çantama fazladan bir kazak koyup gece serin olacağını söyledi.",
+  "w": [
+   "Gece boyunca süren rüzgârdan sonra bahçe dallarla doluydu.",
+   "Ece sınavdan çıkınca “Keşke son soruyu bir daha okusaydım.” dedi.",
+   "Evde balonlar sönmüş, masada boş pasta tabağı kalmıştı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Annem çantama fazladan bir kazak koyup gece serin olacağını söyledi."
+ },
+ {
+  "q": "“Kuşlar kirazlardan yemiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ağacın altındaki kirazların çoğu gagalanmıştı.",
+  "w": [
+   "Takım arkadaşları Ege’yi omuzlarında sahadan çıkardı.",
+   "İrem, dedesinin yanında yüksek sesle ve tane tane konuşuyordu.",
+   "Selin, pencerenin önündeki saksıyı güneş gören köşeye taşıdı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ağacın altındaki kirazların çoğu gagalanmıştı."
+ },
+ {
+  "q": "“Kedi kuşlara yaklaşmaktadır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Kuşlar bir anda havalandı, kedi çalıların arasında çömelmişti.",
+  "w": [
+   "Otobüste herkes öne doğru savruldu.",
+   "Kapıda bekleyen çocukların elinde çiçek ve kart vardı.",
+   "Bahçedeki salıncağın zinciri paslanmış, çevresinde otlar boy vermişti."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Kuşlar bir anda havalandı, kedi çalıların arasında çömelmişti."
+ },
+ {
+  "q": "“Ocakta bir şey yanmıştır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Annem pencereleri açtı, mutfaktaki dumanı havluyla dağıttı.",
+  "w": [
+   "Müzenin kapısında görevliler büyük çantaları emanete alıyordu.",
+   "Yaren sahne arkasında metnini fısıldayarak tekrarlıyordu.",
+   "Kuzey, dedesinin anlattığı hikâyeyi ağzı açık dinliyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Annem pencereleri açtı, mutfaktaki dumanı havluyla dağıttı."
+ },
+ {
+  "q": "“Üşütmüş olabilir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Yiğit her cümlede burnunu çekiyor, boğazını tutuyordu.",
+  "w": [
+   "Yaşlı adam parktaki boş salıncağa uzun uzun bakıp gülümsedi.",
+   "Evde balonlar sönmüş, masada boş pasta tabağı kalmıştı.",
+   "Bahçedeki yapraklar sarardı, leylekler yuvalarından ayrıldı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Yiğit her cümlede burnunu çekiyor, boğazını tutuyordu."
+ },
+ {
+  "q": "“Yağmur yağacağını düşünmektedirler.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Sahilde herkes havlusunu toplarken gökyüzü karardı.",
+  "w": [
+   "Bahçıvan hortumu bırakıp kovaya su doldurmaya başladı.",
+   "Selin, pencerenin önündeki saksıyı güneş gören köşeye taşıdı.",
+   "Babam benzin göstergesine bakıp ilk istasyona yöneldi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Sahilde herkes havlusunu toplarken gökyüzü karardı."
+ },
+ {
+  "q": "“Hediyeye çok sevinmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Esra hediye paketini açınca ağzı açık kaldı, sonra sarıldı.",
+  "w": [
+   "Dedem radyonun sesini açıp herkesten sessizlik istedi.",
+   "Bahçedeki salıncağın zinciri paslanmış, çevresinde otlar boy vermişti.",
+   "Kardeşim tabağındaki ıspanağı kenara itip ekmek yedi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Esra hediye paketini açınca ağzı açık kaldı, sonra sarıldı."
+ },
+ {
+  "q": "“Bir süre alışveriş yapılamayacaktır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Bakkal amca camına “Öğleden sonra kapalıyız.” yazısını astı.",
+  "w": [
+   "Küçük çocuk, bakkalın yanlışlıkla fazla verdiği parayı fark edip geri götürdü.",
+   "Kuzey, dedesinin anlattığı hikâyeyi ağzı açık dinliyordu.",
+   "Yiğit her cümlede burnunu çekiyor, boğazını tutuyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Bakkal amca camına “Öğleden sonra kapalıyız.” yazısını astı."
+ },
+ {
+  "q": "“Topu cama çarpmış olabilir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ozan topu sektirmeyi bırakıp camdaki çatlağa baktı, yüzü kızardı.",
+  "w": [
+   "Gül, yeni komşunun kapısına bir tabak börek götürdü.",
+   "Bahçedeki yapraklar sarardı, leylekler yuvalarından ayrıldı.",
+   "Babam eve dönünce ayakkabılarını çıkarıp koltuğa yığıldı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ozan topu sektirmeyi bırakıp camdaki çatlağa baktı, yüzü kızardı."
+ },
+ {
+  "q": "“Oradan bir hayvan geçmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Bahçedeki karın üzerinde küçük pati izleri vardı.",
+  "w": [
+   "Mert’in yanakları al al, nefes nefese eve girdi.",
+   "Babam benzin göstergesine bakıp ilk istasyona yöneldi.",
+   "Kahvaltıda annem kısık sesle konuşuyor, kardeşimin odasını gösteriyordu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Bahçedeki karın üzerinde küçük pati izleri vardı."
+ },
+ {
+  "q": "“Müzik hoşuna gitmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Müzik açılınca ninem ayağıyla tempo tutmaya başladı.",
+  "w": [
+   "Nine, torununa “Hırkanı al, akşam üşürsün.” dedi.",
+   "Kardeşim tabağındaki ıspanağı kenara itip ekmek yedi.",
+   "Zeynep, arkadaşının yeni kesilmiş saçını görünce “Yepyeni biri olmuşsun!” dedi."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Müzik açılınca ninem ayağıyla tempo tutmaya başladı."
+ },
+ {
+  "q": "“Sevindiği bir günü beklemektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Ceren takvimdeki günlerin üstünü tek tek çiziyor, gülümsüyordu.",
+  "w": [
+   "Tarlada biçerdöverler çalışıyor, römorklar buğdayla doluyordu.",
+   "Yiğit her cümlede burnunu çekiyor, boğazını tutuyordu.",
+   "Arda’nın defterinin kenarları rokete ve gezegene benzeyen çizimlerle doluydu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Ceren takvimdeki günlerin üstünü tek tek çiziyor, gülümsüyordu."
+ },
+ {
+  "q": "“Bir yerde yangın çıkmış olabilir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "İtfaiye aracı geçince sokaktaki herkes dumanın geldiği yöne baktı.",
+  "w": [
+   "Can sahneye çıkmadan önce ellerini ovuşturup derin nefes aldı.",
+   "Babam eve dönünce ayakkabılarını çıkarıp koltuğa yığıldı.",
+   "Kedimiz veteriner çantasını görünce yatağın altına kaçtı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: İtfaiye aracı geçince sokaktaki herkes dumanın geldiği yöne baktı."
+ },
+ {
+  "q": "“Dişi ağrımaktadır.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Umut dişini tutuyor, yemeğin yalnız yumuşak kısmını yiyordu.",
+  "w": [
+   "Zeynep dondurmasını hızla yiyor, damlaları yalıyordu.",
+   "Kahvaltıda annem kısık sesle konuşuyor, kardeşimin odasını gösteriyordu.",
+   "Evin her köşesinde koliler vardı, duvarlar boşalmıştı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Umut dişini tutuyor, yemeğin yalnız yumuşak kısmını yiyordu."
+ },
+ {
+  "q": "“İmza günü düzenlenmektedir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Sıradaki herkesin elinde kitap, masada bir yazar ve kalem vardı.",
+  "w": [
+   "Öğretmen tahtaya “Yarın fidanlar gelecek.” yazınca herkes eski kıyafet konuştu.",
+   "Zeynep, arkadaşının yeni kesilmiş saçını görünce “Yepyeni biri olmuşsun!” dedi.",
+   "Kamp alanında sabah herkesin kolunda küçük kızarıklıklar vardı."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Sıradaki herkesin elinde kitap, masada bir yazar ve kalem vardı."
+ },
+ {
+  "q": "“Yorucu bir gün geçirmiştir.” Bu sonuca ulaştıran ipucu hangisinde vardır?",
+  "c": "Babam eve dönünce ayakkabılarını çıkarıp koltuğa yığıldı.",
+  "w": [
+   "Sahilde herkes havlusunu toplarken gökyüzü karardı.",
+   "Arda’nın defterinin kenarları rokete ve gezegene benzeyen çizimlerle doluydu.",
+   "Can, düşen arkadaşını görünce topu bırakıp yanına koştu."
+  ],
+  "d": "Bu sonucu gösteren ipucu: Babam eve dönünce ayakkabılarını çıkarıp koltuğa yığıldı."
+ }
+]

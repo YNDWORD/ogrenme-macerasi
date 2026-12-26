@@ -1,0 +1,2562 @@
+[
+ {
+  "q": "Yaşasın ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Eyvah ( ) Geç kaldım.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Ne güzel bir gün ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "İmdat ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Aman ( ) Dikkat et.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Oh ( ) Ne serin.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Vah vah ( ) Çok yazık.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Bravo ( ) Başardın.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Ah ( ) Parmağım.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Vay ( ) Bu ne sürpriz.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Seni çok özledim ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Of ( ) Yine olmadı.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Haydi ( ) Acele et.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Aferin sana ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Ne kadar sevindim ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Tüh ( ) Unuttum.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Sus ( ) Bebek uyuyor.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Hurra ( ) Kazandık.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Imm ( ) Mis gibi kokuyor.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Eyvallah ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Yaşa ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Eyvah ( ) Süt taştı.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Ne büyük mutluluk ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Hey ( ) Beni bekle.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Ay ( ) Çok korktum.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Geçmiş olsun ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Harika ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Ne kadar da güzelsin ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Kahretmesin ( ) Yine kaçırdım.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Ooo ( ) Kimleri görüyorum.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Hoşça kal ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "İyi ki doğdun ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Aaa ( ) Kar yağıyor.",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Yuh olsun bu haksızlığa ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Sevinç, korku, şaşkınlık gibi duygular ve seslenmeler ünlemle belirtilir."
+ },
+ {
+  "q": "Neden üzgünsün ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bana kırıldın mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kimi bekliyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Sence korktu mu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bugün nasılsın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hediyeni beğendin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Niçin gülüyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Yardım ister misin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Ne zaman döneceksin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Onu özledin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bu haber seni şaşırttı mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Neye kızdın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kim ağlıyor ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Arkadaşınla barıştın mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hangi renk seni mutlu eder ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Korkunca ne yaparsın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Sesin neden titriyor ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Beni affedebilir misin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hiç özlem duydun mu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Nasıl sakinleşirsin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "( ) Bugün çok mutluyum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Yanıma oturmak ister misin?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Korkma, ben buradayım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Bu resmi sen mi yaptın?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Geçmiş olsun arkadaşım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Seninle gurur duyuyorum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Neden bu kadar heyecanlısın?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Özür dilerim, istemeden oldu.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Teşekkür ederim, çok incesin.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Birlikte çözebiliriz.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Dün seni parkta gördüm.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Anne, karnım acıktı.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Kitabını ödünç alabilir miyim?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Hoş geldin, seni bekliyorduk.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Ben de gelmek istiyorum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Merhaba, adın ne?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Çok güzel olmuş!\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Sakin ol, birlikte bakalım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Bana kızgın mısın?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Hayır, yalnızca yoruldum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Seni dinliyorum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Yarın görüşürüz.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) İyi ki yanımdasın.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Ben de çok şaşırdım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Yardım eder misin?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "( ) Elbette, hemen geliyorum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Konuşmalar satır başında konuşma çizgisiyle gösterilir."
+ },
+ {
+  "q": "Eyvah, otobüs gidiyor ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Yaşasın, okul gezisi var ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne tatlı bir yavru ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Dikkat, zemin ıslak ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Aman, sakın düşme ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Oh, dünya varmış ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Vay canına, ne hız ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Bravo, harika resim ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ay, ne kadar sıcak ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Of, çok yoruldum ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "İmdat, boğuluyorum ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Hey, bana bak ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Aferin, çok çalışmışsın ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne güzel haber ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Seni seviyorum anneciğim ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Tebrik ederim ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Çok yaşa ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Güle güle ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Tüh, yağmur başladı ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Eyvah, sütü unuttum ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Yazık, çiçek solmuş ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne korkunç bir ses ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Koşun, gösteri başlıyor ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Susun, biri geliyor ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ah, keşke görebilseydim ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne muhteşem bir manzara ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Haydi takım, ileri ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Müjde, kardeşin oldu ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Vah zavallı kuş ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Pes doğrusu ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "İnanmıyorum, kazanmışız ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne hoş bir sürpriz ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Dur, yola fırlama ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Yuppi, kar tatili ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Aman Allah’ım, ne kalabalık ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Bugün neden sessizsin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Sana ne oldu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bu habere sevindin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kime kırgınsın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Gözlerin neden doldu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Korktuğunda kimi ararsın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hediyeyi kim göndermiş ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Niçin acele ediyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Benimle oynar mısın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Neyi merak ediyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Ninen nasıl ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Yarın gelecek misin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kalbin neden hızlı atıyor ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Sence haksız mıyım ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kedini bulabildin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hangi şarkıyı seversin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Ne zamandır bekliyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bunu sana kim söyledi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Yanakların neden kızardı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Seni güldüren nedir ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Arkadaşına teşekkür ettin mi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Özür dilemek zor mu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Nereye bakıyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kaç gündür görüşmediniz ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Ona kızdın mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Yardımıma gerek var mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bu akşam mutlu musun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Neden geri döndün ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hangi anını unutamazsın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Beni duyabiliyor musun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "( ) Günaydın arkadaşlar.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Bugün kendimi iyi hissediyorum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Neden yüzün asık?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Kalemimi kaybettim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Üzülme, birlikte ararız.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Sınavım çok iyi geçti.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Seni tebrik ederim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Bana biraz zaman ver.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Tabii, seni beklerim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Dün çok korktum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Artık güvendesin.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Kimse beni dinlemiyor.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Ben buradayım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Bu haberi nereden duydun?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Dedemden öğrendim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Parka gidelim mi?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Ödevim bitince olur.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Resmin çok renkli.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Teşekkürler, severek yaptım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Yanlışlıkla bardağı kırdım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Canın sağ olsun.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Kardeşim çok ağladı.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Sonra ne oldu?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Balonunu bulunca güldü.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Sizi çok özledim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "Yangın var ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne güzel kokuyor ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Çekil yoldan ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Harikasınız ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Kurtulduk ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Eyvah, geç kaldık ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne büyük başarı ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Aman ne güzel ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Sakin ol ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ay, gıdıklanıyorum ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Yaşasın cumhuriyet ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne şirin şey ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Of, bu ne sıcak ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Hayret bir şey ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Afiyet olsun ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Kolay gelsin ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Geçmiş olsun dostum ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "İyi bayramlar ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Yolun açık olsun ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Elveda güzel köyüm ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne yazık ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Koş, yetiş ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ateşe yaklaşma ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Vay, sen de mi buradasın ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Oh, nihayet bitti ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Bak hele ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Ne mutlu bize ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Kahkahaya bak ( )",
+  "c": "Ünlem işareti (!)",
+  "w": [
+   "Soru işareti (?)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Duygu ve seslenme bildiren sözlerden sonra ünlem işareti kullanılır."
+ },
+ {
+  "q": "Gözlüğümü gördün mü ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Seni üzen ne ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Yanıma oturur musun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Neden heyecanlandın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kimden mektup aldın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Buna inanabiliyor musun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hâlâ bekliyor musun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Kaç yaşına bastın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Nasıl bu kadar sakinsin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Korkacak ne var ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bana güveniyor musun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Ne hissettin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Niye gülümsüyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Ödül kime verildi ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Yine mi ağladın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Sevincini paylaşır mısın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Hangi oyunu özledin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Onunla konuştun mu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Sırrımı saklar mısın ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Canın neye sıkıldı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Bugün kimi mutlu ettin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Seni kim aradı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Yoksa utandın mı ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Gurur duydun mu ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Ne oldu da sustun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Şimdi daha iyi misin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Barışmaya ne dersin ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "Buradan ne görüyorsun ( )",
+  "c": "Soru işareti (?)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Virgül (,)",
+   "Konuşma çizgisi (—)"
+  ],
+  "d": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "q": "( ) Merhaba, hoş geldin.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Gözlerin parlıyor.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Çünkü kedim döndü.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Buna çok sevindim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Sen neden üzgünsün?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Arkadaşım taşınıyor.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Ona mektup yazabilirsin.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Bu iyi bir fikir.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Karanlıktan korkuyorum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Işığı açık bırakalım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Bana kızdın mı?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Hayır, merak etme.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Yarışı kazandım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Kutlarım seni.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Ninemi özledim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Hafta sonu gidelim.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Yardım ettiğin için sağ ol.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Ne demek, her zaman.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Neye şaşırdın?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Babam erken gelmiş.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Utanacak bir şey yok.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Herkes hata yapabilir.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Derin bir nefes al.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Şimdi rahatladım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Yarın yine konuşalım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) İyi geceler anne.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Tatlı rüyalar yavrum.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Kitabı bitirdin mi?\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Son sayfadayım.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ },
+ {
+  "q": "( ) Sonunu söyleme sakın.\n\nKarşılıklı konuşmada satır başındaki boşluğa hangi işaret gelmelidir?",
+  "c": "Konuşma çizgisi (—)",
+  "w": [
+   "Ünlem işareti (!)",
+   "Soru işareti (?)",
+   "Virgül (,)"
+  ],
+  "d": "Satır başındaki konuşmalar konuşma çizgisiyle başlar."
+ }
+]
