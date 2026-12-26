@@ -158,5 +158,2395 @@
    "çünkü"
   ],
   "d": "Cümlenin anlamını “ve” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nErken yattım ( ) sabah törene gideceğiz.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu herkes sever ( ) çok yardımseverdir.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nŞemsiye aldım ( ) hava bulutluydu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKütüphaneye gitti ( ) ödevi için kaynak arıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSevinçliyiz ( ) bugün bayram.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSesini yükseltti ( ) arkadakiler duymuyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFidanı çitle çevirdik ( ) keçiler yiyebilirdi.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nNot aldım ( ) bilgileri unutmak istemiyordum.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMüze kapalıydı ( ) pazartesi günüydü.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nPaltosunu giydi ( ) dışarısı ayazdı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOna güvenirim ( ) sözünü hep tutar.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAcele ettik ( ) tren kalkmak üzereydi.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nElektrik kesildi ( ) mum yaktık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇok çalıştı ( ) başarılı oldu.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYol kapalıydı ( ) geç kaldık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSesim kısıldı ( ) şiiri arkadaşım okudu.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTörene hazırlanıyoruz ( ) her gün prova yapıyoruz.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBoya bitti ( ) afişi tamamlayamadık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHava çok sıcaktı ( ) gölgeye oturduk.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKalemim kırıldı ( ) yenisini aldım.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSergiye ilgi büyüktü ( ) kapıda sıra oluştu.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGözlüğümü unuttum ( ) yazıyı okuyamadım.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nVapur gecikti ( ) iskelede bekledik.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nToprak kurumuştu ( ) bahçeyi suladık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇağırdım ( ) beni duymadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKüçüktür ( ) çok cesurdur.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAradım ( ) kitabı bulamadım.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGitmek istiyordum ( ) hastalandım.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYol uzundu ( ) hiç sıkılmadık.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHava güzeldi ( ) dışarı çıkamadım.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHeyecanlandı ( ) şiiri eksiksiz okudu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBilet aldık ( ) gösteri iptal oldu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAcıkmıştı ( ) yemeği beklemeyi seçti.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKoştuk ( ) otobüse yetişemedik.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu evde sanıyordum ( ) çoktan okula gitmiş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKolay görünüyordu ( ) çok emek istiyormuş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHerkes yağmur bekliyordu ( ) güneş açtı.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBeni unuttu sanmıştım ( ) bana kart göndermiş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nPencereyi açtım ( ) içerisi havasızdı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu alkışladık ( ) şiiri çok güzel okudu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSözlüğe baktım ( ) kelimeyi bilmiyordum.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFener taşıdık ( ) yol karanlıktı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDedem gururlandı ( ) torunu ödül almıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nErken döndük ( ) hava kararıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇiçekler soldu ( ) kimse sulamamıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSessizce oturduk ( ) tören başlamıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHarita getirdim ( ) yerleri göstereceğim.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYorgundu ( ) bütün gün afiş hazırlamıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFotoğrafı sakladı ( ) ona hatıraydı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSalon doluydu ( ) herkes oyunu merak ediyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAtkı taktı ( ) boğazı ağrıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKitabı yeniden okudu ( ) çok beğenmişti.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMürekkep döküldü ( ) sayfayı yeniden yazdım.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHazırlık yapmıştı ( ) rahatça konuştu.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAyakkabım sıkıyordu ( ) yavaş yürüdüm.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSel oldu ( ) köprü kapatıldı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSandalye azdı ( ) bazıları ayakta kaldı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMikrofon bozuktu ( ) yüksek sesle konuştu.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nNöbetçiydim ( ) sınıfa erken geldim.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBileti unutmuş ( ) içeri giremedi.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYapraklar döküldü ( ) bahçeyi süpürdük.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKonu ilgimi çekti ( ) ansiklopediye baktım.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSaatim geri kalmış ( ) provaya geciktim.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBoyalar kurumadı ( ) resmi asamadık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKardeşim uyuyordu ( ) parmak ucunda yürüdüm.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFidanlar büyüdü ( ) çitleri genişlettik.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nUykusu vardı ( ) kitabı bırakamadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nRüzgâr sertti ( ) bayrak direği sağlam durdu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDavet ettik ( ) gelemedi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAz zamanımız vardı ( ) sergiyi yetiştirdik.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAnahtarı aradım ( ) hiçbir yerde göremedim.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSesi titriyordu ( ) sözünü tamamladı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nEv küçüktü ( ) herkese yer vardı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHaberi duydum ( ) inanamadım.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYaşı küçük ( ) sorumluluğu büyük.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKapıyı çaldık ( ) açan olmadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSoru zordu ( ) vazgeçmedik.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHava açıktı ( ) ayaz iliklere işliyordu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDefteri yanıma aldım ( ) kalemi unuttum.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYoruldular ( ) yürüyüşü sürdürdüler.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAkşam kitap okuyabilirsin ( ) film izleyebilirsin.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÖdevini defterine yaz ( ) bilgisayarda hazırla.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMüzeye otobüsle gidebiliriz ( ) yürüyebiliriz.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTörende şiir okursun ( ) koroda söylersin.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKartı elden ver ( ) postayla gönder.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nPanoya resim as ( ) yazı yaz.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nCumartesi gelin ( ) pazarı bekleyin.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSessiz biri sanmıştım ( ) çok konuşkanmış.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇanta boş görünüyordu ( ) içi kitap doluymuş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHerkes bizi bekliyor diye koştuk ( ) kimse gelmemiş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSınavı zor bekliyordum ( ) pek kolaymış.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOna kızgın olduğunu düşündüm ( ) yalnızca üzgünmüş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHavuz sığ görünüyordu ( ) hayli derinmiş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDükkân kapalı sandık ( ) ışıkları yanıyordu.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nCamı kapattık ( ) dışarıdaki gürültü artmıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBalkona yem koydum ( ) kuşlar aç görünüyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAblam heyecanlıydı ( ) ilk kez sahneye çıkacaktı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMüzede fısıldadık ( ) başkaları eserleri inceliyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBahçeyi kazdık ( ) soğan dikecektik.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSaate baktı ( ) randevusu yaklaşıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDefterini kapladı ( ) yıpranmasını istemiyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHepimiz ayağa kalktık ( ) İstiklal Marşı başlamıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDoktora gitti ( ) ateşi düşmüyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nNinemi aradım ( ) sesini özlemiştim.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nIşığı söndürdüm ( ) odadan çıkıyordum.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYavaş konuştu ( ) herkesin anlamasını istiyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKapıda bekledik ( ) anahtarımız içeride kalmıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSevinçle zıpladı ( ) takımı kazanmıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSebzeleri yıkadık ( ) üzerleri topraklıydı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKedi ağaca tırmandı ( ) bir köpek havlıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nPlanı değiştirdik ( ) yağış bekleniyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYanına mendil aldı ( ) nezle olmuştu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOna teşekkür ettim ( ) bana çok yardım etmişti.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSırayı bozmadık ( ) herkes adil davranılmasını istiyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKar yolları kapattı ( ) okullar tatil edildi.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSuyu boşa akıttık ( ) fatura yüksek geldi.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDüzenli çalıştı ( ) notları yükseldi.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAmpul patladı ( ) oda karanlık kaldı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYemeği tuzlu yaptım ( ) herkes bol su içti.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKütüphane tadilattaydı ( ) evde çalıştık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAlarm kurmadım ( ) uyuyakaldım.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAğır çanta taşıdı ( ) omzu ağrıdı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFırtına çıktı ( ) vapur seferi iptal edildi.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMeraklı biriydi ( ) her şeyi araştırırdı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTelefonumun şarjı bitti ( ) sana haber veremedim.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKitap çok sürükleyiciydi ( ) bir günde bitirdim.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nToprak verimliydi ( ) bol ürün alındı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBoyamız azdı ( ) yalnız bir duvarı boyadık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGözüm yoruldu ( ) ekrana ara verdim.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMisafir gelecekti ( ) evi topladık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAyağı burkuldu ( ) maçta oynayamadı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFidanları suladık ( ) kısa sürede canlandı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHerkes aynı anda konuştu ( ) hiçbir şey anlaşılmadı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTreni kıl payı kaçırdık ( ) bir saat bekledik.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇok aradık ( ) kayıp anahtarı bulamadık.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHediye küçüktü ( ) anlamı büyüktü.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSabah erken çıktık ( ) trafiğe yakalandık.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu uyardım ( ) beni dinlemedi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKışın ortasıydı ( ) hava ılıktı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYemek güzel görünüyordu ( ) soğumuştu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nEllerim üşüdü ( ) kardan adamı bitirdim.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGülmek istedi ( ) kendini tuttu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nCevabı biliyordu ( ) parmak kaldırmadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYolu sordum ( ) kimse tarif edemedi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTakımımız yenildi ( ) güzel oynadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFilm uzundu ( ) hiç sıkılmadım.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSöz vermişti ( ) zamanında gelemedi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKapı açıktı ( ) içeride kimse yoktu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYorgun görünüyordu ( ) yardım teklifimi geri çevirdi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTohumu ektik ( ) henüz filizlenmedi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSorular kolaydı ( ) süre kısaydı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÖzür diledi ( ) arkadaşı hâlâ kırgındı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇanta eskiydi ( ) çok sağlamdı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDavul sesi uzaktaydı ( ) net duyuluyordu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHafta sonu pikniğe gideriz ( ) akrabaları ziyaret ederiz.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSunumu tek başına yap ( ) bir arkadaşınla hazırla.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSorunu şimdi sor ( ) dersten sonra ilet.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKitabı kütüphaneden al ( ) arkadaşından ödünç iste.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKahvaltıda peynir yiyebilirsin ( ) yumurta isteyebilirsin.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBana telefon et ( ) mesaj bırak.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAfişi boyayla yap ( ) renkli kâğıtla süsle.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nParka yürüyerek git ( ) bisikletine bin.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHikâyeni yazarak anlat ( ) resimle göster.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nToplantıyı salonda yapalım ( ) bahçeye çıkalım.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGeç kaldığımı düşünüyordum ( ) ilk gelen benmişim.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHerkes onu çekingen bilirdi ( ) sahnede devleşti.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKutu ağır görünüyordu ( ) tüy gibi hafifmiş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYağmur dindi sanmıştık ( ) yeniden başladı.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBu yolu kısa zannettim ( ) iki saat sürdü.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKedi kayboldu diye üzüldük ( ) dolapta uyuyormuş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu unutkan sanırdım ( ) her ayrıntıyı hatırlıyor.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYemeği acı sandım ( ) tatlıymış.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nPlanımız kusursuz görünüyordu ( ) büyük bir eksiği varmış.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDağ yakın duruyordu ( ) epey uzaktaymış.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTakvime işaret koydum ( ) o günü unutmak istemiyordum.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBalıkçılar limana döndü ( ) fırtına yaklaşıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTeyzem gözlüğünü aradı ( ) gazete okuyacaktı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFidanın yanına sopa diktik ( ) gövdesi inceydi.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu başkan seçtik ( ) herkese eşit davranıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nPerdeyi çektim ( ) güneş gözümü alıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKardeşim ağladı ( ) balonu uçmuştu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nErkenden sıraya girdik ( ) biletler sınırlıydı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nRehberi dikkatle dinledik ( ) yeni şeyler öğreniyorduk.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDedem bastonunu aldı ( ) dizi ağrıyordu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSütü dolaba koydum ( ) bozulmasın istiyordum.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHaritaya baktık ( ) yolu karıştırmıştık.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGülümsedi ( ) güzel bir haber almıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAsansör bozuktu ( ) merdivenleri kullandık.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYağmur dinmedi ( ) piknik ertelendi.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇok su içmedi ( ) başı ağrıdı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKalemimi ona verdim ( ) defterime yazamadım.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSabah sisliydi ( ) araçlar yavaş gitti.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSergi yarın kapanıyor ( ) bugün gitmeliyiz.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nNotlarımı düzenli tutarım ( ) aradığımı kolayca bulurum.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKöprü onarılıyordu ( ) uzun yoldan geçtik.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSesi çok güzeldi ( ) koroya seçildi.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÖdevi erken bitirdi ( ) oyuna vakit kaldı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMont giymedi ( ) üşüttü.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKedinin karnı açtı ( ) sürekli miyavladı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBilgisayar yavaşladı ( ) gereksiz dosyaları sildim.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKapıyı yavaşça kapattı ( ) bebek yine uyandı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nRandevuya yetiştim ( ) belgemi evde unuttum.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHaritamız vardı ( ) yolu yine de şaşırdık.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSınıf kalabalıktı ( ) çıt çıkmıyordu.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nÇok istedi ( ) izin alamadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBardak düştü ( ) kırılmadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGüneş parlıyordu ( ) kar erimedi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTarifi uyguladım ( ) kek kabarmadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAdını duymuştum ( ) yüzünü hiç görmemiştim.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYarışı kazanamadı ( ) rekorunu geliştirdi.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSandık küçüktü ( ) içine neler sığmıştı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nMektup yazdım ( ) göndermeye vakit bulamadım.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nZil çaldı ( ) kimse yerinden kalkmadı.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nBoş zamanında satranç oyna ( ) bulmaca çöz.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDavetiyeyi sen hazırla ( ) bana bırak.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOkula servisle gelirsin ( ) yürürsün.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nCevabı tahtaya yaz ( ) sözlü söyle.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nTatilde köye gideriz ( ) evde dinleniriz.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nFotoğrafı albüme koy ( ) çerçevelet.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAkşam çorba pişiririz ( ) salata yaparız.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nGazeteyi şimdi oku ( ) yanında götür.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKimse yok sanmıştım ( ) salon tıklım tıklımmış.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu kızgın bekliyordum ( ) gülerek karşıladı.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSaat erken sanıyorduk ( ) öğle olmuş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nKitabı sıkıcı bulacağımı düşündüm ( ) elimden bırakamadım.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nHerkes kaybedeceğimizi söylüyordu ( ) kupayı aldık.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nAğaç kurudu sandık ( ) baharda çiçek açtı.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYolun boş olacağını umduk ( ) araçlar kuyruk olmuş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSesini duymaz sandım ( ) her şeyi işitmiş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nPikniği erken bitirdik ( ) gök gürlemeye başlamıştı.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nOnu kutladım ( ) yarışmada birinci olmuştu.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSobayı yaktık ( ) ev buz gibiydi.",
+  "c": "çünkü",
+  "w": [
+   "ama",
+   "veya",
+   "bu yüzden"
+  ],
+  "d": "Cümlenin anlamını “çünkü” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDefterim bitti ( ) yenisini aldım.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nYol çamurluydu ( ) çizme giydik.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nIşıklar söndü ( ) gösteri yarıda kaldı.",
+  "c": "bu yüzden",
+  "w": [
+   "çünkü",
+   "veya",
+   "ama"
+  ],
+  "d": "Cümlenin anlamını “bu yüzden” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nŞemsiyem vardı ( ) yine de ıslandım.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nDavet geç geldi ( ) törene yetiştik.",
+  "c": "ama",
+  "w": [
+   "çünkü",
+   "veya",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “ama” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nResmi duvara as ( ) dosyanda sakla.",
+  "c": "veya",
+  "w": [
+   "çünkü",
+   "ama",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “veya” tamamlar."
+ },
+ {
+  "q": "Boşluğa hangisi gelmelidir?\nSorunun zor olduğunu sandım ( ) yanıtı gözümün önündeymiş.",
+  "c": "oysa",
+  "w": [
+   "veya",
+   "bu yüzden",
+   "ki"
+  ],
+  "d": "Cümlenin anlamını “oysa” tamamlar."
  }
 ]
