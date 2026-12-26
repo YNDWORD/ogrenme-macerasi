@@ -428,7 +428,7 @@ body{
 }
 
 /* MACERA KARTLARI: yan yana ve dengeli */
-.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .games .game-card{flex-direction:column;text-align:center;gap:18px;padding:30px 24px}
 .games .game-content{display:flex;flex-direction:column;align-items:center;width:100%}
 .games .game-content p{flex:1}
@@ -466,6 +466,8 @@ body{font-family:'Baloo 2',system-ui,sans-serif;color:#16305c;background:linear-
 a:focus-visible{outline:5px solid #ffd53d;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .games .ata{background:linear-gradient(160deg,#c8202f,#8f1d4a)}
+.games .duygu{background:linear-gradient(160deg,#b45309,#a31d63)}
+@media(max-width:700px){.games{grid-template-columns:1fr}}
 </style>
 </head>
 
@@ -542,6 +544,16 @@ a:focus-visible{outline:5px solid #ffd53d;outline-offset:4px}
   <span class="tag">📚 2. TEMA: ATATÜRK’Ü TANIMAK</span>
   <h3>Atamın İzinde</h3>
   <p>Hikâye, anlam, şiir ve yazım oyunlarıyla iz sürmeye hazır mısın?</p>
+  <div class="game-bottom"><span class="play">Maceraya Başla <span>➜</span></span></div>
+ </div>
+</a>
+
+<a class="game-card duygu" href="turkce/duygu-gezegeni.html">
+ <div class="game-icon">🪐</div>
+ <div class="game-content">
+  <span class="tag">📚 3. TEMA: DUYGULARIMI TANIYORUM</span>
+  <h3>Duygu Gezegeni</h3>
+  <p>Duyguları tanı, ipuçlarını çöz ve gezegeni keşfet!</p>
   <div class="game-bottom"><span class="play">Maceraya Başla <span>➜</span></span></div>
  </div>
 </a>
