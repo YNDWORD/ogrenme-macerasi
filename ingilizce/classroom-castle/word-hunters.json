@@ -1,0 +1,2818 @@
+[
+ {
+  "q": "“Monday” ne demektir?",
+  "c": "pazartesi",
+  "w": [
+   "boyama kitabı",
+   "zımba",
+   "beden eğitimi"
+  ],
+  "d": "Monday = pazartesi",
+  "g": "tr"
+ },
+ {
+  "q": "“pazartesi” İngilizcede nasıl söylenir?",
+  "c": "Monday",
+  "w": [
+   "month",
+   "one hundred",
+   "easy"
+  ],
+  "d": "pazartesi = Monday",
+  "g": "en"
+ },
+ {
+  "q": "“Tuesday” ne demektir?",
+  "c": "salı",
+  "w": [
+   "yapışkan bant",
+   "priz",
+   "doksan"
+  ],
+  "d": "Tuesday = salı",
+  "g": "tr"
+ },
+ {
+  "q": "“salı” İngilizcede nasıl söylenir?",
+  "c": "Tuesday",
+  "w": [
+   "quiz",
+   "writing",
+   "curtain"
+  ],
+  "d": "salı = Tuesday",
+  "g": "en"
+ },
+ {
+  "q": "“Wednesday” ne demektir?",
+  "c": "çarşamba",
+  "w": [
+   "okuma",
+   "yapışkan bant",
+   "dikdörtgen"
+  ],
+  "d": "Wednesday = çarşamba",
+  "g": "tr"
+ },
+ {
+  "q": "“çarşamba” İngilizcede nasıl söylenir?",
+  "c": "Wednesday",
+  "w": [
+   "schedule",
+   "pair work",
+   "socket"
+  ],
+  "d": "çarşamba = Wednesday",
+  "g": "en"
+ },
+ {
+  "q": "“Thursday” ne demektir?",
+  "c": "perşembe",
+  "w": [
+   "salı",
+   "örnek",
+   "yabancı dil"
+  ],
+  "d": "Thursday = perşembe",
+  "g": "tr"
+ },
+ {
+  "q": "“perşembe” İngilizcede nasıl söylenir?",
+  "c": "Thursday",
+  "w": [
+   "row",
+   "square",
+   "Wednesday"
+  ],
+  "d": "perşembe = Thursday",
+  "g": "en"
+ },
+ {
+  "q": "“Friday” ne demektir?",
+  "c": "cuma",
+  "w": [
+   "resim kâğıdı",
+   "komik",
+   "çeyrek"
+  ],
+  "d": "Friday = cuma",
+  "g": "tr"
+ },
+ {
+  "q": "“cuma” İngilizcede nasıl söylenir?",
+  "c": "Friday",
+  "w": [
+   "empty",
+   "quarter",
+   "full"
+  ],
+  "d": "cuma = Friday",
+  "g": "en"
+ },
+ {
+  "q": "“Saturday” ne demektir?",
+  "c": "cumartesi",
+  "w": [
+   "ders konusu",
+   "kalemlik",
+   "ay"
+  ],
+  "d": "Saturday = cumartesi",
+  "g": "tr"
+ },
+ {
+  "q": "“cumartesi” İngilizcede nasıl söylenir?",
+  "c": "Saturday",
+  "w": [
+   "literature",
+   "ceiling",
+   "quiz"
+  ],
+  "d": "cumartesi = Saturday",
+  "g": "en"
+ },
+ {
+  "q": "“Sunday” ne demektir?",
+  "c": "pazar",
+  "w": [
+   "askı",
+   "elektrik düğmesi",
+   "bugün"
+  ],
+  "d": "Sunday = pazar",
+  "g": "tr"
+ },
+ {
+  "q": "“pazar” İngilizcede nasıl söylenir?",
+  "c": "Sunday",
+  "w": [
+   "midnight",
+   "mistake",
+   "lamp"
+  ],
+  "d": "pazar = Sunday",
+  "g": "en"
+ },
+ {
+  "q": "“weekend” ne demektir?",
+  "c": "hafta sonu",
+  "w": [
+   "cuma",
+   "boya kalemi",
+   "elli"
+  ],
+  "d": "weekend = hafta sonu",
+  "g": "tr"
+ },
+ {
+  "q": "“hafta sonu” İngilizcede nasıl söylenir?",
+  "c": "weekend",
+  "w": [
+   "writing",
+   "square",
+   "period"
+  ],
+  "d": "hafta sonu = weekend",
+  "g": "en"
+ },
+ {
+  "q": "“today” ne demektir?",
+  "c": "bugün",
+  "w": [
+   "görsel sanatlar",
+   "dün",
+   "ders konusu"
+  ],
+  "d": "today = bugün",
+  "g": "tr"
+ },
+ {
+  "q": "“bugün” İngilizcede nasıl söylenir?",
+  "c": "today",
+  "w": [
+   "protractor",
+   "schedule",
+   "magnet"
+  ],
+  "d": "bugün = today",
+  "g": "en"
+ },
+ {
+  "q": "“tomorrow” ne demektir?",
+  "c": "yarın",
+  "w": [
+   "saat (süre)",
+   "kalorifer peteği",
+   "sıra arkadaşı"
+  ],
+  "d": "tomorrow = yarın",
+  "g": "tr"
+ },
+ {
+  "q": "“yarın” İngilizcede nasıl söylenir?",
+  "c": "tomorrow",
+  "w": [
+   "Wednesday",
+   "midnight",
+   "evening"
+  ],
+  "d": "yarın = tomorrow",
+  "g": "en"
+ },
+ {
+  "q": "“yesterday” ne demektir?",
+  "c": "dün",
+  "w": [
+   "kolay",
+   "yarım",
+   "kısa sınav"
+  ],
+  "d": "yesterday = dün",
+  "g": "tr"
+ },
+ {
+  "q": "“dün” İngilizcede nasıl söylenir?",
+  "c": "yesterday",
+  "w": [
+   "one hundred",
+   "full",
+   "year"
+  ],
+  "d": "dün = yesterday",
+  "g": "en"
+ },
+ {
+  "q": "“morning” ne demektir?",
+  "c": "sabah",
+  "w": [
+   "pazar",
+   "çizim",
+   "kalemlik"
+  ],
+  "d": "morning = sabah",
+  "g": "tr"
+ },
+ {
+  "q": "“sabah” İngilizcede nasıl söylenir?",
+  "c": "morning",
+  "w": [
+   "music",
+   "hanger",
+   "Thursday"
+  ],
+  "d": "sabah = morning",
+  "g": "en"
+ },
+ {
+  "q": "“afternoon” ne demektir?",
+  "c": "öğleden sonra",
+  "w": [
+   "halı",
+   "priz",
+   "matematik"
+  ],
+  "d": "afternoon = öğleden sonra",
+  "g": "tr"
+ },
+ {
+  "q": "“öğleden sonra” İngilizcede nasıl söylenir?",
+  "c": "afternoon",
+  "w": [
+   "coloured pencil",
+   "eighty",
+   "title"
+  ],
+  "d": "öğleden sonra = afternoon",
+  "g": "en"
+ },
+ {
+  "q": "“evening” ne demektir?",
+  "c": "akşam",
+  "w": [
+   "üçgen",
+   "hafta sonu",
+   "dinleme"
+  ],
+  "d": "evening = akşam",
+  "g": "tr"
+ },
+ {
+  "q": "“akşam” İngilizcede nasıl söylenir?",
+  "c": "evening",
+  "w": [
+   "file",
+   "half",
+   "night"
+  ],
+  "d": "akşam = evening",
+  "g": "en"
+ },
+ {
+  "q": "“night” ne demektir?",
+  "c": "gece",
+  "w": [
+   "sıra arkadaşı",
+   "sabah",
+   "etiket"
+  ],
+  "d": "night = gece",
+  "g": "tr"
+ },
+ {
+  "q": "“gece” İngilizcede nasıl söylenir?",
+  "c": "night",
+  "w": [
+   "Wednesday",
+   "row",
+   "headphones"
+  ],
+  "d": "gece = night",
+  "g": "en"
+ },
+ {
+  "q": "“noon” ne demektir?",
+  "c": "öğle vakti",
+  "w": [
+   "elli",
+   "dosya",
+   "beden eğitimi"
+  ],
+  "d": "noon = öğle vakti",
+  "g": "tr"
+ },
+ {
+  "q": "“öğle vakti” İngilizcede nasıl söylenir?",
+  "c": "noon",
+  "w": [
+   "Wednesday",
+   "yesterday",
+   "minute"
+  ],
+  "d": "öğle vakti = noon",
+  "g": "en"
+ },
+ {
+  "q": "“midnight” ne demektir?",
+  "c": "gece yarısı",
+  "w": [
+   "yarın",
+   "ders kitabı",
+   "komik"
+  ],
+  "d": "midnight = gece yarısı",
+  "g": "tr"
+ },
+ {
+  "q": "“gece yarısı” İngilizcede nasıl söylenir?",
+  "c": "midnight",
+  "w": [
+   "schedule",
+   "file",
+   "ink"
+  ],
+  "d": "gece yarısı = midnight",
+  "g": "en"
+ },
+ {
+  "q": "“hour” ne demektir?",
+  "c": "saat (süre)",
+  "w": [
+   "beyaz tahta",
+   "ödev",
+   "okuma"
+  ],
+  "d": "hour = saat (süre)",
+  "g": "tr"
+ },
+ {
+  "q": "“saat (süre)” İngilizcede nasıl söylenir?",
+  "c": "hour",
+  "w": [
+   "blackboard",
+   "Thursday",
+   "seventy"
+  ],
+  "d": "saat (süre) = hour",
+  "g": "en"
+ },
+ {
+  "q": "“minute” ne demektir?",
+  "c": "dakika",
+  "w": [
+   "salı",
+   "tavan",
+   "günlük"
+  ],
+  "d": "minute = dakika",
+  "g": "tr"
+ },
+ {
+  "q": "“dakika” İngilizcede nasıl söylenir?",
+  "c": "minute",
+  "w": [
+   "paper clip",
+   "year",
+   "hour"
+  ],
+  "d": "dakika = minute",
+  "g": "en"
+ },
+ {
+  "q": "“half” ne demektir?",
+  "c": "yarım",
+  "w": [
+   "harf",
+   "bugün",
+   "belge"
+  ],
+  "d": "half = yarım",
+  "g": "tr"
+ },
+ {
+  "q": "“yarım” İngilizcede nasıl söylenir?",
+  "c": "half",
+  "w": [
+   "Saturday",
+   "subject",
+   "fifty"
+  ],
+  "d": "yarım = half",
+  "g": "en"
+ },
+ {
+  "q": "“quarter” ne demektir?",
+  "c": "çeyrek",
+  "w": [
+   "yoklama",
+   "altmış",
+   "dikdörtgen"
+  ],
+  "d": "quarter = çeyrek",
+  "g": "tr"
+ },
+ {
+  "q": "“çeyrek” İngilizcede nasıl söylenir?",
+  "c": "quarter",
+  "w": [
+   "group work",
+   "square",
+   "evening"
+  ],
+  "d": "çeyrek = quarter",
+  "g": "en"
+ },
+ {
+  "q": "“week” ne demektir?",
+  "c": "hafta",
+  "w": [
+   "boş",
+   "sıra dizisi",
+   "karne"
+  ],
+  "d": "week = hafta",
+  "g": "tr"
+ },
+ {
+  "q": "“hafta” İngilizcede nasıl söylenir?",
+  "c": "week",
+  "w": [
+   "midnight",
+   "ninety",
+   "eighty"
+  ],
+  "d": "hafta = week",
+  "g": "en"
+ },
+ {
+  "q": "“month” ne demektir?",
+  "c": "ay",
+  "w": [
+   "etiket",
+   "tavan",
+   "karne"
+  ],
+  "d": "month = ay",
+  "g": "tr"
+ },
+ {
+  "q": "“ay” İngilizcede nasıl söylenir?",
+  "c": "month",
+  "w": [
+   "assignment",
+   "yesterday",
+   "carpet"
+  ],
+  "d": "ay = month",
+  "g": "en"
+ },
+ {
+  "q": "“year” ne demektir?",
+  "c": "yıl",
+  "w": [
+   "akıllı tahta",
+   "zarf",
+   "vantilatör"
+  ],
+  "d": "year = yıl",
+  "g": "tr"
+ },
+ {
+  "q": "“yıl” İngilizcede nasıl söylenir?",
+  "c": "year",
+  "w": [
+   "triangle",
+   "afternoon",
+   "tidy"
+  ],
+  "d": "yıl = year",
+  "g": "en"
+ },
+ {
+  "q": "“maths” ne demektir?",
+  "c": "matematik",
+  "w": [
+   "yararlı",
+   "bilişim teknolojileri",
+   "müzik"
+  ],
+  "d": "maths = matematik",
+  "g": "tr"
+ },
+ {
+  "q": "“matematik” İngilizcede nasıl söylenir?",
+  "c": "maths",
+  "w": [
+   "coloured pencil",
+   "protractor",
+   "schedule"
+  ],
+  "d": "matematik = maths",
+  "g": "en"
+ },
+ {
+  "q": "“science” ne demektir?",
+  "c": "fen bilimleri",
+  "w": [
+   "ders kitabı",
+   "yoklama",
+   "ders konusu"
+  ],
+  "d": "science = fen bilimleri",
+  "g": "tr"
+ },
+ {
+  "q": "“fen bilimleri” İngilizcede nasıl söylenir?",
+  "c": "science",
+  "w": [
+   "label",
+   "mistake",
+   "exercise book"
+  ],
+  "d": "fen bilimleri = science",
+  "g": "en"
+ },
+ {
+  "q": "“social studies” ne demektir?",
+  "c": "sosyal bilgiler",
+  "w": [
+   "dün",
+   "derli toplu",
+   "sıra arkadaşı"
+  ],
+  "d": "social studies = sosyal bilgiler",
+  "g": "tr"
+ },
+ {
+  "q": "“sosyal bilgiler” İngilizcede nasıl söylenir?",
+  "c": "social studies",
+  "w": [
+   "reading",
+   "blackboard",
+   "visual arts"
+  ],
+  "d": "sosyal bilgiler = social studies",
+  "g": "en"
+ },
+ {
+  "q": "“religious culture” ne demektir?",
+  "c": "din kültürü",
+  "w": [
+   "ilginç",
+   "yoklama",
+   "yabancı dil"
+  ],
+  "d": "religious culture = din kültürü",
+  "g": "tr"
+ },
+ {
+  "q": "“din kültürü” İngilizcede nasıl söylenir?",
+  "c": "religious culture",
+  "w": [
+   "reading",
+   "colouring book",
+   "ninety"
+  ],
+  "d": "din kültürü = religious culture",
+  "g": "en"
+ },
+ {
+  "q": "“visual arts” ne demektir?",
+  "c": "görsel sanatlar",
+  "w": [
+   "karne",
+   "ataç",
+   "harf"
+  ],
+  "d": "visual arts = görsel sanatlar",
+  "g": "tr"
+ },
+ {
+  "q": "“görsel sanatlar” İngilizcede nasıl söylenir?",
+  "c": "visual arts",
+  "w": [
+   "interesting",
+   "hanger",
+   "colouring book"
+  ],
+  "d": "görsel sanatlar = visual arts",
+  "g": "en"
+ },
+ {
+  "q": "“music” ne demektir?",
+  "c": "müzik",
+  "w": [
+   "hata",
+   "seksen",
+   "konuşma"
+  ],
+  "d": "music = müzik",
+  "g": "tr"
+ },
+ {
+  "q": "“müzik” İngilizcede nasıl söylenir?",
+  "c": "music",
+  "w": [
+   "group work",
+   "drawing paper",
+   "schedule"
+  ],
+  "d": "müzik = music",
+  "g": "en"
+ },
+ {
+  "q": "“physical education” ne demektir?",
+  "c": "beden eğitimi",
+  "w": [
+   "dün",
+   "din kültürü",
+   "perde"
+  ],
+  "d": "physical education = beden eğitimi",
+  "g": "tr"
+ },
+ {
+  "q": "“beden eğitimi” İngilizcede nasıl söylenir?",
+  "c": "physical education",
+  "w": [
+   "week",
+   "religious culture",
+   "Thursday"
+  ],
+  "d": "beden eğitimi = physical education",
+  "g": "en"
+ },
+ {
+  "q": "“information technology” ne demektir?",
+  "c": "bilişim teknolojileri",
+  "w": [
+   "görsel sanatlar",
+   "yıl",
+   "mıknatıs"
+  ],
+  "d": "information technology = bilişim teknolojileri",
+  "g": "tr"
+ },
+ {
+  "q": "“bilişim teknolojileri” İngilizcede nasıl söylenir?",
+  "c": "information technology",
+  "w": [
+   "desk mate",
+   "physical education",
+   "today"
+  ],
+  "d": "bilişim teknolojileri = information technology",
+  "g": "en"
+ },
+ {
+  "q": "“foreign language” ne demektir?",
+  "c": "yabancı dil",
+  "w": [
+   "boş",
+   "beden eğitimi",
+   "perde"
+  ],
+  "d": "foreign language = yabancı dil",
+  "g": "tr"
+ },
+ {
+  "q": "“yabancı dil” İngilizcede nasıl söylenir?",
+  "c": "foreign language",
+  "w": [
+   "plug",
+   "hanger",
+   "half"
+  ],
+  "d": "yabancı dil = foreign language",
+  "g": "en"
+ },
+ {
+  "q": "“literature” ne demektir?",
+  "c": "edebiyat",
+  "w": [
+   "kulaklık",
+   "zımba",
+   "öğle vakti"
+  ],
+  "d": "literature = edebiyat",
+  "g": "tr"
+ },
+ {
+  "q": "“edebiyat” İngilizcede nasıl söylenir?",
+  "c": "literature",
+  "w": [
+   "music",
+   "sticky tape",
+   "monitor"
+  ],
+  "d": "edebiyat = literature",
+  "g": "en"
+ },
+ {
+  "q": "“biology” ne demektir?",
+  "c": "biyoloji",
+  "w": [
+   "ders konusu",
+   "öğle vakti",
+   "çizgi"
+  ],
+  "d": "biology = biyoloji",
+  "g": "tr"
+ },
+ {
+  "q": "“biyoloji” İngilizcede nasıl söylenir?",
+  "c": "biology",
+  "w": [
+   "exercise book",
+   "fan",
+   "period"
+  ],
+  "d": "biyoloji = biology",
+  "g": "en"
+ },
+ {
+  "q": "“drawing” ne demektir?",
+  "c": "çizim",
+  "w": [
+   "belge",
+   "matematik",
+   "perde"
+  ],
+  "d": "drawing = çizim",
+  "g": "tr"
+ },
+ {
+  "q": "“çizim” İngilizcede nasıl söylenir?",
+  "c": "drawing",
+  "w": [
+   "example",
+   "headphones",
+   "folder"
+  ],
+  "d": "çizim = drawing",
+  "g": "en"
+ },
+ {
+  "q": "“reading” ne demektir?",
+  "c": "okuma",
+  "w": [
+   "dağınık",
+   "gönye",
+   "doksan"
+  ],
+  "d": "reading = okuma",
+  "g": "tr"
+ },
+ {
+  "q": "“okuma” İngilizcede nasıl söylenir?",
+  "c": "reading",
+  "w": [
+   "biology",
+   "line",
+   "set square"
+  ],
+  "d": "okuma = reading",
+  "g": "en"
+ },
+ {
+  "q": "“writing” ne demektir?",
+  "c": "yazma",
+  "w": [
+   "perşembe",
+   "ay",
+   "lamba"
+  ],
+  "d": "writing = yazma",
+  "g": "tr"
+ },
+ {
+  "q": "“yazma” İngilizcede nasıl söylenir?",
+  "c": "writing",
+  "w": [
+   "report card",
+   "useful",
+   "half"
+  ],
+  "d": "yazma = writing",
+  "g": "en"
+ },
+ {
+  "q": "“speaking” ne demektir?",
+  "c": "konuşma",
+  "w": [
+   "çekmece",
+   "yarım",
+   "bilgisayar faresi"
+  ],
+  "d": "speaking = konuşma",
+  "g": "tr"
+ },
+ {
+  "q": "“konuşma” İngilizcede nasıl söylenir?",
+  "c": "speaking",
+  "w": [
+   "tablet",
+   "ceiling",
+   "difficult"
+  ],
+  "d": "konuşma = speaking",
+  "g": "en"
+ },
+ {
+  "q": "“listening” ne demektir?",
+  "c": "dinleme",
+  "w": [
+   "ay",
+   "etiket",
+   "program"
+  ],
+  "d": "listening = dinleme",
+  "g": "tr"
+ },
+ {
+  "q": "“dinleme” İngilizcede nasıl söylenir?",
+  "c": "listening",
+  "w": [
+   "messy",
+   "mistake",
+   "tidy"
+  ],
+  "d": "dinleme = listening",
+  "g": "en"
+ },
+ {
+  "q": "“spelling” ne demektir?",
+  "c": "harf harf söyleme",
+  "w": [
+   "yarın",
+   "cumartesi",
+   "bilgisayar faresi"
+  ],
+  "d": "spelling = harf harf söyleme",
+  "g": "tr"
+ },
+ {
+  "q": "“harf harf söyleme” İngilizcede nasıl söylenir?",
+  "c": "spelling",
+  "w": [
+   "desk mate",
+   "fan",
+   "quiz"
+  ],
+  "d": "harf harf söyleme = spelling",
+  "g": "en"
+ },
+ {
+  "q": "“pencil case” ne demektir?",
+  "c": "kalemlik",
+  "w": [
+   "gönye",
+   "din kültürü",
+   "yoklama"
+  ],
+  "d": "pencil case = kalemlik",
+  "g": "tr"
+ },
+ {
+  "q": "“kalemlik” İngilizcede nasıl söylenir?",
+  "c": "pencil case",
+  "w": [
+   "file",
+   "interesting",
+   "boring"
+  ],
+  "d": "kalemlik = pencil case",
+  "g": "en"
+ },
+ {
+  "q": "“paper clip” ne demektir?",
+  "c": "ataç",
+  "w": [
+   "yüz",
+   "ağır",
+   "dinleme"
+  ],
+  "d": "paper clip = ataç",
+  "g": "tr"
+ },
+ {
+  "q": "“ataç” İngilizcede nasıl söylenir?",
+  "c": "paper clip",
+  "w": [
+   "reading",
+   "half",
+   "literature"
+  ],
+  "d": "ataç = paper clip",
+  "g": "en"
+ },
+ {
+  "q": "“stapler” ne demektir?",
+  "c": "zımba",
+  "w": [
+   "dikdörtgen",
+   "boyama kitabı",
+   "ayna"
+  ],
+  "d": "stapler = zımba",
+  "g": "tr"
+ },
+ {
+  "q": "“zımba” İngilizcede nasıl söylenir?",
+  "c": "stapler",
+  "w": [
+   "music",
+   "circle",
+   "noon"
+  ],
+  "d": "zımba = stapler",
+  "g": "en"
+ },
+ {
+  "q": "“hole punch” ne demektir?",
+  "c": "delgeç",
+  "w": [
+   "altmış",
+   "karne",
+   "çizim"
+  ],
+  "d": "hole punch = delgeç",
+  "g": "tr"
+ },
+ {
+  "q": "“delgeç” İngilizcede nasıl söylenir?",
+  "c": "hole punch",
+  "w": [
+   "hanger",
+   "lamp",
+   "envelope"
+  ],
+  "d": "delgeç = hole punch",
+  "g": "en"
+ },
+ {
+  "q": "“compass” ne demektir?",
+  "c": "pergel",
+  "w": [
+   "konuşma",
+   "klasör",
+   "paragraf"
+  ],
+  "d": "compass = pergel",
+  "g": "tr"
+ },
+ {
+  "q": "“pergel” İngilizcede nasıl söylenir?",
+  "c": "compass",
+  "w": [
+   "magnifying glass",
+   "quiz",
+   "triangle"
+  ],
+  "d": "pergel = compass",
+  "g": "en"
+ },
+ {
+  "q": "“set square” ne demektir?",
+  "c": "gönye",
+  "w": [
+   "beden eğitimi",
+   "öğleden sonra",
+   "hoparlör"
+  ],
+  "d": "set square = gönye",
+  "g": "tr"
+ },
+ {
+  "q": "“gönye” İngilizcede nasıl söylenir?",
+  "c": "set square",
+  "w": [
+   "magnet",
+   "fan",
+   "drawing paper"
+  ],
+  "d": "gönye = set square",
+  "g": "en"
+ },
+ {
+  "q": "“protractor” ne demektir?",
+  "c": "açıölçer",
+  "w": [
+   "müzik",
+   "mikroskop",
+   "yıl"
+  ],
+  "d": "protractor = açıölçer",
+  "g": "tr"
+ },
+ {
+  "q": "“açıölçer” İngilizcede nasıl söylenir?",
+  "c": "protractor",
+  "w": [
+   "one hundred",
+   "magnet",
+   "writing"
+  ],
+  "d": "açıölçer = protractor",
+  "g": "en"
+ },
+ {
+  "q": "“highlighter” ne demektir?",
+  "c": "fosforlu kalem",
+  "w": [
+   "yarın",
+   "bilişim teknolojileri",
+   "kulaklık"
+  ],
+  "d": "highlighter = fosforlu kalem",
+  "g": "tr"
+ },
+ {
+  "q": "“fosforlu kalem” İngilizcede nasıl söylenir?",
+  "c": "highlighter",
+  "w": [
+   "magnet",
+   "useful",
+   "plug"
+  ],
+  "d": "fosforlu kalem = highlighter",
+  "g": "en"
+ },
+ {
+  "q": "“colouring book” ne demektir?",
+  "c": "boyama kitabı",
+  "w": [
+   "çizgi",
+   "fosforlu kalem",
+   "pazar"
+  ],
+  "d": "colouring book = boyama kitabı",
+  "g": "tr"
+ },
+ {
+  "q": "“boyama kitabı” İngilizcede nasıl söylenir?",
+  "c": "colouring book",
+  "w": [
+   "mirror",
+   "line",
+   "certificate"
+  ],
+  "d": "boyama kitabı = colouring book",
+  "g": "en"
+ },
+ {
+  "q": "“sticky tape” ne demektir?",
+  "c": "yapışkan bant",
+  "w": [
+   "sayı",
+   "karne",
+   "beyaz tahta"
+  ],
+  "d": "sticky tape = yapışkan bant",
+  "g": "tr"
+ },
+ {
+  "q": "“yapışkan bant” İngilizcede nasıl söylenir?",
+  "c": "sticky tape",
+  "w": [
+   "Thursday",
+   "group work",
+   "pair work"
+  ],
+  "d": "yapışkan bant = sticky tape",
+  "g": "en"
+ },
+ {
+  "q": "“folder” ne demektir?",
+  "c": "dosya",
+  "w": [
+   "kilitli dolap",
+   "fen bilimleri",
+   "etiket"
+  ],
+  "d": "folder = dosya",
+  "g": "tr"
+ },
+ {
+  "q": "“dosya” İngilizcede nasıl söylenir?",
+  "c": "folder",
+  "w": [
+   "paragraph",
+   "headphones",
+   "pencil case"
+  ],
+  "d": "dosya = folder",
+  "g": "en"
+ },
+ {
+  "q": "“file” ne demektir?",
+  "c": "klasör",
+  "w": [
+   "zor",
+   "gönye",
+   "elektrik düğmesi"
+  ],
+  "d": "file = klasör",
+  "g": "tr"
+ },
+ {
+  "q": "“klasör” İngilizcede nasıl söylenir?",
+  "c": "file",
+  "w": [
+   "month",
+   "ink",
+   "sixty"
+  ],
+  "d": "klasör = file",
+  "g": "en"
+ },
+ {
+  "q": "“label” ne demektir?",
+  "c": "etiket",
+  "w": [
+   "çarşamba",
+   "görsel sanatlar",
+   "hafta"
+  ],
+  "d": "label = etiket",
+  "g": "tr"
+ },
+ {
+  "q": "“etiket” İngilizcede nasıl söylenir?",
+  "c": "label",
+  "w": [
+   "sixty",
+   "mirror",
+   "mouse"
+  ],
+  "d": "etiket = label",
+  "g": "en"
+ },
+ {
+  "q": "“envelope” ne demektir?",
+  "c": "zarf",
+  "w": [
+   "dosya",
+   "yarım",
+   "perşembe"
+  ],
+  "d": "envelope = zarf",
+  "g": "tr"
+ },
+ {
+  "q": "“zarf” İngilizcede nasıl söylenir?",
+  "c": "envelope",
+  "w": [
+   "ceiling",
+   "lamp",
+   "smart board"
+  ],
+  "d": "zarf = envelope",
+  "g": "en"
+ },
+ {
+  "q": "“ink” ne demektir?",
+  "c": "mürekkep",
+  "w": [
+   "fosforlu kalem",
+   "perşembe",
+   "müzik"
+  ],
+  "d": "ink = mürekkep",
+  "g": "tr"
+ },
+ {
+  "q": "“mürekkep” İngilizcede nasıl söylenir?",
+  "c": "ink",
+  "w": [
+   "line",
+   "triangle",
+   "biology"
+  ],
+  "d": "mürekkep = ink",
+  "g": "en"
+ },
+ {
+  "q": "“coloured pencil” ne demektir?",
+  "c": "boya kalemi",
+  "w": [
+   "askı",
+   "perşembe",
+   "kalorifer peteği"
+  ],
+  "d": "coloured pencil = boya kalemi",
+  "g": "tr"
+ },
+ {
+  "q": "“boya kalemi” İngilizcede nasıl söylenir?",
+  "c": "coloured pencil",
+  "w": [
+   "presentation",
+   "smart board",
+   "schedule"
+  ],
+  "d": "boya kalemi = coloured pencil",
+  "g": "en"
+ },
+ {
+  "q": "“drawing paper” ne demektir?",
+  "c": "resim kâğıdı",
+  "w": [
+   "bilişim teknolojileri",
+   "boyama kitabı",
+   "ders konusu"
+  ],
+  "d": "drawing paper = resim kâğıdı",
+  "g": "tr"
+ },
+ {
+  "q": "“resim kâğıdı” İngilizcede nasıl söylenir?",
+  "c": "drawing paper",
+  "w": [
+   "year",
+   "Saturday",
+   "smart board"
+  ],
+  "d": "resim kâğıdı = drawing paper",
+  "g": "en"
+ },
+ {
+  "q": "“exercise book” ne demektir?",
+  "c": "alıştırma defteri",
+  "w": [
+   "kalemlik",
+   "lamba",
+   "bilgisayar faresi"
+  ],
+  "d": "exercise book = alıştırma defteri",
+  "g": "tr"
+ },
+ {
+  "q": "“alıştırma defteri” İngilizcede nasıl söylenir?",
+  "c": "exercise book",
+  "w": [
+   "quiz",
+   "year",
+   "magnifying glass"
+  ],
+  "d": "alıştırma defteri = exercise book",
+  "g": "en"
+ },
+ {
+  "q": "“textbook” ne demektir?",
+  "c": "ders kitabı",
+  "w": [
+   "bugün",
+   "fiş",
+   "beyaz tahta"
+  ],
+  "d": "textbook = ders kitabı",
+  "g": "tr"
+ },
+ {
+  "q": "“ders kitabı” İngilizcede nasıl söylenir?",
+  "c": "textbook",
+  "w": [
+   "subject",
+   "Saturday",
+   "maths"
+  ],
+  "d": "ders kitabı = textbook",
+  "g": "en"
+ },
+ {
+  "q": "“diary” ne demektir?",
+  "c": "günlük",
+  "w": [
+   "açıölçer",
+   "yıl",
+   "çizim"
+  ],
+  "d": "diary = günlük",
+  "g": "tr"
+ },
+ {
+  "q": "“günlük” İngilizcede nasıl söylenir?",
+  "c": "diary",
+  "w": [
+   "magnifying glass",
+   "morning",
+   "group work"
+  ],
+  "d": "günlük = diary",
+  "g": "en"
+ },
+ {
+  "q": "“magnet” ne demektir?",
+  "c": "mıknatıs",
+  "w": [
+   "sıra dizisi",
+   "paragraf",
+   "sıkıcı"
+  ],
+  "d": "magnet = mıknatıs",
+  "g": "tr"
+ },
+ {
+  "q": "“mıknatıs” İngilizcede nasıl söylenir?",
+  "c": "magnet",
+  "w": [
+   "rectangle",
+   "coloured pencil",
+   "Wednesday"
+  ],
+  "d": "mıknatıs = magnet",
+  "g": "en"
+ },
+ {
+  "q": "“microscope” ne demektir?",
+  "c": "mikroskop",
+  "w": [
+   "belge",
+   "dinleme",
+   "akşam"
+  ],
+  "d": "microscope = mikroskop",
+  "g": "tr"
+ },
+ {
+  "q": "“mikroskop” İngilizcede nasıl söylenir?",
+  "c": "microscope",
+  "w": [
+   "speaking",
+   "colouring book",
+   "letter"
+  ],
+  "d": "mikroskop = microscope",
+  "g": "en"
+ },
+ {
+  "q": "“magnifying glass” ne demektir?",
+  "c": "büyüteç",
+  "w": [
+   "bugün",
+   "kara tahta",
+   "daire"
+  ],
+  "d": "magnifying glass = büyüteç",
+  "g": "tr"
+ },
+ {
+  "q": "“büyüteç” İngilizcede nasıl söylenir?",
+  "c": "magnifying glass",
+  "w": [
+   "ninety",
+   "spelling",
+   "desk mate"
+  ],
+  "d": "büyüteç = magnifying glass",
+  "g": "en"
+ },
+ {
+  "q": "“headphones” ne demektir?",
+  "c": "kulaklık",
+  "w": [
+   "boya kalemi",
+   "grup çalışması",
+   "belge"
+  ],
+  "d": "headphones = kulaklık",
+  "g": "tr"
+ },
+ {
+  "q": "“kulaklık” İngilizcede nasıl söylenir?",
+  "c": "headphones",
+  "w": [
+   "protractor",
+   "mouse",
+   "title"
+  ],
+  "d": "kulaklık = headphones",
+  "g": "en"
+ },
+ {
+  "q": "“speaker” ne demektir?",
+  "c": "hoparlör",
+  "w": [
+   "ay",
+   "dün",
+   "yarın"
+  ],
+  "d": "speaker = hoparlör",
+  "g": "tr"
+ },
+ {
+  "q": "“hoparlör” İngilizcede nasıl söylenir?",
+  "c": "speaker",
+  "w": [
+   "protractor",
+   "colouring book",
+   "hole punch"
+  ],
+  "d": "hoparlör = speaker",
+  "g": "en"
+ },
+ {
+  "q": "“mouse” ne demektir?",
+  "c": "bilgisayar faresi",
+  "w": [
+   "çeyrek",
+   "elli",
+   "alıştırma defteri"
+  ],
+  "d": "mouse = bilgisayar faresi",
+  "g": "tr"
+ },
+ {
+  "q": "“bilgisayar faresi” İngilizcede nasıl söylenir?",
+  "c": "mouse",
+  "w": [
+   "month",
+   "literature",
+   "quarter"
+  ],
+  "d": "bilgisayar faresi = mouse",
+  "g": "en"
+ },
+ {
+  "q": "“tablet” ne demektir?",
+  "c": "tablet bilgisayar",
+  "w": [
+   "zor",
+   "sabah",
+   "bugün"
+  ],
+  "d": "tablet = tablet bilgisayar",
+  "g": "tr"
+ },
+ {
+  "q": "“tablet bilgisayar” İngilizcede nasıl söylenir?",
+  "c": "tablet",
+  "w": [
+   "square",
+   "Tuesday",
+   "spelling"
+  ],
+  "d": "tablet bilgisayar = tablet",
+  "g": "en"
+ },
+ {
+  "q": "“smart board” ne demektir?",
+  "c": "akıllı tahta",
+  "w": [
+   "dinleme",
+   "yüz",
+   "ilginç"
+  ],
+  "d": "smart board = akıllı tahta",
+  "g": "tr"
+ },
+ {
+  "q": "“akıllı tahta” İngilizcede nasıl söylenir?",
+  "c": "smart board",
+  "w": [
+   "spelling",
+   "pencil case",
+   "square"
+  ],
+  "d": "akıllı tahta = smart board",
+  "g": "en"
+ },
+ {
+  "q": "“whiteboard” ne demektir?",
+  "c": "beyaz tahta",
+  "w": [
+   "çarşamba",
+   "matematik",
+   "pazar"
+  ],
+  "d": "whiteboard = beyaz tahta",
+  "g": "tr"
+ },
+ {
+  "q": "“beyaz tahta” İngilizcede nasıl söylenir?",
+  "c": "whiteboard",
+  "w": [
+   "one hundred",
+   "envelope",
+   "messy"
+  ],
+  "d": "beyaz tahta = whiteboard",
+  "g": "en"
+ },
+ {
+  "q": "“blackboard” ne demektir?",
+  "c": "kara tahta",
+  "w": [
+   "çizgi",
+   "yetmiş",
+   "daire"
+  ],
+  "d": "blackboard = kara tahta",
+  "g": "tr"
+ },
+ {
+  "q": "“kara tahta” İngilizcede nasıl söylenir?",
+  "c": "blackboard",
+  "w": [
+   "quiz",
+   "noon",
+   "ninety"
+  ],
+  "d": "kara tahta = blackboard",
+  "g": "en"
+ },
+ {
+  "q": "“curtain” ne demektir?",
+  "c": "perde",
+  "w": [
+   "çarşamba",
+   "zor",
+   "yarım"
+  ],
+  "d": "curtain = perde",
+  "g": "tr"
+ },
+ {
+  "q": "“perde” İngilizcede nasıl söylenir?",
+  "c": "curtain",
+  "w": [
+   "tidy",
+   "subject",
+   "drawing"
+  ],
+  "d": "perde = curtain",
+  "g": "en"
+ },
+ {
+  "q": "“radiator” ne demektir?",
+  "c": "kalorifer peteği",
+  "w": [
+   "tablet bilgisayar",
+   "üçgen",
+   "sıkıcı"
+  ],
+  "d": "radiator = kalorifer peteği",
+  "g": "tr"
+ },
+ {
+  "q": "“kalorifer peteği” İngilizcede nasıl söylenir?",
+  "c": "radiator",
+  "w": [
+   "example",
+   "drawing",
+   "hole punch"
+  ],
+  "d": "kalorifer peteği = radiator",
+  "g": "en"
+ },
+ {
+  "q": "“plug” ne demektir?",
+  "c": "fiş",
+  "w": [
+   "dolu",
+   "hafta",
+   "grup çalışması"
+  ],
+  "d": "plug = fiş",
+  "g": "tr"
+ },
+ {
+  "q": "“fiş” İngilizcede nasıl söylenir?",
+  "c": "plug",
+  "w": [
+   "one hundred",
+   "sixty",
+   "diary"
+  ],
+  "d": "fiş = plug",
+  "g": "en"
+ },
+ {
+  "q": "“socket” ne demektir?",
+  "c": "priz",
+  "w": [
+   "sunum",
+   "tablet bilgisayar",
+   "seksen"
+  ],
+  "d": "socket = priz",
+  "g": "tr"
+ },
+ {
+  "q": "“priz” İngilizcede nasıl söylenir?",
+  "c": "socket",
+  "w": [
+   "folder",
+   "magnet",
+   "row"
+  ],
+  "d": "priz = socket",
+  "g": "en"
+ },
+ {
+  "q": "“switch” ne demektir?",
+  "c": "elektrik düğmesi",
+  "w": [
+   "yabancı dil",
+   "sıra arkadaşı",
+   "yoklama"
+  ],
+  "d": "switch = elektrik düğmesi",
+  "g": "tr"
+ },
+ {
+  "q": "“elektrik düğmesi” İngilizcede nasıl söylenir?",
+  "c": "switch",
+  "w": [
+   "mirror",
+   "smart board",
+   "mark"
+  ],
+  "d": "elektrik düğmesi = switch",
+  "g": "en"
+ },
+ {
+  "q": "“lamp” ne demektir?",
+  "c": "lamba",
+  "w": [
+   "biyoloji",
+   "fiş",
+   "kısa sınav"
+  ],
+  "d": "lamp = lamba",
+  "g": "tr"
+ },
+ {
+  "q": "“lamba” İngilizcede nasıl söylenir?",
+  "c": "lamp",
+  "w": [
+   "quarter",
+   "one hundred",
+   "useful"
+  ],
+  "d": "lamba = lamp",
+  "g": "en"
+ },
+ {
+  "q": "“fan” ne demektir?",
+  "c": "vantilatör",
+  "w": [
+   "bilişim teknolojileri",
+   "paragraf",
+   "sayı"
+  ],
+  "d": "fan = vantilatör",
+  "g": "tr"
+ },
+ {
+  "q": "“vantilatör” İngilizcede nasıl söylenir?",
+  "c": "fan",
+  "w": [
+   "Thursday",
+   "group work",
+   "drawing"
+  ],
+  "d": "vantilatör = fan",
+  "g": "en"
+ },
+ {
+  "q": "“carpet” ne demektir?",
+  "c": "halı",
+  "w": [
+   "bilgisayar faresi",
+   "pazar",
+   "matematik"
+  ],
+  "d": "carpet = halı",
+  "g": "tr"
+ },
+ {
+  "q": "“halı” İngilizcede nasıl söylenir?",
+  "c": "carpet",
+  "w": [
+   "circle",
+   "desk mate",
+   "pencil case"
+  ],
+  "d": "halı = carpet",
+  "g": "en"
+ },
+ {
+  "q": "“mirror” ne demektir?",
+  "c": "ayna",
+  "w": [
+   "okuma",
+   "yabancı dil",
+   "ilginç"
+  ],
+  "d": "mirror = ayna",
+  "g": "tr"
+ },
+ {
+  "q": "“ayna” İngilizcede nasıl söylenir?",
+  "c": "mirror",
+  "w": [
+   "rectangle",
+   "writing",
+   "biology"
+  ],
+  "d": "ayna = mirror",
+  "g": "en"
+ },
+ {
+  "q": "“hanger” ne demektir?",
+  "c": "askı",
+  "w": [
+   "okuma",
+   "sabah",
+   "bugün"
+  ],
+  "d": "hanger = askı",
+  "g": "tr"
+ },
+ {
+  "q": "“askı” İngilizcede nasıl söylenir?",
+  "c": "hanger",
+  "w": [
+   "triangle",
+   "literature",
+   "plug"
+  ],
+  "d": "askı = hanger",
+  "g": "en"
+ },
+ {
+  "q": "“locker” ne demektir?",
+  "c": "kilitli dolap",
+  "w": [
+   "dinleme",
+   "yarım",
+   "dosya"
+  ],
+  "d": "locker = kilitli dolap",
+  "g": "tr"
+ },
+ {
+  "q": "“kilitli dolap” İngilizcede nasıl söylenir?",
+  "c": "locker",
+  "w": [
+   "seventy",
+   "whiteboard",
+   "blackboard"
+  ],
+  "d": "kilitli dolap = locker",
+  "g": "en"
+ },
+ {
+  "q": "“drawer” ne demektir?",
+  "c": "çekmece",
+  "w": [
+   "grup çalışması",
+   "ders konusu",
+   "salı"
+  ],
+  "d": "drawer = çekmece",
+  "g": "tr"
+ },
+ {
+  "q": "“çekmece” İngilizcede nasıl söylenir?",
+  "c": "drawer",
+  "w": [
+   "protractor",
+   "corner",
+   "funny"
+  ],
+  "d": "çekmece = drawer",
+  "g": "en"
+ },
+ {
+  "q": "“corner” ne demektir?",
+  "c": "köşe",
+  "w": [
+   "müzik",
+   "açıölçer",
+   "ilginç"
+  ],
+  "d": "corner = köşe",
+  "g": "tr"
+ },
+ {
+  "q": "“köşe” İngilizcede nasıl söylenir?",
+  "c": "corner",
+  "w": [
+   "mistake",
+   "label",
+   "lamp"
+  ],
+  "d": "köşe = corner",
+  "g": "en"
+ },
+ {
+  "q": "“ceiling” ne demektir?",
+  "c": "tavan",
+  "w": [
+   "yararlı",
+   "sıra arkadaşı",
+   "resim kâğıdı"
+  ],
+  "d": "ceiling = tavan",
+  "g": "tr"
+ },
+ {
+  "q": "“tavan” İngilizcede nasıl söylenir?",
+  "c": "ceiling",
+  "w": [
+   "label",
+   "corner",
+   "visual arts"
+  ],
+  "d": "tavan = ceiling",
+  "g": "en"
+ },
+ {
+  "q": "“row” ne demektir?",
+  "c": "sıra dizisi",
+  "w": [
+   "cuma",
+   "çizgi",
+   "fen bilimleri"
+  ],
+  "d": "row = sıra dizisi",
+  "g": "tr"
+ },
+ {
+  "q": "“sıra dizisi” İngilizcede nasıl söylenir?",
+  "c": "row",
+  "w": [
+   "weekend",
+   "writing",
+   "carpet"
+  ],
+  "d": "sıra dizisi = row",
+  "g": "en"
+ },
+ {
+  "q": "“desk mate” ne demektir?",
+  "c": "sıra arkadaşı",
+  "w": [
+   "açıölçer",
+   "çarşamba",
+   "ay"
+  ],
+  "d": "desk mate = sıra arkadaşı",
+  "g": "tr"
+ },
+ {
+  "q": "“sıra arkadaşı” İngilizcede nasıl söylenir?",
+  "c": "desk mate",
+  "w": [
+   "magnifying glass",
+   "label",
+   "quiz"
+  ],
+  "d": "sıra arkadaşı = desk mate",
+  "g": "en"
+ },
+ {
+  "q": "“monitor” ne demektir?",
+  "c": "sınıf başkanı",
+  "w": [
+   "sabah",
+   "hoparlör",
+   "kalorifer peteği"
+  ],
+  "d": "monitor = sınıf başkanı",
+  "g": "tr"
+ },
+ {
+  "q": "“sınıf başkanı” İngilizcede nasıl söylenir?",
+  "c": "monitor",
+  "w": [
+   "curtain",
+   "tidy",
+   "diary"
+  ],
+  "d": "sınıf başkanı = monitor",
+  "g": "en"
+ },
+ {
+  "q": "“attendance” ne demektir?",
+  "c": "yoklama",
+  "w": [
+   "dikdörtgen",
+   "paragraf",
+   "ayna"
+  ],
+  "d": "attendance = yoklama",
+  "g": "tr"
+ },
+ {
+  "q": "“yoklama” İngilizcede nasıl söylenir?",
+  "c": "attendance",
+  "w": [
+   "Sunday",
+   "full",
+   "triangle"
+  ],
+  "d": "yoklama = attendance",
+  "g": "en"
+ },
+ {
+  "q": "“quiz” ne demektir?",
+  "c": "kısa sınav",
+  "w": [
+   "program",
+   "öğle vakti",
+   "kilitli dolap"
+  ],
+  "d": "quiz = kısa sınav",
+  "g": "tr"
+ },
+ {
+  "q": "“kısa sınav” İngilizcede nasıl söylenir?",
+  "c": "quiz",
+  "w": [
+   "folder",
+   "exercise book",
+   "ceiling"
+  ],
+  "d": "kısa sınav = quiz",
+  "g": "en"
+ },
+ {
+  "q": "“mark” ne demektir?",
+  "c": "not",
+  "w": [
+   "dün",
+   "kara tahta",
+   "doksan"
+  ],
+  "d": "mark = not",
+  "g": "tr"
+ },
+ {
+  "q": "“not” İngilizcede nasıl söylenir?",
+  "c": "mark",
+  "w": [
+   "schedule",
+   "ninety",
+   "sixty"
+  ],
+  "d": "not = mark",
+  "g": "en"
+ },
+ {
+  "q": "“report card” ne demektir?",
+  "c": "karne",
+  "w": [
+   "harf",
+   "yetmiş",
+   "yoklama"
+  ],
+  "d": "report card = karne",
+  "g": "tr"
+ },
+ {
+  "q": "“karne” İngilizcede nasıl söylenir?",
+  "c": "report card",
+  "w": [
+   "morning",
+   "number",
+   "pair work"
+  ],
+  "d": "karne = report card",
+  "g": "en"
+ },
+ {
+  "q": "“certificate” ne demektir?",
+  "c": "belge",
+  "w": [
+   "ağır",
+   "kısa sınav",
+   "dağınık"
+  ],
+  "d": "certificate = belge",
+  "g": "tr"
+ },
+ {
+  "q": "“belge” İngilizcede nasıl söylenir?",
+  "c": "certificate",
+  "w": [
+   "circle",
+   "presentation",
+   "messy"
+  ],
+  "d": "belge = certificate",
+  "g": "en"
+ },
+ {
+  "q": "“subject” ne demektir?",
+  "c": "ders konusu",
+  "w": [
+   "çarşamba",
+   "sabah",
+   "komik"
+  ],
+  "d": "subject = ders konusu",
+  "g": "tr"
+ },
+ {
+  "q": "“ders konusu” İngilizcede nasıl söylenir?",
+  "c": "subject",
+  "w": [
+   "monitor",
+   "radiator",
+   "drawing"
+  ],
+  "d": "ders konusu = subject",
+  "g": "en"
+ },
+ {
+  "q": "“schedule” ne demektir?",
+  "c": "program",
+  "w": [
+   "resim kâğıdı",
+   "dağınık",
+   "mürekkep"
+  ],
+  "d": "schedule = program",
+  "g": "tr"
+ },
+ {
+  "q": "“program” İngilizcede nasıl söylenir?",
+  "c": "schedule",
+  "w": [
+   "colouring book",
+   "biology",
+   "ninety"
+  ],
+  "d": "program = schedule",
+  "g": "en"
+ },
+ {
+  "q": "“period” ne demektir?",
+  "c": "ders saati",
+  "w": [
+   "cuma",
+   "yarım",
+   "ayna"
+  ],
+  "d": "period = ders saati",
+  "g": "tr"
+ },
+ {
+  "q": "“ders saati” İngilizcede nasıl söylenir?",
+  "c": "period",
+  "w": [
+   "title",
+   "mirror",
+   "drawer"
+  ],
+  "d": "ders saati = period",
+  "g": "en"
+ },
+ {
+  "q": "“assignment” ne demektir?",
+  "c": "ödev",
+  "w": [
+   "sabah",
+   "ilginç",
+   "sayı"
+  ],
+  "d": "assignment = ödev",
+  "g": "tr"
+ },
+ {
+  "q": "“ödev” İngilizcede nasıl söylenir?",
+  "c": "assignment",
+  "w": [
+   "one hundred",
+   "mistake",
+   "fifty"
+  ],
+  "d": "ödev = assignment",
+  "g": "en"
+ },
+ {
+  "q": "“group work” ne demektir?",
+  "c": "grup çalışması",
+  "w": [
+   "yararlı",
+   "akıllı tahta",
+   "dosya"
+  ],
+  "d": "group work = grup çalışması",
+  "g": "tr"
+ },
+ {
+  "q": "“grup çalışması” İngilizcede nasıl söylenir?",
+  "c": "group work",
+  "w": [
+   "colouring book",
+   "compass",
+   "diary"
+  ],
+  "d": "grup çalışması = group work",
+  "g": "en"
+ },
+ {
+  "q": "“pair work” ne demektir?",
+  "c": "eşli çalışma",
+  "w": [
+   "fen bilimleri",
+   "açıölçer",
+   "program"
+  ],
+  "d": "pair work = eşli çalışma",
+  "g": "tr"
+ },
+ {
+  "q": "“eşli çalışma” İngilizcede nasıl söylenir?",
+  "c": "pair work",
+  "w": [
+   "heavy",
+   "switch",
+   "difficult"
+  ],
+  "d": "eşli çalışma = pair work",
+  "g": "en"
+ },
+ {
+  "q": "“presentation” ne demektir?",
+  "c": "sunum",
+  "w": [
+   "sabah",
+   "yüz",
+   "kare"
+  ],
+  "d": "presentation = sunum",
+  "g": "tr"
+ },
+ {
+  "q": "“sunum” İngilizcede nasıl söylenir?",
+  "c": "presentation",
+  "w": [
+   "mouse",
+   "quiz",
+   "speaker"
+  ],
+  "d": "sunum = presentation",
+  "g": "en"
+ },
+ {
+  "q": "“example” ne demektir?",
+  "c": "örnek",
+  "w": [
+   "çeyrek",
+   "sınıf başkanı",
+   "yoklama"
+  ],
+  "d": "example = örnek",
+  "g": "tr"
+ },
+ {
+  "q": "“örnek” İngilizcede nasıl söylenir?",
+  "c": "example",
+  "w": [
+   "writing",
+   "social studies",
+   "year"
+  ],
+  "d": "örnek = example",
+  "g": "en"
+ },
+ {
+  "q": "“mistake” ne demektir?",
+  "c": "hata",
+  "w": [
+   "yararlı",
+   "boş",
+   "kilitli dolap"
+  ],
+  "d": "mistake = hata",
+  "g": "tr"
+ },
+ {
+  "q": "“hata” İngilizcede nasıl söylenir?",
+  "c": "mistake",
+  "w": [
+   "biology",
+   "paragraph",
+   "microscope"
+  ],
+  "d": "hata = mistake",
+  "g": "en"
+ },
+ {
+  "q": "“title” ne demektir?",
+  "c": "başlık",
+  "w": [
+   "büyüteç",
+   "program",
+   "sabah"
+  ],
+  "d": "title = başlık",
+  "g": "tr"
+ },
+ {
+  "q": "“başlık” İngilizcede nasıl söylenir?",
+  "c": "title",
+  "w": [
+   "information technology",
+   "tablet",
+   "visual arts"
+  ],
+  "d": "başlık = title",
+  "g": "en"
+ },
+ {
+  "q": "“paragraph” ne demektir?",
+  "c": "paragraf",
+  "w": [
+   "çeyrek",
+   "perşembe",
+   "daire"
+  ],
+  "d": "paragraph = paragraf",
+  "g": "tr"
+ },
+ {
+  "q": "“paragraf” İngilizcede nasıl söylenir?",
+  "c": "paragraph",
+  "w": [
+   "ceiling",
+   "yesterday",
+   "morning"
+  ],
+  "d": "paragraf = paragraph",
+  "g": "en"
+ },
+ {
+  "q": "“letter” ne demektir?",
+  "c": "harf",
+  "w": [
+   "başlık",
+   "doksan",
+   "biyoloji"
+  ],
+  "d": "letter = harf",
+  "g": "tr"
+ },
+ {
+  "q": "“harf” İngilizcede nasıl söylenir?",
+  "c": "letter",
+  "w": [
+   "boring",
+   "example",
+   "pencil case"
+  ],
+  "d": "harf = letter",
+  "g": "en"
+ },
+ {
+  "q": "“number” ne demektir?",
+  "c": "sayı",
+  "w": [
+   "başlık",
+   "bilişim teknolojileri",
+   "ağır"
+  ],
+  "d": "number = sayı",
+  "g": "tr"
+ },
+ {
+  "q": "“sayı” İngilizcede nasıl söylenir?",
+  "c": "number",
+  "w": [
+   "sixty",
+   "month",
+   "midnight"
+  ],
+  "d": "sayı = number",
+  "g": "en"
+ },
+ {
+  "q": "“line” ne demektir?",
+  "c": "çizgi",
+  "w": [
+   "boş",
+   "yabancı dil",
+   "dakika"
+  ],
+  "d": "line = çizgi",
+  "g": "tr"
+ },
+ {
+  "q": "“çizgi” İngilizcede nasıl söylenir?",
+  "c": "line",
+  "w": [
+   "week",
+   "hole punch",
+   "socket"
+  ],
+  "d": "çizgi = line",
+  "g": "en"
+ },
+ {
+  "q": "“circle” ne demektir?",
+  "c": "daire",
+  "w": [
+   "pazartesi",
+   "örnek",
+   "büyüteç"
+  ],
+  "d": "circle = daire",
+  "g": "tr"
+ },
+ {
+  "q": "“daire” İngilizcede nasıl söylenir?",
+  "c": "circle",
+  "w": [
+   "yesterday",
+   "tomorrow",
+   "curtain"
+  ],
+  "d": "daire = circle",
+  "g": "en"
+ },
+ {
+  "q": "“square” ne demektir?",
+  "c": "kare",
+  "w": [
+   "not",
+   "sıkıcı",
+   "gece"
+  ],
+  "d": "square = kare",
+  "g": "tr"
+ },
+ {
+  "q": "“kare” İngilizcede nasıl söylenir?",
+  "c": "square",
+  "w": [
+   "example",
+   "compass",
+   "drawer"
+  ],
+  "d": "kare = square",
+  "g": "en"
+ },
+ {
+  "q": "“triangle” ne demektir?",
+  "c": "üçgen",
+  "w": [
+   "dakika",
+   "sabah",
+   "fen bilimleri"
+  ],
+  "d": "triangle = üçgen",
+  "g": "tr"
+ },
+ {
+  "q": "“üçgen” İngilizcede nasıl söylenir?",
+  "c": "triangle",
+  "w": [
+   "empty",
+   "drawing",
+   "set square"
+  ],
+  "d": "üçgen = triangle",
+  "g": "en"
+ },
+ {
+  "q": "“rectangle” ne demektir?",
+  "c": "dikdörtgen",
+  "w": [
+   "bilişim teknolojileri",
+   "komik",
+   "yarın"
+  ],
+  "d": "rectangle = dikdörtgen",
+  "g": "tr"
+ },
+ {
+  "q": "“dikdörtgen” İngilizcede nasıl söylenir?",
+  "c": "rectangle",
+  "w": [
+   "minute",
+   "seventy",
+   "speaking"
+  ],
+  "d": "dikdörtgen = rectangle",
+  "g": "en"
+ },
+ {
+  "q": "“fifty” ne demektir?",
+  "c": "elli",
+  "w": [
+   "dün",
+   "komik",
+   "çeyrek"
+  ],
+  "d": "fifty = elli",
+  "g": "tr"
+ },
+ {
+  "q": "“elli” İngilizcede nasıl söylenir?",
+  "c": "fifty",
+  "w": [
+   "period",
+   "today",
+   "year"
+  ],
+  "d": "elli = fifty",
+  "g": "en"
+ },
+ {
+  "q": "“sixty” ne demektir?",
+  "c": "altmış",
+  "w": [
+   "karne",
+   "alıştırma defteri",
+   "beden eğitimi"
+  ],
+  "d": "sixty = altmış",
+  "g": "tr"
+ },
+ {
+  "q": "“altmış” İngilizcede nasıl söylenir?",
+  "c": "sixty",
+  "w": [
+   "whiteboard",
+   "religious culture",
+   "foreign language"
+  ],
+  "d": "altmış = sixty",
+  "g": "en"
+ },
+ {
+  "q": "“seventy” ne demektir?",
+  "c": "yetmiş",
+  "w": [
+   "mıknatıs",
+   "din kültürü",
+   "yazma"
+  ],
+  "d": "seventy = yetmiş",
+  "g": "tr"
+ },
+ {
+  "q": "“yetmiş” İngilizcede nasıl söylenir?",
+  "c": "seventy",
+  "w": [
+   "yesterday",
+   "hole punch",
+   "speaker"
+  ],
+  "d": "yetmiş = seventy",
+  "g": "en"
+ },
+ {
+  "q": "“eighty” ne demektir?",
+  "c": "seksen",
+  "w": [
+   "kare",
+   "etiket",
+   "büyüteç"
+  ],
+  "d": "eighty = seksen",
+  "g": "tr"
+ },
+ {
+  "q": "“seksen” İngilizcede nasıl söylenir?",
+  "c": "eighty",
+  "w": [
+   "hole punch",
+   "drawing paper",
+   "magnet"
+  ],
+  "d": "seksen = eighty",
+  "g": "en"
+ },
+ {
+  "q": "“ninety” ne demektir?",
+  "c": "doksan",
+  "w": [
+   "kolay",
+   "delgeç",
+   "örnek"
+  ],
+  "d": "ninety = doksan",
+  "g": "tr"
+ },
+ {
+  "q": "“doksan” İngilizcede nasıl söylenir?",
+  "c": "ninety",
+  "w": [
+   "colouring book",
+   "mirror",
+   "group work"
+  ],
+  "d": "doksan = ninety",
+  "g": "en"
+ },
+ {
+  "q": "“one hundred” ne demektir?",
+  "c": "yüz",
+  "w": [
+   "konuşma",
+   "dakika",
+   "yararlı"
+  ],
+  "d": "one hundred = yüz",
+  "g": "tr"
+ },
+ {
+  "q": "“yüz” İngilizcede nasıl söylenir?",
+  "c": "one hundred",
+  "w": [
+   "afternoon",
+   "Wednesday",
+   "drawing paper"
+  ],
+  "d": "yüz = one hundred",
+  "g": "en"
+ },
+ {
+  "q": "“easy” ne demektir?",
+  "c": "kolay",
+  "w": [
+   "yarım",
+   "yazma",
+   "mürekkep"
+  ],
+  "d": "easy = kolay",
+  "g": "tr"
+ },
+ {
+  "q": "“kolay” İngilizcede nasıl söylenir?",
+  "c": "easy",
+  "w": [
+   "diary",
+   "exercise book",
+   "rectangle"
+  ],
+  "d": "kolay = easy",
+  "g": "en"
+ },
+ {
+  "q": "“difficult” ne demektir?",
+  "c": "zor",
+  "w": [
+   "yarım",
+   "komik",
+   "mıknatıs"
+  ],
+  "d": "difficult = zor",
+  "g": "tr"
+ },
+ {
+  "q": "“zor” İngilizcede nasıl söylenir?",
+  "c": "difficult",
+  "w": [
+   "letter",
+   "useful",
+   "easy"
+  ],
+  "d": "zor = difficult",
+  "g": "en"
+ },
+ {
+  "q": "“interesting” ne demektir?",
+  "c": "ilginç",
+  "w": [
+   "harf harf söyleme",
+   "müzik",
+   "sabah"
+  ],
+  "d": "interesting = ilginç",
+  "g": "tr"
+ },
+ {
+  "q": "“ilginç” İngilizcede nasıl söylenir?",
+  "c": "interesting",
+  "w": [
+   "hole punch",
+   "yesterday",
+   "night"
+  ],
+  "d": "ilginç = interesting",
+  "g": "en"
+ },
+ {
+  "q": "“boring” ne demektir?",
+  "c": "sıkıcı",
+  "w": [
+   "beyaz tahta",
+   "yazma",
+   "okuma"
+  ],
+  "d": "boring = sıkıcı",
+  "g": "tr"
+ },
+ {
+  "q": "“sıkıcı” İngilizcede nasıl söylenir?",
+  "c": "boring",
+  "w": [
+   "literature",
+   "triangle",
+   "physical education"
+  ],
+  "d": "sıkıcı = boring",
+  "g": "en"
+ },
+ {
+  "q": "“useful” ne demektir?",
+  "c": "yararlı",
+  "w": [
+   "dolu",
+   "ataç",
+   "din kültürü"
+  ],
+  "d": "useful = yararlı",
+  "g": "tr"
+ },
+ {
+  "q": "“yararlı” İngilizcede nasıl söylenir?",
+  "c": "useful",
+  "w": [
+   "boring",
+   "Monday",
+   "speaker"
+  ],
+  "d": "yararlı = useful",
+  "g": "en"
+ },
+ {
+  "q": "“funny” ne demektir?",
+  "c": "komik",
+  "w": [
+   "kilitli dolap",
+   "doksan",
+   "ayna"
+  ],
+  "d": "funny = komik",
+  "g": "tr"
+ },
+ {
+  "q": "“komik” İngilizcede nasıl söylenir?",
+  "c": "funny",
+  "w": [
+   "tablet",
+   "textbook",
+   "period"
+  ],
+  "d": "komik = funny",
+  "g": "en"
+ },
+ {
+  "q": "“heavy” ne demektir?",
+  "c": "ağır",
+  "w": [
+   "dikdörtgen",
+   "sıra dizisi",
+   "belge"
+  ],
+  "d": "heavy = ağır",
+  "g": "tr"
+ },
+ {
+  "q": "“ağır” İngilizcede nasıl söylenir?",
+  "c": "heavy",
+  "w": [
+   "switch",
+   "envelope",
+   "difficult"
+  ],
+  "d": "ağır = heavy",
+  "g": "en"
+ },
+ {
+  "q": "“tidy” ne demektir?",
+  "c": "derli toplu",
+  "w": [
+   "bugün",
+   "lamba",
+   "kısa sınav"
+  ],
+  "d": "tidy = derli toplu",
+  "g": "tr"
+ },
+ {
+  "q": "“derli toplu” İngilizcede nasıl söylenir?",
+  "c": "tidy",
+  "w": [
+   "headphones",
+   "textbook",
+   "music"
+  ],
+  "d": "derli toplu = tidy",
+  "g": "en"
+ },
+ {
+  "q": "“messy” ne demektir?",
+  "c": "dağınık",
+  "w": [
+   "program",
+   "öğleden sonra",
+   "halı"
+  ],
+  "d": "messy = dağınık",
+  "g": "tr"
+ },
+ {
+  "q": "“dağınık” İngilizcede nasıl söylenir?",
+  "c": "messy",
+  "w": [
+   "envelope",
+   "half",
+   "folder"
+  ],
+  "d": "dağınık = messy",
+  "g": "en"
+ },
+ {
+  "q": "“full” ne demektir?",
+  "c": "dolu",
+  "w": [
+   "kilitli dolap",
+   "gece yarısı",
+   "kara tahta"
+  ],
+  "d": "full = dolu",
+  "g": "tr"
+ },
+ {
+  "q": "“dolu” İngilizcede nasıl söylenir?",
+  "c": "full",
+  "w": [
+   "useful",
+   "afternoon",
+   "Wednesday"
+  ],
+  "d": "dolu = full",
+  "g": "en"
+ },
+ {
+  "q": "“empty” ne demektir?",
+  "c": "boş",
+  "w": [
+   "sunum",
+   "boya kalemi",
+   "lamba"
+  ],
+  "d": "empty = boş",
+  "g": "tr"
+ },
+ {
+  "q": "“boş” İngilizcede nasıl söylenir?",
+  "c": "empty",
+  "w": [
+   "information technology",
+   "maths",
+   "file"
+  ],
+  "d": "boş = empty",
+  "g": "en"
+ }
+]

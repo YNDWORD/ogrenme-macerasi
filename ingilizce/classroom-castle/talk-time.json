@@ -1,0 +1,2595 @@
+[
+ {
+  "q": "Uygun cevabı seç:\n“What time is your first lesson?”",
+  "c": "It starts at half past eight.",
+  "w": [
+   "It is in my bag.",
+   "Yes, it is a very long lesson in my bag.",
+   "I have two brothers."
+  ],
+  "d": "Uygun karşılık: It starts at half past eight."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What day is our science lab?”",
+  "c": "It’s on Thursday.",
+  "w": [
+   "It’s upstairs.",
+   "It’s very useful.",
+   "At a quarter to ten."
+  ],
+  "d": "Uygun karşılık: It’s on Thursday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your favourite subject?”",
+  "c": "I love visual arts.",
+  "w": [
+   "I love my grandmother’s soup.",
+   "It’s half past one.",
+   "Yes, I do."
+  ],
+  "d": "Uygun karşılık: I love visual arts."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do you like music?”",
+  "c": "Because I enjoy singing.",
+  "w": [
+   "On Friday morning.",
+   "In the music room.",
+   "With my guitar teacher on Monday."
+  ],
+  "d": "Uygun karşılık: Because I enjoy singing."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there a projector in your class?”",
+  "c": "Yes, there is one.",
+  "w": [
+   "Yes, there are many of it.",
+   "No, I don’t.",
+   "It is at nine."
+  ],
+  "d": "Uygun karşılık: Yes, there is one."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many desks are there?”",
+  "c": "There are fifteen.",
+  "w": [
+   "It’s fifteen o’clock.",
+   "They are brown.",
+   "I am fifteen minutes."
+  ],
+  "d": "Uygun karşılık: There are fifteen."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Excuse me, what time is it?”",
+  "c": "It’s quarter past eleven.",
+  "w": [
+   "It’s Wednesday.",
+   "It’s my watch.",
+   "Yes, please."
+  ],
+  "d": "Uygun karşılık: It’s quarter past eleven."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you have PE today?”",
+  "c": "No, we have it tomorrow.",
+  "w": [
+   "No, I am not a PE.",
+   "Yes, it is inside my big desk drawer.",
+   "She has a ball."
+  ],
+  "d": "Uygun karşılık: No, we have it tomorrow."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is the class monitor this week?”",
+  "c": "Defne is.",
+  "w": [
+   "This week is long.",
+   "It’s on the door.",
+   "At break time."
+  ],
+  "d": "Uygun karşılık: Defne is."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could you lend me your protractor?”",
+  "c": "Sure, but give it back, please.",
+  "w": [
+   "No, I am not a lesson.",
+   "It is ninety degrees warm in my bag.",
+   "Yes, you could lesson."
+  ],
+  "d": "Uygun karşılık: Sure, but give it back, please."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When do you do your homework?”",
+  "c": "After I have a snack.",
+  "w": [
+   "In a blue notebook.",
+   "Because it is important.",
+   "My homework is maths."
+  ],
+  "d": "Uygun karşılık: After I have a snack."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you repeat that, please?”",
+  "c": "Of course. Listen carefully.",
+  "w": [
+   "Yes, I can swim.",
+   "No, repeat is Friday.",
+   "Here is your eraser."
+  ],
+  "d": "Uygun karşılık: Of course. Listen carefully."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I can’t see the board.”",
+  "c": "You can sit in the front row.",
+  "w": [
+   "You can eat it later.",
+   "Yes, the board can’t see the chairs.",
+   "It is at seven."
+  ],
+  "d": "Uygun karşılık: You can sit in the front row."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you spell your surname?”",
+  "c": "K, A, Y, A.",
+  "w": [
+   "It’s very nice.",
+   "I am spelling twelve.",
+   "From my father, yesterday."
+  ],
+  "d": "Uygun karşılık: K, A, Y, A."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have we got any homework?”",
+  "c": "Yes, read page forty.",
+  "w": [
+   "Yes, I am at home.",
+   "No, he hasn’t a work.",
+   "It is in the garden."
+  ],
+  "d": "Uygun karşılık: Yes, read page forty."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which room is our English lesson in?”",
+  "c": "It’s in Room 12.",
+  "w": [
+   "It’s at twelve.",
+   "It’s twelve liras.",
+   "There are twelve."
+  ],
+  "d": "Uygun karşılık: It’s in Room 12."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I got a high mark in the quiz!”",
+  "c": "Well done! You studied hard.",
+  "w": [
+   "Oh, I’m so sorry. Get well very soon.",
+   "Get well soon.",
+   "Good night then."
+  ],
+  "d": "Uygun karşılık: Well done! You studied hard."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s work in pairs.”",
+  "c": "OK, I’ll work with you.",
+  "w": [
+   "No, pears are sweet.",
+   "It’s a pair of Monday.",
+   "Yes, there is a work."
+  ],
+  "d": "Uygun karşılık: OK, I’ll work with you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the maths exam difficult?”",
+  "c": "No, it’s quite easy.",
+  "w": [
+   "No, it is in June old.",
+   "Yes, I am difficult.",
+   "He is a maths."
+  ],
+  "d": "Uygun karşılık: No, it’s quite easy."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I clean the board?”",
+  "c": "Yes, thank you for helping.",
+  "w": [
+   "No, the board is very hungry today.",
+   "At half past nothing.",
+   "I have a board brother."
+  ],
+  "d": "Uygun karşılık: Yes, thank you for helping."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where are my scissors?”",
+  "c": "They’re on your desk.",
+  "w": [
+   "It’s at two o’clock in the afternoon.",
+   "Yes, I’m scissors.",
+   "He is my cousin."
+  ],
+  "d": "Uygun karşılık: They’re on your desk."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I forgot my textbook today.”",
+  "c": "You can look at mine.",
+  "w": [
+   "Congratulations to you!",
+   "It’s a lovely forget.",
+   "At the bus stop, yes."
+  ],
+  "d": "Uygun karşılık: You can look at mine."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you ready for the presentation?”",
+  "c": "Yes, but I’m a little nervous.",
+  "w": [
+   "Yes, it is a present box.",
+   "No, ready is Tuesday.",
+   "There are two of you."
+  ],
+  "d": "Uygun karşılık: Yes, but I’m a little nervous."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are you late?”",
+  "c": "I missed the school bus.",
+  "w": [
+   "I am late in the drawer.",
+   "At half past blue.",
+   "Because yes, I do."
+  ],
+  "d": "Uygun karşılık: I missed the school bus."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s in your locker?”",
+  "c": "My sports shoes and a towel.",
+  "w": [
+   "It is next to the big conference hall.",
+   "At four every day.",
+   "Mr Demir has it."
+  ],
+  "d": "Uygun karşılık: My sports shoes and a towel."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How often do you have music?”",
+  "c": "Once a week.",
+  "w": [
+   "In the big room.",
+   "With my flute.",
+   "It’s very loud."
+  ],
+  "d": "Uygun karşılık: Once a week."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“The pencil sharpener is full.”",
+  "c": "Empty it into the bin.",
+  "w": [
+   "Fill it with more water.",
+   "Put it on your head.",
+   "Then ring the bell."
+  ],
+  "d": "Uygun karşılık: Empty it into the bin."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you help me with this question?”",
+  "c": "Sure, let’s read it together.",
+  "w": [
+   "No, the question is very tall and green.",
+   "It’s a quarter past desk.",
+   "I’m from the question."
+  ],
+  "d": "Uygun karşılık: Sure, let’s read it together."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which pen shall I use?”",
+  "c": "Use the blue one.",
+  "w": [
+   "Use it at midnight.",
+   "Yes, you shall pen.",
+   "It writes me."
+  ],
+  "d": "Uygun karşılık: Use the blue one."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shall we open the window?”",
+  "c": "Good idea, it’s hot in here.",
+  "w": [
+   "No, it’s a window Monday.",
+   "Yes, I’m very open.",
+   "The glass is eleven."
+  ],
+  "d": "Uygun karşılık: Good idea, it’s hot in here."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What page are we on?”",
+  "c": "Page fifty-two.",
+  "w": [
+   "On the floor.",
+   "Since last year.",
+   "Yes, we are pages."
+  ],
+  "d": "Uygun karşılık: Page fifty-two."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you bring lunch from home?”",
+  "c": "No, I eat in the canteen.",
+  "w": [
+   "No, home is not lunch.",
+   "Yes, it is one o’clock bag.",
+   "She brings yesterday."
+  ],
+  "d": "Uygun karşılık: No, I eat in the canteen."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“My tablet’s battery is low.”",
+  "c": "You can charge it here.",
+  "w": [
+   "You should water it every morning.",
+   "Let’s paint it now.",
+   "It is too tall."
+  ],
+  "d": "Uygun karşılık: You can charge it here."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who drew this picture?”",
+  "c": "Our art teacher did.",
+  "w": [
+   "It’s on the ceiling.",
+   "Last Friday morning.",
+   "With coloured pencils."
+  ],
+  "d": "Uygun karşılık: Our art teacher did."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When was the quiz?”",
+  "c": "It was yesterday.",
+  "w": [
+   "It is in Room 3.",
+   "It was ten questions red.",
+   "My desk mate."
+  ],
+  "d": "Uygun karşılık: It was yesterday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I can’t open this jar of paint.”",
+  "c": "Let me try.",
+  "w": [
+   "Let’s close the school.",
+   "It opens its eyes.",
+   "Paint it closed."
+  ],
+  "d": "Uygun karşılık: Let me try."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have a good weekend!”",
+  "c": "You too. See you on Monday.",
+  "w": [
+   "Yes, I have a brand new weekend bag.",
+   "It’s half past two.",
+   "Nice to meet you, weekend."
+  ],
+  "d": "Uygun karşılık: You too. See you on Monday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is this eraser yours?”",
+  "c": "No, it’s Kaan’s.",
+  "w": [
+   "Yes, I am an eraser.",
+   "It erases at nine.",
+   "No, they aren’t we."
+  ],
+  "d": "Uygun karşılık: No, it’s Kaan’s."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you study in information technology?”",
+  "c": "We learn to use computers.",
+  "w": [
+   "We plant tomatoes.",
+   "We run in the yard.",
+   "We cook soup."
+  ],
+  "d": "Uygun karşılık: We learn to use computers."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How was the maths lesson?”",
+  "c": "It was fun but challenging.",
+  "w": [
+   "It was at the door.",
+   "It was Mr Kaya’s shoe.",
+   "It is tomorrow afternoon yesterday."
+  ],
+  "d": "Uygun karşılık: It was fun but challenging."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“My pen has no ink.”",
+  "c": "Borrow mine for today.",
+  "w": [
+   "Drink it slowly, please.",
+   "It is in June.",
+   "Yes, inks are pens."
+  ],
+  "d": "Uygun karşılık: Borrow mine for today."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I’m new in this class.”",
+  "c": "Welcome! You can sit here.",
+  "w": [
+   "Goodbye, see you never.",
+   "No, the class is old.",
+   "Yes, it’s half past."
+  ],
+  "d": "Uygun karşılık: Welcome! You can sit here."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do I get to the computer room?”",
+  "c": "Go upstairs and turn left.",
+  "w": [
+   "It is very expensive.",
+   "At nine every morning.",
+   "I get up early."
+  ],
+  "d": "Uygun karşılık: Go upstairs and turn left."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“The lesson is so noisy.”",
+  "c": "Let’s ask everyone to be quiet.",
+  "w": [
+   "Let’s shout even louder.",
+   "It is a lovely colour.",
+   "Yes, noise is Monday."
+  ],
+  "d": "Uygun karşılık: Let’s ask everyone to be quiet."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are you looking for?”",
+  "c": "My blue exercise book.",
+  "w": [
+   "I look like my mother.",
+   "It looks very soon.",
+   "For three hours ago."
+  ],
+  "d": "Uygun karşılık: My blue exercise book."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you understand this exercise?”",
+  "c": "Not really. Can you explain it?",
+  "w": [
+   "Yes, it stands under.",
+   "It is on page morning.",
+   "No, I am not an exercise."
+  ],
+  "d": "Uygun karşılık: Not really. Can you explain it?"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who wants to read first?”",
+  "c": "I do, please!",
+  "w": [
+   "It is the first floor.",
+   "Reading is in May.",
+   "The book wants me."
+  ],
+  "d": "Uygun karşılık: I do, please!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Your bag is open.”",
+  "c": "Oh, thanks for telling me.",
+  "w": [
+   "Yes, I’m opening at nine.",
+   "It is a bag of Monday.",
+   "Please close the sky."
+  ],
+  "d": "Uygun karşılık: Oh, thanks for telling me."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“We finished the project!”",
+  "c": "Great teamwork, everyone!",
+  "w": [
+   "What a terrible cold!",
+   "Then start it yesterday.",
+   "It is a quarter finished."
+  ],
+  "d": "Uygun karşılık: Great teamwork, everyone!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is today your birthday?”",
+  "c": "Yes, I’m eleven today.",
+  "w": [
+   "Yes, it is my timetable.",
+   "No, birthday is a room.",
+   "I was born in a bag."
+  ],
+  "d": "Uygun karşılık: Yes, I’m eleven today."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I’m hungry.”",
+  "c": "The lunch break is soon.",
+  "w": [
+   "Then go to bed now.",
+   "Hungry is very tall.",
+   "You can read your shoes."
+  ],
+  "d": "Uygun karşılık: The lunch break is soon."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where shall I put the dictionaries?”",
+  "c": "On the second shelf, please.",
+  "w": [
+   "At the end of the lesson.",
+   "They are very useful.",
+   "About twenty liras."
+  ],
+  "d": "Uygun karşılık: On the second shelf, please."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I join your group?”",
+  "c": "Of course, we need one more.",
+  "w": [
+   "No, groups are blue.",
+   "You joined last tomorrow.",
+   "It is next to seven."
+  ],
+  "d": "Uygun karşılık: Of course, we need one more."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s the date today?”",
+  "c": "It’s the fifth of October.",
+  "w": [
+   "It’s a sweet fruit.",
+   "It’s half past one.",
+   "It’s my classroom."
+  ],
+  "d": "Uygun karşılık: It’s the fifth of October."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“This question is really hard.”",
+  "c": "Don’t give up. Try again.",
+  "w": [
+   "Yes, it’s very soft.",
+   "Then eat it quickly.",
+   "It’s hard at nine o’clock."
+  ],
+  "d": "Uygun karşılık: Don’t give up. Try again."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did you bring your paints?”",
+  "c": "Oh no, I left them at home.",
+  "w": [
+   "Yes, I am painting a yesterday.",
+   "They bring me to school.",
+   "Paints are on Friday."
+  ],
+  "d": "Uygun karşılık: Oh no, I left them at home."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shall I write the date?”",
+  "c": "Yes, on the right side of the board.",
+  "w": [
+   "Yes, you shall date a pen.",
+   "No, the date writes you.",
+   "It is a very old tree."
+  ],
+  "d": "Uygun karşılık: Yes, on the right side of the board."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are the lights off?”",
+  "c": "We are watching a presentation.",
+  "w": [
+   "Because they are twelve.",
+   "At the back of my pencil.",
+   "Yes, the lights are late."
+  ],
+  "d": "Uygun karşılık: We are watching a presentation."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How was your exam?”",
+  "c": "I think I did well.",
+  "w": [
+   "It was in my pocket.",
+   "I am examining lunch.",
+   "It is how old."
+  ],
+  "d": "Uygun karşılık: I think I did well."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have you got a spare sheet?”",
+  "c": "Yes, take this one.",
+  "w": [
+   "Yes, I got on the bus.",
+   "No, sheets are o’clock.",
+   "It’s spare of Monday."
+  ],
+  "d": "Uygun karşılık: Yes, take this one."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is this seat free?”",
+  "c": "Yes, please sit down.",
+  "w": [
+   "Yes, it costs nothing morning.",
+   "No, I am three.",
+   "The seat is reading."
+  ],
+  "d": "Uygun karşılık: Yes, please sit down."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did the teacher say?”",
+  "c": "Open your books at page ten.",
+  "w": [
+   "She is a very tall tree.",
+   "At the school gate.",
+   "He says on Sunday bag."
+  ],
+  "d": "Uygun karşılık: Open your books at page ten."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I left my coat in the gym.”",
+  "c": "Go and get it before class.",
+  "w": [
+   "Wear the gym tomorrow.",
+   "It is a cold number.",
+   "Yes, coats are lessons."
+  ],
+  "d": "Uygun karşılık: Go and get it before class."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which club will you join?”",
+  "c": "The chess club, I think.",
+  "w": [
+   "In the afternoon light.",
+   "Because it is round.",
+   "With a long ruler."
+  ],
+  "d": "Uygun karşılık: The chess club, I think."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Sorry, I broke your ruler.”",
+  "c": "It doesn’t matter.",
+  "w": [
+   "Thank you for the party.",
+   "Yes, please break it.",
+   "I am twelve rulers."
+  ],
+  "d": "Uygun karşılık: It doesn’t matter."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you keep a secret?”",
+  "c": "Sure, I won’t tell anyone.",
+  "w": [
+   "No, it is a small key.",
+   "Yes, keep the bus.",
+   "Secrets are on Monday."
+  ],
+  "d": "Uygun karşılık: Sure, I won’t tell anyone."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“The bell hasn’t rung yet.”",
+  "c": "So we still have some time.",
+  "w": [
+   "Then we are very late.",
+   "Ring your book, please.",
+   "It rang next week."
+  ],
+  "d": "Uygun karşılık: So we still have some time."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you want some help with that box?”",
+  "c": "Yes, it’s quite heavy.",
+  "w": [
+   "Yes, the box wants me.",
+   "No, it is half past box.",
+   "Help is in the drawer."
+  ],
+  "d": "Uygun karşılık: Yes, it’s quite heavy."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s wrong?”",
+  "c": "I can’t find my homework.",
+  "w": [
+   "My name is wrong.",
+   "It’s on the second floor.",
+   "Yes, very right bag."
+  ],
+  "d": "Uygun karşılık: I can’t find my homework."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I like your new pencil case.”",
+  "c": "Thanks, it was a present.",
+  "w": [
+   "No, it likes me too.",
+   "At six in the morning.",
+   "The case is difficult."
+  ],
+  "d": "Uygun karşılık: Thanks, it was a present."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the library open now?”",
+  "c": "Yes, until five o’clock.",
+  "w": [
+   "Yes, it is a book open.",
+   "No, it is my cousin.",
+   "Open your mouth, please."
+  ],
+  "d": "Uygun karşılık: Yes, until five o’clock."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who sits next to you?”",
+  "c": "A boy called Emir.",
+  "w": [
+   "On a wooden chair.",
+   "For forty minutes.",
+   "Next week, maybe."
+  ],
+  "d": "Uygun karşılık: A boy called Emir."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s check our answers.”",
+  "c": "OK, you read yours first.",
+  "w": [
+   "Yes, answer the check bag.",
+   "No, they are purple days.",
+   "I checked into a hotel."
+  ],
+  "d": "Uygun karşılık: OK, you read yours first."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could you speak more slowly?”",
+  "c": "Of course, sorry.",
+  "w": [
+   "Yes, the car is slow.",
+   "I speak at the door.",
+   "No, more is Tuesday."
+  ],
+  "d": "Uygun karşılık: Of course, sorry."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“My chair is broken.”",
+  "c": "Take that one over there.",
+  "w": [
+   "Sit on it quickly.",
+   "Draw a chair to eat.",
+   "It breaks at lunch time, hooray."
+  ],
+  "d": "Uygun karşılık: Take that one over there."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“We have art after lunch.”",
+  "c": "Great, I’ve got my brushes.",
+  "w": [
+   "Then eat your brushes.",
+   "Art is under the table.",
+   "No, after is a teacher."
+  ],
+  "d": "Uygun karşılık: Great, I’ve got my brushes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you spell “Wednesday”?”",
+  "c": "W-E-D-N-E-S-D-A-Y.",
+  "w": [
+   "It comes after Tuesday.",
+   "It is a busy day.",
+   "I like Wednesdays."
+  ],
+  "d": "Uygun karşılık: W-E-D-N-E-S-D-A-Y."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When is your birthday?”",
+  "c": "It’s in April.",
+  "w": [
+   "It’s in my pocket.",
+   "It’s a big cake shop.",
+   "I am from April."
+  ],
+  "d": "Uygun karşılık: It’s in April."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I see your notes?”",
+  "c": "Yes, but they are a bit messy.",
+  "w": [
+   "No, the notes can’t see.",
+   "It is a music note door.",
+   "I saw them next year."
+  ],
+  "d": "Uygun karşılık: Yes, but they are a bit messy."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“The floor is wet. Be careful!”",
+  "c": "Thanks, I’ll walk slowly.",
+  "w": [
+   "Great, let’s run on it.",
+   "Yes, floors are careful.",
+   "I am wet o’clock."
+  ],
+  "d": "Uygun karşılık: Thanks, I’ll walk slowly."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What shall we do at break?”",
+  "c": "Let’s play a quiet game.",
+  "w": [
+   "We did it last year.",
+   "It is fifteen minutes past.",
+   "Break the window, please."
+  ],
+  "d": "Uygun karşılık: Let’s play a quiet game."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I’ve got a headache.”",
+  "c": "You should tell the teacher.",
+  "w": [
+   "You should sing loudly.",
+   "Put your head in the bag.",
+   "Headaches are very tasty."
+  ],
+  "d": "Uygun karşılık: You should tell the teacher."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are these your headphones?”",
+  "c": "No, they belong to Mina.",
+  "w": [
+   "Yes, I am headphones.",
+   "No, it is a phone head.",
+   "They are at Monday."
+  ],
+  "d": "Uygun karşılık: No, they belong to Mina."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why don’t we study together?”",
+  "c": "That’s a good idea.",
+  "w": [
+   "Because we don’t why.",
+   "It is a study room bag.",
+   "Yes, together is ten."
+  ],
+  "d": "Uygun karşılık: That’s a good idea."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s your mark?”",
+  "c": "I got ninety out of a hundred.",
+  "w": [
+   "My mark is on Friday.",
+   "It is a supermarket.",
+   "Yes, I am marking a tree."
+  ],
+  "d": "Uygun karşılık: I got ninety out of a hundred."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you hang your coat?”",
+  "c": "On the hook by the door.",
+  "w": [
+   "My elder sister often helps me.",
+   "I enjoy using the microscope.",
+   "I can play the recorder."
+  ],
+  "d": "Uygun karşılık: On the hook by the door."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you write with?”",
+  "c": "With a blue pen.",
+  "w": [
+   "To protect my eyes in the lab.",
+   "It’s windy, so we’ll play indoors.",
+   "He got a good mark in science."
+  ],
+  "d": "Uygun karşılık: With a blue pen."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When do you feed the class fish?”",
+  "c": "Every Monday before lessons.",
+  "w": [
+   "It’s Zeynep’s turn to clean it.",
+   "I put it in the red folder.",
+   "Yes, bread, cheese and olives."
+  ],
+  "d": "Uygun karşılık: Every Monday before lessons."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many pages did you read?”",
+  "c": "Twelve pages of my story.",
+  "w": [
+   "They are stacked in the corner.",
+   "It means “silgi”.",
+   "We call ourselves the Blue Stars."
+  ],
+  "d": "Uygun karşılık: Twelve pages of my story."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who painted the classroom wall?”",
+  "c": "Some parents and teachers painted it.",
+  "w": [
+   "Twelve pages of my story.",
+   "It’s on the third floor.",
+   "A dictionary, just for this lesson."
+  ],
+  "d": "Uygun karşılık: Some parents and teachers painted it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is in the big cupboard?”",
+  "c": "Paper, glue and old posters.",
+  "w": [
+   "The headmaster reads them.",
+   "A cheerful song about spring.",
+   "Too many programs are running."
+  ],
+  "d": "Uygun karşılık: Paper, glue and old posters."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is Ali smiling?”",
+  "c": "He got a good mark in science.",
+  "w": [
+   "The fire drill bell started.",
+   "It’s windy, so we’ll play indoors.",
+   "Poyraz ran the fastest."
+  ],
+  "d": "Uygun karşılık: He got a good mark in science."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you go home?”",
+  "c": "I walk with my neighbour.",
+  "w": [
+   "It’s on the teacher’s table.",
+   "Wednesday, because we have PE.",
+   "My elder sister often helps me."
+  ],
+  "d": "Uygun karşılık: I walk with my neighbour."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you eat at break?”",
+  "c": "An apple and some nuts.",
+  "w": [
+   "Every Monday before lessons.",
+   "It’s in the nurse’s room.",
+   "It’s early next month."
+  ],
+  "d": "Uygun karşılık: An apple and some nuts."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which is your desk?”",
+  "c": "The one near the bookshelf.",
+  "w": [
+   "We call ourselves the Blue Stars.",
+   "It’s on the third floor.",
+   "I can play the recorder."
+  ],
+  "d": "Uygun karşılık: The one near the bookshelf."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What colour are the curtains?”",
+  "c": "They are light yellow.",
+  "w": [
+   "It finishes at quarter to twelve.",
+   "I go there every other day.",
+   "A map of our classroom."
+  ],
+  "d": "Uygun karşılık: They are light yellow."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who cleans the board today?”",
+  "c": "It’s Zeynep’s turn to clean it.",
+  "w": [
+   "An apple and some nuts.",
+   "A cheerful song about spring.",
+   "The one about a clever fox."
+  ],
+  "d": "Uygun karşılık: It’s Zeynep’s turn to clean it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the atlas?”",
+  "c": "It’s on the teacher’s table.",
+  "w": [
+   "I can play the recorder.",
+   "There are two boys and two girls.",
+   "I walk with my neighbour."
+  ],
+  "d": "Uygun karşılık: It’s on the teacher’s table."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are you drawing?”",
+  "c": "A map of our classroom.",
+  "w": [
+   "First, let’s choose a topic.",
+   "Yes, bread, cheese and olives.",
+   "It’s Zeynep’s turn to clean it."
+  ],
+  "d": "Uygun karşılık: A map of our classroom."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many boys are in your group?”",
+  "c": "There are two boys and two girls.",
+  "w": [
+   "The audience clapped for a long time.",
+   "It means we must not run here.",
+   "I put everything back after use."
+  ],
+  "d": "Uygun karşılık: There are two boys and two girls."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When does the art lesson finish?”",
+  "c": "It finishes at quarter to twelve.",
+  "w": [
+   "Our desk mate Rüzgar drew it.",
+   "He is Selin’s father.",
+   "I check my bag for the next day."
+  ],
+  "d": "Uygun karşılık: It finishes at quarter to twelve."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you need for maths?”",
+  "c": "A ruler and a calculator.",
+  "w": [
+   "An apple and some nuts.",
+   "It’s early next month.",
+   "Some parents and teachers painted it."
+  ],
+  "d": "Uygun karşılık: A ruler and a calculator."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do you wear goggles?”",
+  "c": "To protect my eyes in the lab.",
+  "w": [
+   "Wednesday, because we have PE.",
+   "It’s windy, so we’ll play indoors.",
+   "A short poem to learn."
+  ],
+  "d": "Uygun karşılık: To protect my eyes in the lab."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where did you put your homework?”",
+  "c": "I put it in the red folder.",
+  "w": [
+   "Our desk mate Rüzgar drew it.",
+   "It’s on the third floor.",
+   "Lessons end and we go home."
+  ],
+  "d": "Uygun karşılık: I put it in the red folder."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your homework for tomorrow?”",
+  "c": "A short poem to learn.",
+  "w": [
+   "It’s in the nurse’s room.",
+   "In a hard case in my bag.",
+   "In the sink at the back."
+  ],
+  "d": "Uygun karşılık: A short poem to learn."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is that man at the door?”",
+  "c": "He is Selin’s father.",
+  "w": [
+   "I visited my grandparents’ village.",
+   "To protect my eyes in the lab.",
+   "It’s bright and very large."
+  ],
+  "d": "Uygun karşılık: He is Selin’s father."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How is your new classroom?”",
+  "c": "It’s bright and very large.",
+  "w": [
+   "Our desk mate Rüzgar drew it.",
+   "It’s on the teacher’s table.",
+   "I brought some home-made cookies."
+  ],
+  "d": "Uygun karşılık: It’s bright and very large."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you like about Fridays?”",
+  "c": "We have our reading hour then.",
+  "w": [
+   "It’s about saving water.",
+   "I enjoy using the microscope.",
+   "The audience clapped for a long time."
+  ],
+  "d": "Uygun karşılık: We have our reading hour then."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you turn on the projector?”",
+  "c": "Yes, where is the remote control?",
+  "w": [
+   "They are stacked in the corner.",
+   "The one about a clever fox.",
+   "In the yard, next to the flag."
+  ],
+  "d": "Uygun karşılık: Yes, where is the remote control?"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Whose jacket is on the floor?”",
+  "c": "I think it’s Burak’s jacket.",
+  "w": [
+   "Show your library card to the librarian.",
+   "A short poem to learn.",
+   "In the sink at the back."
+  ],
+  "d": "Uygun karşılık: I think it’s Burak’s jacket."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the weather like for PE?”",
+  "c": "It’s windy, so we’ll play indoors.",
+  "w": [
+   "I brought some home-made cookies.",
+   "It’s in the nurse’s room.",
+   "The audience clapped for a long time."
+  ],
+  "d": "Uygun karşılık: It’s windy, so we’ll play indoors."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do we line up?”",
+  "c": "In the yard, next to the flag.",
+  "w": [
+   "The one near the bookshelf.",
+   "A dictionary, just for this lesson.",
+   "It means we must not run here."
+  ],
+  "d": "Uygun karşılık: In the yard, next to the flag."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you keep your desk tidy?”",
+  "c": "I put everything back after use.",
+  "w": [
+   "My elder sister often helps me.",
+   "They show our seat numbers.",
+   "The list of club meetings."
+  ],
+  "d": "Uygun karşılık: I put everything back after use."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is this word in Turkish?”",
+  "c": "It means “silgi”.",
+  "w": [
+   "With a blue pen.",
+   "Only Kerem, he has a cold.",
+   "About five minutes for each group."
+  ],
+  "d": "Uygun karşılık: It means “silgi”."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which subject do you find hard?”",
+  "c": "Maths problems are hard for me.",
+  "w": [
+   "It means “silgi”.",
+   "I can see the tall pine trees.",
+   "Some parents and teachers painted it."
+  ],
+  "d": "Uygun karşılık: Maths problems are hard for me."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who helps you with English?”",
+  "c": "My elder sister often helps me.",
+  "w": [
+   "No, it’s only two streets away.",
+   "I go there every other day.",
+   "A cheerful song about spring."
+  ],
+  "d": "Uygun karşılık: My elder sister often helps me."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What time do you wake up?”",
+  "c": "I wake up at a quarter to seven.",
+  "w": [
+   "Show your library card to the librarian.",
+   "I visited my grandparents’ village.",
+   "Yes, where is the remote control?"
+  ],
+  "d": "Uygun karşılık: I wake up at a quarter to seven."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you have breakfast before school?”",
+  "c": "Yes, bread, cheese and olives.",
+  "w": [
+   "Poyraz ran the fastest.",
+   "There are two boys and two girls.",
+   "It’s bright and very large."
+  ],
+  "d": "Uygun karşılık: Yes, bread, cheese and olives."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is on the noticeboard?”",
+  "c": "The list of club meetings.",
+  "w": [
+   "Twelve pages of my story.",
+   "It’s windy, so we’ll play indoors.",
+   "He is Selin’s father."
+  ],
+  "d": "Uygun karşılık: The list of club meetings."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How often do you visit the library?”",
+  "c": "I go there every other day.",
+  "w": [
+   "In two weeks, on the twentieth.",
+   "A ruler and a calculator.",
+   "With a blue pen."
+  ],
+  "d": "Uygun karşılık: I go there every other day."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the window open?”",
+  "c": "The room needed some fresh air.",
+  "w": [
+   "Poyraz ran the fastest.",
+   "They show our seat numbers.",
+   "Yes, where is the remote control?"
+  ],
+  "d": "Uygun karşılık: The room needed some fresh air."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can you see from your seat?”",
+  "c": "I can see the tall pine trees.",
+  "w": [
+   "I write them on small cards.",
+   "I stuck it on my fridge.",
+   "Maths problems are hard for me."
+  ],
+  "d": "Uygun karşılık: I can see the tall pine trees."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the first aid box?”",
+  "c": "It’s in the nurse’s room.",
+  "w": [
+   "To protect my eyes in the lab.",
+   "I feel a bit worried about it.",
+   "I write them on small cards."
+  ],
+  "d": "Uygun karşılık: It’s in the nurse’s room."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is absent today?”",
+  "c": "Only Kerem, he has a cold.",
+  "w": [
+   "The headmaster reads them.",
+   "We call ourselves the Blue Stars.",
+   "I feel a bit worried about it."
+  ],
+  "d": "Uygun karşılık: Only Kerem, he has a cold."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you learn in science?”",
+  "c": "We learned how plants drink water.",
+  "w": [
+   "They are light yellow.",
+   "Our desk mate Rüzgar drew it.",
+   "An apple and some nuts."
+  ],
+  "d": "Uygun karşılık: We learned how plants drink water."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can I borrow a book?”",
+  "c": "Show your library card to the librarian.",
+  "w": [
+   "I can see the tall pine trees.",
+   "It’s on the teacher’s table.",
+   "Some parents and teachers painted it."
+  ],
+  "d": "Uygun karşılık: Show your library card to the librarian."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When do we return these books?”",
+  "c": "In two weeks, on the twentieth.",
+  "w": [
+   "They are light yellow.",
+   "A map of our classroom.",
+   "It’s early next month."
+  ],
+  "d": "Uygun karşılık: In two weeks, on the twentieth."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your project about?”",
+  "c": "It’s about saving water.",
+  "w": [
+   "In a hard case in my bag.",
+   "I can play the recorder.",
+   "A short poem to learn."
+  ],
+  "d": "Uygun karşılık: It’s about saving water."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is your partner for the project?”",
+  "c": "I’m doing it with Gamze.",
+  "w": [
+   "A dictionary, just for this lesson.",
+   "Wednesday, because we have PE.",
+   "A short poem to learn."
+  ],
+  "d": "Uygun karşılık: I’m doing it with Gamze."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long is our presentation?”",
+  "c": "About five minutes for each group.",
+  "w": [
+   "In the main corridor upstairs.",
+   "An apple and some nuts.",
+   "I think it’s Burak’s jacket."
+  ],
+  "d": "Uygun karşılık: About five minutes for each group."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should we do first?”",
+  "c": "First, let’s choose a topic.",
+  "w": [
+   "Every Monday before lessons.",
+   "To protect my eyes in the lab.",
+   "I’m doing it with Gamze."
+  ],
+  "d": "Uygun karşılık: First, let’s choose a topic."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can I wash these brushes?”",
+  "c": "In the sink at the back.",
+  "w": [
+   "In the hall on the ground floor.",
+   "The fire drill bell started.",
+   "It finishes at quarter to twelve."
+  ],
+  "d": "Uygun karşılık: In the sink at the back."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are these numbers for?”",
+  "c": "They show our seat numbers.",
+  "w": [
+   "It’s about saving water.",
+   "I can play the recorder.",
+   "First, let’s choose a topic."
+  ],
+  "d": "Uygun karşılık: They show our seat numbers."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do you like the lab?”",
+  "c": "I enjoy using the microscope.",
+  "w": [
+   "In the sink at the back.",
+   "On the hook by the door.",
+   "Too many programs are running."
+  ],
+  "d": "Uygun karşılık: I enjoy using the microscope."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which instrument can you play?”",
+  "c": "I can play the recorder.",
+  "w": [
+   "I put everything back after use.",
+   "I walk with my neighbour.",
+   "Some parents and teachers painted it."
+  ],
+  "d": "Uygun karşılık: I can play the recorder."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What song are we practising?”",
+  "c": "A cheerful song about spring.",
+  "w": [
+   "Under the mat by the entrance.",
+   "We have our reading hour then.",
+   "First, let’s choose a topic."
+  ],
+  "d": "Uygun karşılık: A cheerful song about spring."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you play table tennis?”",
+  "c": "In the hall on the ground floor.",
+  "w": [
+   "No, it’s only two streets away.",
+   "I stuck it on my fridge.",
+   "It finishes at quarter to twelve."
+  ],
+  "d": "Uygun karşılık: In the hall on the ground floor."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who won the race?”",
+  "c": "Poyraz ran the fastest.",
+  "w": [
+   "They are light yellow.",
+   "It’s windy, so we’ll play indoors.",
+   "Under the mat by the entrance."
+  ],
+  "d": "Uygun karşılık: Poyraz ran the fastest."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your team’s name?”",
+  "c": "We call ourselves the Blue Stars.",
+  "w": [
+   "Maths problems are hard for me.",
+   "A dictionary, just for this lesson.",
+   "Turn off the lights when we leave."
+  ],
+  "d": "Uygun karşılık: We call ourselves the Blue Stars."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you feel about the exam?”",
+  "c": "I feel a bit worried about it.",
+  "w": [
+   "A short poem to learn.",
+   "In the hall on the ground floor.",
+   "It finishes at quarter to twelve."
+  ],
+  "d": "Uygun karşılık: I feel a bit worried about it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you do at the weekend?”",
+  "c": "I visited my grandparents’ village.",
+  "w": [
+   "A map of our classroom.",
+   "The fire drill bell started.",
+   "Lessons end and we go home."
+  ],
+  "d": "Uygun karşılık: I visited my grandparents’ village."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is your school far from home?”",
+  "c": "No, it’s only two streets away.",
+  "w": [
+   "To protect my eyes in the lab.",
+   "We put it in the recycling box.",
+   "It’s early next month."
+  ],
+  "d": "Uygun karşılık: No, it’s only two streets away."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is your timetable?”",
+  "c": "I stuck it on my fridge.",
+  "w": [
+   "It’s Zeynep’s turn to clean it.",
+   "It’s on the third floor.",
+   "I’m good at solving riddles."
+  ],
+  "d": "Uygun karşılık: I stuck it on my fridge."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What happens at three o’clock?”",
+  "c": "Lessons end and we go home.",
+  "w": [
+   "Poyraz ran the fastest.",
+   "I enjoy using the microscope.",
+   "It’s on the third floor."
+  ],
+  "d": "Uygun karşılık: Lessons end and we go home."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who reads the announcements?”",
+  "c": "The headmaster reads them.",
+  "w": [
+   "It means “silgi”.",
+   "He got a good mark in science.",
+   "It’s windy, so we’ll play indoors."
+  ],
+  "d": "Uygun karşılık: The headmaster reads them."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do with old paper?”",
+  "c": "We put it in the recycling box.",
+  "w": [
+   "He got a good mark in science.",
+   "The headmaster reads them.",
+   "There are two boys and two girls."
+  ],
+  "d": "Uygun karşılık: We put it in the recycling box."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which floor is the music room on?”",
+  "c": "It’s on the third floor.",
+  "w": [
+   "A map of our classroom.",
+   "I put everything back after use.",
+   "On the hook by the door."
+  ],
+  "d": "Uygun karşılık: It’s on the third floor."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can we save electricity?”",
+  "c": "Turn off the lights when we leave.",
+  "w": [
+   "Under the mat by the entrance.",
+   "I check my bag for the next day.",
+   "Every Monday before lessons."
+  ],
+  "d": "Uygun karşılık: Turn off the lights when we leave."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s your favourite school day?”",
+  "c": "Wednesday, because we have PE.",
+  "w": [
+   "They show our seat numbers.",
+   "No, it’s only two streets away.",
+   "I brought some home-made cookies."
+  ],
+  "d": "Uygun karşılık: Wednesday, because we have PE."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the computer slow?”",
+  "c": "Too many programs are running.",
+  "w": [
+   "It’s Zeynep’s turn to clean it.",
+   "Our desk mate Rüzgar drew it.",
+   "A dictionary, just for this lesson."
+  ],
+  "d": "Uygun karşılık: Too many programs are running."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you want to borrow?”",
+  "c": "A dictionary, just for this lesson.",
+  "w": [
+   "I’m good at solving riddles.",
+   "It’s windy, so we’ll play indoors.",
+   "Too many programs are running."
+  ],
+  "d": "Uygun karşılık: A dictionary, just for this lesson."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where are the spare chairs?”",
+  "c": "They are stacked in the corner.",
+  "w": [
+   "My elder sister often helps me.",
+   "It’s about saving water.",
+   "It’s early next month."
+  ],
+  "d": "Uygun karşılık: They are stacked in the corner."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How was the school concert?”",
+  "c": "The audience clapped for a long time.",
+  "w": [
+   "I can play the recorder.",
+   "They are stacked in the corner.",
+   "It’s windy, so we’ll play indoors."
+  ],
+  "d": "Uygun karşılık: The audience clapped for a long time."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is going to the museum with us?”",
+  "c": "Two teachers and the whole class.",
+  "w": [
+   "On the hook by the door.",
+   "We learned how plants drink water.",
+   "It’s Zeynep’s turn to clean it."
+  ],
+  "d": "Uygun karşılık: Two teachers and the whole class."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you bring for the fair?”",
+  "c": "I brought some home-made cookies.",
+  "w": [
+   "About five minutes for each group.",
+   "I feel a bit worried about it.",
+   "My elder sister often helps me."
+  ],
+  "d": "Uygun karşılık: I brought some home-made cookies."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When is the next parents’ meeting?”",
+  "c": "It’s early next month.",
+  "w": [
+   "Only Kerem, he has a cold.",
+   "They are light yellow.",
+   "In a hard case in my bag."
+  ],
+  "d": "Uygun karşılık: It’s early next month."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does this sign mean?”",
+  "c": "It means we must not run here.",
+  "w": [
+   "I feel a bit worried about it.",
+   "I enjoy using the microscope.",
+   "It’s about saving water."
+  ],
+  "d": "Uygun karşılık: It means we must not run here."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you keep your glasses?”",
+  "c": "In a hard case in my bag.",
+  "w": [
+   "The audience clapped for a long time.",
+   "We learned how plants drink water.",
+   "In the sink at the back."
+  ],
+  "d": "Uygun karşılık: In a hard case in my bag."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are you good at?”",
+  "c": "I’m good at solving riddles.",
+  "w": [
+   "Only Kerem, he has a cold.",
+   "There are two boys and two girls.",
+   "In the yard, next to the flag."
+  ],
+  "d": "Uygun karşılık: I’m good at solving riddles."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you learn new words?”",
+  "c": "I write them on small cards.",
+  "w": [
+   "Wednesday, because we have PE.",
+   "They show our seat numbers.",
+   "I enjoy using the microscope."
+  ],
+  "d": "Uygun karşılık: I write them on small cards."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why did the lesson stop?”",
+  "c": "The fire drill bell started.",
+  "w": [
+   "I write them on small cards.",
+   "We learned how plants drink water.",
+   "In the yard, next to the flag."
+  ],
+  "d": "Uygun karşılık: The fire drill bell started."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is inside that envelope?”",
+  "c": "An invitation to the school play.",
+  "w": [
+   "We learned how plants drink water.",
+   "We call ourselves the Blue Stars.",
+   "In the main corridor upstairs."
+  ],
+  "d": "Uygun karşılık: An invitation to the school play."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who drew the funny picture?”",
+  "c": "Our desk mate Rüzgar drew it.",
+  "w": [
+   "Poyraz ran the fastest.",
+   "It’s early next month.",
+   "I enjoy using the microscope."
+  ],
+  "d": "Uygun karşılık: Our desk mate Rüzgar drew it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where did you find the key?”",
+  "c": "Under the mat by the entrance.",
+  "w": [
+   "Quite light, I have only two books.",
+   "The fire drill bell started.",
+   "They show our seat numbers."
+  ],
+  "d": "Uygun karşılık: Under the mat by the entrance."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How heavy is your bag today?”",
+  "c": "Quite light, I have only two books.",
+  "w": [
+   "We put it in the recycling box.",
+   "It means “silgi”.",
+   "It’s early next month."
+  ],
+  "d": "Uygun karşılık: Quite light, I have only two books."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do after dinner?”",
+  "c": "I check my bag for the next day.",
+  "w": [
+   "I brought some home-made cookies.",
+   "They are stacked in the corner.",
+   "They are light yellow."
+  ],
+  "d": "Uygun karşılık: I check my bag for the next day."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which story did the teacher tell?”",
+  "c": "The one about a clever fox.",
+  "w": [
+   "The room needed some fresh air.",
+   "It’s bright and very large.",
+   "An apple and some nuts."
+  ],
+  "d": "Uygun karşılık: The one about a clever fox."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where will the exhibition be?”",
+  "c": "In the main corridor upstairs.",
+  "w": [
+   "Wednesday, because we have PE.",
+   "I go there every other day.",
+   "We call ourselves the Blue Stars."
+  ],
+  "d": "Uygun karşılık: In the main corridor upstairs."
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On the hook by the door.”",
+  "c": "Where do you hang your coat?",
+  "w": [
+   "What do you need for maths?",
+   "How can I borrow a book?",
+   "What is your project about?"
+  ],
+  "d": "“Where do you hang your coat?” → “On the hook by the door.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“With a blue pen.”",
+  "c": "What do you write with?",
+  "w": [
+   "Where do we line up?",
+   "Where did you find the key?",
+   "How heavy is your bag today?"
+  ],
+  "d": "“What do you write with?” → “With a blue pen.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Every Monday before lessons.”",
+  "c": "When do you feed the class fish?",
+  "w": [
+   "How was the school concert?",
+   "What can you see from your seat?",
+   "Where is the first aid box?"
+  ],
+  "d": "“When do you feed the class fish?” → “Every Monday before lessons.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Twelve pages of my story.”",
+  "c": "How many pages did you read?",
+  "w": [
+   "Which floor is the music room on?",
+   "Where is the first aid box?",
+   "What did you do at the weekend?"
+  ],
+  "d": "“How many pages did you read?” → “Twelve pages of my story.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Some parents and teachers painted it.”",
+  "c": "Who painted the classroom wall?",
+  "w": [
+   "Why is the window open?",
+   "What are you good at?",
+   "Where are the spare chairs?"
+  ],
+  "d": "“Who painted the classroom wall?” → “Some parents and teachers painted it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Paper, glue and old posters.”",
+  "c": "What is in the big cupboard?",
+  "w": [
+   "Can you turn on the projector?",
+   "How is your new classroom?",
+   "How heavy is your bag today?"
+  ],
+  "d": "“What is in the big cupboard?” → “Paper, glue and old posters.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“He got a good mark in science.”",
+  "c": "Why is Ali smiling?",
+  "w": [
+   "Where will the exhibition be?",
+   "Where do you keep your glasses?",
+   "How do you keep your desk tidy?"
+  ],
+  "d": "“Why is Ali smiling?” → “He got a good mark in science.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I walk with my neighbour.”",
+  "c": "How do you go home?",
+  "w": [
+   "Is your school far from home?",
+   "Why did the lesson stop?",
+   "What do you need for maths?"
+  ],
+  "d": "“How do you go home?” → “I walk with my neighbour.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“An apple and some nuts.”",
+  "c": "What do you eat at break?",
+  "w": [
+   "Who drew the funny picture?",
+   "Who cleans the board today?",
+   "Where is the first aid box?"
+  ],
+  "d": "“What do you eat at break?” → “An apple and some nuts.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The one near the bookshelf.”",
+  "c": "Which is your desk?",
+  "w": [
+   "Who cleans the board today?",
+   "What do you like about Fridays?",
+   "What is inside that envelope?"
+  ],
+  "d": "“Which is your desk?” → “The one near the bookshelf.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They are light yellow.”",
+  "c": "What colour are the curtains?",
+  "w": [
+   "When do we return these books?",
+   "How many pages did you read?",
+   "Who drew the funny picture?"
+  ],
+  "d": "“What colour are the curtains?” → “They are light yellow.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s Zeynep’s turn to clean it.”",
+  "c": "Who cleans the board today?",
+  "w": [
+   "What is your homework for tomorrow?",
+   "When do you feed the class fish?",
+   "How do you keep your desk tidy?"
+  ],
+  "d": "“Who cleans the board today?” → “It’s Zeynep’s turn to clean it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s on the teacher’s table.”",
+  "c": "Where is the atlas?",
+  "w": [
+   "Who is absent today?",
+   "What are you drawing?",
+   "How many boys are in your group?"
+  ],
+  "d": "“Where is the atlas?” → “It’s on the teacher’s table.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A map of our classroom.”",
+  "c": "What are you drawing?",
+  "w": [
+   "How long is our presentation?",
+   "Why is the computer slow?",
+   "How do you keep your desk tidy?"
+  ],
+  "d": "“What are you drawing?” → “A map of our classroom.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“There are two boys and two girls.”",
+  "c": "How many boys are in your group?",
+  "w": [
+   "What are you drawing?",
+   "What is your homework for tomorrow?",
+   "What is your team’s name?"
+  ],
+  "d": "“How many boys are in your group?” → “There are two boys and two girls.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It finishes at quarter to twelve.”",
+  "c": "When does the art lesson finish?",
+  "w": [
+   "Which is your desk?",
+   "Who is your partner for the project?",
+   "What is in the big cupboard?"
+  ],
+  "d": "“When does the art lesson finish?” → “It finishes at quarter to twelve.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A ruler and a calculator.”",
+  "c": "What do you need for maths?",
+  "w": [
+   "Which story did the teacher tell?",
+   "How do you go home?",
+   "Where will the exhibition be?"
+  ],
+  "d": "“What do you need for maths?” → “A ruler and a calculator.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To protect my eyes in the lab.”",
+  "c": "Why do you wear goggles?",
+  "w": [
+   "What is your homework for tomorrow?",
+   "What song are we practising?",
+   "What colour are the curtains?"
+  ],
+  "d": "“Why do you wear goggles?” → “To protect my eyes in the lab.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I put it in the red folder.”",
+  "c": "Where did you put your homework?",
+  "w": [
+   "What is on the noticeboard?",
+   "What is in the big cupboard?",
+   "What should we do first?"
+  ],
+  "d": "“Where did you put your homework?” → “I put it in the red folder.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A short poem to learn.”",
+  "c": "What is your homework for tomorrow?",
+  "w": [
+   "How is your new classroom?",
+   "How do you keep your desk tidy?",
+   "Where do you keep your glasses?"
+  ],
+  "d": "“What is your homework for tomorrow?” → “A short poem to learn.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“He is Selin’s father.”",
+  "c": "Who is that man at the door?",
+  "w": [
+   "Where do you play table tennis?",
+   "What are these numbers for?",
+   "Which is your desk?"
+  ],
+  "d": "“Who is that man at the door?” → “He is Selin’s father.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s bright and very large.”",
+  "c": "How is your new classroom?",
+  "w": [
+   "Where did you find the key?",
+   "Why do you wear goggles?",
+   "Who won the race?"
+  ],
+  "d": "“How is your new classroom?” → “It’s bright and very large.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We have our reading hour then.”",
+  "c": "What do you like about Fridays?",
+  "w": [
+   "When do we return these books?",
+   "When does the art lesson finish?",
+   "Whose jacket is on the floor?"
+  ],
+  "d": "“What do you like about Fridays?” → “We have our reading hour then.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, where is the remote control?”",
+  "c": "Can you turn on the projector?",
+  "w": [
+   "What song are we practising?",
+   "What is your homework for tomorrow?",
+   "Is your school far from home?"
+  ],
+  "d": "“Can you turn on the projector?” → “Yes, where is the remote control?”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I think it’s Burak’s jacket.”",
+  "c": "Whose jacket is on the floor?",
+  "w": [
+   "What do you eat at break?",
+   "Where is the atlas?",
+   "What did you bring for the fair?"
+  ],
+  "d": "“Whose jacket is on the floor?” → “I think it’s Burak’s jacket.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s windy, so we’ll play indoors.”",
+  "c": "What is the weather like for PE?",
+  "w": [
+   "How is your new classroom?",
+   "How do you go home?",
+   "How do you keep your desk tidy?"
+  ],
+  "d": "“What is the weather like for PE?” → “It’s windy, so we’ll play indoors.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the yard, next to the flag.”",
+  "c": "Where do we line up?",
+  "w": [
+   "What is the weather like for PE?",
+   "Which instrument can you play?",
+   "Which subject do you find hard?"
+  ],
+  "d": "“Where do we line up?” → “In the yard, next to the flag.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I put everything back after use.”",
+  "c": "How do you keep your desk tidy?",
+  "w": [
+   "What do you need for maths?",
+   "What do you eat at break?",
+   "Which is your desk?"
+  ],
+  "d": "“How do you keep your desk tidy?” → “I put everything back after use.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It means “silgi”.”",
+  "c": "What is this word in Turkish?",
+  "w": [
+   "How do you feel about the exam?",
+   "Who drew the funny picture?",
+   "Where do you keep your glasses?"
+  ],
+  "d": "“What is this word in Turkish?” → “It means “silgi”.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Maths problems are hard for me.”",
+  "c": "Which subject do you find hard?",
+  "w": [
+   "Can you turn on the projector?",
+   "What do you like about Fridays?",
+   "Why did the lesson stop?"
+  ],
+  "d": "“Which subject do you find hard?” → “Maths problems are hard for me.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My elder sister often helps me.”",
+  "c": "Who helps you with English?",
+  "w": [
+   "What are these numbers for?",
+   "What is your project about?",
+   "Why is the window open?"
+  ],
+  "d": "“Who helps you with English?” → “My elder sister often helps me.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I wake up at a quarter to seven.”",
+  "c": "What time do you wake up?",
+  "w": [
+   "Where do you keep your glasses?",
+   "Which instrument can you play?",
+   "Where can I wash these brushes?"
+  ],
+  "d": "“What time do you wake up?” → “I wake up at a quarter to seven.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, bread, cheese and olives.”",
+  "c": "Do you have breakfast before school?",
+  "w": [
+   "How many boys are in your group?",
+   "What are you good at?",
+   "What colour are the curtains?"
+  ],
+  "d": "“Do you have breakfast before school?” → “Yes, bread, cheese and olives.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The list of club meetings.”",
+  "c": "What is on the noticeboard?",
+  "w": [
+   "Where is the atlas?",
+   "Where do you keep your glasses?",
+   "How is your new classroom?"
+  ],
+  "d": "“What is on the noticeboard?” → “The list of club meetings.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I go there every other day.”",
+  "c": "How often do you visit the library?",
+  "w": [
+   "Which instrument can you play?",
+   "Do you have breakfast before school?",
+   "Which floor is the music room on?"
+  ],
+  "d": "“How often do you visit the library?” → “I go there every other day.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The room needed some fresh air.”",
+  "c": "Why is the window open?",
+  "w": [
+   "Whose jacket is on the floor?",
+   "Can you turn on the projector?",
+   "What is your homework for tomorrow?"
+  ],
+  "d": "“Why is the window open?” → “The room needed some fresh air.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I can see the tall pine trees.”",
+  "c": "What can you see from your seat?",
+  "w": [
+   "How do you learn new words?",
+   "Who is your partner for the project?",
+   "Who painted the classroom wall?"
+  ],
+  "d": "“What can you see from your seat?” → “I can see the tall pine trees.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s in the nurse’s room.”",
+  "c": "Where is the first aid box?",
+  "w": [
+   "What do you want to borrow?",
+   "When do we return these books?",
+   "Which floor is the music room on?"
+  ],
+  "d": "“Where is the first aid box?” → “It’s in the nurse’s room.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only Kerem, he has a cold.”",
+  "c": "Who is absent today?",
+  "w": [
+   "What’s your favourite school day?",
+   "How do you feel about the exam?",
+   "Where will the exhibition be?"
+  ],
+  "d": "“Who is absent today?” → “Only Kerem, he has a cold.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We learned how plants drink water.”",
+  "c": "What did you learn in science?",
+  "w": [
+   "Who is going to the museum with us?",
+   "Why do you like the lab?",
+   "Why is the window open?"
+  ],
+  "d": "“What did you learn in science?” → “We learned how plants drink water.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Show your library card to the librarian.”",
+  "c": "How can I borrow a book?",
+  "w": [
+   "What do you do after dinner?",
+   "What is this word in Turkish?",
+   "What are these numbers for?"
+  ],
+  "d": "“How can I borrow a book?” → “Show your library card to the librarian.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In two weeks, on the twentieth.”",
+  "c": "When do we return these books?",
+  "w": [
+   "What can you see from your seat?",
+   "What’s your favourite school day?",
+   "Where did you put your homework?"
+  ],
+  "d": "“When do we return these books?” → “In two weeks, on the twentieth.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s about saving water.”",
+  "c": "What is your project about?",
+  "w": [
+   "Which story did the teacher tell?",
+   "Where do we line up?",
+   "Why do you like the lab?"
+  ],
+  "d": "“What is your project about?” → “It’s about saving water.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’m doing it with Gamze.”",
+  "c": "Who is your partner for the project?",
+  "w": [
+   "What are you good at?",
+   "Where did you find the key?",
+   "How do you learn new words?"
+  ],
+  "d": "“Who is your partner for the project?” → “I’m doing it with Gamze.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“About five minutes for each group.”",
+  "c": "How long is our presentation?",
+  "w": [
+   "What should we do first?",
+   "Do you have breakfast before school?",
+   "What do you do after dinner?"
+  ],
+  "d": "“How long is our presentation?” → “About five minutes for each group.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“First, let’s choose a topic.”",
+  "c": "What should we do first?",
+  "w": [
+   "Who is absent today?",
+   "Why did the lesson stop?",
+   "Where is the atlas?"
+  ],
+  "d": "“What should we do first?” → “First, let’s choose a topic.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the sink at the back.”",
+  "c": "Where can I wash these brushes?",
+  "w": [
+   "What does this sign mean?",
+   "What did you bring for the fair?",
+   "Why do you wear goggles?"
+  ],
+  "d": "“Where can I wash these brushes?” → “In the sink at the back.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They show our seat numbers.”",
+  "c": "What are these numbers for?",
+  "w": [
+   "How do you keep your desk tidy?",
+   "Who is absent today?",
+   "How many pages did you read?"
+  ],
+  "d": "“What are these numbers for?” → “They show our seat numbers.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I enjoy using the microscope.”",
+  "c": "Why do you like the lab?",
+  "w": [
+   "Who painted the classroom wall?",
+   "Where do you play table tennis?",
+   "What did you bring for the fair?"
+  ],
+  "d": "“Why do you like the lab?” → “I enjoy using the microscope.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I can play the recorder.”",
+  "c": "Which instrument can you play?",
+  "w": [
+   "What did you learn in science?",
+   "Where can I wash these brushes?",
+   "Where do you play table tennis?"
+  ],
+  "d": "“Which instrument can you play?” → “I can play the recorder.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A cheerful song about spring.”",
+  "c": "What song are we practising?",
+  "w": [
+   "How was the school concert?",
+   "When do you feed the class fish?",
+   "Which floor is the music room on?"
+  ],
+  "d": "“What song are we practising?” → “A cheerful song about spring.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the hall on the ground floor.”",
+  "c": "Where do you play table tennis?",
+  "w": [
+   "How is your new classroom?",
+   "When do you feed the class fish?",
+   "Who cleans the board today?"
+  ],
+  "d": "“Where do you play table tennis?” → “In the hall on the ground floor.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Poyraz ran the fastest.”",
+  "c": "Who won the race?",
+  "w": [
+   "Where do we line up?",
+   "What do you want to borrow?",
+   "Where did you put your homework?"
+  ],
+  "d": "“Who won the race?” → “Poyraz ran the fastest.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We call ourselves the Blue Stars.”",
+  "c": "What is your team’s name?",
+  "w": [
+   "Why did the lesson stop?",
+   "Which story did the teacher tell?",
+   "When do we return these books?"
+  ],
+  "d": "“What is your team’s name?” → “We call ourselves the Blue Stars.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I feel a bit worried about it.”",
+  "c": "How do you feel about the exam?",
+  "w": [
+   "What do you need for maths?",
+   "Is your school far from home?",
+   "What is inside that envelope?"
+  ],
+  "d": "“How do you feel about the exam?” → “I feel a bit worried about it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I visited my grandparents’ village.”",
+  "c": "What did you do at the weekend?",
+  "w": [
+   "How many pages did you read?",
+   "Who reads the announcements?",
+   "Who is going to the museum with us?"
+  ],
+  "d": "“What did you do at the weekend?” → “I visited my grandparents’ village.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No, it’s only two streets away.”",
+  "c": "Is your school far from home?",
+  "w": [
+   "What are these numbers for?",
+   "What should we do first?",
+   "What are you drawing?"
+  ],
+  "d": "“Is your school far from home?” → “No, it’s only two streets away.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I stuck it on my fridge.”",
+  "c": "Where is your timetable?",
+  "w": [
+   "What should we do first?",
+   "When does the art lesson finish?",
+   "When is the next parents’ meeting?"
+  ],
+  "d": "“Where is your timetable?” → “I stuck it on my fridge.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Lessons end and we go home.”",
+  "c": "What happens at three o’clock?",
+  "w": [
+   "Which story did the teacher tell?",
+   "When does the art lesson finish?",
+   "What’s your favourite school day?"
+  ],
+  "d": "“What happens at three o’clock?” → “Lessons end and we go home.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The headmaster reads them.”",
+  "c": "Who reads the announcements?",
+  "w": [
+   "How often do you visit the library?",
+   "When is the next parents’ meeting?",
+   "What is your team’s name?"
+  ],
+  "d": "“Who reads the announcements?” → “The headmaster reads them.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We put it in the recycling box.”",
+  "c": "What do you do with old paper?",
+  "w": [
+   "Is your school far from home?",
+   "How often do you visit the library?",
+   "Why is the window open?"
+  ],
+  "d": "“What do you do with old paper?” → “We put it in the recycling box.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s on the third floor.”",
+  "c": "Which floor is the music room on?",
+  "w": [
+   "Where is your timetable?",
+   "What song are we practising?",
+   "Who painted the classroom wall?"
+  ],
+  "d": "“Which floor is the music room on?” → “It’s on the third floor.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Turn off the lights when we leave.”",
+  "c": "How can we save electricity?",
+  "w": [
+   "What do you like about Fridays?",
+   "Why do you like the lab?",
+   "Which is your desk?"
+  ],
+  "d": "“How can we save electricity?” → “Turn off the lights when we leave.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Wednesday, because we have PE.”",
+  "c": "What’s your favourite school day?",
+  "w": [
+   "Who painted the classroom wall?",
+   "Which subject do you find hard?",
+   "Where are the spare chairs?"
+  ],
+  "d": "“What’s your favourite school day?” → “Wednesday, because we have PE.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Too many programs are running.”",
+  "c": "Why is the computer slow?",
+  "w": [
+   "What song are we practising?",
+   "Where are the spare chairs?",
+   "What do you want to borrow?"
+  ],
+  "d": "“Why is the computer slow?” → “Too many programs are running.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A dictionary, just for this lesson.”",
+  "c": "What do you want to borrow?",
+  "w": [
+   "How do you feel about the exam?",
+   "Why do you wear goggles?",
+   "Which subject do you find hard?"
+  ],
+  "d": "“What do you want to borrow?” → “A dictionary, just for this lesson.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They are stacked in the corner.”",
+  "c": "Where are the spare chairs?",
+  "w": [
+   "Who is that man at the door?",
+   "What did you learn in science?",
+   "How many pages did you read?"
+  ],
+  "d": "“Where are the spare chairs?” → “They are stacked in the corner.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The audience clapped for a long time.”",
+  "c": "How was the school concert?",
+  "w": [
+   "Where are the spare chairs?",
+   "Who is your partner for the project?",
+   "What did you learn in science?"
+  ],
+  "d": "“How was the school concert?” → “The audience clapped for a long time.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Two teachers and the whole class.”",
+  "c": "Who is going to the museum with us?",
+  "w": [
+   "Where are the spare chairs?",
+   "What is your project about?",
+   "What happens at three o’clock?"
+  ],
+  "d": "“Who is going to the museum with us?” → “Two teachers and the whole class.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I brought some home-made cookies.”",
+  "c": "What did you bring for the fair?",
+  "w": [
+   "Why do you like the lab?",
+   "Who is your partner for the project?",
+   "Why is the computer slow?"
+  ],
+  "d": "“What did you bring for the fair?” → “I brought some home-made cookies.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s early next month.”",
+  "c": "When is the next parents’ meeting?",
+  "w": [
+   "Where is the atlas?",
+   "Where are the spare chairs?",
+   "Who reads the announcements?"
+  ],
+  "d": "“When is the next parents’ meeting?” → “It’s early next month.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It means we must not run here.”",
+  "c": "What does this sign mean?",
+  "w": [
+   "Do you have breakfast before school?",
+   "Where is the atlas?",
+   "Where is your timetable?"
+  ],
+  "d": "“What does this sign mean?” → “It means we must not run here.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In a hard case in my bag.”",
+  "c": "Where do you keep your glasses?",
+  "w": [
+   "When does the art lesson finish?",
+   "What is your team’s name?",
+   "How was the school concert?"
+  ],
+  "d": "“Where do you keep your glasses?” → “In a hard case in my bag.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’m good at solving riddles.”",
+  "c": "What are you good at?",
+  "w": [
+   "Why is the window open?",
+   "Where can I wash these brushes?",
+   "Is your school far from home?"
+  ],
+  "d": "“What are you good at?” → “I’m good at solving riddles.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I write them on small cards.”",
+  "c": "How do you learn new words?",
+  "w": [
+   "What happens at three o’clock?",
+   "What time do you wake up?",
+   "Where will the exhibition be?"
+  ],
+  "d": "“How do you learn new words?” → “I write them on small cards.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The fire drill bell started.”",
+  "c": "Why did the lesson stop?",
+  "w": [
+   "What does this sign mean?",
+   "Which story did the teacher tell?",
+   "Whose jacket is on the floor?"
+  ],
+  "d": "“Why did the lesson stop?” → “The fire drill bell started.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“An invitation to the school play.”",
+  "c": "What is inside that envelope?",
+  "w": [
+   "Who drew the funny picture?",
+   "How many boys are in your group?",
+   "Which instrument can you play?"
+  ],
+  "d": "“What is inside that envelope?” → “An invitation to the school play.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Our desk mate Rüzgar drew it.”",
+  "c": "Who drew the funny picture?",
+  "w": [
+   "What is in the big cupboard?",
+   "What are you drawing?",
+   "What do you do after dinner?"
+  ],
+  "d": "“Who drew the funny picture?” → “Our desk mate Rüzgar drew it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Under the mat by the entrance.”",
+  "c": "Where did you find the key?",
+  "w": [
+   "How long is our presentation?",
+   "What time do you wake up?",
+   "How is your new classroom?"
+  ],
+  "d": "“Where did you find the key?” → “Under the mat by the entrance.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Quite light, I have only two books.”",
+  "c": "How heavy is your bag today?",
+  "w": [
+   "What do you do with old paper?",
+   "Who is absent today?",
+   "Who helps you with English?"
+  ],
+  "d": "“How heavy is your bag today?” → “Quite light, I have only two books.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I check my bag for the next day.”",
+  "c": "What do you do after dinner?",
+  "w": [
+   "Who cleans the board today?",
+   "Where do you hang your coat?",
+   "How many pages did you read?"
+  ],
+  "d": "“What do you do after dinner?” → “I check my bag for the next day.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The one about a clever fox.”",
+  "c": "Which story did the teacher tell?",
+  "w": [
+   "Who reads the announcements?",
+   "What is this word in Turkish?",
+   "What is your project about?"
+  ],
+  "d": "“Which story did the teacher tell?” → “The one about a clever fox.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the main corridor upstairs.”",
+  "c": "Where will the exhibition be?",
+  "w": [
+   "What should we do first?",
+   "Who painted the classroom wall?",
+   "What do you write with?"
+  ],
+  "d": "“Where will the exhibition be?” → “In the main corridor upstairs.”",
+  "g": "rev"
+ }
+]

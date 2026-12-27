@@ -1,0 +1,1222 @@
+[
+ {
+  "q": "On Tuesdays our first lesson is science. We go to the lab and watch small leaves under a microscope. It is my favourite hour of the week.\n\nWhat do they look at?",
+  "c": "Small leaves",
+  "w": [
+   "Old coins",
+   "Football photos",
+   "Story books"
+  ],
+  "d": "Doğru cevap: Small leaves"
+ },
+ {
+  "q": "On Tuesdays our first lesson is science. We go to the lab and watch small leaves under a microscope. It is my favourite hour of the week.\n\nWhere do they go?",
+  "c": "To the lab",
+  "w": [
+   "To the canteen",
+   "To the garden gate",
+   "To the gym"
+  ],
+  "d": "Doğru cevap: To the lab"
+ },
+ {
+  "q": "On Tuesdays our first lesson is science. We go to the lab and watch small leaves under a microscope. It is my favourite hour of the week.\n\nWhen is this lesson?",
+  "c": "On Tuesdays",
+  "w": [
+   "On Fridays",
+   "At the weekend",
+   "Every night"
+  ],
+  "d": "Doğru cevap: On Tuesdays"
+ },
+ {
+  "q": "Emre’s alarm rings at seven. He has breakfast at half past seven and leaves home at eight. Today he is late because he cannot find his timetable.\n\nWhy is Emre late today?",
+  "c": "He cannot find his timetable.",
+  "w": [
+   "His alarm is in the lab.",
+   "He has no breakfast table.",
+   "The bus is a new colour."
+  ],
+  "d": "Doğru cevap: He cannot find his timetable."
+ },
+ {
+  "q": "Emre’s alarm rings at seven. He has breakfast at half past seven and leaves home at eight. Today he is late because he cannot find his timetable.\n\nWhen does he usually leave home?",
+  "c": "At eight",
+  "w": [
+   "At seven",
+   "At nine",
+   "At noon"
+  ],
+  "d": "Doğru cevap: At eight"
+ },
+ {
+  "q": "Emre’s alarm rings at seven. He has breakfast at half past seven and leaves home at eight. Today he is late because he cannot find his timetable.\n\nWhat does he do at half past seven?",
+  "c": "He has breakfast.",
+  "w": [
+   "He goes to bed.",
+   "He does PE.",
+   "He rings the bell."
+  ],
+  "d": "Doğru cevap: He has breakfast."
+ },
+ {
+  "q": "There are twenty-four desks in our classroom, but only twenty-three students. The empty desk is next to the window. A new girl will sit there next week.\n\nHow many students are there now?",
+  "c": "Twenty-three",
+  "w": [
+   "Twenty-four",
+   "Twenty-five",
+   "Twelve"
+  ],
+  "d": "Doğru cevap: Twenty-three"
+ },
+ {
+  "q": "There are twenty-four desks in our classroom, but only twenty-three students. The empty desk is next to the window. A new girl will sit there next week.\n\nWhere is the empty desk?",
+  "c": "Next to the window",
+  "w": [
+   "Behind the door",
+   "Under the board",
+   "In the corridor"
+  ],
+  "d": "Doğru cevap: Next to the window"
+ },
+ {
+  "q": "There are twenty-four desks in our classroom, but only twenty-three students. The empty desk is next to the window. A new girl will sit there next week.\n\nWho will sit there?",
+  "c": "A new girl",
+  "w": [
+   "The headmaster",
+   "A parent",
+   "The art teacher"
+  ],
+  "d": "Doğru cevap: A new girl"
+ },
+ {
+  "q": "Gamze is this week’s monitor. Before each lesson she cleans the board and opens a window. After school she turns off the lights.\n\nWhat is Gamze this week?",
+  "c": "The monitor",
+  "w": [
+   "The nurse",
+   "The cook",
+   "The librarian"
+  ],
+  "d": "Doğru cevap: The monitor"
+ },
+ {
+  "q": "Gamze is this week’s monitor. Before each lesson she cleans the board and opens a window. After school she turns off the lights.\n\nWhat does she do before lessons?",
+  "c": "She cleans the board.",
+  "w": [
+   "She waters trees.",
+   "She makes lunch.",
+   "She sells pencils."
+  ],
+  "d": "Doğru cevap: She cleans the board."
+ },
+ {
+  "q": "Gamze is this week’s monitor. Before each lesson she cleans the board and opens a window. After school she turns off the lights.\n\nWhen does she turn off the lights?",
+  "c": "After school",
+  "w": [
+   "Before breakfast",
+   "During the exam",
+   "At midnight"
+  ],
+  "d": "Doğru cevap: After school"
+ },
+ {
+  "q": "Our timetable is colourful. Maths is blue, English is red and music is yellow. I can find my lessons quickly this way.\n\nWhich colour is English?",
+  "c": "Red",
+  "w": [
+   "Blue",
+   "Yellow",
+   "Green"
+  ],
+  "d": "Doğru cevap: Red"
+ },
+ {
+  "q": "Our timetable is colourful. Maths is blue, English is red and music is yellow. I can find my lessons quickly this way.\n\nWhy do the colours help?",
+  "c": "Lessons are easy to find.",
+  "w": [
+   "Lessons become shorter.",
+   "Books become lighter.",
+   "Exams disappear."
+  ],
+  "d": "Doğru cevap: Lessons are easy to find."
+ },
+ {
+  "q": "Our timetable is colourful. Maths is blue, English is red and music is yellow. I can find my lessons quickly this way.\n\nWhich subject is yellow?",
+  "c": "Music",
+  "w": [
+   "Maths",
+   "English",
+   "Science"
+  ],
+  "d": "Doğru cevap: Music"
+ },
+ {
+  "q": "Onur wants to draw a perfect circle, but he forgot his compass. His desk mate Ada lends him hers. He says thank you and finishes his work.\n\nWhat did Onur forget?",
+  "c": "His compass",
+  "w": [
+   "His ruler",
+   "His glue",
+   "His dictionary"
+  ],
+  "d": "Doğru cevap: His compass"
+ },
+ {
+  "q": "Onur wants to draw a perfect circle, but he forgot his compass. His desk mate Ada lends him hers. He says thank you and finishes his work.\n\nWho helps him?",
+  "c": "His desk mate",
+  "w": [
+   "His uncle",
+   "The bus driver",
+   "His maths book"
+  ],
+  "d": "Doğru cevap: His desk mate"
+ },
+ {
+  "q": "Onur wants to draw a perfect circle, but he forgot his compass. His desk mate Ada lends him hers. He says thank you and finishes his work.\n\nWhat shape does he draw?",
+  "c": "A circle",
+  "w": [
+   "A square",
+   "A triangle",
+   "A star"
+  ],
+  "d": "Doğru cevap: A circle"
+ },
+ {
+  "q": "We have a short quiz every Friday. Lale does not like surprises, so she reads her notes for twenty minutes on Thursday evenings.\n\nWhen is the quiz?",
+  "c": "Every Friday",
+  "w": [
+   "Every Monday",
+   "Once a year",
+   "On Sunday night"
+  ],
+  "d": "Doğru cevap: Every Friday"
+ },
+ {
+  "q": "We have a short quiz every Friday. Lale does not like surprises, so she reads her notes for twenty minutes on Thursday evenings.\n\nHow long does Lale study?",
+  "c": "Twenty minutes",
+  "w": [
+   "Two hours",
+   "Five minutes",
+   "All night"
+  ],
+  "d": "Doğru cevap: Twenty minutes"
+ },
+ {
+  "q": "We have a short quiz every Friday. Lale does not like surprises, so she reads her notes for twenty minutes on Thursday evenings.\n\nWhat does she read?",
+  "c": "Her notes",
+  "w": [
+   "A newspaper",
+   "A menu",
+   "Comic books"
+  ],
+  "d": "Doğru cevap: Her notes"
+ },
+ {
+  "q": "The projector in Room 5 is broken. So Mrs Aksu draws pictures on the board, and we guess the words. The lesson is still fun.\n\nWhat is broken?",
+  "c": "The projector",
+  "w": [
+   "The clock",
+   "The window",
+   "The chair"
+  ],
+  "d": "Doğru cevap: The projector"
+ },
+ {
+  "q": "The projector in Room 5 is broken. So Mrs Aksu draws pictures on the board, and we guess the words. The lesson is still fun.\n\nWhat does the teacher do instead?",
+  "c": "She draws on the board.",
+  "w": [
+   "She cancels school.",
+   "She plays football.",
+   "She goes home."
+  ],
+  "d": "Doğru cevap: She draws on the board."
+ },
+ {
+  "q": "The projector in Room 5 is broken. So Mrs Aksu draws pictures on the board, and we guess the words. The lesson is still fun.\n\nHow is the lesson?",
+  "c": "Fun",
+  "w": [
+   "Boring",
+   "Very short",
+   "Noisy and sad"
+  ],
+  "d": "Doğru cevap: Fun"
+ },
+ {
+  "q": "Bora is a tidy boy. He puts his books on the left, his pencil case on the right and his water bottle in his bag.\n\nWhere are his books?",
+  "c": "On the left",
+  "w": [
+   "On the right",
+   "In his bag",
+   "Under the desk"
+  ],
+  "d": "Doğru cevap: On the left"
+ },
+ {
+  "q": "Bora is a tidy boy. He puts his books on the left, his pencil case on the right and his water bottle in his bag.\n\nWhat is in his bag?",
+  "c": "His water bottle",
+  "w": [
+   "His pencil case",
+   "His books",
+   "His shoes"
+  ],
+  "d": "Doğru cevap: His water bottle"
+ },
+ {
+  "q": "Bora is a tidy boy. He puts his books on the left, his pencil case on the right and his water bottle in his bag.\n\nWhat kind of boy is Bora?",
+  "c": "Tidy",
+  "w": [
+   "Messy",
+   "Lazy",
+   "Angry"
+  ],
+  "d": "Doğru cevap: Tidy"
+ },
+ {
+  "q": "School finishes at three, but on Wednesdays Irmak stays until four. She helps younger pupils with their reading in the library.\n\nUntil when does Irmak stay on Wednesdays?",
+  "c": "Until four",
+  "w": [
+   "Until three",
+   "Until noon",
+   "Until seven"
+  ],
+  "d": "Doğru cevap: Until four"
+ },
+ {
+  "q": "School finishes at three, but on Wednesdays Irmak stays until four. She helps younger pupils with their reading in the library.\n\nWho does she help?",
+  "c": "Younger pupils",
+  "w": [
+   "Her grandparents",
+   "The teachers",
+   "The drivers"
+  ],
+  "d": "Doğru cevap: Younger pupils"
+ },
+ {
+  "q": "School finishes at three, but on Wednesdays Irmak stays until four. She helps younger pupils with their reading in the library.\n\nWhat does she help with?",
+  "c": "Reading",
+  "w": [
+   "Swimming",
+   "Cooking",
+   "Painting walls"
+  ],
+  "d": "Doğru cevap: Reading"
+ },
+ {
+  "q": "Sinan’s favourite subject is maths because he likes puzzles. His sister prefers social studies. She loves learning about old cities.\n\nWhy does Sinan like maths?",
+  "c": "He likes puzzles.",
+  "w": [
+   "He likes old cities.",
+   "He likes singing.",
+   "It has no homework."
+  ],
+  "d": "Doğru cevap: He likes puzzles."
+ },
+ {
+  "q": "Sinan’s favourite subject is maths because he likes puzzles. His sister prefers social studies. She loves learning about old cities.\n\nWho likes social studies?",
+  "c": "His sister",
+  "w": [
+   "Sinan",
+   "His desk mate",
+   "His teacher"
+  ],
+  "d": "Doğru cevap: His sister"
+ },
+ {
+  "q": "Sinan’s favourite subject is maths because he likes puzzles. His sister prefers social studies. She loves learning about old cities.\n\nWhat does she love learning about?",
+  "c": "Old cities",
+  "w": [
+   "Big numbers",
+   "Space rockets",
+   "Sea animals"
+  ],
+  "d": "Doğru cevap: Old cities"
+ },
+ {
+  "q": "We have six lessons a day. Each lesson is forty minutes. The long break is after the fourth lesson, and then we eat lunch.\n\nHow many lessons are there each day?",
+  "c": "Six",
+  "w": [
+   "Four",
+   "Forty",
+   "Eight"
+  ],
+  "d": "Doğru cevap: Six"
+ },
+ {
+  "q": "We have six lessons a day. Each lesson is forty minutes. The long break is after the fourth lesson, and then we eat lunch.\n\nHow long is a lesson?",
+  "c": "Forty minutes",
+  "w": [
+   "One hour",
+   "Fifteen minutes",
+   "Six minutes"
+  ],
+  "d": "Doğru cevap: Forty minutes"
+ },
+ {
+  "q": "We have six lessons a day. Each lesson is forty minutes. The long break is after the fourth lesson, and then we eat lunch.\n\nWhen is the long break?",
+  "c": "After the fourth lesson",
+  "w": [
+   "Before the first lesson",
+   "After school",
+   "Before breakfast"
+  ],
+  "d": "Doğru cevap: After the fourth lesson"
+ },
+ {
+  "q": "Every morning Nehir checks the noticeboard. Today there is a message: the music lesson is in the garden, not in the music room.\n\nWhere is the music lesson today?",
+  "c": "In the garden",
+  "w": [
+   "In the music room",
+   "In the lab",
+   "In the hall"
+  ],
+  "d": "Doğru cevap: In the garden"
+ },
+ {
+  "q": "Every morning Nehir checks the noticeboard. Today there is a message: the music lesson is in the garden, not in the music room.\n\nHow does Nehir learn this?",
+  "c": "From the noticeboard",
+  "w": [
+   "From the radio",
+   "From a letter at home",
+   "From the bus driver"
+  ],
+  "d": "Doğru cevap: From the noticeboard"
+ },
+ {
+  "q": "Tuna has a new school bag, but it is very heavy. His father says, “Look at your timetable and take only today’s books.”\n\nWhat is Tuna’s problem?",
+  "c": "His bag is heavy.",
+  "w": [
+   "His bag is too small.",
+   "His timetable is lost.",
+   "His books are wet."
+  ],
+  "d": "Doğru cevap: His bag is heavy."
+ },
+ {
+  "q": "Tuna has a new school bag, but it is very heavy. His father says, “Look at your timetable and take only today’s books.”\n\nWhat is his father’s advice?",
+  "c": "Take only today’s books.",
+  "w": [
+   "Buy a bigger desk.",
+   "Carry two bags.",
+   "Leave the bag outside."
+  ],
+  "d": "Doğru cevap: Take only today’s books."
+ },
+ {
+  "q": "In our art class we do not throw away old boxes. We turn them into robots, houses and cars.\n\nWhat do they use in art class?",
+  "c": "Old boxes",
+  "w": [
+   "New computers",
+   "Fresh vegetables",
+   "Glass windows"
+  ],
+  "d": "Doğru cevap: Old boxes"
+ },
+ {
+  "q": "In our art class we do not throw away old boxes. We turn them into robots, houses and cars.\n\nWhy is this good?",
+  "c": "The boxes are used again.",
+  "w": [
+   "The lessons get shorter.",
+   "Nobody needs glue.",
+   "The robots can cook."
+  ],
+  "d": "Doğru cevap: The boxes are used again."
+ },
+ {
+  "q": "Ms Lee writes five new words on the board every Monday. By Friday her students can use them all in sentences.\n\nHow many new words are there each Monday?",
+  "c": "Five",
+  "w": [
+   "Fifteen",
+   "Fifty",
+   "Four"
+  ],
+  "d": "Doğru cevap: Five"
+ },
+ {
+  "q": "Ms Lee writes five new words on the board every Monday. By Friday her students can use them all in sentences.\n\nWhat can students do by Friday?",
+  "c": "Use the words in sentences",
+  "w": [
+   "Build a new board",
+   "Teach the headmaster",
+   "Forget the words"
+  ],
+  "d": "Doğru cevap: Use the words in sentences"
+ },
+ {
+  "q": "Ege sits near the radiator. In winter he loves his place, but on hot days in June he asks to move next to the window.\n\nWhen does Ege like his place?",
+  "c": "In winter",
+  "w": [
+   "In June",
+   "At the weekend",
+   "On hot days"
+  ],
+  "d": "Doğru cevap: In winter"
+ },
+ {
+  "q": "Ege sits near the radiator. In winter he loves his place, but on hot days in June he asks to move next to the window.\n\nWhy does he move in June?",
+  "c": "It is too hot there.",
+  "w": [
+   "The window is broken.",
+   "He cannot write there.",
+   "His friend leaves school."
+  ],
+  "d": "Doğru cevap: It is too hot there."
+ },
+ {
+  "q": "The bell rang, but Ada was still reading. Her story was so exciting that she did not hear it. Her desk mate tapped her arm.\n\nWhy didn’t Ada hear the bell?",
+  "c": "Her story was very exciting.",
+  "w": [
+   "She was at home.",
+   "The bell was silent.",
+   "She was singing loudly."
+  ],
+  "d": "Doğru cevap: Her story was very exciting."
+ },
+ {
+  "q": "The bell rang, but Ada was still reading. Her story was so exciting that she did not hear it. Her desk mate tapped her arm.\n\nWho got her attention?",
+  "c": "Her desk mate",
+  "w": [
+   "The cleaner",
+   "Her mother",
+   "A visitor"
+  ],
+  "d": "Doğru cevap: Her desk mate"
+ },
+ {
+  "q": "Arda wants to be on time, so he packs his bag at night. In the morning he only needs to wash, eat and put on his shoes.\n\nWhen does Arda pack his bag?",
+  "c": "At night",
+  "w": [
+   "In the morning",
+   "After school",
+   "At lunch"
+  ],
+  "d": "Doğru cevap: At night"
+ },
+ {
+  "q": "Arda wants to be on time, so he packs his bag at night. In the morning he only needs to wash, eat and put on his shoes.\n\nWhy does he do this?",
+  "c": "To be on time",
+  "w": [
+   "To sleep at school",
+   "To skip breakfast",
+   "To buy new shoes"
+  ],
+  "d": "Doğru cevap: To be on time"
+ },
+ {
+  "q": "Our class has a small plant called Lucky. Each day a different student gives it water. During the holiday our teacher takes it home.\n\nWhat is Lucky?",
+  "c": "A plant",
+  "w": [
+   "A fish",
+   "A cat",
+   "A robot"
+  ],
+  "d": "Doğru cevap: A plant"
+ },
+ {
+  "q": "Our class has a small plant called Lucky. Each day a different student gives it water. During the holiday our teacher takes it home.\n\nWho looks after it in the holiday?",
+  "c": "The teacher",
+  "w": [
+   "The headmaster",
+   "A different class",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: The teacher"
+ },
+ {
+  "q": "Mert cannot read the small letters on the board. His mother takes him to a doctor, and now he has new blue glasses.\n\nWhat was Mert’s problem?",
+  "c": "He couldn’t read small letters.",
+  "w": [
+   "He lost his blue bag.",
+   "He couldn’t hear the bell.",
+   "He had no notebook."
+  ],
+  "d": "Doğru cevap: He couldn’t read small letters."
+ },
+ {
+  "q": "Mert cannot read the small letters on the board. His mother takes him to a doctor, and now he has new blue glasses.\n\nWhat does he have now?",
+  "c": "New glasses",
+  "w": [
+   "A bigger board",
+   "A new doctor’s coat",
+   "Blue shoes"
+  ],
+  "d": "Doğru cevap: New glasses"
+ },
+ {
+  "q": "On Friday afternoons we have free reading time. No one talks. Some pupils read comics and others read about animals or space.\n\nWhen is free reading time?",
+  "c": "On Friday afternoons",
+  "w": [
+   "Every morning",
+   "On Sundays",
+   "Before the first lesson"
+  ],
+  "d": "Doğru cevap: On Friday afternoons"
+ },
+ {
+  "q": "On Friday afternoons we have free reading time. No one talks. Some pupils read comics and others read about animals or space.\n\nWhat is the classroom like then?",
+  "c": "Quiet",
+  "w": [
+   "Noisy",
+   "Empty",
+   "Dark"
+  ],
+  "d": "Doğru cevap: Quiet"
+ },
+ {
+  "q": "Sude and Efe made a poster about saving energy. Sude drew the pictures and Efe wrote the sentences. They put it beside the light switch.\n\nWhat is the poster about?",
+  "c": "Saving energy",
+  "w": [
+   "Healthy food",
+   "School clubs",
+   "Wild animals"
+  ],
+  "d": "Doğru cevap: Saving energy"
+ },
+ {
+  "q": "Sude and Efe made a poster about saving energy. Sude drew the pictures and Efe wrote the sentences. They put it beside the light switch.\n\nWho wrote the sentences?",
+  "c": "Efe",
+  "w": [
+   "Sude",
+   "The teacher",
+   "A parent"
+  ],
+  "d": "Doğru cevap: Efe"
+ },
+ {
+  "q": "The new student, Hana, does not speak much Turkish. We show her the pictures on our timetable so she knows the next lesson.\n\nWhy do they show her pictures?",
+  "c": "So she understands the next lesson.",
+  "w": [
+   "So she can paint them.",
+   "Because the board is broken.",
+   "Because she is a teacher."
+  ],
+  "d": "Doğru cevap: So she understands the next lesson."
+ },
+ {
+  "q": "The new student, Hana, does not speak much Turkish. We show her the pictures on our timetable so she knows the next lesson.\n\nWho is Hana?",
+  "c": "A new student",
+  "w": [
+   "A cleaner",
+   "A librarian",
+   "A visitor’s mother"
+  ],
+  "d": "Doğru cevap: A new student"
+ },
+ {
+  "q": "Before the science experiment we read the rules. We tie long hair, wear goggles and never taste anything on the table.\n\nWhat must they wear?",
+  "c": "Goggles",
+  "w": [
+   "Swimming caps",
+   "Gloves for skiing",
+   "Party hats"
+  ],
+  "d": "Doğru cevap: Goggles"
+ },
+ {
+  "q": "Before the science experiment we read the rules. We tie long hair, wear goggles and never taste anything on the table.\n\nWhat must they never do?",
+  "c": "Taste things on the table",
+  "w": [
+   "Read the rules",
+   "Tie their hair",
+   "Listen to the teacher"
+  ],
+  "d": "Doğru cevap: Taste things on the table"
+ },
+ {
+  "q": "Yaman’s desk was full of old papers. On Monday he cleared it, and under the papers he found his favourite pen.\n\nWhat did Yaman do on Monday?",
+  "c": "He cleared his desk.",
+  "w": [
+   "He bought a pen.",
+   "He painted the desk.",
+   "He wrote a newspaper."
+  ],
+  "d": "Doğru cevap: He cleared his desk."
+ },
+ {
+  "q": "Yaman’s desk was full of old papers. On Monday he cleared it, and under the papers he found his favourite pen.\n\nWhere was the pen?",
+  "c": "Under the papers",
+  "w": [
+   "In the library",
+   "On the board",
+   "In his coat"
+  ],
+  "d": "Doğru cevap: Under the papers"
+ },
+ {
+  "q": "The clock in our classroom is five minutes fast. When it shows ten o’clock, it is really five to ten.\n\nWhat is wrong with the clock?",
+  "c": "It is fast.",
+  "w": [
+   "It is broken in two.",
+   "It has no numbers.",
+   "It is too loud."
+  ],
+  "d": "Doğru cevap: It is fast."
+ },
+ {
+  "q": "The clock in our classroom is five minutes fast. When it shows ten o’clock, it is really five to ten.\n\nWhat is the real time when it shows ten?",
+  "c": "Five to ten",
+  "w": [
+   "Five past ten",
+   "Ten to five",
+   "Half past ten"
+  ],
+  "d": "Doğru cevap: Five to ten"
+ },
+ {
+  "q": "Duru keeps a small calendar on her desk. She draws a star on test days and a ball on PE days. This week has two stars and one ball.\n\nWhat does a star show?",
+  "c": "A test day",
+  "w": [
+   "A birthday",
+   "A holiday",
+   "A PE day"
+  ],
+  "d": "Doğru cevap: A test day"
+ },
+ {
+  "q": "Duru keeps a small calendar on her desk. She draws a star on test days and a ball on PE days. This week has two stars and one ball.\n\nWhere is the calendar?",
+  "c": "On her desk",
+  "w": [
+   "On the door",
+   "In the canteen",
+   "In the gym"
+  ],
+  "d": "Doğru cevap: On her desk"
+ },
+ {
+  "q": "Duru keeps a small calendar on her desk. She draws a star on test days and a ball on PE days. This week has two stars and one ball.\n\nHow many test days are there this week?",
+  "c": "Two",
+  "w": [
+   "One",
+   "Three",
+   "Five"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "Duru keeps a small calendar on her desk. She draws a star on test days and a ball on PE days. This week has two stars and one ball.\n\nHow often is PE this week?",
+  "c": "Once",
+  "w": [
+   "Twice",
+   "Three times",
+   "Never"
+  ],
+  "d": "Doğru cevap: Once"
+ },
+ {
+  "q": "The lights went out during our English lesson. Mr Can opened the curtains, and we played a word game without the projector.\n\nWhat happened in the lesson?",
+  "c": "The lights went out.",
+  "w": [
+   "A window broke.",
+   "The bell rang twice.",
+   "A dog came in."
+  ],
+  "d": "Doğru cevap: The lights went out."
+ },
+ {
+  "q": "The lights went out during our English lesson. Mr Can opened the curtains, and we played a word game without the projector.\n\nHow did they get light?",
+  "c": "He opened the curtains.",
+  "w": [
+   "He lit a big fire.",
+   "He bought a lamp.",
+   "He painted the walls."
+  ],
+  "d": "Doğru cevap: He opened the curtains."
+ },
+ {
+  "q": "The lights went out during our English lesson. Mr Can opened the curtains, and we played a word game without the projector.\n\nWhat did they play?",
+  "c": "A word game",
+  "w": [
+   "Football",
+   "A computer game",
+   "The piano"
+  ],
+  "d": "Doğru cevap: A word game"
+ },
+ {
+  "q": "The lights went out during our English lesson. Mr Can opened the curtains, and we played a word game without the projector.\n\nWhat could they not use?",
+  "c": "The projector",
+  "w": [
+   "Their voices",
+   "The chairs",
+   "Their pencils"
+  ],
+  "d": "Doğru cevap: The projector"
+ },
+ {
+  "q": "Alp always loses his erasers. His grandmother tied one to his pencil case with a piece of string. Now it cannot go far.\n\nWhat does Alp often lose?",
+  "c": "His erasers",
+  "w": [
+   "His shoes",
+   "His glasses",
+   "His timetable"
+  ],
+  "d": "Doğru cevap: His erasers"
+ },
+ {
+  "q": "Alp always loses his erasers. His grandmother tied one to his pencil case with a piece of string. Now it cannot go far.\n\nWho solved the problem?",
+  "c": "His grandmother",
+  "w": [
+   "His desk mate",
+   "His teacher",
+   "His brother"
+  ],
+  "d": "Doğru cevap: His grandmother"
+ },
+ {
+  "q": "Alp always loses his erasers. His grandmother tied one to his pencil case with a piece of string. Now it cannot go far.\n\nWhat did she use?",
+  "c": "A piece of string",
+  "w": [
+   "A lot of glue",
+   "A metal box",
+   "A new bag"
+  ],
+  "d": "Doğru cevap: A piece of string"
+ },
+ {
+  "q": "Alp always loses his erasers. His grandmother tied one to his pencil case with a piece of string. Now it cannot go far.\n\nWhere is the eraser now?",
+  "c": "Tied to his pencil case",
+  "w": [
+   "Under the board",
+   "In the nurse’s room",
+   "In her kitchen"
+  ],
+  "d": "Doğru cevap: Tied to his pencil case"
+ },
+ {
+  "q": "Our maths teacher brought a big pizza made of paper. She cut it into four pieces to teach us quarters. Then we were very hungry!\n\nWhat was the pizza made of?",
+  "c": "Paper",
+  "w": [
+   "Cheese",
+   "Wood",
+   "Chocolate"
+  ],
+  "d": "Doğru cevap: Paper"
+ },
+ {
+  "q": "Our maths teacher brought a big pizza made of paper. She cut it into four pieces to teach us quarters. Then we were very hungry!\n\nHow many pieces were there?",
+  "c": "Four",
+  "w": [
+   "Two",
+   "Eight",
+   "Ten"
+  ],
+  "d": "Doğru cevap: Four"
+ },
+ {
+  "q": "Our maths teacher brought a big pizza made of paper. She cut it into four pieces to teach us quarters. Then we were very hungry!\n\nWhat did the class learn about?",
+  "c": "Quarters",
+  "w": [
+   "Planets",
+   "Verbs",
+   "Colours of flags"
+  ],
+  "d": "Doğru cevap: Quarters"
+ },
+ {
+  "q": "Our maths teacher brought a big pizza made of paper. She cut it into four pieces to teach us quarters. Then we were very hungry!\n\nHow did they feel afterwards?",
+  "c": "Hungry",
+  "w": [
+   "Angry",
+   "Sleepy",
+   "Frightened"
+  ],
+  "d": "Doğru cevap: Hungry"
+ },
+ {
+  "q": "Pelin wants to read more. She reads ten pages before dinner each day. After one week she has finished seventy pages.\n\nHow many pages does she read daily?",
+  "c": "Ten",
+  "w": [
+   "Seven",
+   "Seventy",
+   "Seventeen"
+  ],
+  "d": "Doğru cevap: Ten"
+ },
+ {
+  "q": "Pelin wants to read more. She reads ten pages before dinner each day. After one week she has finished seventy pages.\n\nWhen does she read?",
+  "c": "Before dinner",
+  "w": [
+   "At midnight",
+   "During maths",
+   "After breakfast"
+  ],
+  "d": "Doğru cevap: Before dinner"
+ },
+ {
+  "q": "Pelin wants to read more. She reads ten pages before dinner each day. After one week she has finished seventy pages.\n\nHow many pages are done after a week?",
+  "c": "Seventy",
+  "w": [
+   "Ten",
+   "Fourteen",
+   "One hundred"
+  ],
+  "d": "Doğru cevap: Seventy"
+ },
+ {
+  "q": "Pelin wants to read more. She reads ten pages before dinner each day. After one week she has finished seventy pages.\n\nWhy does she do this?",
+  "c": "She wants to read more.",
+  "w": [
+   "She has to sell books.",
+   "She cannot sleep.",
+   "She dislikes dinner."
+  ],
+  "d": "Doğru cevap: She wants to read more."
+ },
+ {
+  "q": "The science club built a rain gauge from a plastic bottle. They put it in the yard and check the water level every morning.\n\nWhat did the club build?",
+  "c": "A rain gauge",
+  "w": [
+   "A bird house",
+   "A small boat",
+   "A clock tower"
+  ],
+  "d": "Doğru cevap: A rain gauge"
+ },
+ {
+  "q": "The science club built a rain gauge from a plastic bottle. They put it in the yard and check the water level every morning.\n\nWhat did they use?",
+  "c": "A plastic bottle",
+  "w": [
+   "An old shoe",
+   "A glass window",
+   "A wooden spoon"
+  ],
+  "d": "Doğru cevap: A plastic bottle"
+ },
+ {
+  "q": "The science club built a rain gauge from a plastic bottle. They put it in the yard and check the water level every morning.\n\nWhere is it now?",
+  "c": "In the yard",
+  "w": [
+   "In a locker",
+   "On the stairs",
+   "In the library"
+  ],
+  "d": "Doğru cevap: In the yard"
+ },
+ {
+  "q": "The science club built a rain gauge from a plastic bottle. They put it in the yard and check the water level every morning.\n\nWhen do they check it?",
+  "c": "Every morning",
+  "w": [
+   "Once a year",
+   "At night",
+   "On holidays only"
+  ],
+  "d": "Doğru cevap: Every morning"
+ },
+ {
+  "q": "Kuzey forgot to charge his tablet, so it switched off in class. Ada shared hers, and they finished the quiz together.\n\nWhy did the tablet switch off?",
+  "c": "It was not charged.",
+  "w": [
+   "It fell into water.",
+   "It was very old.",
+   "The teacher took it."
+  ],
+  "d": "Doğru cevap: It was not charged."
+ },
+ {
+  "q": "Kuzey forgot to charge his tablet, so it switched off in class. Ada shared hers, and they finished the quiz together.\n\nWho shared a tablet?",
+  "c": "Ada",
+  "w": [
+   "Kuzey",
+   "The monitor",
+   "A parent"
+  ],
+  "d": "Doğru cevap: Ada"
+ },
+ {
+  "q": "Kuzey forgot to charge his tablet, so it switched off in class. Ada shared hers, and they finished the quiz together.\n\nWhat did they finish?",
+  "c": "The quiz",
+  "w": [
+   "A painting",
+   "Lunch",
+   "A football match"
+  ],
+  "d": "Doğru cevap: The quiz"
+ },
+ {
+  "q": "Kuzey forgot to charge his tablet, so it switched off in class. Ada shared hers, and they finished the quiz together.\n\nWhere did this happen?",
+  "c": "In class",
+  "w": [
+   "On the bus",
+   "At a market",
+   "In the garden"
+  ],
+  "d": "Doğru cevap: In class"
+ },
+ {
+  "q": "Before the holiday each student wrote a letter to their future self. The teacher put the letters in a box. We will open it next June.\n\nWho were the letters for?",
+  "c": "Their future selves",
+  "w": [
+   "The headmaster",
+   "Their cousins",
+   "A sports star"
+  ],
+  "d": "Doğru cevap: Their future selves"
+ },
+ {
+  "q": "Before the holiday each student wrote a letter to their future self. The teacher put the letters in a box. We will open it next June.\n\nWhere are the letters?",
+  "c": "In a box",
+  "w": [
+   "On the noticeboard",
+   "In the bin",
+   "In their lockers"
+  ],
+  "d": "Doğru cevap: In a box"
+ },
+ {
+  "q": "Before the holiday each student wrote a letter to their future self. The teacher put the letters in a box. We will open it next June.\n\nWho put them there?",
+  "c": "The teacher",
+  "w": [
+   "The cleaner",
+   "A visitor",
+   "The youngest pupil"
+  ],
+  "d": "Doğru cevap: The teacher"
+ },
+ {
+  "q": "Before the holiday each student wrote a letter to their future self. The teacher put the letters in a box. We will open it next June.\n\nWhen will they open it?",
+  "c": "Next June",
+  "w": [
+   "Tomorrow",
+   "Last week",
+   "In ten minutes"
+  ],
+  "d": "Doğru cevap: Next June"
+ },
+ {
+  "q": "Our classroom was too hot in May. We closed the blinds, opened both doors and drank plenty of water.\n\nWhat was the problem?",
+  "c": "The room was hot.",
+  "w": [
+   "The room was flooded.",
+   "The desks were missing.",
+   "The bell was silent."
+  ],
+  "d": "Doğru cevap: The room was hot."
+ },
+ {
+  "q": "Our classroom was too hot in May. We closed the blinds, opened both doors and drank plenty of water.\n\nWhat did they close?",
+  "c": "The blinds",
+  "w": [
+   "The doors",
+   "Their books’ pages",
+   "The school gate"
+  ],
+  "d": "Doğru cevap: The blinds"
+ },
+ {
+  "q": "Our classroom was too hot in May. We closed the blinds, opened both doors and drank plenty of water.\n\nHow many doors did they open?",
+  "c": "Two",
+  "w": [
+   "One",
+   "Five",
+   "None"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "Our classroom was too hot in May. We closed the blinds, opened both doors and drank plenty of water.\n\nWhat did they drink?",
+  "c": "Water",
+  "w": [
+   "Hot soup",
+   "Coffee",
+   "Lemon sauce"
+  ],
+  "d": "Doğru cevap: Water"
+ },
+ {
+  "q": "Emir is good at drawing but shy about speaking. In group work he draws the pictures while Lina talks about them.\n\nWhat is Emir good at?",
+  "c": "Drawing",
+  "w": [
+   "Singing",
+   "Running",
+   "Cooking"
+  ],
+  "d": "Doğru cevap: Drawing"
+ },
+ {
+  "q": "Emir is good at drawing but shy about speaking. In group work he draws the pictures while Lina talks about them.\n\nHow does he feel about speaking?",
+  "c": "Shy",
+  "w": [
+   "Excited",
+   "Proud",
+   "Bored of it"
+  ],
+  "d": "Doğru cevap: Shy"
+ },
+ {
+  "q": "Emir is good at drawing but shy about speaking. In group work he draws the pictures while Lina talks about them.\n\nWho talks about the pictures?",
+  "c": "Lina",
+  "w": [
+   "Emir",
+   "The art teacher",
+   "His mother"
+  ],
+  "d": "Doğru cevap: Lina"
+ },
+ {
+  "q": "Emir is good at drawing but shy about speaking. In group work he draws the pictures while Lina talks about them.\n\nWhen do they work like this?",
+  "c": "In group work",
+  "w": [
+   "At the weekend",
+   "During lunch",
+   "In the holidays"
+  ],
+  "d": "Doğru cevap: In group work"
+ },
+ {
+  "q": "There is a lost and found box near the entrance. This month it has three gloves, a green hat and a single sock.\n\nWhere is the box?",
+  "c": "Near the entrance",
+  "w": [
+   "Behind the gym",
+   "In the lab",
+   "Under a tree"
+  ],
+  "d": "Doğru cevap: Near the entrance"
+ },
+ {
+  "q": "There is a lost and found box near the entrance. This month it has three gloves, a green hat and a single sock.\n\nWhat colour is the hat?",
+  "c": "Green",
+  "w": [
+   "Red",
+   "Black",
+   "Orange"
+  ],
+  "d": "Doğru cevap: Green"
+ },
+ {
+  "q": "There is a lost and found box near the entrance. This month it has three gloves, a green hat and a single sock.\n\nHow many gloves are there?",
+  "c": "Three",
+  "w": [
+   "One",
+   "Two",
+   "Six"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "There is a lost and found box near the entrance. This month it has three gloves, a green hat and a single sock.\n\nWhat is there only one of?",
+  "c": "A sock",
+  "w": [
+   "A glove of each colour",
+   "A chair",
+   "A book about hats"
+  ],
+  "d": "Doğru cevap: A sock"
+ },
+ {
+  "q": "Our timetable changed on Monday. PE moved from the first lesson to the last, so nobody sits in maths with wet hair now.\n\nWhich subject moved?",
+  "c": "PE",
+  "w": [
+   "Maths",
+   "Music",
+   "English"
+  ],
+  "d": "Doğru cevap: PE"
+ },
+ {
+  "q": "Our timetable changed on Monday. PE moved from the first lesson to the last, so nobody sits in maths with wet hair now.\n\nWhen is it now?",
+  "c": "In the last lesson",
+  "w": [
+   "In the first lesson",
+   "Before school",
+   "At lunch time"
+  ],
+  "d": "Doğru cevap: In the last lesson"
+ },
+ {
+  "q": "Our timetable changed on Monday. PE moved from the first lesson to the last, so nobody sits in maths with wet hair now.\n\nWhen did the timetable change?",
+  "c": "On Monday",
+  "w": [
+   "On Saturday",
+   "Last year",
+   "At midnight"
+  ],
+  "d": "Doğru cevap: On Monday"
+ },
+ {
+  "q": "Our timetable changed on Monday. PE moved from the first lesson to the last, so nobody sits in maths with wet hair now.\n\nWhat is no longer a problem?",
+  "c": "Wet hair in maths",
+  "w": [
+   "Noisy lunches",
+   "Heavy bags",
+   "Missing chairs"
+  ],
+  "d": "Doğru cevap: Wet hair in maths"
+ },
+ {
+  "q": "Toprak made a bookmark from an old postcard. He gave it to the librarian, and she uses it in her dictionary.\n\nWhat did Toprak make?",
+  "c": "A bookmark",
+  "w": [
+   "A kite",
+   "A pencil holder",
+   "A mask"
+  ],
+  "d": "Doğru cevap: A bookmark"
+ },
+ {
+  "q": "Toprak made a bookmark from an old postcard. He gave it to the librarian, and she uses it in her dictionary.\n\nWhat did he make it from?",
+  "c": "An old postcard",
+  "w": [
+   "A new curtain",
+   "A tin can",
+   "A leaf of gold"
+  ],
+  "d": "Doğru cevap: An old postcard"
+ },
+ {
+  "q": "Toprak made a bookmark from an old postcard. He gave it to the librarian, and she uses it in her dictionary.\n\nWho has it now?",
+  "c": "The librarian",
+  "w": [
+   "The nurse",
+   "His cousin",
+   "The driver"
+  ],
+  "d": "Doğru cevap: The librarian"
+ },
+ {
+  "q": "Toprak made a bookmark from an old postcard. He gave it to the librarian, and she uses it in her dictionary.\n\nWhere does she use it?",
+  "c": "In her dictionary",
+  "w": [
+   "In her car",
+   "In the oven",
+   "On the wall"
+  ],
+  "d": "Doğru cevap: In her dictionary"
+ },
+ {
+  "q": "Yuki’s first lesson starts at half past eight. Her bus takes twenty minutes, so she leaves home at five to eight.\n\nWhen does the first lesson start?",
+  "c": "At half past eight",
+  "w": [
+   "At eight o’clock",
+   "At nine",
+   "At five to eight"
+  ],
+  "d": "Doğru cevap: At half past eight"
+ },
+ {
+  "q": "Yuki’s first lesson starts at half past eight. Her bus takes twenty minutes, so she leaves home at five to eight.\n\nHow does she travel?",
+  "c": "By bus",
+  "w": [
+   "On a horse",
+   "By plane",
+   "By boat"
+  ],
+  "d": "Doğru cevap: By bus"
+ },
+ {
+  "q": "Yuki’s first lesson starts at half past eight. Her bus takes twenty minutes, so she leaves home at five to eight.\n\nHow long is the journey?",
+  "c": "Twenty minutes",
+  "w": [
+   "Two hours",
+   "Five minutes",
+   "Half a day"
+  ],
+  "d": "Doğru cevap: Twenty minutes"
+ },
+ {
+  "q": "Yuki’s first lesson starts at half past eight. Her bus takes twenty minutes, so she leaves home at five to eight.\n\nWhen does she leave home?",
+  "c": "At five to eight",
+  "w": [
+   "At half past nine",
+   "At noon",
+   "At quarter past eight"
+  ],
+  "d": "Doğru cevap: At five to eight"
+ }
+]

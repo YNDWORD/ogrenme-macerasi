@@ -1,1 +1,2763 @@
-
+[
+ {
+  "q": "Boşluğu doldur: ___ a globe on the teacher’s desk.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ thirty students in our class.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ an old map near the door.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ two windows behind me.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ a clock above the board.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ many books on the shelves.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ some chalk in the box.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ five computers in the lab.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ a schoolbag under the chair.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ seven days in a week.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ an English lesson after lunch.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ four posters on the wall.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ a smart board in Room 3.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ sixty minutes in an hour.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ some water in my bottle.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "Tekil ve sayılamayan adlarda “There is”, çoğullarda “There are” kullanılır.",
+  "g": "there"
+ },
+ {
+  "q": "Geniş zaman: Ece ___ her bag every evening.",
+  "c": "packs",
+  "w": [
+   "pack",
+   "packing",
+   "to pack"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: My brother ___ to school at eight.",
+  "c": "goes",
+  "w": [
+   "go",
+   "going",
+   "to go"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: The teacher ___ the board after class.",
+  "c": "cleans",
+  "w": [
+   "clean",
+   "cleaning",
+   "to clean"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: We ___ our homework after dinner.",
+  "c": "do",
+  "w": [
+   "does",
+   "doing",
+   "to do"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: Can ___ breakfast at seven.",
+  "c": "has",
+  "w": [
+   "have",
+   "hasing",
+   "to has"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: They ___ English on Mondays.",
+  "c": "study",
+  "w": [
+   "studies",
+   "studying",
+   "to study"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: The bell ___ at nine o’clock.",
+  "c": "rings",
+  "w": [
+   "ring",
+   "ringing",
+   "to ring"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: I ___ my books to class.",
+  "c": "bring",
+  "w": [
+   "brings",
+   "bringing",
+   "to bring"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: Our monitor ___ the windows.",
+  "c": "opens",
+  "w": [
+   "open",
+   "opening",
+   "to open"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: The students ___ in pairs.",
+  "c": "work",
+  "w": [
+   "works",
+   "working",
+   "to work"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: Selin ___ notes in her notebook.",
+  "c": "takes",
+  "w": [
+   "take",
+   "taking",
+   "to take"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: Ali and Efe ___ the chairs.",
+  "c": "arrange",
+  "w": [
+   "arranges",
+   "arranging",
+   "to arrange"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: My mum ___ my timetable.",
+  "c": "checks",
+  "w": [
+   "check",
+   "checking",
+   "to check"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: The librarian ___ the books.",
+  "c": "carries",
+  "w": [
+   "carry",
+   "carrying",
+   "to carry"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: You ___ your desk very well.",
+  "c": "tidy",
+  "w": [
+   "tidies",
+   "tidying",
+   "to tidy"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: Mr Kaya ___ maths.",
+  "c": "teaches",
+  "w": [
+   "teach",
+   "teaching",
+   "to teach"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: The class ___ lunch at twelve. (it)",
+  "c": "finishes",
+  "w": [
+   "finish",
+   "finishing",
+   "to finish"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: Zeynep ___ a diary at night.",
+  "c": "writes",
+  "w": [
+   "write",
+   "writing",
+   "to write"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: The cleaners ___ the floor daily.",
+  "c": "mop",
+  "w": [
+   "mops",
+   "moping",
+   "to mop"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "Geniş zaman: Kerem ___ the answers before the exam.",
+  "c": "studies",
+  "w": [
+   "study",
+   "studying",
+   "to study"
+  ],
+  "d": "He/She/It öznelerinde fiile -s/-es eklenir; I/You/We/They ile fiil yalındır.",
+  "g": "simple"
+ },
+ {
+  "q": "What time is it? 🕒 01:00",
+  "c": "It’s one o’clock.",
+  "w": [
+   "It’s half past one.",
+   "It’s two o’clock.",
+   "It’s quarter past one."
+  ],
+  "d": "It’s one o’clock.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 02:30",
+  "c": "It’s half past two.",
+  "w": [
+   "It’s two o’clock.",
+   "It’s half past three.",
+   "It’s quarter to three."
+  ],
+  "d": "It’s half past two.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 03:15",
+  "c": "It’s quarter past three.",
+  "w": [
+   "It’s quarter to four.",
+   "It’s quarter past four.",
+   "It’s half past three."
+  ],
+  "d": "It’s quarter past three.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 04:45",
+  "c": "It’s quarter to five.",
+  "w": [
+   "It’s quarter past four.",
+   "It’s quarter to six.",
+   "It’s four o’clock."
+  ],
+  "d": "It’s quarter to five.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 05:00",
+  "c": "It’s five o’clock.",
+  "w": [
+   "It’s half past five.",
+   "It’s six o’clock.",
+   "It’s quarter past five."
+  ],
+  "d": "It’s five o’clock.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 06:30",
+  "c": "It’s half past six.",
+  "w": [
+   "It’s six o’clock.",
+   "It’s half past seven.",
+   "It’s quarter to seven."
+  ],
+  "d": "It’s half past six.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 07:15",
+  "c": "It’s quarter past seven.",
+  "w": [
+   "It’s quarter to eight.",
+   "It’s quarter past eight.",
+   "It’s half past seven."
+  ],
+  "d": "It’s quarter past seven.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 08:45",
+  "c": "It’s quarter to nine.",
+  "w": [
+   "It’s quarter past eight.",
+   "It’s quarter to ten.",
+   "It’s eight o’clock."
+  ],
+  "d": "It’s quarter to nine.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 09:30",
+  "c": "It’s half past nine.",
+  "w": [
+   "It’s nine o’clock.",
+   "It’s half past ten.",
+   "It’s quarter to ten."
+  ],
+  "d": "It’s half past nine.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 10:15",
+  "c": "It’s quarter past ten.",
+  "w": [
+   "It’s quarter to eleven.",
+   "It’s quarter past eleven.",
+   "It’s half past ten."
+  ],
+  "d": "It’s quarter past ten.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 11:45",
+  "c": "It’s quarter to twelve.",
+  "w": [
+   "It’s quarter past eleven.",
+   "It’s quarter to one.",
+   "It’s eleven o’clock."
+  ],
+  "d": "It’s quarter to twelve.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 12:00",
+  "c": "It’s twelve o’clock.",
+  "w": [
+   "It’s half past twelve.",
+   "It’s one o’clock.",
+   "It’s quarter past twelve."
+  ],
+  "d": "It’s twelve o’clock.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 12:30",
+  "c": "It’s half past twelve.",
+  "w": [
+   "It’s twelve o’clock.",
+   "It’s half past one.",
+   "It’s quarter to one."
+  ],
+  "d": "It’s half past twelve.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 05:45",
+  "c": "It’s quarter to six.",
+  "w": [
+   "It’s quarter past five.",
+   "It’s quarter to seven.",
+   "It’s five o’clock."
+  ],
+  "d": "It’s quarter to six.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 02:15",
+  "c": "It’s quarter past two.",
+  "w": [
+   "It’s quarter to three.",
+   "It’s quarter past three.",
+   "It’s half past two."
+  ],
+  "d": "It’s quarter past two.",
+  "g": "clock"
+ },
+ {
+  "q": "What time is it? 🕒 09:00",
+  "c": "It’s nine o’clock.",
+  "w": [
+   "It’s half past nine.",
+   "It’s ten o’clock.",
+   "It’s quarter past nine."
+  ],
+  "d": "It’s nine o’clock.",
+  "g": "clock"
+ },
+ {
+  "q": "Which day comes after Monday?",
+  "c": "Tuesday",
+  "w": [
+   "Friday",
+   "Saturday",
+   "Wednesday"
+  ],
+  "d": "Monday → Tuesday",
+  "g": "day"
+ },
+ {
+  "q": "Which day comes after Tuesday?",
+  "c": "Wednesday",
+  "w": [
+   "Saturday",
+   "Sunday",
+   "Thursday"
+  ],
+  "d": "Tuesday → Wednesday",
+  "g": "day"
+ },
+ {
+  "q": "Which day comes after Wednesday?",
+  "c": "Thursday",
+  "w": [
+   "Friday",
+   "Saturday",
+   "Monday"
+  ],
+  "d": "Wednesday → Thursday",
+  "g": "day"
+ },
+ {
+  "q": "Which day comes after Thursday?",
+  "c": "Friday",
+  "w": [
+   "Saturday",
+   "Wednesday",
+   "Monday"
+  ],
+  "d": "Thursday → Friday",
+  "g": "day"
+ },
+ {
+  "q": "Which day comes after Friday?",
+  "c": "Saturday",
+  "w": [
+   "Wednesday",
+   "Tuesday",
+   "Sunday"
+  ],
+  "d": "Friday → Saturday",
+  "g": "day"
+ },
+ {
+  "q": "Which day comes after Saturday?",
+  "c": "Sunday",
+  "w": [
+   "Friday",
+   "Tuesday",
+   "Monday"
+  ],
+  "d": "Saturday → Sunday",
+  "g": "day"
+ },
+ {
+  "q": "Which day comes after Sunday?",
+  "c": "Monday",
+  "w": [
+   "Thursday",
+   "Friday",
+   "Saturday"
+  ],
+  "d": "Sunday → Monday",
+  "g": "day"
+ },
+ {
+  "q": "50 sayısı İngilizcede nasıl yazılır?",
+  "c": "fifty",
+  "w": [
+   "fifty-four",
+   "eighty-eight",
+   "one hundred"
+  ],
+  "d": "50 = fifty",
+  "g": "num"
+ },
+ {
+  "q": "54 sayısı İngilizcede nasıl yazılır?",
+  "c": "fifty-four",
+  "w": [
+   "ninety-four",
+   "ninety-nine",
+   "eighty-eight"
+  ],
+  "d": "54 = fifty-four",
+  "g": "num"
+ },
+ {
+  "q": "59 sayısı İngilizcede nasıl yazılır?",
+  "c": "fifty-nine",
+  "w": [
+   "eighty-three",
+   "seventy-two",
+   "sixty-one"
+  ],
+  "d": "59 = fifty-nine",
+  "g": "num"
+ },
+ {
+  "q": "61 sayısı İngilizcede nasıl yazılır?",
+  "c": "sixty-one",
+  "w": [
+   "one hundred",
+   "ninety-four",
+   "eighty-eight"
+  ],
+  "d": "61 = sixty-one",
+  "g": "num"
+ },
+ {
+  "q": "66 sayısı İngilizcede nasıl yazılır?",
+  "c": "sixty-six",
+  "w": [
+   "fifty-nine",
+   "eighty-eight",
+   "eighty-three"
+  ],
+  "d": "66 = sixty-six",
+  "g": "num"
+ },
+ {
+  "q": "72 sayısı İngilizcede nasıl yazılır?",
+  "c": "seventy-two",
+  "w": [
+   "fifty-four",
+   "sixty-one",
+   "eighty-eight"
+  ],
+  "d": "72 = seventy-two",
+  "g": "num"
+ },
+ {
+  "q": "77 sayısı İngilizcede nasıl yazılır?",
+  "c": "seventy-seven",
+  "w": [
+   "ninety-four",
+   "fifty",
+   "fifty-four"
+  ],
+  "d": "77 = seventy-seven",
+  "g": "num"
+ },
+ {
+  "q": "83 sayısı İngilizcede nasıl yazılır?",
+  "c": "eighty-three",
+  "w": [
+   "sixty-one",
+   "fifty-nine",
+   "sixty-six"
+  ],
+  "d": "83 = eighty-three",
+  "g": "num"
+ },
+ {
+  "q": "88 sayısı İngilizcede nasıl yazılır?",
+  "c": "eighty-eight",
+  "w": [
+   "fifty",
+   "one hundred",
+   "seventy-two"
+  ],
+  "d": "88 = eighty-eight",
+  "g": "num"
+ },
+ {
+  "q": "94 sayısı İngilizcede nasıl yazılır?",
+  "c": "ninety-four",
+  "w": [
+   "one hundred",
+   "ninety-nine",
+   "eighty-eight"
+  ],
+  "d": "94 = ninety-four",
+  "g": "num"
+ },
+ {
+  "q": "99 sayısı İngilizcede nasıl yazılır?",
+  "c": "ninety-nine",
+  "w": [
+   "fifty",
+   "ninety-four",
+   "seventy-two"
+  ],
+  "d": "99 = ninety-nine",
+  "g": "num"
+ },
+ {
+  "q": "100 sayısı İngilizcede nasıl yazılır?",
+  "c": "one hundred",
+  "w": [
+   "eighty-three",
+   "seventy-two",
+   "sixty-six"
+  ],
+  "d": "100 = one hundred",
+  "g": "num"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ you do after school?",
+  "c": "do",
+  "w": [
+   "does",
+   "is",
+   "are"
+  ],
+  "d": "What do you do after school?",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ your sister study?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "Where does your sister study?",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you like science?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Is",
+   "Are"
+  ],
+  "d": "Do you like science?",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ he carry a big bag?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "d": "Does he carry a big bag?",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ like noisy classrooms.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "isn’t",
+   "aren’t"
+  ],
+  "d": "I don’t like noisy classrooms.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ walk to school.",
+  "c": "doesn’t",
+  "w": [
+   "don’t",
+   "isn’t",
+   "aren’t"
+  ],
+  "d": "She doesn’t walk to school.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: We have maths ___ Monday.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "We have maths on Monday.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: The lesson starts ___ nine o’clock.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "The lesson starts at nine o’clock.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: I read ___ the evening.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "to"
+  ],
+  "d": "I read in the evening.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: We don’t go to school ___ Sundays.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "We don’t go to school on Sundays.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: The break is ___ noon.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "from"
+  ],
+  "d": "The break is at noon.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: My birthday is ___ May.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "to"
+  ],
+  "d": "My birthday is in May.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is your art lesson? On Friday.",
+  "c": "When",
+  "w": [
+   "Who",
+   "What colour",
+   "How many"
+  ],
+  "d": "When is your art lesson? On Friday.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is your desk mate? It’s Ece.",
+  "c": "Who",
+  "w": [
+   "When",
+   "Where",
+   "How old"
+  ],
+  "d": "Who is your desk mate? It’s Ece.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ lessons do you have today? Six.",
+  "c": "How many",
+  "w": [
+   "How much",
+   "What time",
+   "How old"
+  ],
+  "d": "How many lessons do you have today? Six.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do you keep your books? In my locker.",
+  "c": "Where",
+  "w": [
+   "Who",
+   "When",
+   "How many"
+  ],
+  "d": "Where do you keep your books? In my locker.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ colour is your folder? Green.",
+  "c": "What",
+  "w": [
+   "Who",
+   "When",
+   "Where"
+  ],
+  "d": "What colour is your folder? Green.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the stapler? It’s in the drawer.",
+  "c": "Where’s",
+  "w": [
+   "Who’s",
+   "How’s",
+   "When’s"
+  ],
+  "d": "Where’s the stapler? It’s in the drawer.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: These ___ my coloured pencils.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "These are my coloured pencils.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: This ___ our new classroom.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "This is our new classroom.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: Those rulers ___ very long.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "Those rulers are very long.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ responsible for the plants.",
+  "c": "am",
+  "w": [
+   "is",
+   "are",
+   "be"
+  ],
+  "d": "I am responsible for the plants.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: The curtains ___ dirty.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "The curtains are dirty.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: Whose bag is this? It’s ___. (Ali)",
+  "c": "Ali’s",
+  "w": [
+   "Ali",
+   "Alis",
+   "Ali is"
+  ],
+  "d": "Whose bag is this? It’s Ali’s. (Ali)",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: Give the book to ___. (she)",
+  "c": "her",
+  "w": [
+   "she",
+   "hers’",
+   "shes"
+  ],
+  "d": "Give the book to her. (she)",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: These are our desks. They are ___.",
+  "c": "ours",
+  "w": [
+   "our",
+   "we",
+   "us"
+  ],
+  "d": "These are our desks. They are ours.",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: Help ___, please. (I)",
+  "c": "me",
+  "w": [
+   "I",
+   "my",
+   "mine"
+  ],
+  "d": "Help me, please. (I)",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ timetable is on the wall. (we)",
+  "c": "Our",
+  "w": [
+   "Us",
+   "We",
+   "Ours"
+  ],
+  "d": "Our timetable is on the wall. (we)",
+  "g": "mixed"
+ },
+ {
+  "q": "Boşluğu doldur: ___ a calendar next to the board.",
+  "c": "There is",
+  "w": [
+   "There are",
+   "There am",
+   "There be"
+  ],
+  "d": "There is a calendar next to the board.",
+  "g": "m-there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ eleven girls in my class.",
+  "c": "There are",
+  "w": [
+   "There is",
+   "There am",
+   "There be"
+  ],
+  "d": "There are eleven girls in my class.",
+  "g": "m-there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there a dictionary in your bag?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Am",
+   "Do"
+  ],
+  "d": "Is there a dictionary in your bag?",
+  "g": "m-there"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there any markers in the drawer?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Am",
+   "Does"
+  ],
+  "d": "Are there any markers in the drawer?",
+  "g": "m-there"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ any juice in my lunchbox.",
+  "c": "isn’t",
+  "w": [
+   "aren’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "There isn’t any juice in my lunchbox.",
+  "g": "m-there"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ any lockers in our old classroom.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "doesn’t",
+   "am not"
+  ],
+  "d": "There aren’t any lockers in our old classroom.",
+  "g": "m-there"
+ },
+ {
+  "q": "Boşluğu doldur: My father ___ me with my homework.",
+  "c": "helps",
+  "w": [
+   "help",
+   "helping",
+   "to help"
+  ],
+  "d": "My father helps me with my homework.",
+  "g": "m-g8"
+ },
+ {
+  "q": "Boşluğu doldur: Our class ___ a fish tank.",
+  "c": "has",
+  "w": [
+   "have",
+   "having",
+   "to have"
+  ],
+  "d": "Our class has a fish tank.",
+  "g": "m-g8"
+ },
+ {
+  "q": "Boşluğu doldur: The twins ___ in the same row.",
+  "c": "sit",
+  "w": [
+   "sits",
+   "sitting",
+   "to sit"
+  ],
+  "d": "The twins sit in the same row.",
+  "g": "m-g8"
+ },
+ {
+  "q": "Boşluğu doldur: Melis ___ her pencils before the lesson.",
+  "c": "sharpens",
+  "w": [
+   "sharpen",
+   "sharpening",
+   "to sharpen"
+  ],
+  "d": "Melis sharpens her pencils before the lesson.",
+  "g": "m-g8"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ the plants on Fridays.",
+  "c": "water",
+  "w": [
+   "waters",
+   "watering",
+   "to water"
+  ],
+  "d": "I water the plants on Fridays.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: The science teacher ___ safety goggles.",
+  "c": "wears",
+  "w": [
+   "wear",
+   "wearing",
+   "to wear"
+  ],
+  "d": "The science teacher wears safety goggles.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: My friends ___ chess at break.",
+  "c": "play",
+  "w": [
+   "plays",
+   "playing",
+   "to play"
+  ],
+  "d": "My friends play chess at break.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: He ___ his desk after each lesson.",
+  "c": "wipes",
+  "w": [
+   "wipe",
+   "wiping",
+   "to wipe"
+  ],
+  "d": "He wipes his desk after each lesson.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ new words every week.",
+  "c": "learn",
+  "w": [
+   "learns",
+   "learning",
+   "to learn"
+  ],
+  "d": "We learn new words every week.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: The school bus ___ at a quarter past eight.",
+  "c": "arrives",
+  "w": [
+   "arrive",
+   "arriving",
+   "to arrive"
+  ],
+  "d": "The school bus arrives at a quarter past eight.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ very clearly.",
+  "c": "speak",
+  "w": [
+   "speaks",
+   "speaking",
+   "to speak"
+  ],
+  "d": "You speak very clearly.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: Deniz ___ the register to the office.",
+  "c": "takes",
+  "w": [
+   "take",
+   "taking",
+   "to take"
+  ],
+  "d": "Deniz takes the register to the office.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: The monitors ___ the books to everyone.",
+  "c": "give",
+  "w": [
+   "gives",
+   "giving",
+   "to give"
+  ],
+  "d": "The monitors give the books to everyone.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ the window when it rains.",
+  "c": "shuts",
+  "w": [
+   "shut",
+   "shutting",
+   "to shut"
+  ],
+  "d": "She shuts the window when it rains.",
+  "g": "m-g9"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your brother walk to school?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Are"
+  ],
+  "d": "Does your brother walk to school?",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your classmates enjoy art?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Is",
+   "Are"
+  ],
+  "d": "Do your classmates enjoy art?",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: What time ___ the last lesson finish?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "What time does the last lesson finish?",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: When ___ you usually study?",
+  "c": "do",
+  "w": [
+   "does",
+   "is",
+   "are"
+  ],
+  "d": "When do you usually study?",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ Ela sit at the front?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "Why does Ela sit at the front?",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ they come to school?",
+  "c": "do",
+  "w": [
+   "does",
+   "is",
+   "are"
+  ],
+  "d": "How do they come to school?",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: My sister ___ like getting up early.",
+  "c": "doesn’t",
+  "w": [
+   "don’t",
+   "isn’t",
+   "aren’t"
+  ],
+  "d": "My sister doesn’t like getting up early.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ have lessons at the weekend.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "isn’t",
+   "aren’t"
+  ],
+  "d": "We don’t have lessons at the weekend.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ know the answer to question five.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "am not",
+   "isn’t"
+  ],
+  "d": "I don’t know the answer to question five.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: The printer ___ work today.",
+  "c": "doesn’t",
+  "w": [
+   "don’t",
+   "aren’t",
+   "am not"
+  ],
+  "d": "The printer doesn’t work today.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: The exam is ___ the third of June.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "The exam is on the third of June.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: We have a long holiday ___ summer.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "We have a long holiday in summer.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: The concert is ___ half past six.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "The concert is at half past six.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: I do my reading ___ Saturday morning.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "I do my reading on Saturday morning.",
+  "g": "m-g10"
+ },
+ {
+  "q": "Boşluğu doldur: The library is open ___ Monday to Friday.",
+  "c": "from",
+  "w": [
+   "on",
+   "at",
+   "in"
+  ],
+  "d": "The library is open from Monday to Friday.",
+  "g": "m-g11"
+ },
+ {
+  "q": "Boşluğu doldur: Lunch is from twelve ___ one.",
+  "c": "to",
+  "w": [
+   "at",
+   "on",
+   "in"
+  ],
+  "d": "Lunch is from twelve to one.",
+  "g": "m-g11"
+ },
+ {
+  "q": "Boşluğu doldur: The ruler is ___ the drawer.",
+  "c": "in",
+  "w": [
+   "between",
+   "at",
+   "from"
+  ],
+  "d": "The ruler is in the drawer.",
+  "g": "m-g11"
+ },
+ {
+  "q": "Boşluğu doldur: The clock is ___ the wall.",
+  "c": "on",
+  "w": [
+   "in",
+   "between",
+   "from"
+  ],
+  "d": "The clock is on the wall.",
+  "g": "m-g11"
+ },
+ {
+  "q": "Boşluğu doldur: My seat is ___ Ali and Can.",
+  "c": "between",
+  "w": [
+   "on",
+   "in",
+   "from"
+  ],
+  "d": "My seat is between Ali and Can.",
+  "g": "m-g11"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is the maths lesson? At ten.",
+  "c": "What time",
+  "w": [
+   "Who",
+   "Whose",
+   "How many"
+  ],
+  "d": "What time is the maths lesson? At ten.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ book is this? It’s mine.",
+  "c": "Whose",
+  "w": [
+   "Who",
+   "When",
+   "Where"
+  ],
+  "d": "Whose book is this? It’s mine.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is the dictionary? On the top shelf.",
+  "c": "Where",
+  "w": [
+   "When",
+   "Who",
+   "Whose"
+  ],
+  "d": "Where is the dictionary? On the top shelf.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is your favourite day? Friday.",
+  "c": "What",
+  "w": [
+   "Who",
+   "Where",
+   "How old"
+  ],
+  "d": "What is your favourite day? Friday.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ pencils have you got? Three.",
+  "c": "How many",
+  "w": [
+   "How much",
+   "How old",
+   "What time"
+  ],
+  "d": "How many pencils have you got? Three.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is the eraser? It’s five liras.",
+  "c": "How much",
+  "w": [
+   "How many",
+   "How long",
+   "How old"
+  ],
+  "d": "How much is the eraser? It’s five liras.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is the break? Twenty minutes.",
+  "c": "How long",
+  "w": [
+   "How many",
+   "How old",
+   "What time"
+  ],
+  "d": "How long is the break? Twenty minutes.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do you have PE? Twice a week.",
+  "c": "How often",
+  "w": [
+   "How long",
+   "How many",
+   "What time"
+  ],
+  "d": "How often do you have PE? Twice a week.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ teaches you music? Mrs Sena.",
+  "c": "Who",
+  "w": [
+   "Whose",
+   "When",
+   "Where"
+  ],
+  "d": "Who teaches you music? Mrs Sena.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is Ece absent? Because she is ill.",
+  "c": "Why",
+  "w": [
+   "Who",
+   "Whose",
+   "How many"
+  ],
+  "d": "Why is Ece absent? Because she is ill.",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is your new compass.",
+  "c": "This",
+  "w": [
+   "These",
+   "Those",
+   "They"
+  ],
+  "d": "This is your new compass.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: ___ are my colouring books here.",
+  "c": "These",
+  "w": [
+   "This",
+   "That",
+   "It"
+  ],
+  "d": "These are my colouring books here.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: Look at ___ birds over there!",
+  "c": "those",
+  "w": [
+   "this",
+   "that",
+   "it"
+  ],
+  "d": "Look at those birds over there!",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is our headmaster’s room over there.",
+  "c": "That",
+  "w": [
+   "Those",
+   "These",
+   "They"
+  ],
+  "d": "That is our headmaster’s room over there.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: This is my friend. ___ name is Arda.",
+  "c": "His",
+  "w": [
+   "He",
+   "Him",
+   "He’s"
+  ],
+  "d": "This is my friend. His name is Arda.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: Sara is in my class. I sit next to ___.",
+  "c": "her",
+  "w": [
+   "she",
+   "hers’",
+   "she’s"
+  ],
+  "d": "Sara is in my class. I sit next to her.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: We love our teacher. She helps ___.",
+  "c": "us",
+  "w": [
+   "we",
+   "our",
+   "ours"
+  ],
+  "d": "We love our teacher. She helps us.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: The boys have a map. It is ___ map.",
+  "c": "their",
+  "w": [
+   "they",
+   "them",
+   "theirs"
+  ],
+  "d": "The boys have a map. It is their map.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: I have a red folder. The red one is ___.",
+  "c": "mine",
+  "w": [
+   "my",
+   "me",
+   "I"
+  ],
+  "d": "I have a red folder. The red one is mine.",
+  "g": "m-g12"
+ },
+ {
+  "q": "Boşluğu doldur: Can you show ___ your timetable?",
+  "c": "me",
+  "w": [
+   "I",
+   "my",
+   "mine"
+  ],
+  "d": "Can you show me your timetable?",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: Is this calculator ___? Yes, it’s my calculator.",
+  "c": "yours",
+  "w": [
+   "you",
+   "your",
+   "you’re"
+  ],
+  "d": "Is this calculator yours? Yes, it’s my calculator.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: The cat is hungry. Give ___ some food.",
+  "c": "it",
+  "w": [
+   "its",
+   "it’s",
+   "they"
+  ],
+  "d": "The cat is hungry. Give it some food.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: These are Efe and Naz. ___ are my desk mates.",
+  "c": "They",
+  "w": [
+   "Them",
+   "Their",
+   "Theirs"
+  ],
+  "d": "These are Efe and Naz. They are my desk mates.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle is a teacher. ___ works in a village.",
+  "c": "He",
+  "w": [
+   "Him",
+   "His",
+   "Himself"
+  ],
+  "d": "My uncle is a teacher. He works in a village.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: ___ Mrs Aydın your English teacher?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Am",
+   "Do"
+  ],
+  "d": "Is Mrs Aydın your English teacher?",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the scissors sharp?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Am",
+   "Does"
+  ],
+  "d": "Are the scissors sharp?",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ in grade five.",
+  "c": "am",
+  "w": [
+   "is",
+   "are",
+   "be"
+  ],
+  "d": "I am in grade five.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: The answers ___ on page ten.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "The answers are on page ten.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: Our lab ___ very clean.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Our lab is very clean.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: My classmates and I ___ ready.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "My classmates and I are ready.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: The globe and the atlas ___ on the shelf.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "The globe and the atlas are on the shelf.",
+  "g": "m-g13"
+ },
+ {
+  "q": "Boşluğu doldur: Everyone ___ here today.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Everyone is here today.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: Today ___ not Saturday.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Today is not Saturday.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ orange folder.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "It is an orange folder.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: She has ___ online lesson today.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "She has an online lesson today.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: I need ___ new notebook.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "I need a new notebook.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: We wait for ___ hour after school.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "We wait for an hour after school.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: The first month of the year is ___.",
+  "c": "January",
+  "w": [
+   "June",
+   "March",
+   "December"
+  ],
+  "d": "The first month of the year is January.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: The day before Friday is ___.",
+  "c": "Thursday",
+  "w": [
+   "Saturday",
+   "Tuesday",
+   "Sunday"
+  ],
+  "d": "The day before Friday is Thursday.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: The day between Monday and Wednesday is ___.",
+  "c": "Tuesday",
+  "w": [
+   "Thursday",
+   "Sunday",
+   "Friday"
+  ],
+  "d": "The day between Monday and Wednesday is Tuesday.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: The weekend days are Saturday and ___.",
+  "c": "Sunday",
+  "w": [
+   "Friday",
+   "Monday",
+   "Thursday"
+  ],
+  "d": "The weekend days are Saturday and Sunday.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ day of the school week is Monday.",
+  "c": "first",
+  "w": [
+   "one",
+   "oneth",
+   "once"
+  ],
+  "d": "The first day of the school week is Monday.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: Our classroom is on the ___ floor.",
+  "c": "second",
+  "w": [
+   "two",
+   "twice",
+   "twoth"
+  ],
+  "d": "Our classroom is on the second floor.",
+  "g": "m-g14"
+ },
+ {
+  "q": "Boşluğu doldur: This is my ___ lesson today.",
+  "c": "third",
+  "w": [
+   "three",
+   "threeth",
+   "thrice"
+  ],
+  "d": "This is my third lesson today.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: May is the ___ month.",
+  "c": "fifth",
+  "w": [
+   "five",
+   "fiveth",
+   "fifty"
+  ],
+  "d": "May is the fifth month.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: Please ___ your names on the paper.",
+  "c": "write",
+  "w": [
+   "writes",
+   "writing",
+   "wrote"
+  ],
+  "d": "Please write your names on the paper.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: ___ late for the lesson, please.",
+  "c": "Don’t be",
+  "w": [
+   "Doesn’t be",
+   "Not be",
+   "Aren’t be"
+  ],
+  "d": "Don’t be late for the lesson, please.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: Let’s ___ a poster together.",
+  "c": "make",
+  "w": [
+   "makes",
+   "making",
+   "to make"
+  ],
+  "d": "Let’s make a poster together.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: ___ touch the hot radiator.",
+  "c": "Don’t",
+  "w": [
+   "Doesn’t",
+   "Isn’t",
+   "Aren’t"
+  ],
+  "d": "Don’t touch the hot radiator.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: Please ___ your phones off.",
+  "c": "switch",
+  "w": [
+   "switches",
+   "switching",
+   "to switch"
+  ],
+  "d": "Please switch your phones off.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: Students ___ keep the lab tidy.",
+  "c": "must",
+  "w": [
+   "musts",
+   "must to",
+   "musting"
+  ],
+  "d": "Students must keep the lab tidy.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ eat during the exam.",
+  "c": "mustn’t",
+  "w": [
+   "don’t must",
+   "mustn’t to",
+   "not must"
+  ],
+  "d": "You mustn’t eat during the exam.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ puzzles in maths.",
+  "c": "solving",
+  "w": [
+   "solve",
+   "solves",
+   "solved"
+  ],
+  "d": "I like solving puzzles in maths.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: Ceren loves ___ pictures.",
+  "c": "drawing",
+  "w": [
+   "draw",
+   "draws",
+   "drew"
+  ],
+  "d": "Ceren loves drawing pictures.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: We enjoy ___ in the choir.",
+  "c": "singing",
+  "w": [
+   "sing",
+   "sings",
+   "sang"
+  ],
+  "d": "We enjoy singing in the choir.",
+  "g": "m-g15"
+ },
+ {
+  "q": "Boşluğu doldur: My brother hates ___ up early.",
+  "c": "getting",
+  "w": [
+   "get",
+   "gets",
+   "got"
+  ],
+  "d": "My brother hates getting up early.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: I can ___ to one hundred.",
+  "c": "count",
+  "w": [
+   "counts",
+   "counting",
+   "to count"
+  ],
+  "d": "I can count to one hundred.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: She can ___ her name in English.",
+  "c": "spell",
+  "w": [
+   "spells",
+   "spelling",
+   "to spell"
+  ],
+  "d": "She can spell her name in English.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: Can you ___ this word?",
+  "c": "read",
+  "w": [
+   "reads",
+   "reading",
+   "to read"
+  ],
+  "d": "Can you read this word?",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: He ___ swim, so he stays near the steps.",
+  "c": "can’t",
+  "w": [
+   "doesn’t can",
+   "isn’t",
+   "can’t to"
+  ],
+  "d": "He can’t swim, so he stays near the steps.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: Sixty plus twenty is ___.",
+  "c": "eighty",
+  "w": [
+   "eighteen",
+   "sixteen",
+   "ninety"
+  ],
+  "d": "Sixty plus twenty is eighty.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: One hundred minus thirty is ___.",
+  "c": "seventy",
+  "w": [
+   "seventeen",
+   "sixty",
+   "thirty"
+  ],
+  "d": "One hundred minus thirty is seventy.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: Fifty plus five is ___.",
+  "c": "fifty-five",
+  "w": [
+   "five-five",
+   "fifteen-five",
+   "sixty-five"
+  ],
+  "d": "Fifty plus five is fifty-five.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: Ten times nine is ___.",
+  "c": "ninety",
+  "w": [
+   "nineteen",
+   "nine hundred",
+   "eighty"
+  ],
+  "d": "Ten times nine is ninety.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: Twelve o’clock in the day is ___.",
+  "c": "noon",
+  "w": [
+   "midnight",
+   "evening",
+   "night"
+  ],
+  "d": "Twelve o’clock in the day is noon.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: Half of an hour is ___ minutes.",
+  "c": "thirty",
+  "w": [
+   "fifteen",
+   "sixty",
+   "twenty"
+  ],
+  "d": "Half of an hour is thirty minutes.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: A quarter of an hour is ___ minutes.",
+  "c": "fifteen",
+  "w": [
+   "thirty",
+   "forty",
+   "five"
+  ],
+  "d": "A quarter of an hour is fifteen minutes.",
+  "g": "m-g16"
+ },
+ {
+  "q": "Boşluğu doldur: There are ___ months in a year.",
+  "c": "twelve",
+  "w": [
+   "seven",
+   "ten",
+   "thirty"
+  ],
+  "d": "There are twelve months in a year.",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: The glue stick is ___ the pencil case.",
+  "c": "inside",
+  "w": [
+   "between",
+   "from",
+   "at"
+  ],
+  "d": "The glue stick is inside the pencil case.",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: Our classroom is ___ to the library.",
+  "c": "next",
+  "w": [
+   "near",
+   "behind",
+   "front"
+  ],
+  "d": "Our classroom is next to the library.",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: The teacher stands in ___ of the board.",
+  "c": "front",
+  "w": [
+   "next",
+   "behind",
+   "near"
+  ],
+  "d": "The teacher stands in front of the board.",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: The bin is ___ the door.",
+  "c": "behind",
+  "w": [
+   "between",
+   "from",
+   "of"
+  ],
+  "d": "The bin is behind the door.",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: There is a lamp ___ the desk.",
+  "c": "on",
+  "w": [
+   "at",
+   "from",
+   "of"
+  ],
+  "d": "There is a lamp on the desk.",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: My shoes are ___ the bench.",
+  "c": "under",
+  "w": [
+   "at",
+   "from",
+   "of"
+  ],
+  "d": "My shoes are under the bench.",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ the class monitor?",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "do"
+  ],
+  "d": "Who is the class monitor?",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ my crayons?",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "do"
+  ],
+  "d": "Where are my crayons?",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: How old ___ your desk mate?",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "does"
+  ],
+  "d": "How old is your desk mate?",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ your favourite subjects?",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "do"
+  ],
+  "d": "What are your favourite subjects?",
+  "g": "m-g17"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you ready for the quiz?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Am",
+   "Do"
+  ],
+  "d": "Are you ready for the quiz?",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I late for the lesson?",
+  "c": "Am",
+  "w": [
+   "Is",
+   "Are",
+   "Do"
+  ],
+  "d": "Am I late for the lesson?",
+  "g": "m-wh"
+ },
+ {
+  "q": "Boşluğu doldur: Yes, I ___. I have PE today.",
+  "c": "do",
+  "w": [
+   "am",
+   "is",
+   "does"
+  ],
+  "d": "Yes, I do. I have PE today.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: No, she ___. She has no art lesson.",
+  "c": "doesn’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "aren’t"
+  ],
+  "d": "No, she doesn’t. She has no art lesson.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: Yes, there ___. It is in the corner.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "does"
+  ],
+  "d": "Yes, there is. It is in the corner.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: No, there ___. We have no maps here.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "No, there aren’t. We have no maps here.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: Yes, he ___. He is in our class.",
+  "c": "is",
+  "w": [
+   "does",
+   "are",
+   "do"
+  ],
+  "d": "Yes, he is. He is in our class.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: My cousin ___ glasses in class.",
+  "c": "wears",
+  "w": [
+   "wear",
+   "wearing",
+   "to wear"
+  ],
+  "d": "My cousin wears glasses in class.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: The lesson ___ at ten past nine.",
+  "c": "begins",
+  "w": [
+   "begin",
+   "beginning",
+   "to begin"
+  ],
+  "d": "The lesson begins at ten past nine.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: The pupils ___ in a line.",
+  "c": "stand",
+  "w": [
+   "stands",
+   "standing",
+   "to stand"
+  ],
+  "d": "The pupils stand in a line.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: Irem ___ the answers on the board.",
+  "c": "writes",
+  "w": [
+   "write",
+   "writing",
+   "to write"
+  ],
+  "d": "Irem writes the answers on the board.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: Our art teacher ___ lovely pictures.",
+  "c": "paints",
+  "w": [
+   "paint",
+   "painting",
+   "to paint"
+  ],
+  "d": "Our art teacher paints lovely pictures.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ my timetable every morning.",
+  "c": "read",
+  "w": [
+   "reads",
+   "reading",
+   "to read"
+  ],
+  "d": "I read my timetable every morning.",
+  "g": "m-g18"
+ },
+ {
+  "q": "Boşluğu doldur: Kaan ___ his sports shoes on Thursdays.",
+  "c": "brings",
+  "w": [
+   "bring",
+   "bringing",
+   "to bring"
+  ],
+  "d": "Kaan brings his sports shoes on Thursdays.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ the classroom before the holiday.",
+  "c": "decorate",
+  "w": [
+   "decorates",
+   "decorating",
+   "to decorate"
+  ],
+  "d": "We decorate the classroom before the holiday.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: The bell ___ six times a day.",
+  "c": "rings",
+  "w": [
+   "ring",
+   "ringing",
+   "to ring"
+  ],
+  "d": "The bell rings six times a day.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: She always ___ her homework.",
+  "c": "does",
+  "w": [
+   "do",
+   "doing",
+   "to do"
+  ],
+  "d": "She always does her homework.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: They usually ___ to the lab on Mondays.",
+  "c": "go",
+  "w": [
+   "goes",
+   "going",
+   "to go"
+  ],
+  "d": "They usually go to the lab on Mondays.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: He never ___ his books.",
+  "c": "forgets",
+  "w": [
+   "forget",
+   "forgetting",
+   "to forget"
+  ],
+  "d": "He never forgets his books.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: We sometimes ___ outside.",
+  "c": "study",
+  "w": [
+   "studies",
+   "studying",
+   "to study"
+  ],
+  "d": "We sometimes study outside.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: I have ___ ruler and two pens.",
+  "c": "a",
+  "w": [
+   "an",
+   "many",
+   "some of"
+  ],
+  "d": "I have a ruler and two pens.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: There are ___ crayons in the box.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "much"
+  ],
+  "d": "There are some crayons in the box.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: Is there ___ paper in the printer?",
+  "c": "any",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "Is there any paper in the printer?",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: There isn’t ___ water in the vase.",
+  "c": "any",
+  "w": [
+   "a",
+   "many",
+   "an"
+  ],
+  "d": "There isn’t any water in the vase.",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ homework do we have?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "long"
+  ],
+  "d": "How much homework do we have?",
+  "g": "m-g19"
+ },
+ {
+  "q": "Boşluğu doldur: Put the chairs back, ___.",
+  "c": "please",
+  "w": [
+   "thanks you",
+   "welcome",
+   "sorry you"
+  ],
+  "d": "Put the chairs back, please.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: Thirty plus forty is ___.",
+  "c": "seventy",
+  "w": [
+   "seventeen",
+   "sixty",
+   "eighty"
+  ],
+  "d": "Thirty plus forty is seventy.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: Ninety minus ten is ___.",
+  "c": "eighty",
+  "w": [
+   "eighteen",
+   "ninety",
+   "seventy"
+  ],
+  "d": "Ninety minus ten is eighty.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: The month after August is ___.",
+  "c": "September",
+  "w": [
+   "July",
+   "October",
+   "April"
+  ],
+  "d": "The month after August is September.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: The month before April is ___.",
+  "c": "March",
+  "w": [
+   "May",
+   "February",
+   "June"
+  ],
+  "d": "The month before April is March.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: The season after winter is ___.",
+  "c": "spring",
+  "w": [
+   "summer",
+   "autumn",
+   "winter"
+  ],
+  "d": "The season after winter is spring.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: We study plants and animals in ___.",
+  "c": "science",
+  "w": [
+   "music",
+   "maths",
+   "literature"
+  ],
+  "d": "We study plants and animals in science.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: We play basketball in ___.",
+  "c": "PE",
+  "w": [
+   "art",
+   "maths",
+   "history"
+  ],
+  "d": "We play basketball in PE.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: We learn about the past in ___.",
+  "c": "history",
+  "w": [
+   "music",
+   "PE",
+   "maths"
+  ],
+  "d": "We learn about the past in history.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: We sing and play instruments in ___.",
+  "c": "music",
+  "w": [
+   "science",
+   "history",
+   "maths"
+  ],
+  "d": "We sing and play instruments in music.",
+  "g": "m-g20"
+ },
+ {
+  "q": "Boşluğu doldur: We use numbers in ___.",
+  "c": "maths",
+  "w": [
+   "music",
+   "art",
+   "PE"
+  ],
+  "d": "We use numbers in maths.",
+  "g": "m-g20"
+ }
+]
