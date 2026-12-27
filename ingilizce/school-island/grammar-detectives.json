@@ -1,1 +1,1792 @@
-
+[
+ {
+  "q": "Boşluğu doldur: This is ___ umbrella.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: an umbrella.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ art room.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: an art room.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ envelope.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: an envelope.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ book.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: a book.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ club.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: a club.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ map.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: a map.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ chair.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: a chair.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ board.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: a board.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ lesson.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Sesli harf sesiyle başlayan sözcükten önce “an”, sessizden önce “a” gelir: a lesson.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (read)",
+  "c": "reading",
+  "w": [
+   "reads",
+   "read",
+   "readed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like reading."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (swim)",
+  "c": "swimming",
+  "w": [
+   "swims",
+   "swim",
+   "swimed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like swimming."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (draw)",
+  "c": "drawing",
+  "w": [
+   "draws",
+   "draw",
+   "drawed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like drawing."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (sing)",
+  "c": "singing",
+  "w": [
+   "sings",
+   "sing",
+   "singed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like singing."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (dance)",
+  "c": "dancing",
+  "w": [
+   "dances",
+   "dance",
+   "danceed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like dancing."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (paint)",
+  "c": "painting",
+  "w": [
+   "paints",
+   "paint",
+   "painted"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like painting."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (run)",
+  "c": "running",
+  "w": [
+   "runs",
+   "run",
+   "runed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like running."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (play)",
+  "c": "playing",
+  "w": [
+   "plays",
+   "play",
+   "played"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like playing."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (cook)",
+  "c": "cooking",
+  "w": [
+   "cooks",
+   "cook",
+   "cooked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like cooking."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (write)",
+  "c": "writing",
+  "w": [
+   "writes",
+   "write",
+   "writeed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like writing."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (count)",
+  "c": "counting",
+  "w": [
+   "counts",
+   "count",
+   "counted"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like counting."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (jump)",
+  "c": "jumping",
+  "w": [
+   "jumps",
+   "jump",
+   "jumped"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like jumping."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (study)",
+  "c": "studying",
+  "w": [
+   "studys",
+   "study",
+   "studyed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like studying."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (ride)",
+  "c": "riding",
+  "w": [
+   "rides",
+   "ride",
+   "rideed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like riding."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (skate)",
+  "c": "skating",
+  "w": [
+   "skates",
+   "skate",
+   "skateed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like skating."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (act)",
+  "c": "acting",
+  "w": [
+   "acts",
+   "act",
+   "acted"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like acting."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (help)",
+  "c": "helping",
+  "w": [
+   "helps",
+   "help",
+   "helped"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like helping."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (listen)",
+  "c": "listening",
+  "w": [
+   "listens",
+   "listen",
+   "listened"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like listening."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (watch)",
+  "c": "watching",
+  "w": [
+   "watchs",
+   "watch",
+   "watched"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like watching."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ at school. (make)",
+  "c": "making",
+  "w": [
+   "makes",
+   "make",
+   "makeed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: like making."
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ shout in the library.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ push your friends.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ write on the desks.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ be late for school.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ use your phone in class.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ throw litter on the floor.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ listen to your teacher.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ wash your hands before lunch.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ do your homework.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ respect your classmates.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ be kind to everyone.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Yapılması gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ quiet, please!",
+  "c": "Be",
+  "w": [
+   "Is",
+   "Are",
+   "Being"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ your books, please.",
+  "c": "Open",
+  "w": [
+   "Opens",
+   "Opening",
+   "Opened"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ to the teacher.",
+  "c": "Listen",
+  "w": [
+   "Listens",
+   "Listening",
+   "Listened"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ run in the classroom!",
+  "c": "Don’t",
+  "w": [
+   "Doesn’t",
+   "Isn’t",
+   "Aren’t"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ your hand to speak.",
+  "c": "Raise",
+  "w": [
+   "Raises",
+   "Raising",
+   "Raised"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ down, please.",
+  "c": "Sit",
+  "w": [
+   "Sits",
+   "Sitting",
+   "Sat"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ the door, please.",
+  "c": "Close",
+  "w": [
+   "Closes",
+   "Closing",
+   "Closed"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ at the board.",
+  "c": "Look",
+  "w": [
+   "Looks",
+   "Looking",
+   "Looked"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (sleep)",
+  "c": "sleeping",
+  "w": [
+   "sleeps",
+   "sleep",
+   "sleeped"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: sleeping."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (eat)",
+  "c": "eating",
+  "w": [
+   "eats",
+   "eat",
+   "eated"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: eating."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (drink)",
+  "c": "drinking",
+  "w": [
+   "drinks",
+   "drink",
+   "drinked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: drinking."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (walk)",
+  "c": "walking",
+  "w": [
+   "walks",
+   "walk",
+   "walked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: walking."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (talk)",
+  "c": "talking",
+  "w": [
+   "talks",
+   "talk",
+   "talked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: talking."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (sit)",
+  "c": "sitting",
+  "w": [
+   "sits",
+   "sit",
+   "sited"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: sitting."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (stand)",
+  "c": "standing",
+  "w": [
+   "stands",
+   "stand",
+   "standed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: standing."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (open)",
+  "c": "opening",
+  "w": [
+   "opens",
+   "open",
+   "opened"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: opening."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (build)",
+  "c": "building",
+  "w": [
+   "builds",
+   "build",
+   "builded"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: building."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (collect)",
+  "c": "collecting",
+  "w": [
+   "collects",
+   "collect",
+   "collected"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: collecting."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (clean)",
+  "c": "cleaning",
+  "w": [
+   "cleans",
+   "clean",
+   "cleaned"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: cleaning."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (plant)",
+  "c": "planting",
+  "w": [
+   "plants",
+   "plant",
+   "planted"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: planting."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (grow)",
+  "c": "growing",
+  "w": [
+   "grows",
+   "grow",
+   "growed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: growing."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (fly)",
+  "c": "flying",
+  "w": [
+   "flys",
+   "fly",
+   "flyed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: flying."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (drive)",
+  "c": "driving",
+  "w": [
+   "drives",
+   "drive",
+   "drived"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: driving."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (shop)",
+  "c": "shopping",
+  "w": [
+   "shops",
+   "shop",
+   "shoped"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: shopping."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (plan)",
+  "c": "planning",
+  "w": [
+   "plans",
+   "plan",
+   "planed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: planning."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (chat)",
+  "c": "chatting",
+  "w": [
+   "chats",
+   "chat",
+   "chated"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: chatting."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (clap)",
+  "c": "clapping",
+  "w": [
+   "claps",
+   "clap",
+   "claped"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: clapping."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (hop)",
+  "c": "hopping",
+  "w": [
+   "hops",
+   "hop",
+   "hoped"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: hopping."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (spell)",
+  "c": "spelling",
+  "w": [
+   "spells",
+   "spell",
+   "spelled"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: spelling."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (learn)",
+  "c": "learning",
+  "w": [
+   "learns",
+   "learn",
+   "learned"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: learning."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (teach)",
+  "c": "teaching",
+  "w": [
+   "teachs",
+   "teach",
+   "teached"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: teaching."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (think)",
+  "c": "thinking",
+  "w": [
+   "thinks",
+   "think",
+   "thinked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: thinking."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (speak)",
+  "c": "speaking",
+  "w": [
+   "speaks",
+   "speak",
+   "speaked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: speaking."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (draw)",
+  "c": "drawing",
+  "w": [
+   "draws",
+   "draw",
+   "drawed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: drawing."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (knit)",
+  "c": "knitting",
+  "w": [
+   "knits",
+   "knit",
+   "knited"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: knitting."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (camp)",
+  "c": "camping",
+  "w": [
+   "camps",
+   "camp",
+   "camped"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: camping."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (fish)",
+  "c": "fishing",
+  "w": [
+   "fishs",
+   "fish",
+   "fished"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: fishing."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (hike)",
+  "c": "hiking",
+  "w": [
+   "hikes",
+   "hike",
+   "hiked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: hiking."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (bake)",
+  "c": "baking",
+  "w": [
+   "bakes",
+   "bake",
+   "baked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: baking."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (make)",
+  "c": "making",
+  "w": [
+   "makes",
+   "make",
+   "maked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: making."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (take)",
+  "c": "taking",
+  "w": [
+   "takes",
+   "take",
+   "taked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: taking."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (come)",
+  "c": "coming",
+  "w": [
+   "comes",
+   "come",
+   "comed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: coming."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (give)",
+  "c": "giving",
+  "w": [
+   "gives",
+   "give",
+   "gived"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: giving."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (use)",
+  "c": "using",
+  "w": [
+   "uses",
+   "use",
+   "used"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: using."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (share)",
+  "c": "sharing",
+  "w": [
+   "shares",
+   "share",
+   "shared"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: sharing."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (smile)",
+  "c": "smiling",
+  "w": [
+   "smiles",
+   "smile",
+   "smiled"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: smiling."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (laugh)",
+  "c": "laughing",
+  "w": [
+   "laughs",
+   "laugh",
+   "laughed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: laughing."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (type)",
+  "c": "typing",
+  "w": [
+   "types",
+   "type",
+   "typed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: typing."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (design)",
+  "c": "designing",
+  "w": [
+   "designs",
+   "design",
+   "designed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: designing."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (travel)",
+  "c": "travelling",
+  "w": [
+   "travels",
+   "travel",
+   "traveled"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: travelling."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (surf)",
+  "c": "surfing",
+  "w": [
+   "surfs",
+   "surf",
+   "surfed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: surfing."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (climb)",
+  "c": "climbing",
+  "w": [
+   "climbs",
+   "climb",
+   "climbed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: climbing."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (throw)",
+  "c": "throwing",
+  "w": [
+   "throws",
+   "throw",
+   "throwed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: throwing."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (catch)",
+  "c": "catching",
+  "w": [
+   "catchs",
+   "catch",
+   "catched"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: catching."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (kick)",
+  "c": "kicking",
+  "w": [
+   "kicks",
+   "kick",
+   "kicked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: kicking."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (score)",
+  "c": "scoring",
+  "w": [
+   "scores",
+   "score",
+   "scored"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: scoring."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (win)",
+  "c": "winning",
+  "w": [
+   "wins",
+   "win",
+   "wined"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: winning."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (join)",
+  "c": "joining",
+  "w": [
+   "joins",
+   "join",
+   "joined"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: joining."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (visit)",
+  "c": "visiting",
+  "w": [
+   "visits",
+   "visit",
+   "visited"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: visiting."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (meet)",
+  "c": "meeting",
+  "w": [
+   "meets",
+   "meet",
+   "meeted"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: meeting."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (answer)",
+  "c": "answering",
+  "w": [
+   "answers",
+   "answer",
+   "answered"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: answering."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (ask)",
+  "c": "asking",
+  "w": [
+   "asks",
+   "ask",
+   "asked"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: asking."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (repeat)",
+  "c": "repeating",
+  "w": [
+   "repeats",
+   "repeat",
+   "repeated"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: repeating."
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ with my friends. (practise)",
+  "c": "practising",
+  "w": [
+   "practises",
+   "practise",
+   "practised"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: practising."
+ },
+ {
+  "q": "Boşluğu doldur: She likes ___ at break time. (exercise)",
+  "c": "exercising",
+  "w": [
+   "exercises",
+   "exercise",
+   "exercised"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: exercising."
+ },
+ {
+  "q": "Boşluğu doldur: He likes ___ after school. (recycle)",
+  "c": "recycling",
+  "w": [
+   "recycles",
+   "recycle",
+   "recycled"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: recycling."
+ },
+ {
+  "q": "Boşluğu doldur: We like ___ at the weekend. (decorate)",
+  "c": "decorating",
+  "w": [
+   "decorates",
+   "decorate",
+   "decorated"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: decorating."
+ },
+ {
+  "q": "Boşluğu doldur: They like ___ in my club. (perform)",
+  "c": "performing",
+  "w": [
+   "performs",
+   "perform",
+   "performed"
+  ],
+  "d": "“like” sözcüğünden sonra fiile -ing eklenir: performing."
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ ink.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an ink.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ exit.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an exit.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ elephant.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an elephant.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ onion.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an onion.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ animal.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an animal.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ artist.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an artist.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ interesting story.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an interesting story.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ easy question.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an easy question.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ excellent idea.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an excellent idea.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ ugly drawing.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: an ugly drawing.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ bag.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a bag.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ school bus.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a school bus.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ red apple.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a red apple.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ small desk.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a small desk.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ great show.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a great show.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ tall tree.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a tall tree.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ clean floor.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a clean floor.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ white paper.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a white paper.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ yellow balloon.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a yellow balloon.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ happy child.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a happy child.",
+  "g": "an"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ unit.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "Doğrusu: a unit.",
+  "g": "an"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ be polite.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ listen carefully.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ help your friends.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ come to school on time.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ put litter in the bin.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ tidy your desk.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ raise your hand before speaking.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ walk slowly on the stairs.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ wash your hands.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ follow the rules.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ be careful in the science lab.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ return library books.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ protect school things.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ listen to safety rules.",
+  "c": "must",
+  "w": [
+   "mustn’t",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ run on the stairs.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ break school things.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ cheat in exams.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ talk when others are talking.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ leave the class without permission.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ throw balls in the classroom.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ make fun of others.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ waste paper.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ open other students’ bags.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ shout at your friends.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ sleep in class.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ chew gum in class.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ bring pets to school.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ jump on the desks.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Okul kuralını tamamla: You ___ copy homework.",
+  "c": "mustn’t",
+  "w": [
+   "must",
+   "isn’t",
+   "doesn’t"
+  ],
+  "d": "Gerekenlerde “must”, yasaklarda “mustn’t” kullanılır.",
+  "g": "must"
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ up, please.",
+  "c": "Stand",
+  "w": [
+   "Stands",
+   "Standing",
+   "To stand"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ your name, please.",
+  "c": "Spell",
+  "w": [
+   "Spells",
+   "Spelling",
+   "To spell"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ the text, please.",
+  "c": "Read",
+  "w": [
+   "Reads",
+   "Reading",
+   "To read"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ after me, please.",
+  "c": "Repeat",
+  "w": [
+   "Repeats",
+   "Repeating",
+   "To repeat"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ a picture, please.",
+  "c": "Draw",
+  "w": [
+   "Draws",
+   "Drawing",
+   "To draw"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ the flag, please.",
+  "c": "Colour",
+  "w": [
+   "Colours",
+   "Colouring",
+   "To colour"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ the words, please.",
+  "c": "Match",
+  "w": [
+   "Matchs",
+   "Matching",
+   "To match"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ the answer, please.",
+  "c": "Circle",
+  "w": [
+   "Circles",
+   "Circling",
+   "To circle"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ the page, please.",
+  "c": "Turn",
+  "w": [
+   "Turns",
+   "Turning",
+   "To turn"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ the board, please.",
+  "c": "Clean",
+  "w": [
+   "Cleans",
+   "Cleaning",
+   "To clean"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ to ten, please.",
+  "c": "Count",
+  "w": [
+   "Counts",
+   "Counting",
+   "To count"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ in pairs, please.",
+  "c": "Work",
+  "w": [
+   "Works",
+   "Working",
+   "To work"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ your answers, please.",
+  "c": "Check",
+  "w": [
+   "Checks",
+   "Checking",
+   "To check"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ },
+ {
+  "q": "Emir cümlesini tamamla: ___ your pencil down, please.",
+  "c": "Put",
+  "w": [
+   "Puts",
+   "Putting",
+   "To put"
+  ],
+  "d": "Emir cümleleri fiilin yalın haliyle kurulur."
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Hi! I’m Mina. I’m from Turkey. I’m ten. My favourite place at school is the library. I like reading stories there.\n\nHow old is Mina?",
+  "c": "Ten",
+  "w": [
+   "Nine",
+   "Eleven",
+   "Twelve"
+  ],
+  "d": "Doğru cevap: Ten"
+ },
+ {
+  "q": "Hi! I’m Mina. I’m from Turkey. I’m ten. My favourite place at school is the library. I like reading stories there.\n\nWhere is Mina’s favourite place?",
+  "c": "The library",
+  "w": [
+   "The canteen",
+   "The gym",
+   "The garden"
+  ],
+  "d": "Doğru cevap: The library"
+ },
+ {
+  "q": "Hi! I’m Mina. I’m from Turkey. I’m ten. My favourite place at school is the library. I like reading stories there.\n\nWhat does Mina like doing?",
+  "c": "Reading stories",
+  "w": [
+   "Playing chess",
+   "Singing songs",
+   "Drawing maps"
+  ],
+  "d": "Doğru cevap: Reading stories"
+ },
+ {
+  "q": "This is Kenji. He is from Japan. He is a new student. He likes playing chess, so he is in the chess club.\n\nWhere is Kenji from?",
+  "c": "Japan",
+  "w": [
+   "China",
+   "Spain",
+   "Brazil"
+  ],
+  "d": "Doğru cevap: Japan"
+ },
+ {
+  "q": "This is Kenji. He is from Japan. He is a new student. He likes playing chess, so he is in the chess club.\n\nWhich club is Kenji in?",
+  "c": "The chess club",
+  "w": [
+   "The music club",
+   "The art club",
+   "The drama club"
+  ],
+  "d": "Doğru cevap: The chess club"
+ },
+ {
+  "q": "This is Kenji. He is from Japan. He is a new student. He likes playing chess, so he is in the chess club.\n\nWho is Kenji?",
+  "c": "A new student",
+  "w": [
+   "A new teacher",
+   "The headmaster",
+   "A librarian"
+  ],
+  "d": "Doğru cevap: A new student"
+ },
+ {
+  "q": "There are some rules in our library. You must be quiet. You mustn’t eat or drink. You must return the books on time.\n\nWhat must you be in the library?",
+  "c": "Quiet",
+  "w": [
+   "Hungry",
+   "Late",
+   "Loud"
+  ],
+  "d": "Doğru cevap: Quiet"
+ },
+ {
+  "q": "There are some rules in our library. You must be quiet. You mustn’t eat or drink. You must return the books on time.\n\nWhat mustn’t you do there?",
+  "c": "Eat or drink",
+  "w": [
+   "Read books",
+   "Sit down",
+   "Return books"
+  ],
+  "d": "Doğru cevap: Eat or drink"
+ },
+ {
+  "q": "There are some rules in our library. You must be quiet. You mustn’t eat or drink. You must return the books on time.\n\nWhen must you return the books?",
+  "c": "On time",
+  "w": [
+   "Never",
+   "Next year",
+   "Before breakfast"
+  ],
+  "d": "Doğru cevap: On time"
+ },
+ {
+  "q": "Our school has a music club. The students meet on Wednesdays. They sing songs and play the guitar. Mrs Ayla is their teacher.\n\nWhen does the music club meet?",
+  "c": "On Wednesdays",
+  "w": [
+   "On Mondays",
+   "On Fridays",
+   "On Sundays"
+  ],
+  "d": "Doğru cevap: On Wednesdays"
+ },
+ {
+  "q": "Our school has a music club. The students meet on Wednesdays. They sing songs and play the guitar. Mrs Ayla is their teacher.\n\nWhat do the students play?",
+  "c": "The guitar",
+  "w": [
+   "Football",
+   "Chess",
+   "Computer games"
+  ],
+  "d": "Doğru cevap: The guitar"
+ },
+ {
+  "q": "Our school has a music club. The students meet on Wednesdays. They sing songs and play the guitar. Mrs Ayla is their teacher.\n\nWho is Mrs Ayla?",
+  "c": "The club teacher",
+  "w": [
+   "A new student",
+   "The school nurse",
+   "The secretary"
+  ],
+  "d": "Doğru cevap: The club teacher"
+ },
+ {
+  "q": "Lucas is from Brazil. He likes sports. At break time he plays football in the playground with his classmates.\n\nWhat does Lucas like?",
+  "c": "Sports",
+  "w": [
+   "Painting",
+   "Cooking",
+   "Dancing"
+  ],
+  "d": "Doğru cevap: Sports"
+ },
+ {
+  "q": "Lucas is from Brazil. He likes sports. At break time he plays football in the playground with his classmates.\n\nWhere does he play football?",
+  "c": "In the playground",
+  "w": [
+   "In the corridor",
+   "In the library",
+   "In the canteen"
+  ],
+  "d": "Doğru cevap: In the playground"
+ },
+ {
+  "q": "Lucas is from Brazil. He likes sports. At break time he plays football in the playground with his classmates.\n\nWhen does he play?",
+  "c": "At break time",
+  "w": [
+   "At night",
+   "In maths class",
+   "Before he wakes up"
+  ],
+  "d": "Doğru cevap: At break time"
+ },
+ {
+  "q": "Today is a special day at school. There are flags everywhere. The students wear nice clothes and sing songs in the ceremony.\n\nWhat is everywhere?",
+  "c": "Flags",
+  "w": [
+   "Books",
+   "Balloons",
+   "Desks"
+  ],
+  "d": "Doğru cevap: Flags"
+ },
+ {
+  "q": "Today is a special day at school. There are flags everywhere. The students wear nice clothes and sing songs in the ceremony.\n\nWhat do the students do in the ceremony?",
+  "c": "They sing songs.",
+  "w": [
+   "They do exams.",
+   "They have lunch.",
+   "They go to sleep."
+  ],
+  "d": "Doğru cevap: They sing songs."
+ },
+ {
+  "q": "Today is a special day at school. There are flags everywhere. The students wear nice clothes and sing songs in the ceremony.\n\nWhat kind of day is it?",
+  "c": "A special day",
+  "w": [
+   "A rainy day",
+   "A Sunday",
+   "An exam day"
+  ],
+  "d": "Doğru cevap: A special day"
+ },
+ {
+  "q": "Sara is in the art club. She loves painting. Her pictures are on the noticeboard in the corridor. Her friends like them.\n\nWhich club is Sara in?",
+  "c": "The art club",
+  "w": [
+   "The sports club",
+   "The science club",
+   "The chess club"
+  ],
+  "d": "Doğru cevap: The art club"
+ },
+ {
+  "q": "Sara is in the art club. She loves painting. Her pictures are on the noticeboard in the corridor. Her friends like them.\n\nWhere are her pictures?",
+  "c": "On the noticeboard",
+  "w": [
+   "In her schoolbag",
+   "In the gym",
+   "On the school bus"
+  ],
+  "d": "Doğru cevap: On the noticeboard"
+ },
+ {
+  "q": "Sara is in the art club. She loves painting. Her pictures are on the noticeboard in the corridor. Her friends like them.\n\nHow do her friends feel about them?",
+  "c": "They like them.",
+  "w": [
+   "They hate them.",
+   "They don’t see them.",
+   "They are afraid of them."
+  ],
+  "d": "Doğru cevap: They like them."
+ },
+ {
+  "q": "Mr Demir is our headmaster. His office is next to the secretary’s room. Every morning he says “Good morning” to the students.\n\nWho is Mr Demir?",
+  "c": "The headmaster",
+  "w": [
+   "The cleaner",
+   "A student",
+   "The librarian"
+  ],
+  "d": "Doğru cevap: The headmaster"
+ },
+ {
+  "q": "Mr Demir is our headmaster. His office is next to the secretary’s room. Every morning he says “Good morning” to the students.\n\nWhere is his office?",
+  "c": "Next to the secretary’s room",
+  "w": [
+   "Behind the school gym",
+   "In the canteen",
+   "Near the bus stop"
+  ],
+  "d": "Doğru cevap: Next to the secretary’s room"
+ },
+ {
+  "q": "Mr Demir is our headmaster. His office is next to the secretary’s room. Every morning he says “Good morning” to the students.\n\nWhat does he say every morning?",
+  "c": "Good morning",
+  "w": [
+   "Good night",
+   "Goodbye",
+   "Happy birthday"
+  ],
+  "d": "Doğru cevap: Good morning"
+ },
+ {
+  "q": "On Monday, Ali forgot his umbrella. It started to rain at break time. His friend Ece shared her umbrella with him.\n\nWhy did Ali get help?",
+  "c": "He didn’t have his umbrella.",
+  "w": [
+   "He lost his homework.",
+   "He was very hungry.",
+   "He missed the school bus."
+  ],
+  "d": "Doğru cevap: He didn’t have his umbrella."
+ },
+ {
+  "q": "On Monday, Ali forgot his umbrella. It started to rain at break time. His friend Ece shared her umbrella with him.\n\nWho helped Ali?",
+  "c": "His friend Ece",
+  "w": [
+   "His headmaster",
+   "The school cook",
+   "His little brother"
+  ],
+  "d": "Doğru cevap: His friend Ece"
+ },
+ {
+  "q": "On Monday, Ali forgot his umbrella. It started to rain at break time. His friend Ece shared her umbrella with him.\n\nWhen did it rain?",
+  "c": "At break time",
+  "w": [
+   "Before breakfast",
+   "In the evening",
+   "At the weekend"
+  ],
+  "d": "Doğru cevap: At break time"
+ },
+ {
+  "q": "The school garden looked dry. Class 5A made a plan. Every day two students water the plants before lessons. Now there are red and yellow flowers.\n\nWhat was the problem?",
+  "c": "The garden was dry.",
+  "w": [
+   "The classroom was cold.",
+   "The library was closed.",
+   "The flags were old."
+  ],
+  "d": "Doğru cevap: The garden was dry."
+ },
+ {
+  "q": "The school garden looked dry. Class 5A made a plan. Every day two students water the plants before lessons. Now there are red and yellow flowers.\n\nWho waters the plants each day?",
+  "c": "Two students",
+  "w": [
+   "The headmaster",
+   "All the parents",
+   "One gardener"
+  ],
+  "d": "Doğru cevap: Two students"
+ },
+ {
+  "q": "The school garden looked dry. Class 5A made a plan. Every day two students water the plants before lessons. Now there are red and yellow flowers.\n\nWhat is the result?",
+  "c": "Colourful flowers are growing.",
+  "w": [
+   "The garden is now a car park.",
+   "The students are late.",
+   "The plants are gone."
+  ],
+  "d": "Doğru cevap: Colourful flowers are growing."
+ },
+ {
+  "q": "Zeynep was shy on her first day. She sat alone at lunch. Then a girl asked, “Can I sit here?” Now they are best friends.\n\nHow did Zeynep feel at first?",
+  "c": "Shy",
+  "w": [
+   "Angry",
+   "Proud",
+   "Sleepy"
+  ],
+  "d": "Doğru cevap: Shy"
+ },
+ {
+  "q": "Zeynep was shy on her first day. She sat alone at lunch. Then a girl asked, “Can I sit here?” Now they are best friends.\n\nWhere was she when the girl spoke to her?",
+  "c": "At lunch",
+  "w": [
+   "On the bus",
+   "In the gym",
+   "At home"
+  ],
+  "d": "Doğru cevap: At lunch"
+ },
+ {
+  "q": "Zeynep was shy on her first day. She sat alone at lunch. Then a girl asked, “Can I sit here?” Now they are best friends.\n\nWhat happened in the end?",
+  "c": "She made a best friend.",
+  "w": [
+   "She changed her school.",
+   "She lost her lunch.",
+   "She stayed alone."
+  ],
+  "d": "Doğru cevap: She made a best friend."
+ },
+ {
+  "q": "The computer room has new rules. Students must save their work. They mustn’t bring drinks because water can damage the computers.\n\nWhy are drinks not allowed?",
+  "c": "They can damage the computers.",
+  "w": [
+   "They are too expensive.",
+   "They make students sleepy.",
+   "The canteen is closed."
+  ],
+  "d": "Doğru cevap: They can damage the computers."
+ },
+ {
+  "q": "The computer room has new rules. Students must save their work. They mustn’t bring drinks because water can damage the computers.\n\nWhat must students save?",
+  "c": "Their work",
+  "w": [
+   "Their drinks",
+   "Their money",
+   "Their chairs"
+  ],
+  "d": "Doğru cevap: Their work"
+ },
+ {
+  "q": "The computer room has new rules. Students must save their work. They mustn’t bring drinks because water can damage the computers.\n\nWhere are these rules used?",
+  "c": "In the computer room",
+  "w": [
+   "In the garden",
+   "On the playground",
+   "In the canteen"
+  ],
+  "d": "Doğru cevap: In the computer room"
+ },
+ {
+  "q": "Our drama club is preparing a play. Kerem is the king, and Su is making the costumes. The show is next Friday in the conference hall.\n\nWhat is Su’s job?",
+  "c": "Making costumes",
+  "w": [
+   "Playing the king",
+   "Writing tests",
+   "Cleaning the hall"
+  ],
+  "d": "Doğru cevap: Making costumes"
+ },
+ {
+  "q": "Our drama club is preparing a play. Kerem is the king, and Su is making the costumes. The show is next Friday in the conference hall.\n\nWhen is the show?",
+  "c": "Next Friday",
+  "w": [
+   "Last Monday",
+   "Every morning",
+   "In summer"
+  ],
+  "d": "Doğru cevap: Next Friday"
+ },
+ {
+  "q": "Our drama club is preparing a play. Kerem is the king, and Su is making the costumes. The show is next Friday in the conference hall.\n\nWhere will the show be?",
+  "c": "In the conference hall",
+  "w": [
+   "In the library",
+   "In the science lab",
+   "In the schoolyard"
+  ],
+  "d": "Doğru cevap: In the conference hall"
+ },
+ {
+  "q": "Burak found a watch in the corridor. He did not keep it. He took it to the secretary, and she found the owner.\n\nWhat did Burak find?",
+  "c": "A watch",
+  "w": [
+   "A wallet",
+   "A key",
+   "A phone"
+  ],
+  "d": "Doğru cevap: A watch"
+ },
+ {
+  "q": "Burak found a watch in the corridor. He did not keep it. He took it to the secretary, and she found the owner.\n\nWhat kind of boy is Burak?",
+  "c": "Honest",
+  "w": [
+   "Lazy",
+   "Rude",
+   "Careless"
+  ],
+  "d": "Doğru cevap: Honest"
+ },
+ {
+  "q": "Burak found a watch in the corridor. He did not keep it. He took it to the secretary, and she found the owner.\n\nWho found the owner?",
+  "c": "The secretary",
+  "w": [
+   "The nurse",
+   "The driver",
+   "The cleaner"
+  ],
+  "d": "Doğru cevap: The secretary"
+ },
+ {
+  "q": "On Wednesdays, the canteen serves soup and rice. Arda does not like soup, so he brings a cheese sandwich from home.\n\nWhat does Arda bring?",
+  "c": "A cheese sandwich",
+  "w": [
+   "A bowl of soup",
+   "Some rice",
+   "A chocolate cake"
+  ],
+  "d": "Doğru cevap: A cheese sandwich"
+ },
+ {
+  "q": "On Wednesdays, the canteen serves soup and rice. Arda does not like soup, so he brings a cheese sandwich from home.\n\nWhy does he bring it?",
+  "c": "He doesn’t like soup.",
+  "w": [
+   "The canteen is closed.",
+   "He likes cooking rice.",
+   "His teacher wants it."
+  ],
+  "d": "Doğru cevap: He doesn’t like soup."
+ },
+ {
+  "q": "On Wednesdays, the canteen serves soup and rice. Arda does not like soup, so he brings a cheese sandwich from home.\n\nOn which day is soup served?",
+  "c": "On Wednesdays",
+  "w": [
+   "On Saturdays",
+   "On Mondays",
+   "On Sundays"
+  ],
+  "d": "Doğru cevap: On Wednesdays"
+ },
+ {
+  "q": "There is a book fair at our school this week. Elif has thirty liras. She buys a book about space because she wants to be an astronaut.\n\nWhat is at the school this week?",
+  "c": "A book fair",
+  "w": [
+   "A sports day",
+   "A music concert",
+   "A science exam"
+  ],
+  "d": "Doğru cevap: A book fair"
+ },
+ {
+  "q": "There is a book fair at our school this week. Elif has thirty liras. She buys a book about space because she wants to be an astronaut.\n\nWhat is Elif’s book about?",
+  "c": "Space",
+  "w": [
+   "Cooking",
+   "Animals",
+   "Football"
+  ],
+  "d": "Doğru cevap: Space"
+ },
+ {
+  "q": "There is a book fair at our school this week. Elif has thirty liras. She buys a book about space because she wants to be an astronaut.\n\nWhat does she want to be?",
+  "c": "An astronaut",
+  "w": [
+   "A chef",
+   "A singer",
+   "A driver"
+  ],
+  "d": "Doğru cevap: An astronaut"
+ },
+ {
+  "q": "Every morning Deniz walks to school with his grandfather. On the way, they count the birds and talk about old school days.\n\nHow does Deniz go to school?",
+  "c": "On foot",
+  "w": [
+   "By car",
+   "By train",
+   "By bike"
+  ],
+  "d": "Doğru cevap: On foot"
+ },
+ {
+  "q": "Every morning Deniz walks to school with his grandfather. On the way, they count the birds and talk about old school days.\n\nWho goes with him?",
+  "c": "His grandfather",
+  "w": [
+   "His cousin",
+   "His teacher",
+   "His neighbour"
+  ],
+  "d": "Doğru cevap: His grandfather"
+ },
+ {
+  "q": "Every morning Deniz walks to school with his grandfather. On the way, they count the birds and talk about old school days.\n\nWhat do they count?",
+  "c": "Birds",
+  "w": [
+   "Cars",
+   "Houses",
+   "Steps"
+  ],
+  "d": "Doğru cevap: Birds"
+ },
+ {
+  "q": "The gym floor was slippery after cleaning. The PE teacher moved the lesson outside, and the students played dodgeball in the yard.\n\nWhy did they go outside?",
+  "c": "The gym floor was slippery.",
+  "w": [
+   "The weather was snowy.",
+   "The gym was full of books.",
+   "They had an art exam."
+  ],
+  "d": "Doğru cevap: The gym floor was slippery."
+ },
+ {
+  "q": "The gym floor was slippery after cleaning. The PE teacher moved the lesson outside, and the students played dodgeball in the yard.\n\nWhat did they play?",
+  "c": "Dodgeball",
+  "w": [
+   "Chess",
+   "Volleyball on the beach",
+   "Computer games"
+  ],
+  "d": "Doğru cevap: Dodgeball"
+ },
+ {
+  "q": "The gym floor was slippery after cleaning. The PE teacher moved the lesson outside, and the students played dodgeball in the yard.\n\nWho changed the plan?",
+  "c": "The PE teacher",
+  "w": [
+   "The librarian",
+   "A parent",
+   "The school cook"
+  ],
+  "d": "Doğru cevap: The PE teacher"
+ },
+ {
+  "q": "Nil cannot see the board well from the back row. She tells her teacher, and he gives her a seat at the front.\n\nWhat is Nil’s problem?",
+  "c": "She can’t see the board well.",
+  "w": [
+   "She can’t hear the bell.",
+   "She has no notebook.",
+   "She is late for class."
+  ],
+  "d": "Doğru cevap: She can’t see the board well."
+ },
+ {
+  "q": "Nil cannot see the board well from the back row. She tells her teacher, and he gives her a seat at the front.\n\nWhat does the teacher do?",
+  "c": "He gives her a front seat.",
+  "w": [
+   "He sends her home.",
+   "He closes the window.",
+   "He gives her homework."
+  ],
+  "d": "Doğru cevap: He gives her a front seat."
+ },
+ {
+  "q": "Nil cannot see the board well from the back row. She tells her teacher, and he gives her a seat at the front.\n\nWhere did Nil sit before?",
+  "c": "In the back row",
+  "w": [
+   "Next to the door",
+   "At the front",
+   "In the corridor"
+  ],
+  "d": "Doğru cevap: In the back row"
+ },
+ {
+  "q": "Our class made a box for old pens and paper. At the end of the month, we send it for recycling.\n\nWhat goes into the box?",
+  "c": "Old pens and paper",
+  "w": [
+   "Fresh fruit",
+   "New toys",
+   "Sports shoes"
+  ],
+  "d": "Doğru cevap: Old pens and paper"
+ },
+ {
+  "q": "Our class made a box for old pens and paper. At the end of the month, we send it for recycling.\n\nWhen is the box sent?",
+  "c": "At the end of the month",
+  "w": [
+   "Every hour",
+   "Next year",
+   "On the first day"
+  ],
+  "d": "Doğru cevap: At the end of the month"
+ },
+ {
+  "q": "Our class made a box for old pens and paper. At the end of the month, we send it for recycling.\n\nWhy do they collect these things?",
+  "c": "To recycle them",
+  "w": [
+   "To sell lunch",
+   "To decorate the bus",
+   "To play a game"
+  ],
+  "d": "Doğru cevap: To recycle them"
+ }
+]

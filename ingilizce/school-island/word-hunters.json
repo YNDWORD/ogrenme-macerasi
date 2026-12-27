@@ -1,0 +1,3038 @@
+[
+ {
+  "q": "“library” ne demektir?",
+  "c": "kütüphane",
+  "w": [
+   "okul forması",
+   "bayrak",
+   "satranç kulübü"
+  ],
+  "d": "library = kütüphane",
+  "g": "tr"
+ },
+ {
+  "q": "“kütüphane” İngilizcede nasıl söylenir?",
+  "c": "library",
+  "w": [
+   "garden",
+   "teacher",
+   "canteen"
+  ],
+  "d": "kütüphane = library",
+  "g": "en"
+ },
+ {
+  "q": "“canteen” ne demektir?",
+  "c": "kantin",
+  "w": [
+   "spor kulübü",
+   "ev ödevi",
+   "okul forması"
+  ],
+  "d": "canteen = kantin",
+  "g": "tr"
+ },
+ {
+  "q": "“kantin” İngilizcede nasıl söylenir?",
+  "c": "canteen",
+  "w": [
+   "school bus",
+   "computer room",
+   "sports club"
+  ],
+  "d": "kantin = canteen",
+  "g": "en"
+ },
+ {
+  "q": "“playground” ne demektir?",
+  "c": "oyun alanı",
+  "w": [
+   "ders programı",
+   "sınıf",
+   "ülke"
+  ],
+  "d": "playground = oyun alanı",
+  "g": "tr"
+ },
+ {
+  "q": "“oyun alanı” İngilizcede nasıl söylenir?",
+  "c": "playground",
+  "w": [
+   "secretary",
+   "poster",
+   "rule"
+  ],
+  "d": "oyun alanı = playground",
+  "g": "en"
+ },
+ {
+  "q": "“classroom” ne demektir?",
+  "c": "sınıf",
+  "w": [
+   "sekreter",
+   "temizlik görevlisi",
+   "spor salonu"
+  ],
+  "d": "classroom = sınıf",
+  "g": "tr"
+ },
+ {
+  "q": "“sınıf” İngilizcede nasıl söylenir?",
+  "c": "classroom",
+  "w": [
+   "corridor",
+   "garden",
+   "homework"
+  ],
+  "d": "sınıf = classroom",
+  "g": "en"
+ },
+ {
+  "q": "“gym” ne demektir?",
+  "c": "spor salonu",
+  "w": [
+   "merdivenler",
+   "fen laboratuvarı",
+   "ülke"
+  ],
+  "d": "gym = spor salonu",
+  "g": "tr"
+ },
+ {
+  "q": "“spor salonu” İngilizcede nasıl söylenir?",
+  "c": "gym",
+  "w": [
+   "conference hall",
+   "music club",
+   "librarian"
+  ],
+  "d": "spor salonu = gym",
+  "g": "en"
+ },
+ {
+  "q": "“science lab” ne demektir?",
+  "c": "fen laboratuvarı",
+  "w": [
+   "hemşire",
+   "tören",
+   "bilgisayar odası"
+  ],
+  "d": "science lab = fen laboratuvarı",
+  "g": "tr"
+ },
+ {
+  "q": "“fen laboratuvarı” İngilizcede nasıl söylenir?",
+  "c": "science lab",
+  "w": [
+   "chess club",
+   "librarian",
+   "celebration"
+  ],
+  "d": "fen laboratuvarı = science lab",
+  "g": "en"
+ },
+ {
+  "q": "“computer room” ne demektir?",
+  "c": "bilgisayar odası",
+  "w": [
+   "satranç kulübü",
+   "spor kulübü",
+   "oyun alanı"
+  ],
+  "d": "computer room = bilgisayar odası",
+  "g": "tr"
+ },
+ {
+  "q": "“bilgisayar odası” İngilizcede nasıl söylenir?",
+  "c": "computer room",
+  "w": [
+   "student",
+   "library",
+   "ceremony"
+  ],
+  "d": "bilgisayar odası = computer room",
+  "g": "en"
+ },
+ {
+  "q": "“conference hall” ne demektir?",
+  "c": "konferans salonu",
+  "w": [
+   "sınıf",
+   "ülke",
+   "ders"
+  ],
+  "d": "conference hall = konferans salonu",
+  "g": "tr"
+ },
+ {
+  "q": "“konferans salonu” İngilizcede nasıl söylenir?",
+  "c": "conference hall",
+  "w": [
+   "garden",
+   "canteen",
+   "cleaner"
+  ],
+  "d": "konferans salonu = conference hall",
+  "g": "en"
+ },
+ {
+  "q": "“corridor” ne demektir?",
+  "c": "koridor",
+  "w": [
+   "kural",
+   "konferans salonu",
+   "okul servisi"
+  ],
+  "d": "corridor = koridor",
+  "g": "tr"
+ },
+ {
+  "q": "“koridor” İngilizcede nasıl söylenir?",
+  "c": "corridor",
+  "w": [
+   "library",
+   "conference hall",
+   "stairs"
+  ],
+  "d": "koridor = corridor",
+  "g": "en"
+ },
+ {
+  "q": "“garden” ne demektir?",
+  "c": "bahçe",
+  "w": [
+   "öğrenci",
+   "spor kulübü",
+   "kütüphane"
+  ],
+  "d": "garden = bahçe",
+  "g": "tr"
+ },
+ {
+  "q": "“bahçe” İngilizcede nasıl söylenir?",
+  "c": "garden",
+  "w": [
+   "science lab",
+   "corridor",
+   "dictionary"
+  ],
+  "d": "bahçe = garden",
+  "g": "en"
+ },
+ {
+  "q": "“headmaster” ne demektir?",
+  "c": "okul müdürü",
+  "w": [
+   "kantin",
+   "ev ödevi",
+   "fen laboratuvarı"
+  ],
+  "d": "headmaster = okul müdürü",
+  "g": "tr"
+ },
+ {
+  "q": "“okul müdürü” İngilizcede nasıl söylenir?",
+  "c": "headmaster",
+  "w": [
+   "noticeboard",
+   "lesson",
+   "dictionary"
+  ],
+  "d": "okul müdürü = headmaster",
+  "g": "en"
+ },
+ {
+  "q": "“secretary” ne demektir?",
+  "c": "sekreter",
+  "w": [
+   "öğrenci",
+   "tören",
+   "spor salonu"
+  ],
+  "d": "secretary = sekreter",
+  "g": "tr"
+ },
+ {
+  "q": "“sekreter” İngilizcede nasıl söylenir?",
+  "c": "secretary",
+  "w": [
+   "celebration",
+   "student",
+   "science lab"
+  ],
+  "d": "sekreter = secretary",
+  "g": "en"
+ },
+ {
+  "q": "“teacher” ne demektir?",
+  "c": "öğretmen",
+  "w": [
+   "merdivenler",
+   "bahçe",
+   "sekreter"
+  ],
+  "d": "teacher = öğretmen",
+  "g": "tr"
+ },
+ {
+  "q": "“öğretmen” İngilizcede nasıl söylenir?",
+  "c": "teacher",
+  "w": [
+   "school bus",
+   "playground",
+   "classroom"
+  ],
+  "d": "öğretmen = teacher",
+  "g": "en"
+ },
+ {
+  "q": "“student” ne demektir?",
+  "c": "öğrenci",
+  "w": [
+   "satranç kulübü",
+   "ders programı",
+   "okul servisi"
+  ],
+  "d": "student = öğrenci",
+  "g": "tr"
+ },
+ {
+  "q": "“öğrenci” İngilizcede nasıl söylenir?",
+  "c": "student",
+  "w": [
+   "garden",
+   "chess club",
+   "noticeboard"
+  ],
+  "d": "öğrenci = student",
+  "g": "en"
+ },
+ {
+  "q": "“librarian” ne demektir?",
+  "c": "kütüphane görevlisi",
+  "w": [
+   "oyun alanı",
+   "konferans salonu",
+   "kutlama"
+  ],
+  "d": "librarian = kütüphane görevlisi",
+  "g": "tr"
+ },
+ {
+  "q": "“kütüphane görevlisi” İngilizcede nasıl söylenir?",
+  "c": "librarian",
+  "w": [
+   "cleaner",
+   "headmaster",
+   "homework"
+  ],
+  "d": "kütüphane görevlisi = librarian",
+  "g": "en"
+ },
+ {
+  "q": "“nurse” ne demektir?",
+  "c": "hemşire",
+  "w": [
+   "oyun alanı",
+   "bayrak",
+   "okul çantası"
+  ],
+  "d": "nurse = hemşire",
+  "g": "tr"
+ },
+ {
+  "q": "“hemşire” İngilizcede nasıl söylenir?",
+  "c": "nurse",
+  "w": [
+   "stairs",
+   "noticeboard",
+   "science lab"
+  ],
+  "d": "hemşire = nurse",
+  "g": "en"
+ },
+ {
+  "q": "“cleaner” ne demektir?",
+  "c": "temizlik görevlisi",
+  "w": [
+   "bilim kulübü",
+   "konferans salonu",
+   "merdivenler"
+  ],
+  "d": "cleaner = temizlik görevlisi",
+  "g": "tr"
+ },
+ {
+  "q": "“temizlik görevlisi” İngilizcede nasıl söylenir?",
+  "c": "cleaner",
+  "w": [
+   "flag",
+   "poster",
+   "student"
+  ],
+  "d": "temizlik görevlisi = cleaner",
+  "g": "en"
+ },
+ {
+  "q": "“classmate” ne demektir?",
+  "c": "sınıf arkadaşı",
+  "w": [
+   "kutlama",
+   "öğretmen",
+   "ilan panosu"
+  ],
+  "d": "classmate = sınıf arkadaşı",
+  "g": "tr"
+ },
+ {
+  "q": "“sınıf arkadaşı” İngilizcede nasıl söylenir?",
+  "c": "classmate",
+  "w": [
+   "canteen",
+   "country",
+   "school bus"
+  ],
+  "d": "sınıf arkadaşı = classmate",
+  "g": "en"
+ },
+ {
+  "q": "“chess club” ne demektir?",
+  "c": "satranç kulübü",
+  "w": [
+   "spor kulübü",
+   "kütüphane",
+   "kural"
+  ],
+  "d": "chess club = satranç kulübü",
+  "g": "tr"
+ },
+ {
+  "q": "“satranç kulübü” İngilizcede nasıl söylenir?",
+  "c": "chess club",
+  "w": [
+   "conference hall",
+   "student",
+   "librarian"
+  ],
+  "d": "satranç kulübü = chess club",
+  "g": "en"
+ },
+ {
+  "q": "“music club” ne demektir?",
+  "c": "müzik kulübü",
+  "w": [
+   "afiş",
+   "sınıf arkadaşı",
+   "tiyatro kulübü"
+  ],
+  "d": "music club = müzik kulübü",
+  "g": "tr"
+ },
+ {
+  "q": "“müzik kulübü” İngilizcede nasıl söylenir?",
+  "c": "music club",
+  "w": [
+   "science lab",
+   "art club",
+   "chess club"
+  ],
+  "d": "müzik kulübü = music club",
+  "g": "en"
+ },
+ {
+  "q": "“art club” ne demektir?",
+  "c": "resim kulübü",
+  "w": [
+   "bilgisayar odası",
+   "okul çantası",
+   "sınıf"
+  ],
+  "d": "art club = resim kulübü",
+  "g": "tr"
+ },
+ {
+  "q": "“resim kulübü” İngilizcede nasıl söylenir?",
+  "c": "art club",
+  "w": [
+   "canteen",
+   "country",
+   "timetable"
+  ],
+  "d": "resim kulübü = art club",
+  "g": "en"
+ },
+ {
+  "q": "“drama club” ne demektir?",
+  "c": "tiyatro kulübü",
+  "w": [
+   "kural",
+   "ders",
+   "bilim kulübü"
+  ],
+  "d": "drama club = tiyatro kulübü",
+  "g": "tr"
+ },
+ {
+  "q": "“tiyatro kulübü” İngilizcede nasıl söylenir?",
+  "c": "drama club",
+  "w": [
+   "nurse",
+   "noticeboard",
+   "gym"
+  ],
+  "d": "tiyatro kulübü = drama club",
+  "g": "en"
+ },
+ {
+  "q": "“sports club” ne demektir?",
+  "c": "spor kulübü",
+  "w": [
+   "kural",
+   "kütüphane görevlisi",
+   "bilgisayar odası"
+  ],
+  "d": "sports club = spor kulübü",
+  "g": "tr"
+ },
+ {
+  "q": "“spor kulübü” İngilizcede nasıl söylenir?",
+  "c": "sports club",
+  "w": [
+   "celebration",
+   "homework",
+   "flag"
+  ],
+  "d": "spor kulübü = sports club",
+  "g": "en"
+ },
+ {
+  "q": "“science club” ne demektir?",
+  "c": "bilim kulübü",
+  "w": [
+   "ders programı",
+   "bayrak",
+   "koridor"
+  ],
+  "d": "science club = bilim kulübü",
+  "g": "tr"
+ },
+ {
+  "q": "“bilim kulübü” İngilizcede nasıl söylenir?",
+  "c": "science club",
+  "w": [
+   "chess club",
+   "headmaster",
+   "cleaner"
+  ],
+  "d": "bilim kulübü = science club",
+  "g": "en"
+ },
+ {
+  "q": "“flag” ne demektir?",
+  "c": "bayrak",
+  "w": [
+   "kantin",
+   "sınıf",
+   "sekreter"
+  ],
+  "d": "flag = bayrak",
+  "g": "tr"
+ },
+ {
+  "q": "“bayrak” İngilizcede nasıl söylenir?",
+  "c": "flag",
+  "w": [
+   "cleaner",
+   "headmaster",
+   "conference hall"
+  ],
+  "d": "bayrak = flag",
+  "g": "en"
+ },
+ {
+  "q": "“country” ne demektir?",
+  "c": "ülke",
+  "w": [
+   "okul servisi",
+   "bahçe",
+   "kütüphane"
+  ],
+  "d": "country = ülke",
+  "g": "tr"
+ },
+ {
+  "q": "“ülke” İngilizcede nasıl söylenir?",
+  "c": "country",
+  "w": [
+   "classroom",
+   "poster",
+   "student"
+  ],
+  "d": "ülke = country",
+  "g": "en"
+ },
+ {
+  "q": "“celebration” ne demektir?",
+  "c": "kutlama",
+  "w": [
+   "bayrak",
+   "satranç kulübü",
+   "kütüphane"
+  ],
+  "d": "celebration = kutlama",
+  "g": "tr"
+ },
+ {
+  "q": "“kutlama” İngilizcede nasıl söylenir?",
+  "c": "celebration",
+  "w": [
+   "sports club",
+   "chess club",
+   "garden"
+  ],
+  "d": "kutlama = celebration",
+  "g": "en"
+ },
+ {
+  "q": "“ceremony” ne demektir?",
+  "c": "tören",
+  "w": [
+   "teneffüs",
+   "ders programı",
+   "sınıf arkadaşı"
+  ],
+  "d": "ceremony = tören",
+  "g": "tr"
+ },
+ {
+  "q": "“tören” İngilizcede nasıl söylenir?",
+  "c": "ceremony",
+  "w": [
+   "corridor",
+   "science lab",
+   "timetable"
+  ],
+  "d": "tören = ceremony",
+  "g": "en"
+ },
+ {
+  "q": "“rule” ne demektir?",
+  "c": "kural",
+  "w": [
+   "satranç kulübü",
+   "konferans salonu",
+   "spor salonu"
+  ],
+  "d": "rule = kural",
+  "g": "tr"
+ },
+ {
+  "q": "“kural” İngilizcede nasıl söylenir?",
+  "c": "rule",
+  "w": [
+   "celebration",
+   "poster",
+   "garden"
+  ],
+  "d": "kural = rule",
+  "g": "en"
+ },
+ {
+  "q": "“poster” ne demektir?",
+  "c": "afiş",
+  "w": [
+   "ders programı",
+   "bayrak",
+   "merdivenler"
+  ],
+  "d": "poster = afiş",
+  "g": "tr"
+ },
+ {
+  "q": "“afiş” İngilizcede nasıl söylenir?",
+  "c": "poster",
+  "w": [
+   "headmaster",
+   "classmate",
+   "school bus"
+  ],
+  "d": "afiş = poster",
+  "g": "en"
+ },
+ {
+  "q": "“uniform” ne demektir?",
+  "c": "okul forması",
+  "w": [
+   "okul servisi",
+   "ders",
+   "spor kulübü"
+  ],
+  "d": "uniform = okul forması",
+  "g": "tr"
+ },
+ {
+  "q": "“okul forması” İngilizcede nasıl söylenir?",
+  "c": "uniform",
+  "w": [
+   "computer room",
+   "classroom",
+   "classmate"
+  ],
+  "d": "okul forması = uniform",
+  "g": "en"
+ },
+ {
+  "q": "“break time” ne demektir?",
+  "c": "teneffüs",
+  "w": [
+   "okul çantası",
+   "koridor",
+   "sekreter"
+  ],
+  "d": "break time = teneffüs",
+  "g": "tr"
+ },
+ {
+  "q": "“teneffüs” İngilizcede nasıl söylenir?",
+  "c": "break time",
+  "w": [
+   "science lab",
+   "headmaster",
+   "librarian"
+  ],
+  "d": "teneffüs = break time",
+  "g": "en"
+ },
+ {
+  "q": "“lesson” ne demektir?",
+  "c": "ders",
+  "w": [
+   "kütüphane",
+   "öğretmen",
+   "sekreter"
+  ],
+  "d": "lesson = ders",
+  "g": "tr"
+ },
+ {
+  "q": "“ders” İngilizcede nasıl söylenir?",
+  "c": "lesson",
+  "w": [
+   "uniform",
+   "poster",
+   "stairs"
+  ],
+  "d": "ders = lesson",
+  "g": "en"
+ },
+ {
+  "q": "“homework” ne demektir?",
+  "c": "ev ödevi",
+  "w": [
+   "ders programı",
+   "sözlük",
+   "bayrak"
+  ],
+  "d": "homework = ev ödevi",
+  "g": "tr"
+ },
+ {
+  "q": "“ev ödevi” İngilizcede nasıl söylenir?",
+  "c": "homework",
+  "w": [
+   "science lab",
+   "secretary",
+   "timetable"
+  ],
+  "d": "ev ödevi = homework",
+  "g": "en"
+ },
+ {
+  "q": "“schoolbag” ne demektir?",
+  "c": "okul çantası",
+  "w": [
+   "okul forması",
+   "merdivenler",
+   "temizlik görevlisi"
+  ],
+  "d": "schoolbag = okul çantası",
+  "g": "tr"
+ },
+ {
+  "q": "“okul çantası” İngilizcede nasıl söylenir?",
+  "c": "schoolbag",
+  "w": [
+   "dictionary",
+   "gym",
+   "canteen"
+  ],
+  "d": "okul çantası = schoolbag",
+  "g": "en"
+ },
+ {
+  "q": "“dictionary” ne demektir?",
+  "c": "sözlük",
+  "w": [
+   "merdivenler",
+   "tören",
+   "okul çantası"
+  ],
+  "d": "dictionary = sözlük",
+  "g": "tr"
+ },
+ {
+  "q": "“sözlük” İngilizcede nasıl söylenir?",
+  "c": "dictionary",
+  "w": [
+   "music club",
+   "homework",
+   "schoolbag"
+  ],
+  "d": "sözlük = dictionary",
+  "g": "en"
+ },
+ {
+  "q": "“timetable” ne demektir?",
+  "c": "ders programı",
+  "w": [
+   "spor salonu",
+   "ilan panosu",
+   "okul çantası"
+  ],
+  "d": "timetable = ders programı",
+  "g": "tr"
+ },
+ {
+  "q": "“ders programı” İngilizcede nasıl söylenir?",
+  "c": "timetable",
+  "w": [
+   "music club",
+   "gym",
+   "librarian"
+  ],
+  "d": "ders programı = timetable",
+  "g": "en"
+ },
+ {
+  "q": "“noticeboard” ne demektir?",
+  "c": "ilan panosu",
+  "w": [
+   "koridor",
+   "bilgisayar odası",
+   "teneffüs"
+  ],
+  "d": "noticeboard = ilan panosu",
+  "g": "tr"
+ },
+ {
+  "q": "“ilan panosu” İngilizcede nasıl söylenir?",
+  "c": "noticeboard",
+  "w": [
+   "poster",
+   "classroom",
+   "break time"
+  ],
+  "d": "ilan panosu = noticeboard",
+  "g": "en"
+ },
+ {
+  "q": "“stairs” ne demektir?",
+  "c": "merdivenler",
+  "w": [
+   "sınıf",
+   "okul servisi",
+   "kantin"
+  ],
+  "d": "stairs = merdivenler",
+  "g": "tr"
+ },
+ {
+  "q": "“merdivenler” İngilizcede nasıl söylenir?",
+  "c": "stairs",
+  "w": [
+   "science club",
+   "nurse",
+   "poster"
+  ],
+  "d": "merdivenler = stairs",
+  "g": "en"
+ },
+ {
+  "q": "“school bus” ne demektir?",
+  "c": "okul servisi",
+  "w": [
+   "kütüphane görevlisi",
+   "bilim kulübü",
+   "ders programı"
+  ],
+  "d": "school bus = okul servisi",
+  "g": "tr"
+ },
+ {
+  "q": "“okul servisi” İngilizcede nasıl söylenir?",
+  "c": "school bus",
+  "w": [
+   "break time",
+   "nurse",
+   "playground"
+  ],
+  "d": "okul servisi = school bus",
+  "g": "en"
+ },
+ {
+  "q": "“pen” ne demektir?",
+  "c": "tükenmez kalem",
+  "w": [
+   "duvar",
+   "müzik",
+   "veli"
+  ],
+  "d": "pen = tükenmez kalem",
+  "g": "tr"
+ },
+ {
+  "q": "“tükenmez kalem” İngilizcede nasıl söylenir?",
+  "c": "pen",
+  "w": [
+   "music",
+   "invitation",
+   "bell"
+  ],
+  "d": "tükenmez kalem = pen",
+  "g": "en"
+ },
+ {
+  "q": "“pencil” ne demektir?",
+  "c": "kurşun kalem",
+  "w": [
+   "kelime",
+   "yapıştırıcı",
+   "sayfa"
+  ],
+  "d": "pencil = kurşun kalem",
+  "g": "tr"
+ },
+ {
+  "q": "“kurşun kalem” İngilizcede nasıl söylenir?",
+  "c": "pencil",
+  "w": [
+   "song",
+   "bin",
+   "picture"
+  ],
+  "d": "kurşun kalem = pencil",
+  "g": "en"
+ },
+ {
+  "q": "“rubber” ne demektir?",
+  "c": "silgi",
+  "w": [
+   "takım",
+   "boya",
+   "tükenmez kalem"
+  ],
+  "d": "rubber = silgi",
+  "g": "tr"
+ },
+ {
+  "q": "“silgi” İngilizcede nasıl söylenir?",
+  "c": "rubber",
+  "w": [
+   "pencil",
+   "basketball court",
+   "show"
+  ],
+  "d": "silgi = rubber",
+  "g": "en"
+ },
+ {
+  "q": "“ruler” ne demektir?",
+  "c": "cetvel",
+  "w": [
+   "beden eğitimi",
+   "tahta",
+   "duvar saati"
+  ],
+  "d": "ruler = cetvel",
+  "g": "tr"
+ },
+ {
+  "q": "“cetvel” İngilizcede nasıl söylenir?",
+  "c": "ruler",
+  "w": [
+   "dangerous",
+   "crayon",
+   "parent"
+  ],
+  "d": "cetvel = ruler",
+  "g": "en"
+ },
+ {
+  "q": "“sharpener” ne demektir?",
+  "c": "kalemtıraş",
+  "w": [
+   "kitap",
+   "İngilizce",
+   "geç"
+  ],
+  "d": "sharpener = kalemtıraş",
+  "g": "tr"
+ },
+ {
+  "q": "“kalemtıraş” İngilizcede nasıl söylenir?",
+  "c": "sharpener",
+  "w": [
+   "art",
+   "anthem",
+   "Turkish"
+  ],
+  "d": "kalemtıraş = sharpener",
+  "g": "en"
+ },
+ {
+  "q": "“notebook” ne demektir?",
+  "c": "defter",
+  "w": [
+   "kalemtıraş",
+   "müzik odası",
+   "proje"
+  ],
+  "d": "notebook = defter",
+  "g": "tr"
+ },
+ {
+  "q": "“defter” İngilizcede nasıl söylenir?",
+  "c": "notebook",
+  "w": [
+   "story",
+   "parent",
+   "keyboard"
+  ],
+  "d": "defter = notebook",
+  "g": "en"
+ },
+ {
+  "q": "“book” ne demektir?",
+  "c": "kitap",
+  "w": [
+   "grup",
+   "basketbol sahası",
+   "silgi"
+  ],
+  "d": "book = kitap",
+  "g": "tr"
+ },
+ {
+  "q": "“kitap” İngilizcede nasıl söylenir?",
+  "c": "book",
+  "w": [
+   "window",
+   "late",
+   "map"
+  ],
+  "d": "kitap = book",
+  "g": "en"
+ },
+ {
+  "q": "“desk” ne demektir?",
+  "c": "öğrenci sırası",
+  "w": [
+   "ekran",
+   "silgi",
+   "soru"
+  ],
+  "d": "desk = öğrenci sırası",
+  "g": "tr"
+ },
+ {
+  "q": "“öğrenci sırası” İngilizcede nasıl söylenir?",
+  "c": "desk",
+  "w": [
+   "door",
+   "experiment",
+   "early"
+  ],
+  "d": "öğrenci sırası = desk",
+  "g": "en"
+ },
+ {
+  "q": "“chair” ne demektir?",
+  "c": "sandalye",
+  "w": [
+   "öğretmenler odası",
+   "coğrafya",
+   "cümle"
+  ],
+  "d": "chair = sandalye",
+  "g": "tr"
+ },
+ {
+  "q": "“sandalye” İngilizcede nasıl söylenir?",
+  "c": "chair",
+  "w": [
+   "window",
+   "bin",
+   "security guard"
+  ],
+  "d": "sandalye = chair",
+  "g": "en"
+ },
+ {
+  "q": "“board” ne demektir?",
+  "c": "tahta",
+  "w": [
+   "kalemtıraş",
+   "sayfa",
+   "boya"
+  ],
+  "d": "board = tahta",
+  "g": "tr"
+ },
+ {
+  "q": "“tahta” İngilizcede nasıl söylenir?",
+  "c": "board",
+  "w": [
+   "chalk",
+   "cupboard",
+   "scissors"
+  ],
+  "d": "tahta = board",
+  "g": "en"
+ },
+ {
+  "q": "“chalk” ne demektir?",
+  "c": "tebeşir",
+  "w": [
+   "şoför",
+   "müdür yardımcısı",
+   "tehlikeli"
+  ],
+  "d": "chalk = tebeşir",
+  "g": "tr"
+ },
+ {
+  "q": "“tebeşir” İngilizcede nasıl söylenir?",
+  "c": "chalk",
+  "w": [
+   "show",
+   "early",
+   "board"
+  ],
+  "d": "tebeşir = chalk",
+  "g": "en"
+ },
+ {
+  "q": "“marker” ne demektir?",
+  "c": "tahta kalemi",
+  "w": [
+   "ekran",
+   "tatil",
+   "sayfa"
+  ],
+  "d": "marker = tahta kalemi",
+  "g": "tr"
+ },
+ {
+  "q": "“tahta kalemi” İngilizcede nasıl söylenir?",
+  "c": "marker",
+  "w": [
+   "holiday",
+   "science",
+   "cupboard"
+  ],
+  "d": "tahta kalemi = marker",
+  "g": "en"
+ },
+ {
+  "q": "“map” ne demektir?",
+  "c": "harita",
+  "w": [
+   "öğretmenler odası",
+   "duvar saati",
+   "maç"
+  ],
+  "d": "map = harita",
+  "g": "tr"
+ },
+ {
+  "q": "“harita” İngilizcede nasıl söylenir?",
+  "c": "map",
+  "w": [
+   "art",
+   "office",
+   "football pitch"
+  ],
+  "d": "harita = map",
+  "g": "en"
+ },
+ {
+  "q": "“globe” ne demektir?",
+  "c": "küre",
+  "w": [
+   "sınav",
+   "resim",
+   "fen bilimleri"
+  ],
+  "d": "globe = küre",
+  "g": "tr"
+ },
+ {
+  "q": "“küre” İngilizcede nasıl söylenir?",
+  "c": "globe",
+  "w": [
+   "exit",
+   "sentence",
+   "science"
+  ],
+  "d": "küre = globe",
+  "g": "en"
+ },
+ {
+  "q": "“computer” ne demektir?",
+  "c": "bilgisayar",
+  "w": [
+   "matara",
+   "cetvel",
+   "tahta kalemi"
+  ],
+  "d": "computer = bilgisayar",
+  "g": "tr"
+ },
+ {
+  "q": "“bilgisayar” İngilizcede nasıl söylenir?",
+  "c": "computer",
+  "w": [
+   "door",
+   "clean",
+   "story"
+  ],
+  "d": "bilgisayar = computer",
+  "g": "en"
+ },
+ {
+  "q": "“keyboard” ne demektir?",
+  "c": "klavye",
+  "w": [
+   "tükenmez kalem",
+   "cümle",
+   "sandalye"
+  ],
+  "d": "keyboard = klavye",
+  "g": "tr"
+ },
+ {
+  "q": "“klavye” İngilizcede nasıl söylenir?",
+  "c": "keyboard",
+  "w": [
+   "experiment",
+   "prize",
+   "safe"
+  ],
+  "d": "klavye = keyboard",
+  "g": "en"
+ },
+ {
+  "q": "“screen” ne demektir?",
+  "c": "ekran",
+  "w": [
+   "oyun",
+   "kâğıt",
+   "konser"
+  ],
+  "d": "screen = ekran",
+  "g": "tr"
+ },
+ {
+  "q": "“ekran” İngilizcede nasıl söylenir?",
+  "c": "screen",
+  "w": [
+   "speech",
+   "exit",
+   "holiday"
+  ],
+  "d": "ekran = screen",
+  "g": "en"
+ },
+ {
+  "q": "“printer” ne demektir?",
+  "c": "yazıcı",
+  "w": [
+   "kostüm",
+   "bilgisayar",
+   "çöp kutusu"
+  ],
+  "d": "printer = yazıcı",
+  "g": "tr"
+ },
+ {
+  "q": "“yazıcı” İngilizcede nasıl söylenir?",
+  "c": "printer",
+  "w": [
+   "security guard",
+   "wall",
+   "balloon"
+  ],
+  "d": "yazıcı = printer",
+  "g": "en"
+ },
+ {
+  "q": "“projector” ne demektir?",
+  "c": "projeksiyon cihazı",
+  "w": [
+   "revir",
+   "müzik odası",
+   "ödül"
+  ],
+  "d": "projector = projeksiyon cihazı",
+  "g": "tr"
+ },
+ {
+  "q": "“projeksiyon cihazı” İngilizcede nasıl söylenir?",
+  "c": "projector",
+  "w": [
+   "entrance",
+   "brush",
+   "globe"
+  ],
+  "d": "projeksiyon cihazı = projector",
+  "g": "en"
+ },
+ {
+  "q": "“clock” ne demektir?",
+  "c": "duvar saati",
+  "w": [
+   "duvar",
+   "sandalye",
+   "zemin"
+  ],
+  "d": "clock = duvar saati",
+  "g": "tr"
+ },
+ {
+  "q": "“duvar saati” İngilizcede nasıl söylenir?",
+  "c": "clock",
+  "w": [
+   "PE",
+   "basketball court",
+   "door"
+  ],
+  "d": "duvar saati = clock",
+  "g": "en"
+ },
+ {
+  "q": "“window” ne demektir?",
+  "c": "pencere",
+  "w": [
+   "aşçı",
+   "kalemtıraş",
+   "şoför"
+  ],
+  "d": "window = pencere",
+  "g": "tr"
+ },
+ {
+  "q": "“pencere” İngilizcede nasıl söylenir?",
+  "c": "window",
+  "w": [
+   "game",
+   "principal assistant",
+   "paint"
+  ],
+  "d": "pencere = window",
+  "g": "en"
+ },
+ {
+  "q": "“door” ne demektir?",
+  "c": "kapı",
+  "w": [
+   "görsel sanatlar",
+   "pencere",
+   "geç"
+  ],
+  "d": "door = kapı",
+  "g": "tr"
+ },
+ {
+  "q": "“kapı” İngilizcede nasıl söylenir?",
+  "c": "door",
+  "w": [
+   "competition",
+   "pencil",
+   "infirmary"
+  ],
+  "d": "kapı = door",
+  "g": "en"
+ },
+ {
+  "q": "“wall” ne demektir?",
+  "c": "duvar",
+  "w": [
+   "cümle",
+   "resim",
+   "matematik"
+  ],
+  "d": "wall = duvar",
+  "g": "tr"
+ },
+ {
+  "q": "“duvar” İngilizcede nasıl söylenir?",
+  "c": "wall",
+  "w": [
+   "security guard",
+   "brush",
+   "window"
+  ],
+  "d": "duvar = wall",
+  "g": "en"
+ },
+ {
+  "q": "“floor” ne demektir?",
+  "c": "zemin",
+  "w": [
+   "tatil",
+   "sandalye",
+   "Türkçe"
+  ],
+  "d": "floor = zemin",
+  "g": "tr"
+ },
+ {
+  "q": "“zemin” İngilizcede nasıl söylenir?",
+  "c": "floor",
+  "w": [
+   "art",
+   "late",
+   "word"
+  ],
+  "d": "zemin = floor",
+  "g": "en"
+ },
+ {
+  "q": "“bin” ne demektir?",
+  "c": "çöp kutusu",
+  "w": [
+   "öğrenci sırası",
+   "zil",
+   "kitap"
+  ],
+  "d": "bin = çöp kutusu",
+  "g": "tr"
+ },
+ {
+  "q": "“çöp kutusu” İngilizcede nasıl söylenir?",
+  "c": "bin",
+  "w": [
+   "lunchbox",
+   "principal assistant",
+   "office"
+  ],
+  "d": "çöp kutusu = bin",
+  "g": "en"
+ },
+ {
+  "q": "“shelf” ne demektir?",
+  "c": "raf",
+  "w": [
+   "kalemtıraş",
+   "müzik",
+   "fırça"
+  ],
+  "d": "shelf = raf",
+  "g": "tr"
+ },
+ {
+  "q": "“raf” İngilizcede nasıl söylenir?",
+  "c": "shelf",
+  "w": [
+   "door",
+   "history",
+   "chair"
+  ],
+  "d": "raf = shelf",
+  "g": "en"
+ },
+ {
+  "q": "“cupboard” ne demektir?",
+  "c": "dolap",
+  "w": [
+   "öğretmenler odası",
+   "arkadaş",
+   "projeksiyon cihazı"
+  ],
+  "d": "cupboard = dolap",
+  "g": "tr"
+ },
+ {
+  "q": "“dolap” İngilizcede nasıl söylenir?",
+  "c": "cupboard",
+  "w": [
+   "clock",
+   "safe",
+   "early"
+  ],
+  "d": "dolap = cupboard",
+  "g": "en"
+ },
+ {
+  "q": "“scissors” ne demektir?",
+  "c": "makas",
+  "w": [
+   "kelime",
+   "kitap",
+   "hesap makinesi"
+  ],
+  "d": "scissors = makas",
+  "g": "tr"
+ },
+ {
+  "q": "“makas” İngilizcede nasıl söylenir?",
+  "c": "scissors",
+  "w": [
+   "printer",
+   "group",
+   "team"
+  ],
+  "d": "makas = scissors",
+  "g": "en"
+ },
+ {
+  "q": "“glue” ne demektir?",
+  "c": "yapıştırıcı",
+  "w": [
+   "erken",
+   "kelime",
+   "cetvel"
+  ],
+  "d": "glue = yapıştırıcı",
+  "g": "tr"
+ },
+ {
+  "q": "“yapıştırıcı” İngilizcede nasıl söylenir?",
+  "c": "glue",
+  "w": [
+   "scissors",
+   "football pitch",
+   "clock"
+  ],
+  "d": "yapıştırıcı = glue",
+  "g": "en"
+ },
+ {
+  "q": "“paper” ne demektir?",
+  "c": "kâğıt",
+  "w": [
+   "basketbol sahası",
+   "ödül",
+   "beden eğitimi"
+  ],
+  "d": "paper = kâğıt",
+  "g": "tr"
+ },
+ {
+  "q": "“kâğıt” İngilizcede nasıl söylenir?",
+  "c": "paper",
+  "w": [
+   "sentence",
+   "show",
+   "word"
+  ],
+  "d": "kâğıt = paper",
+  "g": "en"
+ },
+ {
+  "q": "“crayon” ne demektir?",
+  "c": "pastel boya",
+  "w": [
+   "giriş",
+   "yazıcı",
+   "maç"
+  ],
+  "d": "crayon = pastel boya",
+  "g": "tr"
+ },
+ {
+  "q": "“pastel boya” İngilizcede nasıl söylenir?",
+  "c": "crayon",
+  "w": [
+   "competition",
+   "school bag tag",
+   "printer"
+  ],
+  "d": "pastel boya = crayon",
+  "g": "en"
+ },
+ {
+  "q": "“paint” ne demektir?",
+  "c": "boya",
+  "w": [
+   "kirli",
+   "kurşun kalem",
+   "matematik"
+  ],
+  "d": "paint = boya",
+  "g": "tr"
+ },
+ {
+  "q": "“boya” İngilizcede nasıl söylenir?",
+  "c": "paint",
+  "w": [
+   "cook",
+   "screen",
+   "clean"
+  ],
+  "d": "boya = paint",
+  "g": "en"
+ },
+ {
+  "q": "“brush” ne demektir?",
+  "c": "fırça",
+  "w": [
+   "cetvel",
+   "beslenme çantası",
+   "yarışma"
+  ],
+  "d": "brush = fırça",
+  "g": "tr"
+ },
+ {
+  "q": "“fırça” İngilizcede nasıl söylenir?",
+  "c": "brush",
+  "w": [
+   "art room",
+   "friend",
+   "paint"
+  ],
+  "d": "fırça = brush",
+  "g": "en"
+ },
+ {
+  "q": "“calculator” ne demektir?",
+  "c": "hesap makinesi",
+  "w": [
+   "gösteri",
+   "müzik",
+   "fırça"
+  ],
+  "d": "calculator = hesap makinesi",
+  "g": "tr"
+ },
+ {
+  "q": "“hesap makinesi” İngilizcede nasıl söylenir?",
+  "c": "calculator",
+  "w": [
+   "cook",
+   "geography",
+   "dangerous"
+  ],
+  "d": "hesap makinesi = calculator",
+  "g": "en"
+ },
+ {
+  "q": "“lunchbox” ne demektir?",
+  "c": "beslenme çantası",
+  "w": [
+   "yazıcı",
+   "projeksiyon cihazı",
+   "harita"
+  ],
+  "d": "lunchbox = beslenme çantası",
+  "g": "tr"
+ },
+ {
+  "q": "“beslenme çantası” İngilizcede nasıl söylenir?",
+  "c": "lunchbox",
+  "w": [
+   "history",
+   "map",
+   "floor"
+  ],
+  "d": "beslenme çantası = lunchbox",
+  "g": "en"
+ },
+ {
+  "q": "“water bottle” ne demektir?",
+  "c": "matara",
+  "w": [
+   "cetvel",
+   "arkadaş",
+   "sınav"
+  ],
+  "d": "water bottle = matara",
+  "g": "tr"
+ },
+ {
+  "q": "“matara” İngilizcede nasıl söylenir?",
+  "c": "water bottle",
+  "w": [
+   "projector",
+   "board",
+   "keyboard"
+  ],
+  "d": "matara = water bottle",
+  "g": "en"
+ },
+ {
+  "q": "“school bag tag” ne demektir?",
+  "c": "çanta etiketi",
+  "w": [
+   "grup",
+   "zil",
+   "ekran"
+  ],
+  "d": "school bag tag = çanta etiketi",
+  "g": "tr"
+ },
+ {
+  "q": "“çanta etiketi” İngilizcede nasıl söylenir?",
+  "c": "school bag tag",
+  "w": [
+   "toilet",
+   "match",
+   "art room"
+  ],
+  "d": "çanta etiketi = school bag tag",
+  "g": "en"
+ },
+ {
+  "q": "“bell” ne demektir?",
+  "c": "zil",
+  "w": [
+   "tarih",
+   "hikâye",
+   "yapıştırıcı"
+  ],
+  "d": "bell = zil",
+  "g": "tr"
+ },
+ {
+  "q": "“zil” İngilizcede nasıl söylenir?",
+  "c": "bell",
+  "w": [
+   "costume",
+   "door",
+   "floor"
+  ],
+  "d": "zil = bell",
+  "g": "en"
+ },
+ {
+  "q": "“office” ne demektir?",
+  "c": "ofis",
+  "w": [
+   "zemin",
+   "matematik",
+   "raf"
+  ],
+  "d": "office = ofis",
+  "g": "tr"
+ },
+ {
+  "q": "“ofis” İngilizcede nasıl söylenir?",
+  "c": "office",
+  "w": [
+   "noisy",
+   "safe",
+   "experiment"
+  ],
+  "d": "ofis = office",
+  "g": "en"
+ },
+ {
+  "q": "“toilet” ne demektir?",
+  "c": "tuvalet",
+  "w": [
+   "tehlikeli",
+   "defter",
+   "konuşma"
+  ],
+  "d": "toilet = tuvalet",
+  "g": "tr"
+ },
+ {
+  "q": "“tuvalet” İngilizcede nasıl söylenir?",
+  "c": "toilet",
+  "w": [
+   "noisy",
+   "picture",
+   "safe"
+  ],
+  "d": "tuvalet = toilet",
+  "g": "en"
+ },
+ {
+  "q": "“entrance” ne demektir?",
+  "c": "giriş",
+  "w": [
+   "öğrenci sırası",
+   "kurşun kalem",
+   "fen bilimleri"
+  ],
+  "d": "entrance = giriş",
+  "g": "tr"
+ },
+ {
+  "q": "“giriş” İngilizcede nasıl söylenir?",
+  "c": "entrance",
+  "w": [
+   "answer",
+   "chair",
+   "history"
+  ],
+  "d": "giriş = entrance",
+  "g": "en"
+ },
+ {
+  "q": "“exit” ne demektir?",
+  "c": "çıkış",
+  "w": [
+   "festival",
+   "duvar",
+   "temiz"
+  ],
+  "d": "exit = çıkış",
+  "g": "tr"
+ },
+ {
+  "q": "“çıkış” İngilizcede nasıl söylenir?",
+  "c": "exit",
+  "w": [
+   "paper",
+   "brush",
+   "quiet"
+  ],
+  "d": "çıkış = exit",
+  "g": "en"
+ },
+ {
+  "q": "“art room” ne demektir?",
+  "c": "resim atölyesi",
+  "w": [
+   "konuşma",
+   "giriş",
+   "güvenli"
+  ],
+  "d": "art room = resim atölyesi",
+  "g": "tr"
+ },
+ {
+  "q": "“resim atölyesi” İngilizcede nasıl söylenir?",
+  "c": "art room",
+  "w": [
+   "notebook",
+   "paint",
+   "science"
+  ],
+  "d": "resim atölyesi = art room",
+  "g": "en"
+ },
+ {
+  "q": "“music room” ne demektir?",
+  "c": "müzik odası",
+  "w": [
+   "duvar saati",
+   "tuvalet",
+   "kirli"
+  ],
+  "d": "music room = müzik odası",
+  "g": "tr"
+ },
+ {
+  "q": "“müzik odası” İngilizcede nasıl söylenir?",
+  "c": "music room",
+  "w": [
+   "bell",
+   "picture",
+   "experiment"
+  ],
+  "d": "müzik odası = music room",
+  "g": "en"
+ },
+ {
+  "q": "“staff room” ne demektir?",
+  "c": "öğretmenler odası",
+  "w": [
+   "cümle",
+   "konser",
+   "harita"
+  ],
+  "d": "staff room = öğretmenler odası",
+  "g": "tr"
+ },
+ {
+  "q": "“öğretmenler odası” İngilizcede nasıl söylenir?",
+  "c": "staff room",
+  "w": [
+   "project",
+   "prize",
+   "desk"
+  ],
+  "d": "öğretmenler odası = staff room",
+  "g": "en"
+ },
+ {
+  "q": "“infirmary” ne demektir?",
+  "c": "revir",
+  "w": [
+   "şarkı",
+   "ödül",
+   "geç"
+  ],
+  "d": "infirmary = revir",
+  "g": "tr"
+ },
+ {
+  "q": "“revir” İngilizcede nasıl söylenir?",
+  "c": "infirmary",
+  "w": [
+   "exit",
+   "game",
+   "toilet"
+  ],
+  "d": "revir = infirmary",
+  "g": "en"
+ },
+ {
+  "q": "“cafeteria” ne demektir?",
+  "c": "yemekhane",
+  "w": [
+   "zil",
+   "sessiz",
+   "kostüm"
+  ],
+  "d": "cafeteria = yemekhane",
+  "g": "tr"
+ },
+ {
+  "q": "“yemekhane” İngilizcede nasıl söylenir?",
+  "c": "cafeteria",
+  "w": [
+   "team",
+   "holiday",
+   "bin"
+  ],
+  "d": "yemekhane = cafeteria",
+  "g": "en"
+ },
+ {
+  "q": "“football pitch” ne demektir?",
+  "c": "futbol sahası",
+  "w": [
+   "sandalye",
+   "marş",
+   "çıkış"
+  ],
+  "d": "football pitch = futbol sahası",
+  "g": "tr"
+ },
+ {
+  "q": "“futbol sahası” İngilizcede nasıl söylenir?",
+  "c": "football pitch",
+  "w": [
+   "shelf",
+   "infirmary",
+   "chair"
+  ],
+  "d": "futbol sahası = football pitch",
+  "g": "en"
+ },
+ {
+  "q": "“basketball court” ne demektir?",
+  "c": "basketbol sahası",
+  "w": [
+   "giriş",
+   "müdür yardımcısı",
+   "müzik"
+  ],
+  "d": "basketball court = basketbol sahası",
+  "g": "tr"
+ },
+ {
+  "q": "“basketbol sahası” İngilizcede nasıl söylenir?",
+  "c": "basketball court",
+  "w": [
+   "globe",
+   "board",
+   "group"
+  ],
+  "d": "basketbol sahası = basketball court",
+  "g": "en"
+ },
+ {
+  "q": "“maths” ne demektir?",
+  "c": "matematik",
+  "w": [
+   "tahta",
+   "balon",
+   "sınav"
+  ],
+  "d": "maths = matematik",
+  "g": "tr"
+ },
+ {
+  "q": "“matematik” İngilizcede nasıl söylenir?",
+  "c": "maths",
+  "w": [
+   "picture",
+   "costume",
+   "rubber"
+  ],
+  "d": "matematik = maths",
+  "g": "en"
+ },
+ {
+  "q": "“science” ne demektir?",
+  "c": "fen bilimleri",
+  "w": [
+   "aşçı",
+   "arkadaş",
+   "gürültülü"
+  ],
+  "d": "science = fen bilimleri",
+  "g": "tr"
+ },
+ {
+  "q": "“fen bilimleri” İngilizcede nasıl söylenir?",
+  "c": "science",
+  "w": [
+   "Turkish",
+   "page",
+   "game"
+  ],
+  "d": "fen bilimleri = science",
+  "g": "en"
+ },
+ {
+  "q": "“history” ne demektir?",
+  "c": "tarih",
+  "w": [
+   "şarkı",
+   "matematik",
+   "coğrafya"
+  ],
+  "d": "history = tarih",
+  "g": "tr"
+ },
+ {
+  "q": "“tarih” İngilizcede nasıl söylenir?",
+  "c": "history",
+  "w": [
+   "board",
+   "glue",
+   "ruler"
+  ],
+  "d": "tarih = history",
+  "g": "en"
+ },
+ {
+  "q": "“geography” ne demektir?",
+  "c": "coğrafya",
+  "w": [
+   "kitap",
+   "müdür yardımcısı",
+   "İngilizce"
+  ],
+  "d": "geography = coğrafya",
+  "g": "tr"
+ },
+ {
+  "q": "“coğrafya” İngilizcede nasıl söylenir?",
+  "c": "geography",
+  "w": [
+   "notebook",
+   "paint",
+   "water bottle"
+  ],
+  "d": "coğrafya = geography",
+  "g": "en"
+ },
+ {
+  "q": "“art” ne demektir?",
+  "c": "görsel sanatlar",
+  "w": [
+   "gürültülü",
+   "yarışma",
+   "tarih"
+  ],
+  "d": "art = görsel sanatlar",
+  "g": "tr"
+ },
+ {
+  "q": "“görsel sanatlar” İngilizcede nasıl söylenir?",
+  "c": "art",
+  "w": [
+   "dirty",
+   "PE",
+   "question"
+  ],
+  "d": "görsel sanatlar = art",
+  "g": "en"
+ },
+ {
+  "q": "“music” ne demektir?",
+  "c": "müzik",
+  "w": [
+   "pastel boya",
+   "tarih",
+   "matematik"
+  ],
+  "d": "music = müzik",
+  "g": "tr"
+ },
+ {
+  "q": "“müzik” İngilizcede nasıl söylenir?",
+  "c": "music",
+  "w": [
+   "exit",
+   "sentence",
+   "paper"
+  ],
+  "d": "müzik = music",
+  "g": "en"
+ },
+ {
+  "q": "“PE” ne demektir?",
+  "c": "beden eğitimi",
+  "w": [
+   "balon",
+   "grup",
+   "tebeşir"
+  ],
+  "d": "PE = beden eğitimi",
+  "g": "tr"
+ },
+ {
+  "q": "“beden eğitimi” İngilizcede nasıl söylenir?",
+  "c": "PE",
+  "w": [
+   "sharpener",
+   "word",
+   "wall"
+  ],
+  "d": "beden eğitimi = PE",
+  "g": "en"
+ },
+ {
+  "q": "“English” ne demektir?",
+  "c": "İngilizce",
+  "w": [
+   "cümle",
+   "futbol sahası",
+   "temiz"
+  ],
+  "d": "English = İngilizce",
+  "g": "tr"
+ },
+ {
+  "q": "“İngilizce” İngilizcede nasıl söylenir?",
+  "c": "English",
+  "w": [
+   "speech",
+   "scissors",
+   "exam"
+  ],
+  "d": "İngilizce = English",
+  "g": "en"
+ },
+ {
+  "q": "“Turkish” ne demektir?",
+  "c": "Türkçe",
+  "w": [
+   "balon",
+   "kostüm",
+   "güvenlik görevlisi"
+  ],
+  "d": "Turkish = Türkçe",
+  "g": "tr"
+ },
+ {
+  "q": "“Türkçe” İngilizcede nasıl söylenir?",
+  "c": "Turkish",
+  "w": [
+   "early",
+   "speech",
+   "quiet"
+  ],
+  "d": "Türkçe = Turkish",
+  "g": "en"
+ },
+ {
+  "q": "“exam” ne demektir?",
+  "c": "sınav",
+  "w": [
+   "aşçı",
+   "hesap makinesi",
+   "boya"
+  ],
+  "d": "exam = sınav",
+  "g": "tr"
+ },
+ {
+  "q": "“sınav” İngilizcede nasıl söylenir?",
+  "c": "exam",
+  "w": [
+   "word",
+   "story",
+   "maths"
+  ],
+  "d": "sınav = exam",
+  "g": "en"
+ },
+ {
+  "q": "“question” ne demektir?",
+  "c": "soru",
+  "w": [
+   "tuvalet",
+   "marş",
+   "basketbol sahası"
+  ],
+  "d": "question = soru",
+  "g": "tr"
+ },
+ {
+  "q": "“soru” İngilizcede nasıl söylenir?",
+  "c": "question",
+  "w": [
+   "team",
+   "clean",
+   "pen"
+  ],
+  "d": "soru = question",
+  "g": "en"
+ },
+ {
+  "q": "“answer” ne demektir?",
+  "c": "cevap",
+  "w": [
+   "pencere",
+   "giriş",
+   "raf"
+  ],
+  "d": "answer = cevap",
+  "g": "tr"
+ },
+ {
+  "q": "“cevap” İngilizcede nasıl söylenir?",
+  "c": "answer",
+  "w": [
+   "toilet",
+   "science",
+   "clean"
+  ],
+  "d": "cevap = answer",
+  "g": "en"
+ },
+ {
+  "q": "“page” ne demektir?",
+  "c": "sayfa",
+  "w": [
+   "projeksiyon cihazı",
+   "tahta kalemi",
+   "deney"
+  ],
+  "d": "page = sayfa",
+  "g": "tr"
+ },
+ {
+  "q": "“sayfa” İngilizcede nasıl söylenir?",
+  "c": "page",
+  "w": [
+   "wall",
+   "chalk",
+   "game"
+  ],
+  "d": "sayfa = page",
+  "g": "en"
+ },
+ {
+  "q": "“word” ne demektir?",
+  "c": "kelime",
+  "w": [
+   "ofis",
+   "kostüm",
+   "basketbol sahası"
+  ],
+  "d": "word = kelime",
+  "g": "tr"
+ },
+ {
+  "q": "“kelime” İngilizcede nasıl söylenir?",
+  "c": "word",
+  "w": [
+   "safe",
+   "question",
+   "globe"
+  ],
+  "d": "kelime = word",
+  "g": "en"
+ },
+ {
+  "q": "“sentence” ne demektir?",
+  "c": "cümle",
+  "w": [
+   "kapı",
+   "gürültülü",
+   "beden eğitimi"
+  ],
+  "d": "sentence = cümle",
+  "g": "tr"
+ },
+ {
+  "q": "“cümle” İngilizcede nasıl söylenir?",
+  "c": "sentence",
+  "w": [
+   "cupboard",
+   "driver",
+   "art room"
+  ],
+  "d": "cümle = sentence",
+  "g": "en"
+ },
+ {
+  "q": "“story” ne demektir?",
+  "c": "hikâye",
+  "w": [
+   "futbol sahası",
+   "arkadaş",
+   "gösteri"
+  ],
+  "d": "story = hikâye",
+  "g": "tr"
+ },
+ {
+  "q": "“hikâye” İngilizcede nasıl söylenir?",
+  "c": "story",
+  "w": [
+   "cook",
+   "bin",
+   "calculator"
+  ],
+  "d": "hikâye = story",
+  "g": "en"
+ },
+ {
+  "q": "“picture” ne demektir?",
+  "c": "resim",
+  "w": [
+   "tebeşir",
+   "cetvel",
+   "çıkış"
+  ],
+  "d": "picture = resim",
+  "g": "tr"
+ },
+ {
+  "q": "“resim” İngilizcede nasıl söylenir?",
+  "c": "picture",
+  "w": [
+   "song",
+   "brush",
+   "clock"
+  ],
+  "d": "resim = picture",
+  "g": "en"
+ },
+ {
+  "q": "“song” ne demektir?",
+  "c": "şarkı",
+  "w": [
+   "aşçı",
+   "hikâye",
+   "raf"
+  ],
+  "d": "song = şarkı",
+  "g": "tr"
+ },
+ {
+  "q": "“şarkı” İngilizcede nasıl söylenir?",
+  "c": "song",
+  "w": [
+   "crayon",
+   "prize",
+   "parent"
+  ],
+  "d": "şarkı = song",
+  "g": "en"
+ },
+ {
+  "q": "“game” ne demektir?",
+  "c": "oyun",
+  "w": [
+   "matara",
+   "temiz",
+   "basketbol sahası"
+  ],
+  "d": "game = oyun",
+  "g": "tr"
+ },
+ {
+  "q": "“oyun” İngilizcede nasıl söylenir?",
+  "c": "game",
+  "w": [
+   "window",
+   "science",
+   "question"
+  ],
+  "d": "oyun = game",
+  "g": "en"
+ },
+ {
+  "q": "“team” ne demektir?",
+  "c": "takım",
+  "w": [
+   "tarih",
+   "beden eğitimi",
+   "sınav"
+  ],
+  "d": "team = takım",
+  "g": "tr"
+ },
+ {
+  "q": "“takım” İngilizcede nasıl söylenir?",
+  "c": "team",
+  "w": [
+   "anthem",
+   "security guard",
+   "water bottle"
+  ],
+  "d": "takım = team",
+  "g": "en"
+ },
+ {
+  "q": "“match” ne demektir?",
+  "c": "maç",
+  "w": [
+   "güvenlik görevlisi",
+   "duvar",
+   "matematik"
+  ],
+  "d": "match = maç",
+  "g": "tr"
+ },
+ {
+  "q": "“maç” İngilizcede nasıl söylenir?",
+  "c": "match",
+  "w": [
+   "costume",
+   "lunchbox",
+   "map"
+  ],
+  "d": "maç = match",
+  "g": "en"
+ },
+ {
+  "q": "“project” ne demektir?",
+  "c": "proje",
+  "w": [
+   "çöp kutusu",
+   "makas",
+   "kalemtıraş"
+  ],
+  "d": "project = proje",
+  "g": "tr"
+ },
+ {
+  "q": "“proje” İngilizcede nasıl söylenir?",
+  "c": "project",
+  "w": [
+   "staff room",
+   "balloon",
+   "noisy"
+  ],
+  "d": "proje = project",
+  "g": "en"
+ },
+ {
+  "q": "“experiment” ne demektir?",
+  "c": "deney",
+  "w": [
+   "futbol sahası",
+   "silgi",
+   "tahta"
+  ],
+  "d": "experiment = deney",
+  "g": "tr"
+ },
+ {
+  "q": "“deney” İngilizcede nasıl söylenir?",
+  "c": "experiment",
+  "w": [
+   "story",
+   "show",
+   "notebook"
+  ],
+  "d": "deney = experiment",
+  "g": "en"
+ },
+ {
+  "q": "“holiday” ne demektir?",
+  "c": "tatil",
+  "w": [
+   "fen bilimleri",
+   "konuşma",
+   "İngilizce"
+  ],
+  "d": "holiday = tatil",
+  "g": "tr"
+ },
+ {
+  "q": "“tatil” İngilizcede nasıl söylenir?",
+  "c": "holiday",
+  "w": [
+   "quiet",
+   "Turkish",
+   "crayon"
+  ],
+  "d": "tatil = holiday",
+  "g": "en"
+ },
+ {
+  "q": "“festival” ne demektir?",
+  "c": "festival",
+  "w": [
+   "tükenmez kalem",
+   "maç",
+   "projeksiyon cihazı"
+  ],
+  "d": "festival = festival",
+  "g": "tr"
+ },
+ {
+  "q": "“festival” İngilizcede nasıl söylenir?",
+  "c": "festival",
+  "w": [
+   "map",
+   "toilet",
+   "bin"
+  ],
+  "d": "festival = festival",
+  "g": "en"
+ },
+ {
+  "q": "“concert” ne demektir?",
+  "c": "konser",
+  "w": [
+   "sınav",
+   "futbol sahası",
+   "tükenmez kalem"
+  ],
+  "d": "concert = konser",
+  "g": "tr"
+ },
+ {
+  "q": "“konser” İngilizcede nasıl söylenir?",
+  "c": "concert",
+  "w": [
+   "football pitch",
+   "door",
+   "printer"
+  ],
+  "d": "konser = concert",
+  "g": "en"
+ },
+ {
+  "q": "“show” ne demektir?",
+  "c": "gösteri",
+  "w": [
+   "festival",
+   "beden eğitimi",
+   "oyun"
+  ],
+  "d": "show = gösteri",
+  "g": "tr"
+ },
+ {
+  "q": "“gösteri” İngilizcede nasıl söylenir?",
+  "c": "show",
+  "w": [
+   "book",
+   "toilet",
+   "bin"
+  ],
+  "d": "gösteri = show",
+  "g": "en"
+ },
+ {
+  "q": "“competition” ne demektir?",
+  "c": "yarışma",
+  "w": [
+   "görsel sanatlar",
+   "tarih",
+   "proje"
+  ],
+  "d": "competition = yarışma",
+  "g": "tr"
+ },
+ {
+  "q": "“yarışma” İngilizcede nasıl söylenir?",
+  "c": "competition",
+  "w": [
+   "paint",
+   "glue",
+   "festival"
+  ],
+  "d": "yarışma = competition",
+  "g": "en"
+ },
+ {
+  "q": "“prize” ne demektir?",
+  "c": "ödül",
+  "w": [
+   "konser",
+   "soru",
+   "silgi"
+  ],
+  "d": "prize = ödül",
+  "g": "tr"
+ },
+ {
+  "q": "“ödül” İngilizcede nasıl söylenir?",
+  "c": "prize",
+  "w": [
+   "principal assistant",
+   "concert",
+   "board"
+  ],
+  "d": "ödül = prize",
+  "g": "en"
+ },
+ {
+  "q": "“speech” ne demektir?",
+  "c": "konuşma",
+  "w": [
+   "tebeşir",
+   "beden eğitimi",
+   "güvenli"
+  ],
+  "d": "speech = konuşma",
+  "g": "tr"
+ },
+ {
+  "q": "“konuşma” İngilizcede nasıl söylenir?",
+  "c": "speech",
+  "w": [
+   "principal assistant",
+   "bin",
+   "clock"
+  ],
+  "d": "konuşma = speech",
+  "g": "en"
+ },
+ {
+  "q": "“anthem” ne demektir?",
+  "c": "marş",
+  "w": [
+   "öğrenci sırası",
+   "cümle",
+   "oyun"
+  ],
+  "d": "anthem = marş",
+  "g": "tr"
+ },
+ {
+  "q": "“marş” İngilizcede nasıl söylenir?",
+  "c": "anthem",
+  "w": [
+   "prize",
+   "team",
+   "costume"
+  ],
+  "d": "marş = anthem",
+  "g": "en"
+ },
+ {
+  "q": "“costume” ne demektir?",
+  "c": "kostüm",
+  "w": [
+   "kelime",
+   "cevap",
+   "şoför"
+  ],
+  "d": "costume = kostüm",
+  "g": "tr"
+ },
+ {
+  "q": "“kostüm” İngilizcede nasıl söylenir?",
+  "c": "costume",
+  "w": [
+   "driver",
+   "music room",
+   "clock"
+  ],
+  "d": "kostüm = costume",
+  "g": "en"
+ },
+ {
+  "q": "“balloon” ne demektir?",
+  "c": "balon",
+  "w": [
+   "beslenme çantası",
+   "duvar saati",
+   "revir"
+  ],
+  "d": "balloon = balon",
+  "g": "tr"
+ },
+ {
+  "q": "“balon” İngilizcede nasıl söylenir?",
+  "c": "balloon",
+  "w": [
+   "school bag tag",
+   "office",
+   "invitation"
+  ],
+  "d": "balon = balloon",
+  "g": "en"
+ },
+ {
+  "q": "“invitation” ne demektir?",
+  "c": "davetiye",
+  "w": [
+   "kostüm",
+   "kurşun kalem",
+   "tahta"
+  ],
+  "d": "invitation = davetiye",
+  "g": "tr"
+ },
+ {
+  "q": "“davetiye” İngilizcede nasıl söylenir?",
+  "c": "invitation",
+  "w": [
+   "security guard",
+   "chair",
+   "floor"
+  ],
+  "d": "davetiye = invitation",
+  "g": "en"
+ },
+ {
+  "q": "“friend” ne demektir?",
+  "c": "arkadaş",
+  "w": [
+   "resim",
+   "harita",
+   "şoför"
+  ],
+  "d": "friend = arkadaş",
+  "g": "tr"
+ },
+ {
+  "q": "“arkadaş” İngilizcede nasıl söylenir?",
+  "c": "friend",
+  "w": [
+   "bin",
+   "cafeteria",
+   "lunchbox"
+  ],
+  "d": "arkadaş = friend",
+  "g": "en"
+ },
+ {
+  "q": "“group” ne demektir?",
+  "c": "grup",
+  "w": [
+   "revir",
+   "öğrenci sırası",
+   "pencere"
+  ],
+  "d": "group = grup",
+  "g": "tr"
+ },
+ {
+  "q": "“grup” İngilizcede nasıl söylenir?",
+  "c": "group",
+  "w": [
+   "sharpener",
+   "concert",
+   "sentence"
+  ],
+  "d": "grup = group",
+  "g": "en"
+ },
+ {
+  "q": "“principal assistant” ne demektir?",
+  "c": "müdür yardımcısı",
+  "w": [
+   "matara",
+   "aşçı",
+   "arkadaş"
+  ],
+  "d": "principal assistant = müdür yardımcısı",
+  "g": "tr"
+ },
+ {
+  "q": "“müdür yardımcısı” İngilizcede nasıl söylenir?",
+  "c": "principal assistant",
+  "w": [
+   "history",
+   "window",
+   "sharpener"
+  ],
+  "d": "müdür yardımcısı = principal assistant",
+  "g": "en"
+ },
+ {
+  "q": "“security guard” ne demektir?",
+  "c": "güvenlik görevlisi",
+  "w": [
+   "küre",
+   "kâğıt",
+   "revir"
+  ],
+  "d": "security guard = güvenlik görevlisi",
+  "g": "tr"
+ },
+ {
+  "q": "“güvenlik görevlisi” İngilizcede nasıl söylenir?",
+  "c": "security guard",
+  "w": [
+   "team",
+   "brush",
+   "geography"
+  ],
+  "d": "güvenlik görevlisi = security guard",
+  "g": "en"
+ },
+ {
+  "q": "“driver” ne demektir?",
+  "c": "şoför",
+  "w": [
+   "raf",
+   "veli",
+   "çöp kutusu"
+  ],
+  "d": "driver = şoför",
+  "g": "tr"
+ },
+ {
+  "q": "“şoför” İngilizcede nasıl söylenir?",
+  "c": "driver",
+  "w": [
+   "early",
+   "game",
+   "music"
+  ],
+  "d": "şoför = driver",
+  "g": "en"
+ },
+ {
+  "q": "“cook” ne demektir?",
+  "c": "aşçı",
+  "w": [
+   "tebeşir",
+   "çıkış",
+   "yapıştırıcı"
+  ],
+  "d": "cook = aşçı",
+  "g": "tr"
+ },
+ {
+  "q": "“aşçı” İngilizcede nasıl söylenir?",
+  "c": "cook",
+  "w": [
+   "scissors",
+   "story",
+   "notebook"
+  ],
+  "d": "aşçı = cook",
+  "g": "en"
+ },
+ {
+  "q": "“parent” ne demektir?",
+  "c": "veli",
+  "w": [
+   "erken",
+   "revir",
+   "ödül"
+  ],
+  "d": "parent = veli",
+  "g": "tr"
+ },
+ {
+  "q": "“veli” İngilizcede nasıl söylenir?",
+  "c": "parent",
+  "w": [
+   "team",
+   "balloon",
+   "costume"
+  ],
+  "d": "veli = parent",
+  "g": "en"
+ },
+ {
+  "q": "“quiet” ne demektir?",
+  "c": "sessiz",
+  "w": [
+   "davetiye",
+   "duvar",
+   "silgi"
+  ],
+  "d": "quiet = sessiz",
+  "g": "tr"
+ },
+ {
+  "q": "“sessiz” İngilizcede nasıl söylenir?",
+  "c": "quiet",
+  "w": [
+   "noisy",
+   "football pitch",
+   "sentence"
+  ],
+  "d": "sessiz = quiet",
+  "g": "en"
+ },
+ {
+  "q": "“noisy” ne demektir?",
+  "c": "gürültülü",
+  "w": [
+   "sayfa",
+   "pencere",
+   "İngilizce"
+  ],
+  "d": "noisy = gürültülü",
+  "g": "tr"
+ },
+ {
+  "q": "“gürültülü” İngilizcede nasıl söylenir?",
+  "c": "noisy",
+  "w": [
+   "rubber",
+   "water bottle",
+   "security guard"
+  ],
+  "d": "gürültülü = noisy",
+  "g": "en"
+ },
+ {
+  "q": "“clean” ne demektir?",
+  "c": "temiz",
+  "w": [
+   "öğrenci sırası",
+   "makas",
+   "şoför"
+  ],
+  "d": "clean = temiz",
+  "g": "tr"
+ },
+ {
+  "q": "“temiz” İngilizcede nasıl söylenir?",
+  "c": "clean",
+  "w": [
+   "invitation",
+   "speech",
+   "team"
+  ],
+  "d": "temiz = clean",
+  "g": "en"
+ },
+ {
+  "q": "“dirty” ne demektir?",
+  "c": "kirli",
+  "w": [
+   "ödül",
+   "bilgisayar",
+   "tuvalet"
+  ],
+  "d": "dirty = kirli",
+  "g": "tr"
+ },
+ {
+  "q": "“kirli” İngilizcede nasıl söylenir?",
+  "c": "dirty",
+  "w": [
+   "maths",
+   "cupboard",
+   "question"
+  ],
+  "d": "kirli = dirty",
+  "g": "en"
+ },
+ {
+  "q": "“early” ne demektir?",
+  "c": "erken",
+  "w": [
+   "veli",
+   "yemekhane",
+   "kurşun kalem"
+  ],
+  "d": "early = erken",
+  "g": "tr"
+ },
+ {
+  "q": "“erken” İngilizcede nasıl söylenir?",
+  "c": "early",
+  "w": [
+   "infirmary",
+   "wall",
+   "speech"
+  ],
+  "d": "erken = early",
+  "g": "en"
+ },
+ {
+  "q": "“late” ne demektir?",
+  "c": "geç",
+  "w": [
+   "hesap makinesi",
+   "ödül",
+   "cetvel"
+  ],
+  "d": "late = geç",
+  "g": "tr"
+ },
+ {
+  "q": "“geç” İngilizcede nasıl söylenir?",
+  "c": "late",
+  "w": [
+   "dangerous",
+   "basketball court",
+   "invitation"
+  ],
+  "d": "geç = late",
+  "g": "en"
+ },
+ {
+  "q": "“safe” ne demektir?",
+  "c": "güvenli",
+  "w": [
+   "geç",
+   "pencere",
+   "zemin"
+  ],
+  "d": "safe = güvenli",
+  "g": "tr"
+ },
+ {
+  "q": "“güvenli” İngilizcede nasıl söylenir?",
+  "c": "safe",
+  "w": [
+   "team",
+   "story",
+   "geography"
+  ],
+  "d": "güvenli = safe",
+  "g": "en"
+ },
+ {
+  "q": "“dangerous” ne demektir?",
+  "c": "tehlikeli",
+  "w": [
+   "dolap",
+   "yapıştırıcı",
+   "resim"
+  ],
+  "d": "dangerous = tehlikeli",
+  "g": "tr"
+ },
+ {
+  "q": "“tehlikeli” İngilizcede nasıl söylenir?",
+  "c": "dangerous",
+  "w": [
+   "experiment",
+   "school bag tag",
+   "Turkish"
+  ],
+  "d": "tehlikeli = dangerous",
+  "g": "en"
+ }
+]

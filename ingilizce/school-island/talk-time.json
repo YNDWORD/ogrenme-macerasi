@@ -1,0 +1,1334 @@
+[
+ {
+  "q": "Uygun cevabı seç:\n“What’s your name?”",
+  "c": "My name is Ela.",
+  "w": [
+   "I’m ten years old.",
+   "It’s Monday.",
+   "I’m from the library."
+  ],
+  "d": "“What’s your name?” sorusuna uygun cevap: My name is Ela."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How old are you?”",
+  "c": "I’m eleven years old.",
+  "w": [
+   "I’m fine, thanks.",
+   "My name is Can.",
+   "It’s in the garden."
+  ],
+  "d": "“How old are you?” sorusuna uygun cevap: I’m eleven years old."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where are you from?”",
+  "c": "I’m from Turkey.",
+  "w": [
+   "I’m at school now.",
+   "I like music.",
+   "It’s my bag."
+  ],
+  "d": "“Where are you from?” sorusuna uygun cevap: I’m from Turkey."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How are you today?”",
+  "c": "I’m very well, thank you.",
+  "w": [
+   "I’m a new student’s bag.",
+   "It is a chess club.",
+   "Yes, it’s a flag."
+  ],
+  "d": "“How are you today?” sorusuna uygun cevap: I’m very well, thank you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Nice to meet you.”",
+  "c": "Nice to meet you, too.",
+  "w": [
+   "You mustn’t run.",
+   "I’m from Japan.",
+   "It’s eight o’clock."
+  ],
+  "d": "“Nice to meet you.” sorusuna uygun cevap: Nice to meet you, too."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the library?”",
+  "c": "It’s next to the conference hall.",
+  "w": [
+   "It’s on Monday.",
+   "I’m ten years old.",
+   "I’m from Spain."
+  ],
+  "d": "“Where is the library?” sorusuna / sözüne uygun karşılık: It’s next to the conference hall.",
+  "g": "t0"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is he?”",
+  "c": "He is our headmaster.",
+  "w": [
+   "It is our school.",
+   "She likes drama.",
+   "They are posters."
+  ],
+  "d": "“Who is he?” sorusuna uygun cevap: He is our headmaster."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your favourite club?”",
+  "c": "My favourite club is chess.",
+  "w": [
+   "My favourite colour is blue.",
+   "The club is very big, no.",
+   "I am in class five."
+  ],
+  "d": "“What is your favourite club?” sorusuna uygun cevap: My favourite club is chess."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Thank you very much.”",
+  "c": "You’re welcome.",
+  "w": [
+   "Good night.",
+   "I’m sorry to hear that.",
+   "See you yesterday."
+  ],
+  "d": "“Thank you very much.” sorusuna uygun cevap: You’re welcome."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I’m sorry I’m late.”",
+  "c": "That’s OK. Sit down.",
+  "w": [
+   "Happy birthday!",
+   "I’m from school.",
+   "Yes, you are a lesson."
+  ],
+  "d": "“I’m sorry I’m late.” sorusuna uygun cevap: That’s OK. Sit down."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does your mum do?”",
+  "c": "She is a nurse.",
+  "w": [
+   "She is in the kitchen now.",
+   "She likes apples.",
+   "She is forty."
+  ],
+  "d": "“What does your mum do?” sorusuna uygun cevap: She is a nurse."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you have lunch?”",
+  "c": "In the canteen.",
+  "w": [
+   "At half past twelve.",
+   "With my spoon.",
+   "Because I’m hungry."
+  ],
+  "d": "“Where do you have lunch?” sorusuna uygun cevap: In the canteen."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When is the ceremony?”",
+  "c": "It’s on Monday morning.",
+  "w": [
+   "It’s in the hall.",
+   "It’s very nice.",
+   "The headmaster."
+  ],
+  "d": "“When is the ceremony?” sorusuna uygun cevap: It’s on Monday morning."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which country is this flag from?”",
+  "c": "It’s from Japan.",
+  "w": [
+   "It’s red and white.",
+   "It’s on the wall.",
+   "It’s a big flag."
+  ],
+  "d": "“Which country is this flag from?” sorusuna uygun cevap: It’s from Japan."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you have any rules in class?”",
+  "c": "Yes, we have some.",
+  "w": [
+   "Yes, I am a rule.",
+   "No, it is not a class.",
+   "It is Sunday."
+  ],
+  "d": "“Do you have any rules in class?” sorusuna uygun cevap: Yes, we have some."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you like to join our club?”",
+  "c": "Yes, I’d love to.",
+  "w": [
+   "Yes, I am a club.",
+   "No, it isn’t a join.",
+   "I’m eleven."
+  ],
+  "d": "“Would you like to join our club?” sorusuna uygun cevap: Yes, I’d love to."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s go to the playground.”",
+  "c": "Great idea!",
+  "w": [
+   "I’m very sorry.",
+   "It’s a playground bag.",
+   "He is a student."
+  ],
+  "d": "“Let’s go to the playground.” sorusuna uygun cevap: Great idea!",
+  "g": "t5"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do at break time?”",
+  "c": "I play with my friends.",
+  "w": [
+   "I’m in the fifth grade.",
+   "It’s ten minutes long, yes.",
+   "My break is a bell."
+  ],
+  "d": "“What do you do at break time?” sorusuna uygun cevap: I play with my friends."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there a gym in your school?”",
+  "c": "Yes, there is.",
+  "w": [
+   "Yes, I do.",
+   "Yes, he is.",
+   "No, they don’t."
+  ],
+  "d": "“Is there a gym in your school?” sorusuna uygun cevap: Yes, there is."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you say “kitap” in English?”",
+  "c": "You say “book”.",
+  "w": [
+   "You read it.",
+   "It’s on the desk.",
+   "I like it."
+  ],
+  "d": "“How do you say “kitap” in English?” sorusuna uygun cevap: You say “book”."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“See you tomorrow!”",
+  "c": "Bye! See you.",
+  "w": [
+   "Nice to meet you.",
+   "I’m fine, thanks.",
+   "You’re welcome."
+  ],
+  "d": "“See you tomorrow!” sorusuna uygun cevap: Bye! See you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the garden?”",
+  "c": "It’s behind the office.",
+  "w": [
+   "Goodbye!",
+   "You’re welcome.",
+   "It’s on Monday."
+  ],
+  "d": "“Where is the garden?” sorusuna / sözüne uygun karşılık: It’s behind the office.",
+  "g": "t0"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the playground?”",
+  "c": "It’s next to the toilet.",
+  "w": [
+   "You’re welcome.",
+   "Goodbye!",
+   "It’s on Monday."
+  ],
+  "d": "“Where is the playground?” sorusuna / sözüne uygun karşılık: It’s next to the toilet.",
+  "g": "t0"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the infirmary?”",
+  "c": "It’s next to the noticeboard.",
+  "w": [
+   "I’m from Spain.",
+   "Yes, I am.",
+   "My name is Ece."
+  ],
+  "d": "“Where is the infirmary?” sorusuna / sözüne uygun karşılık: It’s next to the noticeboard.",
+  "g": "t0"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the staff room?”",
+  "c": "It’s behind the stairs.",
+  "w": [
+   "It’s on Monday.",
+   "You’re welcome.",
+   "My name is Ece."
+  ],
+  "d": "“Where is the staff room?” sorusuna / sözüne uygun karşılık: It’s behind the stairs.",
+  "g": "t0"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the headmaster’s office?”",
+  "c": "It’s next to the canteen.",
+  "w": [
+   "My name is Ece.",
+   "It’s on Monday.",
+   "You’re welcome."
+  ],
+  "d": "“Where is the headmaster’s office?” sorusuna / sözüne uygun karşılık: It’s next to the canteen.",
+  "g": "t0"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like swimming?”",
+  "c": "Yes, I do. I love swimming.",
+  "w": [
+   "You’re welcome.",
+   "No, it isn’t.",
+   "Yes, there is."
+  ],
+  "d": "“Do you like swimming?” sorusuna / sözüne uygun karşılık: Yes, I do. I love swimming.",
+  "g": "t1"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like playing chess?”",
+  "c": "Yes, I do. I love playing chess.",
+  "w": [
+   "It’s on Monday.",
+   "Yes, I am.",
+   "No, it isn’t."
+  ],
+  "d": "“Do you like playing chess?” sorusuna / sözüne uygun karşılık: Yes, I do. I love playing chess.",
+  "g": "t1"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like cooking?”",
+  "c": "Yes, I do. I love cooking.",
+  "w": [
+   "Yes, I am.",
+   "It’s on Monday.",
+   "I’m ten years old."
+  ],
+  "d": "“Do you like cooking?” sorusuna / sözüne uygun karşılık: Yes, I do. I love cooking.",
+  "g": "t1"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like watching cartoons?”",
+  "c": "Yes, I do. I love watching cartoons.",
+  "w": [
+   "It’s on Monday.",
+   "No, it isn’t.",
+   "You’re welcome."
+  ],
+  "d": "“Do you like watching cartoons?” sorusuna / sözüne uygun karşılık: Yes, I do. I love watching cartoons.",
+  "g": "t1"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like recycling?”",
+  "c": "Yes, I do. I love recycling.",
+  "w": [
+   "No, it isn’t.",
+   "You’re welcome.",
+   "I’m ten years old."
+  ],
+  "d": "“Do you like recycling?” sorusuna / sözüne uygun karşılık: Yes, I do. I love recycling.",
+  "g": "t1"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like playing hide and seek?”",
+  "c": "Yes, I do. I love playing hide and seek.",
+  "w": [
+   "Yes, I am.",
+   "It’s on Monday.",
+   "No, it isn’t."
+  ],
+  "d": "“Do you like playing hide and seek?” sorusuna / sözüne uygun karşılık: Yes, I do. I love playing hide and seek.",
+  "g": "t1"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I borrow your pen?”",
+  "c": "Sure, here you are. You can use it.",
+  "w": [
+   "My name is Ece.",
+   "I’m ten years old.",
+   "I’m from Spain."
+  ],
+  "d": "“Can I borrow your pen?” sorusuna / sözüne uygun karşılık: Sure, here you are. You can use it.",
+  "g": "t2"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I borrow your sharpener?”",
+  "c": "Of course. Here you are, take my sharpener.",
+  "w": [
+   "My name is Ece.",
+   "No, I’m not a student.",
+   "You’re welcome."
+  ],
+  "d": "“Can I borrow your sharpener?” sorusuna / sözüne uygun karşılık: Of course. Here you are, take my sharpener.",
+  "g": "t2"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I borrow your calculator?”",
+  "c": "Sure, here you are. You can use it.",
+  "w": [
+   "Goodbye!",
+   "I’m from Spain.",
+   "It’s on Monday."
+  ],
+  "d": "“Can I borrow your calculator?” sorusuna / sözüne uygun karşılık: Sure, here you are. You can use it.",
+  "g": "t2"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I borrow your water bottle?”",
+  "c": "Sure, here you are. You can use it.",
+  "w": [
+   "Goodbye!",
+   "I’m from Spain.",
+   "No, I’m not a student."
+  ],
+  "d": "“Can I borrow your water bottle?” sorusuna / sözüne uygun karşılık: Sure, here you are. You can use it.",
+  "g": "t2"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I borrow your skipping rope?”",
+  "c": "Sure, here you are. You can use it.",
+  "w": [
+   "It’s on Monday.",
+   "I’m from Spain.",
+   "I’m ten years old."
+  ],
+  "d": "“Can I borrow your skipping rope?” sorusuna / sözüne uygun karşılık: Sure, here you are. You can use it.",
+  "g": "t2"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your favourite club? Is it the drama club?”",
+  "c": "Yes, it is. I love the drama club.",
+  "w": [
+   "He is a teacher.",
+   "I’m from Italy.",
+   "It’s half past two."
+  ],
+  "d": "“What is your favourite club? Is it the drama club?” sorusuna / sözüne uygun karşılık: Yes, it is. I love the drama club.",
+  "g": "t4"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your favourite club? Is it the reading club?”",
+  "c": "Yes, it is. I love the reading club.",
+  "w": [
+   "I’m from Italy.",
+   "Yes, I am a club.",
+   "It’s half past two."
+  ],
+  "d": "“What is your favourite club? Is it the reading club?” sorusuna / sözüne uygun karşılık: Yes, it is. I love the reading club.",
+  "g": "t4"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When does the dance club meet?”",
+  "c": "It meets on Wednesdays.",
+  "w": [
+   "I’m very well.",
+   "They are blue.",
+   "Yes, I do."
+  ],
+  "d": "“When does the dance club meet?” sorusuna / sözüne uygun karşılık: It meets on Wednesdays.",
+  "g": "t3"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When does the photography club meet?”",
+  "c": "It meets on Thursdays.",
+  "w": [
+   "Yes, I do.",
+   "It’s my friend.",
+   "It’s in the gym."
+  ],
+  "d": "“When does the photography club meet?” sorusuna / sözüne uygun karşılık: It meets on Thursdays.",
+  "g": "t3"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When does the computer club meet?”",
+  "c": "It meets on Tuesdays.",
+  "w": [
+   "It’s my friend.",
+   "Yes, I do.",
+   "I’m very well."
+  ],
+  "d": "“When does the computer club meet?” sorusuna / sözüne uygun karşılık: It meets on Tuesdays.",
+  "g": "t3"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When does the robotics club meet?”",
+  "c": "It meets on Fridays.",
+  "w": [
+   "I’m very well.",
+   "It’s my friend.",
+   "They are blue."
+  ],
+  "d": "“When does the robotics club meet?” sorusuna / sözüne uygun karşılık: It meets on Fridays.",
+  "g": "t3"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Good morning, class!”",
+  "c": "Good morning, teacher!",
+  "w": [
+   "He likes a Tuesday.",
+   "I’m from my pencil.",
+   "No, I’m not a door."
+  ],
+  "d": "“Good morning, class!” sorusuna / sözüne uygun karşılık: Good morning, teacher!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Good afternoon!”",
+  "c": "Good afternoon! Nice to see you.",
+  "w": [
+   "It’s a chess club on the wall.",
+   "She is under ten o’clock.",
+   "No, I’m not a door."
+  ],
+  "d": "“Good afternoon!” sorusuna / sözüne uygun karşılık: Good afternoon! Nice to see you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Good night, Mum.”",
+  "c": "Good night, sweet dreams.",
+  "w": [
+   "I’m from my pencil.",
+   "She is under ten o’clock.",
+   "No, I’m not a door."
+  ],
+  "d": "“Good night, Mum.” sorusuna / sözüne uygun karşılık: Good night, sweet dreams."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Happy birthday!”",
+  "c": "Thank you very much!",
+  "w": [
+   "No, I’m not a door.",
+   "He likes a Tuesday.",
+   "She is under ten o’clock."
+  ],
+  "d": "“Happy birthday!” sorusuna / sözüne uygun karşılık: Thank you very much!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Well done!”",
+  "c": "Thank you, I’m happy.",
+  "w": [
+   "Yes, it is a Monday bag.",
+   "He likes a Tuesday.",
+   "She is under ten o’clock."
+  ],
+  "d": "“Well done!” sorusuna / sözüne uygun karşılık: Thank you, I’m happy."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I’m sorry.”",
+  "c": "That’s all right.",
+  "w": [
+   "She is under ten o’clock.",
+   "Yes, it is a Monday bag.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“I’m sorry.” sorusuna / sözüne uygun karşılık: That’s all right."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have a nice weekend!”",
+  "c": "Thanks, you too.",
+  "w": [
+   "No, I’m not a door.",
+   "He likes a Tuesday.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“Have a nice weekend!” sorusuna / sözüne uygun karşılık: Thanks, you too."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you help me?”",
+  "c": "Sure, what is the problem?",
+  "w": [
+   "No, I’m not a door.",
+   "I’m from my pencil.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“Can you help me?” sorusuna / sözüne uygun karşılık: Sure, what is the problem?"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you like some water?”",
+  "c": "Yes, please.",
+  "w": [
+   "Yes, it is a Monday bag.",
+   "I’m from my pencil.",
+   "No, I’m not a door."
+  ],
+  "d": "“Would you like some water?” sorusuna / sözüne uygun karşılık: Yes, please."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I have a new puppy.”",
+  "c": "That’s wonderful!",
+  "w": [
+   "I’m from my pencil.",
+   "It’s a chess club on the wall.",
+   "He likes a Tuesday."
+  ],
+  "d": "“I have a new puppy.” sorusuna / sözüne uygun karşılık: That’s wonderful!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I’m very tired today.”",
+  "c": "Oh, you should have a rest.",
+  "w": [
+   "He likes a Tuesday.",
+   "Yes, it is a Monday bag.",
+   "No, I’m not a door."
+  ],
+  "d": "“I’m very tired today.” sorusuna / sözüne uygun karşılık: Oh, you should have a rest."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I can’t find my bag.”",
+  "c": "Let’s look for it together.",
+  "w": [
+   "I’m from my pencil.",
+   "It’s a chess club on the wall.",
+   "Yes, it is a Monday bag."
+  ],
+  "d": "“I can’t find my bag.” sorusuna / sözüne uygun karşılık: Let’s look for it together."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“This is my friend Deniz.”",
+  "c": "Hello, Deniz. Nice to meet you.",
+  "w": [
+   "Yes, it is a Monday bag.",
+   "He likes a Tuesday.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“This is my friend Deniz.” sorusuna / sözüne uygun karşılık: Hello, Deniz. Nice to meet you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Congratulations!”",
+  "c": "Thanks a lot!",
+  "w": [
+   "It’s a chess club on the wall.",
+   "He likes a Tuesday.",
+   "Yes, it is a Monday bag."
+  ],
+  "d": "“Congratulations!” sorusuna / sözüne uygun karşılık: Thanks a lot!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Get well soon.”",
+  "c": "Thank you, you are very kind.",
+  "w": [
+   "No, I’m not a door.",
+   "He likes a Tuesday.",
+   "She is under ten o’clock."
+  ],
+  "d": "“Get well soon.” sorusuna / sözüne uygun karşılık: Thank you, you are very kind."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What time is it?”",
+  "c": "It’s half past nine.",
+  "w": [
+   "It’s a chess club on the wall.",
+   "No, I’m not a door.",
+   "Yes, it is a Monday bag."
+  ],
+  "d": "“What time is it?” sorusuna / sözüne uygun karşılık: It’s half past nine."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What day is it today?”",
+  "c": "Today is Friday.",
+  "w": [
+   "He likes a Tuesday.",
+   "She is under ten o’clock.",
+   "Yes, it is a Monday bag."
+  ],
+  "d": "“What day is it today?” sorusuna / sözüne uygun karşılık: Today is Friday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s the weather like?”",
+  "c": "It’s sunny and warm.",
+  "w": [
+   "Yes, it is a Monday bag.",
+   "I’m from my pencil.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“What’s the weather like?” sorusuna / sözüne uygun karşılık: It’s sunny and warm."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What colour is your bag?”",
+  "c": "It’s green.",
+  "w": [
+   "I’m from my pencil.",
+   "It’s a chess club on the wall.",
+   "She is under ten o’clock."
+  ],
+  "d": "“What colour is your bag?” sorusuna / sözüne uygun karşılık: It’s green."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many students are there?”",
+  "c": "There are twenty-five.",
+  "w": [
+   "I’m from my pencil.",
+   "She is under ten o’clock.",
+   "No, I’m not a door."
+  ],
+  "d": "“How many students are there?” sorusuna / sözüne uygun karşılık: There are twenty-five."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is your English teacher?”",
+  "c": "Mrs Kaya is my English teacher.",
+  "w": [
+   "No, I’m not a door.",
+   "She is under ten o’clock.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“Who is your English teacher?” sorusuna / sözüne uygun karşılık: Mrs Kaya is my English teacher."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s your favourite lesson?”",
+  "c": "My favourite lesson is art.",
+  "w": [
+   "He likes a Tuesday.",
+   "No, I’m not a door.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“What’s your favourite lesson?” sorusuna / sözüne uygun karşılık: My favourite lesson is art."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you go to school?”",
+  "c": "I go by school bus.",
+  "w": [
+   "I’m from my pencil.",
+   "She is under ten o’clock.",
+   "He likes a Tuesday."
+  ],
+  "d": "“How do you go to school?” sorusuna / sözüne uygun karşılık: I go by school bus."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What time does school start?”",
+  "c": "It starts at nine o’clock.",
+  "w": [
+   "No, I’m not a door.",
+   "It’s a chess club on the wall.",
+   "She is under ten o’clock."
+  ],
+  "d": "“What time does school start?” sorusuna / sözüne uygun karşılık: It starts at nine o’clock."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you have a pet?”",
+  "c": "Yes, I have a cat.",
+  "w": [
+   "He likes a Tuesday.",
+   "Yes, it is a Monday bag.",
+   "I’m from my pencil."
+  ],
+  "d": "“Do you have a pet?” sorusuna / sözüne uygun karşılık: Yes, I have a cat."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you swim?”",
+  "c": "Yes, I can.",
+  "w": [
+   "She is under ten o’clock.",
+   "Yes, it is a Monday bag.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“Can you swim?” sorusuna / sözüne uygun karşılık: Yes, I can."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you new here?”",
+  "c": "Yes, this is my first day.",
+  "w": [
+   "No, I’m not a door.",
+   "She is under ten o’clock.",
+   "It’s a chess club on the wall."
+  ],
+  "d": "“Are you new here?” sorusuna / sözüne uygun karşılık: Yes, this is my first day."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we read books?”",
+  "c": "In the library.",
+  "w": [
+   "With my friend.",
+   "At ten o’clock.",
+   "Yes, we can."
+  ],
+  "d": "“Where can we read books?” sorusuna / sözüne uygun karşılık: In the library.",
+  "g": "t8"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we do sports?”",
+  "c": "In the gym.",
+  "w": [
+   "Yes, we can.",
+   "At ten o’clock.",
+   "On Monday."
+  ],
+  "d": "“Where can we do sports?” sorusuna / sözüne uygun karşılık: In the gym.",
+  "g": "t8"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do in the science lab?”",
+  "c": "I do experiments there.",
+  "w": [
+   "I watch shows there.",
+   "I see the nurse there.",
+   "I sing songs there."
+  ],
+  "d": "“What do you do in the science lab?” sorusuna / sözüne uygun karşılık: I do experiments there.",
+  "g": "t7"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we paint pictures?”",
+  "c": "In the art room.",
+  "w": [
+   "Yes, we can.",
+   "On Monday.",
+   "At ten o’clock."
+  ],
+  "d": "“Where can we paint pictures?” sorusuna / sözüne uygun karşılık: In the art room.",
+  "g": "t8"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do in the music room?”",
+  "c": "I sing songs there.",
+  "w": [
+   "I use computers there.",
+   "I water the plants there.",
+   "I see the nurse there."
+  ],
+  "d": "“What do you do in the music room?” sorusuna / sözüne uygun karşılık: I sing songs there.",
+  "g": "t7"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we play games?”",
+  "c": "In the playground.",
+  "w": [
+   "With my friend.",
+   "Yes, we can.",
+   "On Monday."
+  ],
+  "d": "“Where can we play games?” sorusuna / sözüne uygun karşılık: In the playground.",
+  "g": "t8"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do in the conference hall?”",
+  "c": "I watch shows there.",
+  "w": [
+   "I paint pictures there.",
+   "I listen to lessons there.",
+   "I sing songs there."
+  ],
+  "d": "“What do you do in the conference hall?” sorusuna / sözüne uygun karşılık: I watch shows there.",
+  "g": "t7"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do in the classroom?”",
+  "c": "I listen to lessons there.",
+  "w": [
+   "I water the plants there.",
+   "I use computers there.",
+   "I have lunch there."
+  ],
+  "d": "“What do you do in the classroom?” sorusuna / sözüne uygun karşılık: I listen to lessons there.",
+  "g": "t7"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you do in the football pitch?”",
+  "c": "I play football there.",
+  "w": [
+   "I paint pictures there.",
+   "I do experiments there.",
+   "I practise plays there."
+  ],
+  "d": "“What do you do in the football pitch?” sorusuna / sözüne uygun karşılık: I play football there.",
+  "g": "t7"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we read stories?”",
+  "c": "In the reading corner.",
+  "w": [
+   "At ten o’clock.",
+   "Yes, we can.",
+   "On Monday."
+  ],
+  "d": "“Where can we read stories?” sorusuna / sözüne uygun karşılık: In the reading corner.",
+  "g": "t8"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does the librarian do?”",
+  "c": "The librarian works in the library.",
+  "w": [
+   "It’s on Friday.",
+   "I’m fine, thanks.",
+   "No, there isn’t."
+  ],
+  "d": "“What does the librarian do?” sorusuna / sözüne uygun karşılık: The librarian works in the library.",
+  "g": "t9"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does the nurse do?”",
+  "c": "The nurse helps sick students.",
+  "w": [
+   "I’m fine, thanks.",
+   "It’s next to the gym.",
+   "No, there isn’t."
+  ],
+  "d": "“What does the nurse do?” sorusuna / sözüne uygun karşılık: The nurse helps sick students.",
+  "g": "t9"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does the cleaner do?”",
+  "c": "The cleaner keeps the school clean.",
+  "w": [
+   "Yes, I do.",
+   "No, there isn’t.",
+   "It’s on Friday."
+  ],
+  "d": "“What does the cleaner do?” sorusuna / sözüne uygun karşılık: The cleaner keeps the school clean.",
+  "g": "t9"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does the driver do?”",
+  "c": "The driver drives the school bus.",
+  "w": [
+   "No, there isn’t.",
+   "It’s next to the gym.",
+   "I’m fine, thanks."
+  ],
+  "d": "“What does the driver do?” sorusuna / sözüne uygun karşılık: The driver drives the school bus.",
+  "g": "t9"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does the security guard do?”",
+  "c": "The security guard waits at the school gate.",
+  "w": [
+   "I’m fine, thanks.",
+   "Yes, I do.",
+   "No, there isn’t."
+  ],
+  "d": "“What does the security guard do?” sorusuna / sözüne uygun karşılık: The security guard waits at the school gate.",
+  "g": "t9"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does the PE teacher do?”",
+  "c": "The PE teacher teaches us sports.",
+  "w": [
+   "I’m fine, thanks.",
+   "It’s next to the gym.",
+   "Yes, I do."
+  ],
+  "d": "“What does the PE teacher do?” sorusuna / sözüne uygun karşılık: The PE teacher teaches us sports.",
+  "g": "t9"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s play chess!”",
+  "c": "Great idea! Let’s go.",
+  "w": [
+   "I’m from Spain.",
+   "My name is Ece.",
+   "I’m ten years old."
+  ],
+  "d": "“Let’s play chess!” sorusuna / sözüne uygun karşılık: Great idea! Let’s go.",
+  "g": "t5"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s sing a song!”",
+  "c": "Great idea! Let’s go.",
+  "w": [
+   "Goodbye!",
+   "It’s on Monday.",
+   "I’m ten years old."
+  ],
+  "d": "“Let’s sing a song!” sorusuna / sözüne uygun karşılık: Great idea! Let’s go.",
+  "g": "t5"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s visit the library!”",
+  "c": "Great idea! Let’s go.",
+  "w": [
+   "I’m ten years old.",
+   "I’m from Spain.",
+   "Goodbye!"
+  ],
+  "d": "“Let’s visit the library!” sorusuna / sözüne uygun karşılık: Great idea! Let’s go.",
+  "g": "t5"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s make a poster!”",
+  "c": "Great idea! Let’s go.",
+  "w": [
+   "My name is Ece.",
+   "You’re welcome.",
+   "I’m ten years old."
+  ],
+  "d": "“Let’s make a poster!” sorusuna / sözüne uygun karşılık: Great idea! Let’s go.",
+  "g": "t5"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Let’s fly a kite!”",
+  "c": "Great idea! Let’s go.",
+  "w": [
+   "It’s on Monday.",
+   "I’m from Spain.",
+   "Yes, I am."
+  ],
+  "d": "“Let’s fly a kite!” sorusuna / sözüne uygun karşılık: Great idea! Let’s go.",
+  "g": "t5"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I open the window?”",
+  "c": "Yes, you may.",
+  "w": [
+   "My name is Ali.",
+   "No, it isn’t a may.",
+   "I’m from Japan."
+  ],
+  "d": "“May I open the window?” sorusuna / sözüne uygun karşılık: Yes, you may.",
+  "g": "t6"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I drink some water?”",
+  "c": "Yes, you may.",
+  "w": [
+   "My name is Ali.",
+   "It’s on Sunday.",
+   "No, it isn’t a may."
+  ],
+  "d": "“May I drink some water?” sorusuna / sözüne uygun karşılık: Yes, you may.",
+  "g": "t6"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I clean the board?”",
+  "c": "Yes, you may.",
+  "w": [
+   "My name is Ali.",
+   "It’s on Sunday.",
+   "Yes, I am."
+  ],
+  "d": "“May I clean the board?” sorusuna / sözüne uygun karşılık: Yes, you may.",
+  "g": "t6"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I go out?”",
+  "c": "Yes, you may.",
+  "w": [
+   "Yes, I am.",
+   "No, it isn’t a may.",
+   "It’s on Sunday."
+  ],
+  "d": "“May I go out?” sorusuna / sözüne uygun karşılık: Yes, you may.",
+  "g": "t6"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I sit next to you?”",
+  "c": "Yes, you may.",
+  "w": [
+   "I’m from Japan.",
+   "It’s on Sunday.",
+   "My name is Ali."
+  ],
+  "d": "“May I sit next to you?” sorusuna / sözüne uygun karşılık: Yes, you may.",
+  "g": "t6"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I join your team?”",
+  "c": "Yes, you may.",
+  "w": [
+   "I’m from Japan.",
+   "Yes, I am.",
+   "My name is Ali."
+  ],
+  "d": "“May I join your team?” sorusuna / sözüne uygun karşılık: Yes, you may.",
+  "g": "t6"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I help you?”",
+  "c": "Yes, you may.",
+  "w": [
+   "My name is Ali.",
+   "I’m from Japan.",
+   "It’s on Sunday."
+  ],
+  "d": "“May I help you?” sorusuna / sözüne uygun karşılık: Yes, you may.",
+  "g": "t6"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I lost my pencil case.”",
+  "c": "Don’t worry, let’s look under the desk.",
+  "w": [
+   "Happy New Year to the desk.",
+   "Yes, pencils are lost on Monday.",
+   "I am a pencil case too."
+  ],
+  "d": "Uygun karşılık: Don’t worry, let’s look under the desk."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are you so happy?”",
+  "c": "Because our team won the match.",
+  "w": [
+   "Because I lost my favourite book.",
+   "Yes, I am a match.",
+   "At the school gate."
+  ],
+  "d": "Uygun karşılık: Because our team won the match."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“The bell is ringing!”",
+  "c": "Hurry up, it’s time for class.",
+  "w": [
+   "Great, let’s go to sleep now.",
+   "No, the bell is my friend.",
+   "I like bells for lunch."
+  ],
+  "d": "Uygun karşılık: Hurry up, it’s time for class."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I didn’t understand the question.”",
+  "c": "I can explain it to you.",
+  "w": [
+   "That’s a delicious question.",
+   "Congratulations to you!",
+   "It is under the question."
+  ],
+  "d": "Uygun karşılık: I can explain it to you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Your picture is beautiful.”",
+  "c": "Thank you, I drew it yesterday.",
+  "w": [
+   "I’m sorry to hear that.",
+   "No, I am not a picture.",
+   "Good night, picture."
+  ],
+  "d": "Uygun karşılık: Thank you, I drew it yesterday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I feel sick.”",
+  "c": "Let’s go and see the school nurse.",
+  "w": [
+   "Let’s run a race right now.",
+   "Well done, keep it up!",
+   "Sick is on the second floor."
+  ],
+  "d": "Uygun karşılık: Let’s go and see the school nurse."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“We have a maths test tomorrow.”",
+  "c": "Then let’s study together tonight.",
+  "w": [
+   "Happy birthday to the test!",
+   "No, I don’t have a tomorrow.",
+   "It was very tasty."
+  ],
+  "d": "Uygun karşılık: Then let’s study together tonight."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who won the drawing competition?”",
+  "c": "Melis did. She is very talented.",
+  "w": [
+   "It is next to the window.",
+   "At nine in the morning.",
+   "Yes, I would like some."
+  ],
+  "d": "Uygun karşılık: Melis did. She is very talented."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I forgot my lunchbox at home.”",
+  "c": "You can share my sandwich.",
+  "w": [
+   "Your home is in my lunchbox.",
+   "Yes, lunch forgot you.",
+   "Put your box on the board."
+  ],
+  "d": "Uygun karşılık: You can share my sandwich."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is this your jacket?”",
+  "c": "No, mine is the blue one.",
+  "w": [
+   "Yes, I am a jacket.",
+   "It meets on Fridays.",
+   "I’m going by bus."
+  ],
+  "d": "Uygun karşılık: No, mine is the blue one."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“The library closes at five.”",
+  "c": "Then we should return the books now.",
+  "w": [
+   "So let’s come at midnight.",
+   "Yes, five is my library.",
+   "I close my eyes, books."
+  ],
+  "d": "Uygun karşılık: Then we should return the books now."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you want to be in our team?”",
+  "c": "Sure, what position can I play?",
+  "w": [
+   "No, the team is a chair.",
+   "It is ten pages long.",
+   "She doesn’t be a team."
+  ],
+  "d": "Uygun karşılık: Sure, what position can I play?"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“My marker doesn’t work.”",
+  "c": "Here, use this one instead.",
+  "w": [
+   "Then it has a very good job.",
+   "Go to work with your marker.",
+   "Yes, it works at school."
+  ],
+  "d": "Uygun karşılık: Here, use this one instead."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you do at the festival?”",
+  "c": "I watched a folk dance show.",
+  "w": [
+   "I will be ten next year.",
+   "It is in my schoolbag.",
+   "The festival is very did."
+  ],
+  "d": "Uygun karşılık: I watched a folk dance show."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shh! Some students are reading.”",
+  "c": "Sorry, I’ll speak quietly.",
+  "w": [
+   "OK, I’ll sing louder.",
+   "Yes, I am a student book.",
+   "They are red and yellow."
+  ],
+  "d": "Uygun karşılık: Sorry, I’ll speak quietly."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How was your first day at school?”",
+  "c": "It was great. I made new friends.",
+  "w": [
+   "It is on the first floor.",
+   "I go to school at eight.",
+   "My day is a teacher."
+  ],
+  "d": "Uygun karşılık: It was great. I made new friends."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you carry these books for me?”",
+  "c": "Of course, give me half of them.",
+  "w": [
+   "Yes, the books can carry you.",
+   "No, it isn’t Tuesday.",
+   "I read them next week yesterday."
+  ],
+  "d": "Uygun karşılık: Of course, give me half of them."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I can’t reach the top shelf.”",
+  "c": "I’m taller, let me help you.",
+  "w": [
+   "Please sit on the shelf.",
+   "Well, I like my shoes.",
+   "The top is very delicious."
+  ],
+  "d": "Uygun karşılık: I’m taller, let me help you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the floor wet?”",
+  "c": "The cleaner has just mopped it.",
+  "w": [
+   "Because it is half past ten.",
+   "Yes, the floor is a swimmer.",
+   "I have two floors in my bag."
+  ],
+  "d": "Uygun karşılık: The cleaner has just mopped it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When is the school trip?”",
+  "c": "It’s on the twelfth of May.",
+  "w": [
+   "It’s to the science museum.",
+   "By bus with our teachers.",
+   "Because we like it."
+  ],
+  "d": "Uygun karşılık: It’s on the twelfth of May."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where are we going on the trip?”",
+  "c": "To the science museum.",
+  "w": [
+   "On Thursday morning.",
+   "With thirty students.",
+   "At about eight o’clock."
+  ],
+  "d": "Uygun karşılık: To the science museum."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How are we going to the museum?”",
+  "c": "By school bus.",
+  "w": [
+   "In the afternoon.",
+   "To see old maps.",
+   "Our class and 5B."
+  ],
+  "d": "Uygun karşılık: By school bus."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is taking us on the trip?”",
+  "c": "Our history teacher and Mr Ali.",
+  "w": [
+   "It is a long yellow bus.",
+   "Near the old castle.",
+   "Next Monday at nine."
+  ],
+  "d": "Uygun karşılık: Our history teacher and Mr Ali."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should I bring on the trip?”",
+  "c": "Some water and a notebook.",
+  "w": [
+   "Yes, you should be a trip.",
+   "It is twenty kilometres.",
+   "The guide is very kind."
+  ],
+  "d": "Uygun karşılık: Some water and a notebook."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I planted these flowers myself.”",
+  "c": "Wow, they look lovely!",
+  "w": [
+   "Oh no, call the police!",
+   "Yes, please, I’m full.",
+   "You must not be a flower."
+  ],
+  "d": "Uygun karşılık: Wow, they look lovely!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Our classroom is very messy.”",
+  "c": "Let’s tidy it up together.",
+  "w": [
+   "Let’s throw more paper around.",
+   "Great, don’t touch the mess lesson.",
+   "It opens at nine."
+  ],
+  "d": "Uygun karşılık: Let’s tidy it up together."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“I’m nervous about my speech.”",
+  "c": "Take a deep breath. You can do it.",
+  "w": [
+   "Good, forget all the words.",
+   "Your speech is in the canteen.",
+   "No, speeches are green."
+  ],
+  "d": "Uygun karşılık: Take a deep breath. You can do it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which book are you reading?”",
+  "c": "A story about a young explorer.",
+  "w": [
+   "In the reading corner.",
+   "For twenty minutes.",
+   "Yes, I am reading."
+  ],
+  "d": "Uygun karşılık: A story about a young explorer."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long is the break?”",
+  "c": "It’s fifteen minutes.",
+  "w": [
+   "It’s in the garden.",
+   "It’s after maths.",
+   "It’s with my classmates."
+  ],
+  "d": "Uygun karşılık: It’s fifteen minutes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How often do you have art?”",
+  "c": "Twice a week.",
+  "w": [
+   "In the art room.",
+   "With Mrs Sena.",
+   "Very colourful pictures."
+  ],
+  "d": "Uygun karşılık: Twice a week."
+ }
+]
