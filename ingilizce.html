@@ -1,27 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>İngilizce | Öğrenme Maceraları</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f5f0ff;color:#30334a}
-header{background:linear-gradient(135deg,#9470e8,#6345bd);color:white;text-align:center;padding:42px 15px;border-radius:0 0 30px 30px}
-.icon{font-size:55px}h1{margin:8px;font-size:34px}main{max-width:850px;margin:25px auto;padding:0 16px}
-.back{display:inline-block;background:white;padding:12px 18px;border-radius:12px;color:#6345bd;text-decoration:none;font-weight:bold}
-h2{text-align:center;margin:30px 0 8px}.sub{text-align:center;color:#777}
-.card{background:white;padding:22px;border-radius:18px;margin:17px 0;box-shadow:0 5px 15px #0000000c;border-left:6px solid #8762d8}
-.card h3{margin:0 0 8px}.soon{display:inline-block;background:#eee8ff;color:#6345bd;padding:7px 12px;border-radius:20px;font-size:13px}
-footer{text-align:center;color:#888;padding:25px}
-</style></head>
+*{box-sizing:border-box}body{margin:0;font-family:'Baloo 2','Trebuchet MS',sans-serif;color:#16305c;background:linear-gradient(#5cc4f2 0,#b9ebff 420px,#fff2bd 70%,#c9ee9c);min-height:100vh}
+.wrap{max-width:1100px;margin:auto;padding:16px}
+.back{display:inline-block;background:#fff;color:#16305c;text-decoration:none;font-weight:800;border-radius:30px;padding:9px 18px;box-shadow:0 5px 0 #16305c30}
+header{position:relative;overflow:hidden;text-align:center;color:#fff;border:5px solid #fff;border-radius:38px;margin:18px 0 26px;padding:30px 14px;background:linear-gradient(135deg,#4b2fb0,#8a3bc4 55%,#d03a82);box-shadow:0 10px 0 #16305c35}
+header h1{font-size:clamp(2.1rem,7vw,4rem);margin:4px 0;line-height:1.15;text-shadow:0 5px 0 #2d1873}header p{margin:0;font-size:1.15rem;font-weight:700}
+.big{font-size:clamp(3rem,10vw,5rem);animation:bob 3s ease-in-out infinite}
+.fly{position:absolute;font-size:32px;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(6deg)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px}
+.card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;color:#fff;text-decoration:none;background:var(--c);border:5px solid #fff;border-radius:30px;padding:20px 16px;box-shadow:0 10px 0 #16305c40;transition:transform .15s}
+.ico{width:92px;height:92px;border-radius:50%;background:#fff;border:6px solid #ffd53d;display:grid;place-items:center;font-size:48px}
+.card h3{margin:12px 0 0;font-size:1.6rem;line-height:1.2}.card b{color:#ffe680}.card p{margin:6px 0 14px;flex:1}
+.no{position:absolute;top:10px;left:14px;font-weight:800;font-size:1.3rem}
+.go{align-self:stretch;border-radius:30px;padding:9px;font-weight:800;background:#ffffff33}
+.card[href] .go{background:#ffd53d;color:#3b2800;box-shadow:0 5px 0 #a87a00}
+.card[href]:hover,.card[href]:focus-visible{transform:translateY(-7px) rotate(-1deg);outline:5px solid #ffd53d}
+.card[href]:hover .ico{animation:bob .7s 2}
+#note{text-align:center;font-weight:700}footer{text-align:center;padding:26px 10px;font-weight:700}
+@media(max-width:480px){.grid{grid-template-columns:1fr}header{border-radius:28px}.fly{font-size:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
 <body>
-<header><div class="icon">🇬🇧</div><h1>English Adventure</h1><p>Learn English, have fun!</p></header>
-<main>
-<a class="back" href="index.html">← Ana Sayfaya Dön</a>
-<h2>🌟 İngilizce Maceraları</h2><p class="sub">5. sınıf İngilizce etkinlikleri</p>
-<div class="card"><h3>👋 Hello!</h3><p>Selamlaşma ve tanışma ifadelerini öğren!</p><span class="soon">New game coming soon!</span></div>
-<div class="card"><h3>🏫 My Town</h3><p>Şehirdeki yerleri ve yönleri keşfet!</p><span class="soon">New game coming soon!</span></div>
-<div class="card"><h3>🍎 Games and Hobbies</h3><p>Oyunları ve hobileri İngilizce anlat!</p><span class="soon">New game coming soon!</span></div>
-<div class="card"><h3>⏰ Daily Routines</h3><p>Günlük yaptıklarını İngilizce öğren!</p><span class="soon">New game coming soon!</span></div>
-</main><footer>Öğrenme Maceraları • English</footer>
-</body></html>
+<div class="wrap">
+<a class="back" href="index.html">← Ana sayfaya dön</a>
+<header>
+<span class="fly" style="top:14px;left:7%">⭐</span><span class="fly" style="top:22px;right:8%">🎈</span>
+<div class="big" aria-hidden="true">🇬🇧🧭</div>
+<h1>English Adventure</h1>
+<p>Learn English, have fun! · 5. sınıf macera haritası</p>
+</header>
+<p id="note" role="status"></p>
+<main class="grid">
+<a class="card" data-game="school-island" style="--c:#1668b8" aria-disabled="true"><span class="no">1</span><span class="ico" aria-hidden="true">🏫</span><h3>School Island</h3><b>School Life</b><p>Okulunu İngilizce keşfet!</p><span class="go">🔒 Yakında</span></a>
+<a class="card" data-game="classroom-castle" style="--c:#6a35b8" aria-disabled="true"><span class="no">2</span><span class="ico" aria-hidden="true">⏰</span><h3>Classroom Castle</h3><b>Classroom Life</b><p>Dersler, günler ve saatler.</p><span class="go">🔒 Yakında</span></a>
+<a class="card" data-game="my-world" style="--c:#b8286f" aria-disabled="true"><span class="no">3</span><span class="ico" aria-hidden="true">🪞</span><h3>My World</h3><b>Personal Life</b><p>Kendini ve günlük işlerini anlat.</p><span class="go">🔒 Yakında</span></a>
+<a class="card" data-game="family-forest" style="--c:#187a4a" aria-disabled="true"><span class="no">4</span><span class="ico" aria-hidden="true">🏡</span><h3>Family Forest</h3><b>Family Life</b><p>Ailen ve hobileriniz.</p><span class="go">🔒 Yakında</span></a>
+<a class="card" data-game="city-explorers" style="--c:#0b7285" aria-disabled="true"><span class="no">5</span><span class="ico" aria-hidden="true">🏙️</span><h3>City Explorers</h3><b>Neighbourhood & City</b><p>Mahalleni ve şehrini tanı.</p><span class="go">🔒 Yakında</span></a>
+<a class="card" data-game="world-kitchen" style="--c:#b4480c" aria-disabled="true"><span class="no">6</span><span class="ico" aria-hidden="true">🍽️</span><h3>World Kitchen</h3><b>Life in the World</b><p>Yiyecekler ve restoran sohbetleri.</p><span class="go">🔒 Yakında</span></a>
+<a class="card" data-game="wild-safari" style="--c:#7a5a0a" aria-disabled="true"><span class="no">7</span><span class="ico" aria-hidden="true">🦁</span><h3>Wild Safari</h3><b>Life in Nature</b><p>Hayvanlar ve doğa macerası.</p><span class="go">🔒 Yakında</span></a>
+<a class="card" data-game="future-planet" style="--c:#35308f" aria-disabled="true"><span class="no">8</span><span class="ico" aria-hidden="true">🚀</span><h3>Future Planet</h3><b>Universe & Future</b><p>Tatil ve gelecek planları.</p><span class="go">🔒 Yakında</span></a>
+</main>
+<footer>🏆 Her macera yeni kelimeler demek! 🌟</footer>
+</div>
+<script>
+// Bir temanın sayfası ingilizce klasöründe varsa kartı açılır. Bu dosyayı değiştirmeye gerek yoktur.
+const note=document.getElementById('note');
+document.querySelectorAll('.card[data-game]').forEach(async card=>{
+  const url='ingilizce/'+card.dataset.game+'.html';
+  if(location.protocol==='file:'){note.textContent='Oyunlar internetteki sitede açılır.';return}
+  try{
+    const r=await fetch(url,{method:'HEAD',cache:'no-store'});
+    if(!r.ok)return;
+    card.href=url;card.removeAttribute('aria-disabled');card.querySelector('.go').textContent='Maceraya Başla ➜';
+  }catch(e){note.textContent='Oyunlar kontrol edilemedi. Sayfayı yenile.'}
+});
+</script>
+</body>
+</html>
