@@ -1,0 +1,2928 @@
+[
+ {
+  "q": "“mother” ne demektir?",
+  "c": "anne",
+  "w": [
+   "toz almak",
+   "şimdi",
+   "kız kardeş"
+  ],
+  "d": "mother = anne",
+  "g": "tr"
+ },
+ {
+  "q": "“anne” İngilizcede nasıl söylenir?",
+  "c": "mother",
+  "w": [
+   "visit",
+   "hiking",
+   "kite"
+  ],
+  "d": "anne = mother",
+  "g": "en"
+ },
+ {
+  "q": "“father” ne demektir?",
+  "c": "baba",
+  "w": [
+   "ziyaret etmek",
+   "misafir",
+   "uçurtma"
+  ],
+  "d": "father = baba",
+  "g": "tr"
+ },
+ {
+  "q": "“baba” İngilizcede nasıl söylenir?",
+  "c": "father",
+  "w": [
+   "at the moment",
+   "nephew",
+   "card game"
+  ],
+  "d": "baba = father",
+  "g": "en"
+ },
+ {
+  "q": "“parents” ne demektir?",
+  "c": "anne baba",
+  "w": [
+   "tatil",
+   "büyükanne",
+   "fotoğraf çekmek"
+  ],
+  "d": "parents = anne baba",
+  "g": "tr"
+ },
+ {
+  "q": "“anne baba” İngilizcede nasıl söylenir?",
+  "c": "parents",
+  "w": [
+   "lazy",
+   "baking",
+   "repair"
+  ],
+  "d": "anne baba = parents",
+  "g": "en"
+ },
+ {
+  "q": "“sister” ne demektir?",
+  "c": "kız kardeş",
+  "w": [
+   "yüzme",
+   "torun",
+   "tamir etmek"
+  ],
+  "d": "sister = kız kardeş",
+  "g": "tr"
+ },
+ {
+  "q": "“kız kardeş” İngilizcede nasıl söylenir?",
+  "c": "sister",
+  "w": [
+   "grandfather",
+   "do a puzzle",
+   "board game"
+  ],
+  "d": "kız kardeş = sister",
+  "g": "en"
+ },
+ {
+  "q": "“brother” ne demektir?",
+  "c": "erkek kardeş",
+  "w": [
+   "kamp yapma",
+   "toz almak",
+   "koltuk"
+  ],
+  "d": "brother = erkek kardeş",
+  "g": "tr"
+ },
+ {
+  "q": "“erkek kardeş” İngilizcede nasıl söylenir?",
+  "c": "brother",
+  "w": [
+   "fireplace",
+   "puppy",
+   "son"
+  ],
+  "d": "erkek kardeş = brother",
+  "g": "en"
+ },
+ {
+  "q": "“daughter” ne demektir?",
+  "c": "kız evlat",
+  "w": [
+   "pasta",
+   "balık tutma",
+   "doğa yürüyüşü"
+  ],
+  "d": "daughter = kız evlat",
+  "g": "tr"
+ },
+ {
+  "q": "“kız evlat” İngilizcede nasıl söylenir?",
+  "c": "daughter",
+  "w": [
+   "cake",
+   "at the moment",
+   "build"
+  ],
+  "d": "kız evlat = daughter",
+  "g": "en"
+ },
+ {
+  "q": "“son” ne demektir?",
+  "c": "oğul",
+  "w": [
+   "akşam yemeği pişirmek",
+   "erkek kardeş",
+   "mum"
+  ],
+  "d": "son = oğul",
+  "g": "tr"
+ },
+ {
+  "q": "“oğul” İngilizcede nasıl söylenir?",
+  "c": "son",
+  "w": [
+   "repair",
+   "marbles",
+   "fly a kite"
+  ],
+  "d": "oğul = son",
+  "g": "en"
+ },
+ {
+  "q": "“grandmother” ne demektir?",
+  "c": "büyükanne",
+  "w": [
+   "büyükbaba",
+   "bebek",
+   "köpek yavrusu"
+  ],
+  "d": "grandmother = büyükanne",
+  "g": "tr"
+ },
+ {
+  "q": "“büyükanne” İngilizcede nasıl söylenir?",
+  "c": "grandmother",
+  "w": [
+   "cake",
+   "kitten",
+   "share"
+  ],
+  "d": "büyükanne = grandmother",
+  "g": "en"
+ },
+ {
+  "q": "“grandfather” ne demektir?",
+  "c": "büyükbaba",
+  "w": [
+   "dikiş dikme",
+   "yatak odası",
+   "neşeli"
+  ],
+  "d": "grandfather = büyükbaba",
+  "g": "tr"
+ },
+ {
+  "q": "“büyükbaba” İngilizcede nasıl söylenir?",
+  "c": "grandfather",
+  "w": [
+   "together",
+   "read a newspaper",
+   "share"
+  ],
+  "d": "büyükbaba = grandfather",
+  "g": "en"
+ },
+ {
+  "q": "“grandparents” ne demektir?",
+  "c": "büyük ebeveynler",
+  "w": [
+   "köpek yavrusu",
+   "oyuncak bebek",
+   "bulaşık yıkamak"
+  ],
+  "d": "grandparents = büyük ebeveynler",
+  "g": "tr"
+ },
+ {
+  "q": "“büyük ebeveynler” İngilizcede nasıl söylenir?",
+  "c": "grandparents",
+  "w": [
+   "swing",
+   "skating",
+   "cushion"
+  ],
+  "d": "büyük ebeveynler = grandparents",
+  "g": "en"
+ },
+ {
+  "q": "“grandchild” ne demektir?",
+  "c": "torun",
+  "w": [
+   "sabırlı",
+   "toz almak",
+   "albüm"
+  ],
+  "d": "grandchild = torun",
+  "g": "tr"
+ },
+ {
+  "q": "“torun” İngilizcede nasıl söylenir?",
+  "c": "grandchild",
+  "w": [
+   "puppy",
+   "album",
+   "son"
+  ],
+  "d": "torun = grandchild",
+  "g": "en"
+ },
+ {
+  "q": "“aunt” ne demektir?",
+  "c": "teyze veya hala",
+  "w": [
+   "büyükbaba",
+   "kutu oyunu",
+   "kaydırak"
+  ],
+  "d": "aunt = teyze veya hala",
+  "g": "tr"
+ },
+ {
+  "q": "“teyze veya hala” İngilizcede nasıl söylenir?",
+  "c": "aunt",
+  "w": [
+   "strict",
+   "mop",
+   "holiday"
+  ],
+  "d": "teyze veya hala = aunt",
+  "g": "en"
+ },
+ {
+  "q": "“uncle” ne demektir?",
+  "c": "amca veya dayı",
+  "w": [
+   "tatil",
+   "çamaşır yıkamak",
+   "hediye"
+  ],
+  "d": "uncle = amca veya dayı",
+  "g": "tr"
+ },
+ {
+  "q": "“amca veya dayı” İngilizcede nasıl söylenir?",
+  "c": "uncle",
+  "w": [
+   "celebrate",
+   "painting",
+   "niece"
+  ],
+  "d": "amca veya dayı = uncle",
+  "g": "en"
+ },
+ {
+  "q": "“cousin” ne demektir?",
+  "c": "kuzen",
+  "w": [
+   "yalnız",
+   "nazik",
+   "parti"
+  ],
+  "d": "cousin = kuzen",
+  "g": "tr"
+ },
+ {
+  "q": "“kuzen” İngilizcede nasıl söylenir?",
+  "c": "cousin",
+  "w": [
+   "cooking",
+   "pet",
+   "skipping rope"
+  ],
+  "d": "kuzen = cousin",
+  "g": "en"
+ },
+ {
+  "q": "“niece” ne demektir?",
+  "c": "kız yeğen",
+  "w": [
+   "minder",
+   "öpmek",
+   "nazik"
+  ],
+  "d": "niece = kız yeğen",
+  "g": "tr"
+ },
+ {
+  "q": "“kız yeğen” İngilizcede nasıl söylenir?",
+  "c": "niece",
+  "w": [
+   "garden",
+   "album",
+   "iron clothes"
+  ],
+  "d": "kız yeğen = niece",
+  "g": "en"
+ },
+ {
+  "q": "“nephew” ne demektir?",
+  "c": "erkek yeğen",
+  "w": [
+   "davul çalmak",
+   "elektrikli süpürgeyle süpürmek",
+   "gürültücü"
+  ],
+  "d": "nephew = erkek yeğen",
+  "g": "tr"
+ },
+ {
+  "q": "“erkek yeğen” İngilizcede nasıl söylenir?",
+  "c": "nephew",
+  "w": [
+   "together",
+   "father",
+   "living room"
+  ],
+  "d": "erkek yeğen = nephew",
+  "g": "en"
+ },
+ {
+  "q": "“wife” ne demektir?",
+  "c": "eş (kadın)",
+  "w": [
+   "salıncak",
+   "meşgul",
+   "bulaşık yıkamak"
+  ],
+  "d": "wife = eş (kadın)",
+  "g": "tr"
+ },
+ {
+  "q": "“eş (kadın)” İngilizcede nasıl söylenir?",
+  "c": "wife",
+  "w": [
+   "weekend",
+   "help",
+   "sister"
+  ],
+  "d": "eş (kadın) = wife",
+  "g": "en"
+ },
+ {
+  "q": "“husband” ne demektir?",
+  "c": "eş (erkek)",
+  "w": [
+   "amca veya dayı",
+   "bahçe",
+   "eş (kadın)"
+  ],
+  "d": "husband = eş (erkek)",
+  "g": "tr"
+ },
+ {
+  "q": "“eş (erkek)” İngilizcede nasıl söylenir?",
+  "c": "husband",
+  "w": [
+   "dust",
+   "cake",
+   "plant seeds"
+  ],
+  "d": "eş (erkek) = husband",
+  "g": "en"
+ },
+ {
+  "q": "“baby” ne demektir?",
+  "c": "bebek",
+  "w": [
+   "kamp yapma",
+   "şömine",
+   "meyve toplamak"
+  ],
+  "d": "baby = bebek",
+  "g": "tr"
+ },
+ {
+  "q": "“bebek” İngilizcede nasıl söylenir?",
+  "c": "baby",
+  "w": [
+   "cheerful",
+   "uncle",
+   "chat"
+  ],
+  "d": "bebek = baby",
+  "g": "en"
+ },
+ {
+  "q": "“twins” ne demektir?",
+  "c": "ikizler",
+  "w": [
+   "pul biriktirmek",
+   "papağan",
+   "gülmek"
+  ],
+  "d": "twins = ikizler",
+  "g": "tr"
+ },
+ {
+  "q": "“ikizler” İngilizcede nasıl söylenir?",
+  "c": "twins",
+  "w": [
+   "do the laundry",
+   "iron clothes",
+   "daughter"
+  ],
+  "d": "ikizler = twins",
+  "g": "en"
+ },
+ {
+  "q": "“family tree” ne demektir?",
+  "c": "soy ağacı",
+  "w": [
+   "davet etmek",
+   "davul çalmak",
+   "toz almak"
+  ],
+  "d": "family tree = soy ağacı",
+  "g": "tr"
+ },
+ {
+  "q": "“soy ağacı” İngilizcede nasıl söylenir?",
+  "c": "family tree",
+  "w": [
+   "living room",
+   "candle",
+   "take photos"
+  ],
+  "d": "soy ağacı = family tree",
+  "g": "en"
+ },
+ {
+  "q": "“relative” ne demektir?",
+  "c": "akraba",
+  "w": [
+   "papağan",
+   "kahvaltı masası",
+   "disiplinli"
+  ],
+  "d": "relative = akraba",
+  "g": "tr"
+ },
+ {
+  "q": "“akraba” İngilizcede nasıl söylenir?",
+  "c": "relative",
+  "w": [
+   "twins",
+   "photo",
+   "alone"
+  ],
+  "d": "akraba = relative",
+  "g": "en"
+ },
+ {
+  "q": "“neighbour” ne demektir?",
+  "c": "komşu",
+  "w": [
+   "paten kayma",
+   "sessiz",
+   "koltuk"
+  ],
+  "d": "neighbour = komşu",
+  "g": "tr"
+ },
+ {
+  "q": "“komşu” İngilizcede nasıl söylenir?",
+  "c": "neighbour",
+  "w": [
+   "climb a tree",
+   "chess",
+   "fireplace"
+  ],
+  "d": "komşu = neighbour",
+  "g": "en"
+ },
+ {
+  "q": "“guest” ne demektir?",
+  "c": "misafir",
+  "w": [
+   "yalnız",
+   "kahvaltı masası",
+   "yemek pişirme"
+  ],
+  "d": "guest = misafir",
+  "g": "tr"
+ },
+ {
+  "q": "“misafir” İngilizcede nasıl söylenir?",
+  "c": "guest",
+  "w": [
+   "cooking",
+   "nephew",
+   "twins"
+  ],
+  "d": "misafir = guest",
+  "g": "en"
+ },
+ {
+  "q": "“pet” ne demektir?",
+  "c": "evcil hayvan",
+  "w": [
+   "kahvaltı masası",
+   "düğün",
+   "balık tutma"
+  ],
+  "d": "pet = evcil hayvan",
+  "g": "tr"
+ },
+ {
+  "q": "“evcil hayvan” İngilizcede nasıl söylenir?",
+  "c": "pet",
+  "w": [
+   "jogging",
+   "board game",
+   "busy"
+  ],
+  "d": "evcil hayvan = pet",
+  "g": "en"
+ },
+ {
+  "q": "“puppy” ne demektir?",
+  "c": "köpek yavrusu",
+  "w": [
+   "kız kardeş",
+   "hikâye anlatmak",
+   "resim yapma"
+  ],
+  "d": "puppy = köpek yavrusu",
+  "g": "tr"
+ },
+ {
+  "q": "“köpek yavrusu” İngilizcede nasıl söylenir?",
+  "c": "puppy",
+  "w": [
+   "parents",
+   "quiet",
+   "sewing"
+  ],
+  "d": "köpek yavrusu = puppy",
+  "g": "en"
+ },
+ {
+  "q": "“kitten” ne demektir?",
+  "c": "kedi yavrusu",
+  "w": [
+   "hamur işi yapma",
+   "doğa yürüyüşü",
+   "anne baba"
+  ],
+  "d": "kitten = kedi yavrusu",
+  "g": "tr"
+ },
+ {
+  "q": "“kedi yavrusu” İngilizcede nasıl söylenir?",
+  "c": "kitten",
+  "w": [
+   "cheerful",
+   "weekend",
+   "father"
+  ],
+  "d": "kedi yavrusu = kitten",
+  "g": "en"
+ },
+ {
+  "q": "“parrot” ne demektir?",
+  "c": "papağan",
+  "w": [
+   "büyükanne",
+   "kız yeğen",
+   "radyo dinlemek"
+  ],
+  "d": "parrot = papağan",
+  "g": "tr"
+ },
+ {
+  "q": "“papağan” İngilizcede nasıl söylenir?",
+  "c": "parrot",
+  "w": [
+   "have a nap",
+   "rabbit",
+   "celebrate"
+  ],
+  "d": "papağan = parrot",
+  "g": "en"
+ },
+ {
+  "q": "“rabbit” ne demektir?",
+  "c": "tavşan",
+  "w": [
+   "ziyaret etmek",
+   "paspaslamak",
+   "erkek kardeş"
+  ],
+  "d": "rabbit = tavşan",
+  "g": "tr"
+ },
+ {
+  "q": "“tavşan” İngilizcede nasıl söylenir?",
+  "c": "rabbit",
+  "w": [
+   "photo",
+   "tell a story",
+   "kiss"
+  ],
+  "d": "tavşan = rabbit",
+  "g": "en"
+ },
+ {
+  "q": "“goldfish” ne demektir?",
+  "c": "japon balığı",
+  "w": [
+   "kutu oyunu",
+   "kahvaltı masası",
+   "yardım etmek"
+  ],
+  "d": "goldfish = japon balığı",
+  "g": "tr"
+ },
+ {
+  "q": "“japon balığı” İngilizcede nasıl söylenir?",
+  "c": "goldfish",
+  "w": [
+   "wife",
+   "nephew",
+   "chat"
+  ],
+  "d": "japon balığı = goldfish",
+  "g": "en"
+ },
+ {
+  "q": "“hobby” ne demektir?",
+  "c": "hobi",
+  "w": [
+   "maket yapmak",
+   "paylaşmak",
+   "kuzen"
+  ],
+  "d": "hobby = hobi",
+  "g": "tr"
+ },
+ {
+  "q": "“hobi” İngilizcede nasıl söylenir?",
+  "c": "hobby",
+  "w": [
+   "album",
+   "barbecue",
+   "feed the fish"
+  ],
+  "d": "hobi = hobby",
+  "g": "en"
+ },
+ {
+  "q": "“free time” ne demektir?",
+  "c": "boş zaman",
+  "w": [
+   "gülmek",
+   "kanepe",
+   "toz almak"
+  ],
+  "d": "free time = boş zaman",
+  "g": "tr"
+ },
+ {
+  "q": "“boş zaman” İngilizcede nasıl söylenir?",
+  "c": "free time",
+  "w": [
+   "do the laundry",
+   "doll",
+   "walk the dog"
+  ],
+  "d": "boş zaman = free time",
+  "g": "en"
+ },
+ {
+  "q": "“gardening” ne demektir?",
+  "c": "bahçe işleri",
+  "w": [
+   "gururlu",
+   "eş (erkek)",
+   "ziyaret etmek"
+  ],
+  "d": "gardening = bahçe işleri",
+  "g": "tr"
+ },
+ {
+  "q": "“bahçe işleri” İngilizcede nasıl söylenir?",
+  "c": "gardening",
+  "w": [
+   "party",
+   "busy",
+   "skipping rope"
+  ],
+  "d": "bahçe işleri = gardening",
+  "g": "en"
+ },
+ {
+  "q": "“cooking” ne demektir?",
+  "c": "yemek pişirme",
+  "w": [
+   "ağaca tırmanmak",
+   "toz almak",
+   "tavşan"
+  ],
+  "d": "cooking = yemek pişirme",
+  "g": "tr"
+ },
+ {
+  "q": "“yemek pişirme” İngilizcede nasıl söylenir?",
+  "c": "cooking",
+  "w": [
+   "help",
+   "blanket",
+   "cook dinner"
+  ],
+  "d": "yemek pişirme = cooking",
+  "g": "en"
+ },
+ {
+  "q": "“baking” ne demektir?",
+  "c": "hamur işi yapma",
+  "w": [
+   "gürültücü",
+   "balkon",
+   "mum"
+  ],
+  "d": "baking = hamur işi yapma",
+  "g": "tr"
+ },
+ {
+  "q": "“hamur işi yapma” İngilizcede nasıl söylenir?",
+  "c": "baking",
+  "w": [
+   "hug",
+   "wife",
+   "skating"
+  ],
+  "d": "hamur işi yapma = baking",
+  "g": "en"
+ },
+ {
+  "q": "“knitting” ne demektir?",
+  "c": "örgü örme",
+  "w": [
+   "öpmek",
+   "uçurtma uçurmak",
+   "komşu"
+  ],
+  "d": "knitting = örgü örme",
+  "g": "tr"
+ },
+ {
+  "q": "“örgü örme” İngilizcede nasıl söylenir?",
+  "c": "knitting",
+  "w": [
+   "mother",
+   "card game",
+   "guest"
+  ],
+  "d": "örgü örme = knitting",
+  "g": "en"
+ },
+ {
+  "q": "“sewing” ne demektir?",
+  "c": "dikiş dikme",
+  "w": [
+   "parti",
+   "tavşan",
+   "banyo"
+  ],
+  "d": "sewing = dikiş dikme",
+  "g": "tr"
+ },
+ {
+  "q": "“dikiş dikme” İngilizcede nasıl söylenir?",
+  "c": "sewing",
+  "w": [
+   "guest",
+   "baking",
+   "swimming"
+  ],
+  "d": "dikiş dikme = sewing",
+  "g": "en"
+ },
+ {
+  "q": "“painting” ne demektir?",
+  "c": "resim yapma",
+  "w": [
+   "kâğıt oyunu",
+   "satranç",
+   "kaydırak"
+  ],
+  "d": "painting = resim yapma",
+  "g": "tr"
+ },
+ {
+  "q": "“resim yapma” İngilizcede nasıl söylenir?",
+  "c": "painting",
+  "w": [
+   "husband",
+   "hide and seek",
+   "proud"
+  ],
+  "d": "resim yapma = painting",
+  "g": "en"
+ },
+ {
+  "q": "“fishing” ne demektir?",
+  "c": "balık tutma",
+  "w": [
+   "tamir etmek",
+   "atlama ipi",
+   "sessiz"
+  ],
+  "d": "fishing = balık tutma",
+  "g": "tr"
+ },
+ {
+  "q": "“balık tutma” İngilizcede nasıl söylenir?",
+  "c": "fishing",
+  "w": [
+   "aunt",
+   "jigsaw puzzle",
+   "do a puzzle"
+  ],
+  "d": "balık tutma = fishing",
+  "g": "en"
+ },
+ {
+  "q": "“camping” ne demektir?",
+  "c": "kamp yapma",
+  "w": [
+   "erkek yeğen",
+   "dinlenmek",
+   "bulmaca çözmek"
+  ],
+  "d": "camping = kamp yapma",
+  "g": "tr"
+ },
+ {
+  "q": "“kamp yapma” İngilizcede nasıl söylenir?",
+  "c": "camping",
+  "w": [
+   "barbecue",
+   "hug",
+   "present"
+  ],
+  "d": "kamp yapma = camping",
+  "g": "en"
+ },
+ {
+  "q": "“hiking” ne demektir?",
+  "c": "doğa yürüyüşü",
+  "w": [
+   "mangal",
+   "tembel",
+   "neşeli"
+  ],
+  "d": "hiking = doğa yürüyüşü",
+  "g": "tr"
+ },
+ {
+  "q": "“doğa yürüyüşü” İngilizcede nasıl söylenir?",
+  "c": "hiking",
+  "w": [
+   "cook dinner",
+   "puppy",
+   "kite"
+  ],
+  "d": "doğa yürüyüşü = hiking",
+  "g": "en"
+ },
+ {
+  "q": "“cycling” ne demektir?",
+  "c": "bisiklet sürme",
+  "w": [
+   "köpeği gezdirmek",
+   "uçurtma",
+   "hafif koşu"
+  ],
+  "d": "cycling = bisiklet sürme",
+  "g": "tr"
+ },
+ {
+  "q": "“bisiklet sürme” İngilizcede nasıl söylenir?",
+  "c": "cycling",
+  "w": [
+   "present",
+   "swimming",
+   "help"
+  ],
+  "d": "bisiklet sürme = cycling",
+  "g": "en"
+ },
+ {
+  "q": "“skating” ne demektir?",
+  "c": "paten kayma",
+  "w": [
+   "şarkı söyleme",
+   "paspaslamak",
+   "minder"
+  ],
+  "d": "skating = paten kayma",
+  "g": "tr"
+ },
+ {
+  "q": "“paten kayma” İngilizcede nasıl söylenir?",
+  "c": "skating",
+  "w": [
+   "garden",
+   "tell a story",
+   "now"
+  ],
+  "d": "paten kayma = skating",
+  "g": "en"
+ },
+ {
+  "q": "“swimming” ne demektir?",
+  "c": "yüzme",
+  "w": [
+   "gururlu",
+   "bebek",
+   "torun"
+  ],
+  "d": "swimming = yüzme",
+  "g": "tr"
+ },
+ {
+  "q": "“yüzme” İngilizcede nasıl söylenir?",
+  "c": "swimming",
+  "w": [
+   "singing",
+   "skating",
+   "celebrate"
+  ],
+  "d": "yüzme = swimming",
+  "g": "en"
+ },
+ {
+  "q": "“jogging” ne demektir?",
+  "c": "hafif koşu",
+  "w": [
+   "paspaslamak",
+   "balığı beslemek",
+   "radyo dinlemek"
+  ],
+  "d": "jogging = hafif koşu",
+  "g": "tr"
+ },
+ {
+  "q": "“hafif koşu” İngilizcede nasıl söylenir?",
+  "c": "jogging",
+  "w": [
+   "cook dinner",
+   "swimming",
+   "do the laundry"
+  ],
+  "d": "hafif koşu = jogging",
+  "g": "en"
+ },
+ {
+  "q": "“dancing” ne demektir?",
+  "c": "dans etme",
+  "w": [
+   "gülmek",
+   "büyük ebeveynler",
+   "fotoğraf"
+  ],
+  "d": "dancing = dans etme",
+  "g": "tr"
+ },
+ {
+  "q": "“dans etme” İngilizcede nasıl söylenir?",
+  "c": "dancing",
+  "w": [
+   "father",
+   "hug",
+   "family tree"
+  ],
+  "d": "dans etme = dancing",
+  "g": "en"
+ },
+ {
+  "q": "“singing” ne demektir?",
+  "c": "şarkı söyleme",
+  "w": [
+   "balkon",
+   "battaniye",
+   "saklambaç"
+  ],
+  "d": "singing = şarkı söyleme",
+  "g": "tr"
+ },
+ {
+  "q": "“şarkı söyleme” İngilizcede nasıl söylenir?",
+  "c": "singing",
+  "w": [
+   "grandmother",
+   "brother",
+   "read a newspaper"
+  ],
+  "d": "şarkı söyleme = singing",
+  "g": "en"
+ },
+ {
+  "q": "“chess” ne demektir?",
+  "c": "satranç",
+  "w": [
+   "kutu oyunu",
+   "kız yeğen",
+   "sabırlı"
+  ],
+  "d": "chess = satranç",
+  "g": "tr"
+ },
+ {
+  "q": "“satranç” İngilizcede nasıl söylenir?",
+  "c": "chess",
+  "w": [
+   "fireplace",
+   "patient",
+   "mother"
+  ],
+  "d": "satranç = chess",
+  "g": "en"
+ },
+ {
+  "q": "“jigsaw puzzle” ne demektir?",
+  "c": "yapboz",
+  "w": [
+   "şu anda",
+   "hafif koşu",
+   "şömine"
+  ],
+  "d": "jigsaw puzzle = yapboz",
+  "g": "tr"
+ },
+ {
+  "q": "“yapboz” İngilizcede nasıl söylenir?",
+  "c": "jigsaw puzzle",
+  "w": [
+   "bathroom",
+   "birthday",
+   "twins"
+  ],
+  "d": "yapboz = jigsaw puzzle",
+  "g": "en"
+ },
+ {
+  "q": "“board game” ne demektir?",
+  "c": "kutu oyunu",
+  "w": [
+   "şömine",
+   "radyo dinlemek",
+   "büyükbaba"
+  ],
+  "d": "board game = kutu oyunu",
+  "g": "tr"
+ },
+ {
+  "q": "“kutu oyunu” İngilizcede nasıl söylenir?",
+  "c": "board game",
+  "w": [
+   "mop",
+   "swing",
+   "baby"
+  ],
+  "d": "kutu oyunu = board game",
+  "g": "en"
+ },
+ {
+  "q": "“card game” ne demektir?",
+  "c": "kâğıt oyunu",
+  "w": [
+   "kedi yavrusu",
+   "misafir",
+   "anne baba"
+  ],
+  "d": "card game = kâğıt oyunu",
+  "g": "tr"
+ },
+ {
+  "q": "“kâğıt oyunu” İngilizcede nasıl söylenir?",
+  "c": "card game",
+  "w": [
+   "family tree",
+   "parrot",
+   "kite"
+  ],
+  "d": "kâğıt oyunu = card game",
+  "g": "en"
+ },
+ {
+  "q": "“hide and seek” ne demektir?",
+  "c": "saklambaç",
+  "w": [
+   "bulaşık yıkamak",
+   "pul biriktirmek",
+   "kamp yapma"
+  ],
+  "d": "hide and seek = saklambaç",
+  "g": "tr"
+ },
+ {
+  "q": "“saklambaç” İngilizcede nasıl söylenir?",
+  "c": "hide and seek",
+  "w": [
+   "cake",
+   "take photos",
+   "goldfish"
+  ],
+  "d": "saklambaç = hide and seek",
+  "g": "en"
+ },
+ {
+  "q": "“kite” ne demektir?",
+  "c": "uçurtma",
+  "w": [
+   "sessiz",
+   "yemek pişirme",
+   "hediye"
+  ],
+  "d": "kite = uçurtma",
+  "g": "tr"
+ },
+ {
+  "q": "“uçurtma” İngilizcede nasıl söylenir?",
+  "c": "kite",
+  "w": [
+   "daughter",
+   "sewing",
+   "chess"
+  ],
+  "d": "uçurtma = kite",
+  "g": "en"
+ },
+ {
+  "q": "“doll” ne demektir?",
+  "c": "oyuncak bebek",
+  "w": [
+   "kutlamak",
+   "bahçe",
+   "pasta"
+  ],
+  "d": "doll = oyuncak bebek",
+  "g": "tr"
+ },
+ {
+  "q": "“oyuncak bebek” İngilizcede nasıl söylenir?",
+  "c": "doll",
+  "w": [
+   "wife",
+   "relative",
+   "wash the dishes"
+  ],
+  "d": "oyuncak bebek = doll",
+  "g": "en"
+ },
+ {
+  "q": "“marbles” ne demektir?",
+  "c": "misket",
+  "w": [
+   "uçurtma",
+   "komik",
+   "bebek"
+  ],
+  "d": "marbles = misket",
+  "g": "tr"
+ },
+ {
+  "q": "“misket” İngilizcede nasıl söylenir?",
+  "c": "marbles",
+  "w": [
+   "pet",
+   "skating",
+   "family tree"
+  ],
+  "d": "misket = marbles",
+  "g": "en"
+ },
+ {
+  "q": "“skipping rope” ne demektir?",
+  "c": "atlama ipi",
+  "w": [
+   "gazete okumak",
+   "paten kayma",
+   "hikâye anlatmak"
+  ],
+  "d": "skipping rope = atlama ipi",
+  "g": "tr"
+ },
+ {
+  "q": "“atlama ipi” İngilizcede nasıl söylenir?",
+  "c": "skipping rope",
+  "w": [
+   "help",
+   "tell a story",
+   "holiday"
+  ],
+  "d": "atlama ipi = skipping rope",
+  "g": "en"
+ },
+ {
+  "q": "“swing” ne demektir?",
+  "c": "salıncak",
+  "w": [
+   "japon balığı",
+   "kahvaltı masası",
+   "bisiklet sürme"
+  ],
+  "d": "swing = salıncak",
+  "g": "tr"
+ },
+ {
+  "q": "“salıncak” İngilizcede nasıl söylenir?",
+  "c": "swing",
+  "w": [
+   "hoover",
+   "proud",
+   "guest"
+  ],
+  "d": "salıncak = swing",
+  "g": "en"
+ },
+ {
+  "q": "“slide” ne demektir?",
+  "c": "kaydırak",
+  "w": [
+   "büyük ebeveynler",
+   "şimdi",
+   "eş (kadın)"
+  ],
+  "d": "slide = kaydırak",
+  "g": "tr"
+ },
+ {
+  "q": "“kaydırak” İngilizcede nasıl söylenir?",
+  "c": "slide",
+  "w": [
+   "cousin",
+   "swing",
+   "play the drums"
+  ],
+  "d": "kaydırak = slide",
+  "g": "en"
+ },
+ {
+  "q": "“picnic” ne demektir?",
+  "c": "piknik",
+  "w": [
+   "oğul",
+   "şu anda",
+   "balık tutma"
+  ],
+  "d": "picnic = piknik",
+  "g": "tr"
+ },
+ {
+  "q": "“piknik” İngilizcede nasıl söylenir?",
+  "c": "picnic",
+  "w": [
+   "grandparents",
+   "twins",
+   "jigsaw puzzle"
+  ],
+  "d": "piknik = picnic",
+  "g": "en"
+ },
+ {
+  "q": "“barbecue” ne demektir?",
+  "c": "mangal",
+  "w": [
+   "kaydırak",
+   "fotoğraf çekmek",
+   "şarkı söyleme"
+  ],
+  "d": "barbecue = mangal",
+  "g": "tr"
+ },
+ {
+  "q": "“mangal” İngilizcede nasıl söylenir?",
+  "c": "barbecue",
+  "w": [
+   "pick fruit",
+   "visit",
+   "fly a kite"
+  ],
+  "d": "mangal = barbecue",
+  "g": "en"
+ },
+ {
+  "q": "“birthday” ne demektir?",
+  "c": "doğum günü",
+  "w": [
+   "örgü örme",
+   "sohbet etmek",
+   "kutu oyunu"
+  ],
+  "d": "birthday = doğum günü",
+  "g": "tr"
+ },
+ {
+  "q": "“doğum günü” İngilizcede nasıl söylenir?",
+  "c": "birthday",
+  "w": [
+   "play the drums",
+   "balcony",
+   "singing"
+  ],
+  "d": "doğum günü = birthday",
+  "g": "en"
+ },
+ {
+  "q": "“wedding” ne demektir?",
+  "c": "düğün",
+  "w": [
+   "balık tutma",
+   "battaniye",
+   "mutfak"
+  ],
+  "d": "wedding = düğün",
+  "g": "tr"
+ },
+ {
+  "q": "“düğün” İngilizcede nasıl söylenir?",
+  "c": "wedding",
+  "w": [
+   "swimming",
+   "wash the dishes",
+   "dust"
+  ],
+  "d": "düğün = wedding",
+  "g": "en"
+ },
+ {
+  "q": "“party” ne demektir?",
+  "c": "parti",
+  "w": [
+   "erkek kardeş",
+   "hafta sonu",
+   "battaniye"
+  ],
+  "d": "party = parti",
+  "g": "tr"
+ },
+ {
+  "q": "“parti” İngilizcede nasıl söylenir?",
+  "c": "party",
+  "w": [
+   "take photos",
+   "lazy",
+   "kitchen"
+  ],
+  "d": "parti = party",
+  "g": "en"
+ },
+ {
+  "q": "“present” ne demektir?",
+  "c": "hediye",
+  "w": [
+   "eş (erkek)",
+   "büyükbaba",
+   "dinlenmek"
+  ],
+  "d": "present = hediye",
+  "g": "tr"
+ },
+ {
+  "q": "“hediye” İngilizcede nasıl söylenir?",
+  "c": "present",
+  "w": [
+   "dust",
+   "candle",
+   "slide"
+  ],
+  "d": "hediye = present",
+  "g": "en"
+ },
+ {
+  "q": "“cake” ne demektir?",
+  "c": "pasta",
+  "w": [
+   "kutlamak",
+   "tamir etmek",
+   "ikizler"
+  ],
+  "d": "cake = pasta",
+  "g": "tr"
+ },
+ {
+  "q": "“pasta” İngilizcede nasıl söylenir?",
+  "c": "cake",
+  "w": [
+   "living room",
+   "barbecue",
+   "husband"
+  ],
+  "d": "pasta = cake",
+  "g": "en"
+ },
+ {
+  "q": "“candle” ne demektir?",
+  "c": "mum",
+  "w": [
+   "erkek yeğen",
+   "büyükbaba",
+   "doğum günü"
+  ],
+  "d": "candle = mum",
+  "g": "tr"
+ },
+ {
+  "q": "“mum” İngilizcede nasıl söylenir?",
+  "c": "candle",
+  "w": [
+   "swing",
+   "son",
+   "sewing"
+  ],
+  "d": "mum = candle",
+  "g": "en"
+ },
+ {
+  "q": "“photo” ne demektir?",
+  "c": "fotoğraf",
+  "w": [
+   "kâğıt oyunu",
+   "oturma odası",
+   "şu anda"
+  ],
+  "d": "photo = fotoğraf",
+  "g": "tr"
+ },
+ {
+  "q": "“fotoğraf” İngilizcede nasıl söylenir?",
+  "c": "photo",
+  "w": [
+   "at the moment",
+   "camping",
+   "kitten"
+  ],
+  "d": "fotoğraf = photo",
+  "g": "en"
+ },
+ {
+  "q": "“album” ne demektir?",
+  "c": "albüm",
+  "w": [
+   "eş (erkek)",
+   "minder",
+   "bahçe işleri"
+  ],
+  "d": "album = albüm",
+  "g": "tr"
+ },
+ {
+  "q": "“albüm” İngilizcede nasıl söylenir?",
+  "c": "album",
+  "w": [
+   "picnic",
+   "lazy",
+   "camping"
+  ],
+  "d": "albüm = album",
+  "g": "en"
+ },
+ {
+  "q": "“visit” ne demektir?",
+  "c": "ziyaret etmek",
+  "w": [
+   "anne baba",
+   "pasta",
+   "kestirmek"
+  ],
+  "d": "visit = ziyaret etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“ziyaret etmek” İngilizcede nasıl söylenir?",
+  "c": "visit",
+  "w": [
+   "have a nap",
+   "go shopping",
+   "kind"
+  ],
+  "d": "ziyaret etmek = visit",
+  "g": "en"
+ },
+ {
+  "q": "“invite” ne demektir?",
+  "c": "davet etmek",
+  "w": [
+   "balığı beslemek",
+   "öpmek",
+   "şömine"
+  ],
+  "d": "invite = davet etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“davet etmek” İngilizcede nasıl söylenir?",
+  "c": "invite",
+  "w": [
+   "dancing",
+   "go shopping",
+   "swing"
+  ],
+  "d": "davet etmek = invite",
+  "g": "en"
+ },
+ {
+  "q": "“celebrate” ne demektir?",
+  "c": "kutlamak",
+  "w": [
+   "tembel",
+   "bisiklet sürme",
+   "banyo"
+  ],
+  "d": "celebrate = kutlamak",
+  "g": "tr"
+ },
+ {
+  "q": "“kutlamak” İngilizcede nasıl söylenir?",
+  "c": "celebrate",
+  "w": [
+   "party",
+   "chat",
+   "grandfather"
+  ],
+  "d": "kutlamak = celebrate",
+  "g": "en"
+ },
+ {
+  "q": "“hug” ne demektir?",
+  "c": "sarılmak",
+  "w": [
+   "parti",
+   "hikâye anlatmak",
+   "inşa etmek"
+  ],
+  "d": "hug = sarılmak",
+  "g": "tr"
+ },
+ {
+  "q": "“sarılmak” İngilizcede nasıl söylenir?",
+  "c": "hug",
+  "w": [
+   "wife",
+   "goldfish",
+   "relax"
+  ],
+  "d": "sarılmak = hug",
+  "g": "en"
+ },
+ {
+  "q": "“kiss” ne demektir?",
+  "c": "öpmek",
+  "w": [
+   "bulaşık yıkamak",
+   "hediye",
+   "dinlenmek"
+  ],
+  "d": "kiss = öpmek",
+  "g": "tr"
+ },
+ {
+  "q": "“öpmek” İngilizcede nasıl söylenir?",
+  "c": "kiss",
+  "w": [
+   "build",
+   "swing",
+   "together"
+  ],
+  "d": "öpmek = kiss",
+  "g": "en"
+ },
+ {
+  "q": "“laugh” ne demektir?",
+  "c": "gülmek",
+  "w": [
+   "büyük ebeveynler",
+   "disiplinli",
+   "sohbet etmek"
+  ],
+  "d": "laugh = gülmek",
+  "g": "tr"
+ },
+ {
+  "q": "“gülmek” İngilizcede nasıl söylenir?",
+  "c": "laugh",
+  "w": [
+   "help",
+   "noisy",
+   "build"
+  ],
+  "d": "gülmek = laugh",
+  "g": "en"
+ },
+ {
+  "q": "“chat” ne demektir?",
+  "c": "sohbet etmek",
+  "w": [
+   "resim yapma",
+   "bebek",
+   "japon balığı"
+  ],
+  "d": "chat = sohbet etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“sohbet etmek” İngilizcede nasıl söylenir?",
+  "c": "chat",
+  "w": [
+   "do a puzzle",
+   "tell a story",
+   "goldfish"
+  ],
+  "d": "sohbet etmek = chat",
+  "g": "en"
+ },
+ {
+  "q": "“help” ne demektir?",
+  "c": "yardım etmek",
+  "w": [
+   "mangal",
+   "hediye",
+   "uçurtma uçurmak"
+  ],
+  "d": "help = yardım etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“yardım etmek” İngilizcede nasıl söylenir?",
+  "c": "help",
+  "w": [
+   "now",
+   "walk the dog",
+   "kind"
+  ],
+  "d": "yardım etmek = help",
+  "g": "en"
+ },
+ {
+  "q": "“share” ne demektir?",
+  "c": "paylaşmak",
+  "w": [
+   "yapboz",
+   "misafir",
+   "soy ağacı"
+  ],
+  "d": "share = paylaşmak",
+  "g": "tr"
+ },
+ {
+  "q": "“paylaşmak” İngilizcede nasıl söylenir?",
+  "c": "share",
+  "w": [
+   "board game",
+   "grandfather",
+   "wedding"
+  ],
+  "d": "paylaşmak = share",
+  "g": "en"
+ },
+ {
+  "q": "“cook dinner” ne demektir?",
+  "c": "akşam yemeği pişirmek",
+  "w": [
+   "yemek pişirme",
+   "piknik",
+   "albüm"
+  ],
+  "d": "cook dinner = akşam yemeği pişirmek",
+  "g": "tr"
+ },
+ {
+  "q": "“akşam yemeği pişirmek” İngilizcede nasıl söylenir?",
+  "c": "cook dinner",
+  "w": [
+   "camping",
+   "armchair",
+   "family tree"
+  ],
+  "d": "akşam yemeği pişirmek = cook dinner",
+  "g": "en"
+ },
+ {
+  "q": "“wash the dishes” ne demektir?",
+  "c": "bulaşık yıkamak",
+  "w": [
+   "boş zaman",
+   "kız kardeş",
+   "piknik"
+  ],
+  "d": "wash the dishes = bulaşık yıkamak",
+  "g": "tr"
+ },
+ {
+  "q": "“bulaşık yıkamak” İngilizcede nasıl söylenir?",
+  "c": "wash the dishes",
+  "w": [
+   "daughter",
+   "pick fruit",
+   "fly a kite"
+  ],
+  "d": "bulaşık yıkamak = wash the dishes",
+  "g": "en"
+ },
+ {
+  "q": "“do the laundry” ne demektir?",
+  "c": "çamaşır yıkamak",
+  "w": [
+   "oturma odası",
+   "tamir etmek",
+   "japon balığı"
+  ],
+  "d": "do the laundry = çamaşır yıkamak",
+  "g": "tr"
+ },
+ {
+  "q": "“çamaşır yıkamak” İngilizcede nasıl söylenir?",
+  "c": "do the laundry",
+  "w": [
+   "fishing",
+   "blanket",
+   "make a model"
+  ],
+  "d": "çamaşır yıkamak = do the laundry",
+  "g": "en"
+ },
+ {
+  "q": "“iron clothes” ne demektir?",
+  "c": "ütü yapmak",
+  "w": [
+   "mangal",
+   "kanepe",
+   "bisiklet sürme"
+  ],
+  "d": "iron clothes = ütü yapmak",
+  "g": "tr"
+ },
+ {
+  "q": "“ütü yapmak” İngilizcede nasıl söylenir?",
+  "c": "iron clothes",
+  "w": [
+   "do the laundry",
+   "play the violin",
+   "jigsaw puzzle"
+  ],
+  "d": "ütü yapmak = iron clothes",
+  "g": "en"
+ },
+ {
+  "q": "“sweep the floor” ne demektir?",
+  "c": "yeri süpürmek",
+  "w": [
+   "toz almak",
+   "amca veya dayı",
+   "doğa yürüyüşü"
+  ],
+  "d": "sweep the floor = yeri süpürmek",
+  "g": "tr"
+ },
+ {
+  "q": "“yeri süpürmek” İngilizcede nasıl söylenir?",
+  "c": "sweep the floor",
+  "w": [
+   "armchair",
+   "collect stamps",
+   "rabbit"
+  ],
+  "d": "yeri süpürmek = sweep the floor",
+  "g": "en"
+ },
+ {
+  "q": "“hoover” ne demektir?",
+  "c": "elektrikli süpürgeyle süpürmek",
+  "w": [
+   "dikiş dikme",
+   "köpek yavrusu",
+   "baba"
+  ],
+  "d": "hoover = elektrikli süpürgeyle süpürmek",
+  "g": "tr"
+ },
+ {
+  "q": "“elektrikli süpürgeyle süpürmek” İngilizcede nasıl söylenir?",
+  "c": "hoover",
+  "w": [
+   "do a puzzle",
+   "guest",
+   "kite"
+  ],
+  "d": "elektrikli süpürgeyle süpürmek = hoover",
+  "g": "en"
+ },
+ {
+  "q": "“dust” ne demektir?",
+  "c": "toz almak",
+  "w": [
+   "oğul",
+   "keman çalmak",
+   "kutu oyunu"
+  ],
+  "d": "dust = toz almak",
+  "g": "tr"
+ },
+ {
+  "q": "“toz almak” İngilizcede nasıl söylenir?",
+  "c": "dust",
+  "w": [
+   "celebrate",
+   "fishing",
+   "make a model"
+  ],
+  "d": "toz almak = dust",
+  "g": "en"
+ },
+ {
+  "q": "“mop” ne demektir?",
+  "c": "paspaslamak",
+  "w": [
+   "soy ağacı",
+   "piknik",
+   "kız yeğen"
+  ],
+  "d": "mop = paspaslamak",
+  "g": "tr"
+ },
+ {
+  "q": "“paspaslamak” İngilizcede nasıl söylenir?",
+  "c": "mop",
+  "w": [
+   "dust",
+   "garden",
+   "hide and seek"
+  ],
+  "d": "paspaslamak = mop",
+  "g": "en"
+ },
+ {
+  "q": "“go shopping” ne demektir?",
+  "c": "alışverişe gitmek",
+  "w": [
+   "ziyaret etmek",
+   "köpek yavrusu",
+   "şarkı söyleme"
+  ],
+  "d": "go shopping = alışverişe gitmek",
+  "g": "tr"
+ },
+ {
+  "q": "“alışverişe gitmek” İngilizcede nasıl söylenir?",
+  "c": "go shopping",
+  "w": [
+   "fly a kite",
+   "camping",
+   "slide"
+  ],
+  "d": "alışverişe gitmek = go shopping",
+  "g": "en"
+ },
+ {
+  "q": "“walk the dog” ne demektir?",
+  "c": "köpeği gezdirmek",
+  "w": [
+   "komşu",
+   "kamp yapma",
+   "amca veya dayı"
+  ],
+  "d": "walk the dog = köpeği gezdirmek",
+  "g": "tr"
+ },
+ {
+  "q": "“köpeği gezdirmek” İngilizcede nasıl söylenir?",
+  "c": "walk the dog",
+  "w": [
+   "armchair",
+   "marbles",
+   "baby"
+  ],
+  "d": "köpeği gezdirmek = walk the dog",
+  "g": "en"
+ },
+ {
+  "q": "“feed the fish” ne demektir?",
+  "c": "balığı beslemek",
+  "w": [
+   "radyo dinlemek",
+   "şimdi",
+   "hafta sonu"
+  ],
+  "d": "feed the fish = balığı beslemek",
+  "g": "tr"
+ },
+ {
+  "q": "“balığı beslemek” İngilizcede nasıl söylenir?",
+  "c": "feed the fish",
+  "w": [
+   "swing",
+   "cheerful",
+   "jogging"
+  ],
+  "d": "balığı beslemek = feed the fish",
+  "g": "en"
+ },
+ {
+  "q": "“plant seeds” ne demektir?",
+  "c": "tohum ekmek",
+  "w": [
+   "meşgul",
+   "inşa etmek",
+   "birlikte"
+  ],
+  "d": "plant seeds = tohum ekmek",
+  "g": "tr"
+ },
+ {
+  "q": "“tohum ekmek” İngilizcede nasıl söylenir?",
+  "c": "plant seeds",
+  "w": [
+   "slide",
+   "chess",
+   "wife"
+  ],
+  "d": "tohum ekmek = plant seeds",
+  "g": "en"
+ },
+ {
+  "q": "“pick fruit” ne demektir?",
+  "c": "meyve toplamak",
+  "w": [
+   "sarılmak",
+   "yalnız",
+   "davet etmek"
+  ],
+  "d": "pick fruit = meyve toplamak",
+  "g": "tr"
+ },
+ {
+  "q": "“meyve toplamak” İngilizcede nasıl söylenir?",
+  "c": "pick fruit",
+  "w": [
+   "together",
+   "swing",
+   "dust"
+  ],
+  "d": "meyve toplamak = pick fruit",
+  "g": "en"
+ },
+ {
+  "q": "“repair” ne demektir?",
+  "c": "tamir etmek",
+  "w": [
+   "davul çalmak",
+   "parti",
+   "gülmek"
+  ],
+  "d": "repair = tamir etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“tamir etmek” İngilizcede nasıl söylenir?",
+  "c": "repair",
+  "w": [
+   "strict",
+   "uncle",
+   "climb a tree"
+  ],
+  "d": "tamir etmek = repair",
+  "g": "en"
+ },
+ {
+  "q": "“build” ne demektir?",
+  "c": "inşa etmek",
+  "w": [
+   "yemek pişirme",
+   "paten kayma",
+   "keman çalmak"
+  ],
+  "d": "build = inşa etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“inşa etmek” İngilizcede nasıl söylenir?",
+  "c": "build",
+  "w": [
+   "play the drums",
+   "hiking",
+   "son"
+  ],
+  "d": "inşa etmek = build",
+  "g": "en"
+ },
+ {
+  "q": "“read a newspaper” ne demektir?",
+  "c": "gazete okumak",
+  "w": [
+   "kutu oyunu",
+   "maket yapmak",
+   "komik"
+  ],
+  "d": "read a newspaper = gazete okumak",
+  "g": "tr"
+ },
+ {
+  "q": "“gazete okumak” İngilizcede nasıl söylenir?",
+  "c": "read a newspaper",
+  "w": [
+   "breakfast table",
+   "bedroom",
+   "invite"
+  ],
+  "d": "gazete okumak = read a newspaper",
+  "g": "en"
+ },
+ {
+  "q": "“tell a story” ne demektir?",
+  "c": "hikâye anlatmak",
+  "w": [
+   "sohbet etmek",
+   "hediye",
+   "evcil hayvan"
+  ],
+  "d": "tell a story = hikâye anlatmak",
+  "g": "tr"
+ },
+ {
+  "q": "“hikâye anlatmak” İngilizcede nasıl söylenir?",
+  "c": "tell a story",
+  "w": [
+   "slide",
+   "father",
+   "grandparents"
+  ],
+  "d": "hikâye anlatmak = tell a story",
+  "g": "en"
+ },
+ {
+  "q": "“take photos” ne demektir?",
+  "c": "fotoğraf çekmek",
+  "w": [
+   "evcil hayvan",
+   "paten kayma",
+   "anne baba"
+  ],
+  "d": "take photos = fotoğraf çekmek",
+  "g": "tr"
+ },
+ {
+  "q": "“fotoğraf çekmek” İngilizcede nasıl söylenir?",
+  "c": "take photos",
+  "w": [
+   "baking",
+   "sweep the floor",
+   "aunt"
+  ],
+  "d": "fotoğraf çekmek = take photos",
+  "g": "en"
+ },
+ {
+  "q": "“listen to the radio” ne demektir?",
+  "c": "radyo dinlemek",
+  "w": [
+   "resim yapma",
+   "yeri süpürmek",
+   "paten kayma"
+  ],
+  "d": "listen to the radio = radyo dinlemek",
+  "g": "tr"
+ },
+ {
+  "q": "“radyo dinlemek” İngilizcede nasıl söylenir?",
+  "c": "listen to the radio",
+  "w": [
+   "mother",
+   "help",
+   "repair"
+  ],
+  "d": "radyo dinlemek = listen to the radio",
+  "g": "en"
+ },
+ {
+  "q": "“play the violin” ne demektir?",
+  "c": "keman çalmak",
+  "w": [
+   "dikiş dikme",
+   "köpek yavrusu",
+   "kaydırak"
+  ],
+  "d": "play the violin = keman çalmak",
+  "g": "tr"
+ },
+ {
+  "q": "“keman çalmak” İngilizcede nasıl söylenir?",
+  "c": "play the violin",
+  "w": [
+   "grandparents",
+   "armchair",
+   "patient"
+  ],
+  "d": "keman çalmak = play the violin",
+  "g": "en"
+ },
+ {
+  "q": "“play the drums” ne demektir?",
+  "c": "davul çalmak",
+  "w": [
+   "şömine",
+   "ağaca tırmanmak",
+   "ziyaret etmek"
+  ],
+  "d": "play the drums = davul çalmak",
+  "g": "tr"
+ },
+ {
+  "q": "“davul çalmak” İngilizcede nasıl söylenir?",
+  "c": "play the drums",
+  "w": [
+   "funny",
+   "jogging",
+   "garden"
+  ],
+  "d": "davul çalmak = play the drums",
+  "g": "en"
+ },
+ {
+  "q": "“collect stamps” ne demektir?",
+  "c": "pul biriktirmek",
+  "w": [
+   "köpek yavrusu",
+   "tatil",
+   "japon balığı"
+  ],
+  "d": "collect stamps = pul biriktirmek",
+  "g": "tr"
+ },
+ {
+  "q": "“pul biriktirmek” İngilizcede nasıl söylenir?",
+  "c": "collect stamps",
+  "w": [
+   "have a nap",
+   "weekend",
+   "kiss"
+  ],
+  "d": "pul biriktirmek = collect stamps",
+  "g": "en"
+ },
+ {
+  "q": "“make a model” ne demektir?",
+  "c": "maket yapmak",
+  "w": [
+   "piknik",
+   "fotoğraf",
+   "soy ağacı"
+  ],
+  "d": "make a model = maket yapmak",
+  "g": "tr"
+ },
+ {
+  "q": "“maket yapmak” İngilizcede nasıl söylenir?",
+  "c": "make a model",
+  "w": [
+   "pick fruit",
+   "cushion",
+   "grandparents"
+  ],
+  "d": "maket yapmak = make a model",
+  "g": "en"
+ },
+ {
+  "q": "“do a puzzle” ne demektir?",
+  "c": "bulmaca çözmek",
+  "w": [
+   "salıncak",
+   "piknik",
+   "yemek pişirme"
+  ],
+  "d": "do a puzzle = bulmaca çözmek",
+  "g": "tr"
+ },
+ {
+  "q": "“bulmaca çözmek” İngilizcede nasıl söylenir?",
+  "c": "do a puzzle",
+  "w": [
+   "skipping rope",
+   "plant seeds",
+   "uncle"
+  ],
+  "d": "bulmaca çözmek = do a puzzle",
+  "g": "en"
+ },
+ {
+  "q": "“fly a kite” ne demektir?",
+  "c": "uçurtma uçurmak",
+  "w": [
+   "satranç",
+   "balık tutma",
+   "büyük ebeveynler"
+  ],
+  "d": "fly a kite = uçurtma uçurmak",
+  "g": "tr"
+ },
+ {
+  "q": "“uçurtma uçurmak” İngilizcede nasıl söylenir?",
+  "c": "fly a kite",
+  "w": [
+   "swing",
+   "lazy",
+   "fireplace"
+  ],
+  "d": "uçurtma uçurmak = fly a kite",
+  "g": "en"
+ },
+ {
+  "q": "“climb a tree” ne demektir?",
+  "c": "ağaca tırmanmak",
+  "w": [
+   "gazete okumak",
+   "kâğıt oyunu",
+   "kutlamak"
+  ],
+  "d": "climb a tree = ağaca tırmanmak",
+  "g": "tr"
+ },
+ {
+  "q": "“ağaca tırmanmak” İngilizcede nasıl söylenir?",
+  "c": "climb a tree",
+  "w": [
+   "birthday",
+   "brother",
+   "board game"
+  ],
+  "d": "ağaca tırmanmak = climb a tree",
+  "g": "en"
+ },
+ {
+  "q": "“have a nap” ne demektir?",
+  "c": "kestirmek",
+  "w": [
+   "satranç",
+   "fotoğraf",
+   "çamaşır yıkamak"
+  ],
+  "d": "have a nap = kestirmek",
+  "g": "tr"
+ },
+ {
+  "q": "“kestirmek” İngilizcede nasıl söylenir?",
+  "c": "have a nap",
+  "w": [
+   "read a newspaper",
+   "swimming",
+   "wife"
+  ],
+  "d": "kestirmek = have a nap",
+  "g": "en"
+ },
+ {
+  "q": "“relax” ne demektir?",
+  "c": "dinlenmek",
+  "w": [
+   "gazete okumak",
+   "nazik",
+   "komşu"
+  ],
+  "d": "relax = dinlenmek",
+  "g": "tr"
+ },
+ {
+  "q": "“dinlenmek” İngilizcede nasıl söylenir?",
+  "c": "relax",
+  "w": [
+   "jogging",
+   "twins",
+   "picnic"
+  ],
+  "d": "dinlenmek = relax",
+  "g": "en"
+ },
+ {
+  "q": "“living room” ne demektir?",
+  "c": "oturma odası",
+  "w": [
+   "kutlamak",
+   "erkek kardeş",
+   "bisiklet sürme"
+  ],
+  "d": "living room = oturma odası",
+  "g": "tr"
+ },
+ {
+  "q": "“oturma odası” İngilizcede nasıl söylenir?",
+  "c": "living room",
+  "w": [
+   "walk the dog",
+   "grandchild",
+   "slide"
+  ],
+  "d": "oturma odası = living room",
+  "g": "en"
+ },
+ {
+  "q": "“kitchen” ne demektir?",
+  "c": "mutfak",
+  "w": [
+   "paspaslamak",
+   "balığı beslemek",
+   "büyükbaba"
+  ],
+  "d": "kitchen = mutfak",
+  "g": "tr"
+ },
+ {
+  "q": "“mutfak” İngilizcede nasıl söylenir?",
+  "c": "kitchen",
+  "w": [
+   "jogging",
+   "kiss",
+   "free time"
+  ],
+  "d": "mutfak = kitchen",
+  "g": "en"
+ },
+ {
+  "q": "“bedroom” ne demektir?",
+  "c": "yatak odası",
+  "w": [
+   "şu anda",
+   "dans etme",
+   "oturma odası"
+  ],
+  "d": "bedroom = yatak odası",
+  "g": "tr"
+ },
+ {
+  "q": "“yatak odası” İngilizcede nasıl söylenir?",
+  "c": "bedroom",
+  "w": [
+   "neighbour",
+   "goldfish",
+   "hiking"
+  ],
+  "d": "yatak odası = bedroom",
+  "g": "en"
+ },
+ {
+  "q": "“bathroom” ne demektir?",
+  "c": "banyo",
+  "w": [
+   "teyze veya hala",
+   "albüm",
+   "resim yapma"
+  ],
+  "d": "bathroom = banyo",
+  "g": "tr"
+ },
+ {
+  "q": "“banyo” İngilizcede nasıl söylenir?",
+  "c": "bathroom",
+  "w": [
+   "laugh",
+   "living room",
+   "barbecue"
+  ],
+  "d": "banyo = bathroom",
+  "g": "en"
+ },
+ {
+  "q": "“garden” ne demektir?",
+  "c": "bahçe",
+  "w": [
+   "akşam yemeği pişirmek",
+   "elektrikli süpürgeyle süpürmek",
+   "hafta sonu"
+  ],
+  "d": "garden = bahçe",
+  "g": "tr"
+ },
+ {
+  "q": "“bahçe” İngilizcede nasıl söylenir?",
+  "c": "garden",
+  "w": [
+   "dust",
+   "tell a story",
+   "patient"
+  ],
+  "d": "bahçe = garden",
+  "g": "en"
+ },
+ {
+  "q": "“balcony” ne demektir?",
+  "c": "balkon",
+  "w": [
+   "büyükbaba",
+   "japon balığı",
+   "teyze veya hala"
+  ],
+  "d": "balcony = balkon",
+  "g": "tr"
+ },
+ {
+  "q": "“balkon” İngilizcede nasıl söylenir?",
+  "c": "balcony",
+  "w": [
+   "family tree",
+   "holiday",
+   "do the laundry"
+  ],
+  "d": "balkon = balcony",
+  "g": "en"
+ },
+ {
+  "q": "“sofa” ne demektir?",
+  "c": "kanepe",
+  "w": [
+   "büyükbaba",
+   "misafir",
+   "yüzme"
+  ],
+  "d": "sofa = kanepe",
+  "g": "tr"
+ },
+ {
+  "q": "“kanepe” İngilizcede nasıl söylenir?",
+  "c": "sofa",
+  "w": [
+   "grandfather",
+   "living room",
+   "help"
+  ],
+  "d": "kanepe = sofa",
+  "g": "en"
+ },
+ {
+  "q": "“armchair” ne demektir?",
+  "c": "koltuk",
+  "w": [
+   "pasta",
+   "mangal",
+   "neşeli"
+  ],
+  "d": "armchair = koltuk",
+  "g": "tr"
+ },
+ {
+  "q": "“koltuk” İngilizcede nasıl söylenir?",
+  "c": "armchair",
+  "w": [
+   "wedding",
+   "play the drums",
+   "marbles"
+  ],
+  "d": "koltuk = armchair",
+  "g": "en"
+ },
+ {
+  "q": "“cushion” ne demektir?",
+  "c": "minder",
+  "w": [
+   "battaniye",
+   "erkek kardeş",
+   "pul biriktirmek"
+  ],
+  "d": "cushion = minder",
+  "g": "tr"
+ },
+ {
+  "q": "“minder” İngilizcede nasıl söylenir?",
+  "c": "cushion",
+  "w": [
+   "living room",
+   "plant seeds",
+   "laugh"
+  ],
+  "d": "minder = cushion",
+  "g": "en"
+ },
+ {
+  "q": "“blanket” ne demektir?",
+  "c": "battaniye",
+  "w": [
+   "bebek",
+   "davul çalmak",
+   "ütü yapmak"
+  ],
+  "d": "blanket = battaniye",
+  "g": "tr"
+ },
+ {
+  "q": "“battaniye” İngilizcede nasıl söylenir?",
+  "c": "blanket",
+  "w": [
+   "niece",
+   "sewing",
+   "feed the fish"
+  ],
+  "d": "battaniye = blanket",
+  "g": "en"
+ },
+ {
+  "q": "“fireplace” ne demektir?",
+  "c": "şömine",
+  "w": [
+   "tavşan",
+   "şu anda",
+   "akraba"
+  ],
+  "d": "fireplace = şömine",
+  "g": "tr"
+ },
+ {
+  "q": "“şömine” İngilizcede nasıl söylenir?",
+  "c": "fireplace",
+  "w": [
+   "pick fruit",
+   "photo",
+   "dust"
+  ],
+  "d": "şömine = fireplace",
+  "g": "en"
+ },
+ {
+  "q": "“breakfast table” ne demektir?",
+  "c": "kahvaltı masası",
+  "w": [
+   "minder",
+   "uçurtma uçurmak",
+   "yalnız"
+  ],
+  "d": "breakfast table = kahvaltı masası",
+  "g": "tr"
+ },
+ {
+  "q": "“kahvaltı masası” İngilizcede nasıl söylenir?",
+  "c": "breakfast table",
+  "w": [
+   "repair",
+   "cousin",
+   "baby"
+  ],
+  "d": "kahvaltı masası = breakfast table",
+  "g": "en"
+ },
+ {
+  "q": "“busy” ne demektir?",
+  "c": "meşgul",
+  "w": [
+   "balkon",
+   "kutlamak",
+   "yardım etmek"
+  ],
+  "d": "busy = meşgul",
+  "g": "tr"
+ },
+ {
+  "q": "“meşgul” İngilizcede nasıl söylenir?",
+  "c": "busy",
+  "w": [
+   "plant seeds",
+   "cycling",
+   "funny"
+  ],
+  "d": "meşgul = busy",
+  "g": "en"
+ },
+ {
+  "q": "“lazy” ne demektir?",
+  "c": "tembel",
+  "w": [
+   "ikizler",
+   "düğün",
+   "fotoğraf"
+  ],
+  "d": "lazy = tembel",
+  "g": "tr"
+ },
+ {
+  "q": "“tembel” İngilizcede nasıl söylenir?",
+  "c": "lazy",
+  "w": [
+   "fly a kite",
+   "play the drums",
+   "walk the dog"
+  ],
+  "d": "tembel = lazy",
+  "g": "en"
+ },
+ {
+  "q": "“funny” ne demektir?",
+  "c": "komik",
+  "w": [
+   "ütü yapmak",
+   "tembel",
+   "meşgul"
+  ],
+  "d": "funny = komik",
+  "g": "tr"
+ },
+ {
+  "q": "“komik” İngilizcede nasıl söylenir?",
+  "c": "funny",
+  "w": [
+   "play the violin",
+   "swimming",
+   "baking"
+  ],
+  "d": "komik = funny",
+  "g": "en"
+ },
+ {
+  "q": "“kind” ne demektir?",
+  "c": "nazik",
+  "w": [
+   "erkek yeğen",
+   "bebek",
+   "kanepe"
+  ],
+  "d": "kind = nazik",
+  "g": "tr"
+ },
+ {
+  "q": "“nazik” İngilizcede nasıl söylenir?",
+  "c": "kind",
+  "w": [
+   "together",
+   "nephew",
+   "swing"
+  ],
+  "d": "nazik = kind",
+  "g": "en"
+ },
+ {
+  "q": "“strict” ne demektir?",
+  "c": "disiplinli",
+  "w": [
+   "dikiş dikme",
+   "paylaşmak",
+   "bulmaca çözmek"
+  ],
+  "d": "strict = disiplinli",
+  "g": "tr"
+ },
+ {
+  "q": "“disiplinli” İngilizcede nasıl söylenir?",
+  "c": "strict",
+  "w": [
+   "parrot",
+   "chess",
+   "have a nap"
+  ],
+  "d": "disiplinli = strict",
+  "g": "en"
+ },
+ {
+  "q": "“patient” ne demektir?",
+  "c": "sabırlı",
+  "w": [
+   "oğul",
+   "soy ağacı",
+   "oturma odası"
+  ],
+  "d": "patient = sabırlı",
+  "g": "tr"
+ },
+ {
+  "q": "“sabırlı” İngilizcede nasıl söylenir?",
+  "c": "patient",
+  "w": [
+   "quiet",
+   "make a model",
+   "pick fruit"
+  ],
+  "d": "sabırlı = patient",
+  "g": "en"
+ },
+ {
+  "q": "“cheerful” ne demektir?",
+  "c": "neşeli",
+  "w": [
+   "saklambaç",
+   "oyuncak bebek",
+   "banyo"
+  ],
+  "d": "cheerful = neşeli",
+  "g": "tr"
+ },
+ {
+  "q": "“neşeli” İngilizcede nasıl söylenir?",
+  "c": "cheerful",
+  "w": [
+   "now",
+   "rabbit",
+   "kite"
+  ],
+  "d": "neşeli = cheerful",
+  "g": "en"
+ },
+ {
+  "q": "“quiet” ne demektir?",
+  "c": "sessiz",
+  "w": [
+   "yalnız",
+   "hamur işi yapma",
+   "yatak odası"
+  ],
+  "d": "quiet = sessiz",
+  "g": "tr"
+ },
+ {
+  "q": "“sessiz” İngilizcede nasıl söylenir?",
+  "c": "quiet",
+  "w": [
+   "painting",
+   "cousin",
+   "baking"
+  ],
+  "d": "sessiz = quiet",
+  "g": "en"
+ },
+ {
+  "q": "“noisy” ne demektir?",
+  "c": "gürültücü",
+  "w": [
+   "sessiz",
+   "bahçe işleri",
+   "eş (kadın)"
+  ],
+  "d": "noisy = gürültücü",
+  "g": "tr"
+ },
+ {
+  "q": "“gürültücü” İngilizcede nasıl söylenir?",
+  "c": "noisy",
+  "w": [
+   "blanket",
+   "barbecue",
+   "plant seeds"
+  ],
+  "d": "gürültücü = noisy",
+  "g": "en"
+ },
+ {
+  "q": "“proud” ne demektir?",
+  "c": "gururlu",
+  "w": [
+   "kaydırak",
+   "dans etme",
+   "yalnız"
+  ],
+  "d": "proud = gururlu",
+  "g": "tr"
+ },
+ {
+  "q": "“gururlu” İngilizcede nasıl söylenir?",
+  "c": "proud",
+  "w": [
+   "feed the fish",
+   "cushion",
+   "slide"
+  ],
+  "d": "gururlu = proud",
+  "g": "en"
+ },
+ {
+  "q": "“together” ne demektir?",
+  "c": "birlikte",
+  "w": [
+   "kâğıt oyunu",
+   "eş (erkek)",
+   "köpek yavrusu"
+  ],
+  "d": "together = birlikte",
+  "g": "tr"
+ },
+ {
+  "q": "“birlikte” İngilizcede nasıl söylenir?",
+  "c": "together",
+  "w": [
+   "fishing",
+   "plant seeds",
+   "take photos"
+  ],
+  "d": "birlikte = together",
+  "g": "en"
+ },
+ {
+  "q": "“alone” ne demektir?",
+  "c": "yalnız",
+  "w": [
+   "fotoğraf",
+   "tatil",
+   "nazik"
+  ],
+  "d": "alone = yalnız",
+  "g": "tr"
+ },
+ {
+  "q": "“yalnız” İngilizcede nasıl söylenir?",
+  "c": "alone",
+  "w": [
+   "card game",
+   "sewing",
+   "painting"
+  ],
+  "d": "yalnız = alone",
+  "g": "en"
+ },
+ {
+  "q": "“weekend” ne demektir?",
+  "c": "hafta sonu",
+  "w": [
+   "gülmek",
+   "paten kayma",
+   "uçurtma uçurmak"
+  ],
+  "d": "weekend = hafta sonu",
+  "g": "tr"
+ },
+ {
+  "q": "“hafta sonu” İngilizcede nasıl söylenir?",
+  "c": "weekend",
+  "w": [
+   "collect stamps",
+   "wedding",
+   "gardening"
+  ],
+  "d": "hafta sonu = weekend",
+  "g": "en"
+ },
+ {
+  "q": "“holiday” ne demektir?",
+  "c": "tatil",
+  "w": [
+   "gururlu",
+   "kaydırak",
+   "amca veya dayı"
+  ],
+  "d": "holiday = tatil",
+  "g": "tr"
+ },
+ {
+  "q": "“tatil” İngilizcede nasıl söylenir?",
+  "c": "holiday",
+  "w": [
+   "iron clothes",
+   "play the violin",
+   "father"
+  ],
+  "d": "tatil = holiday",
+  "g": "en"
+ },
+ {
+  "q": "“now” ne demektir?",
+  "c": "şimdi",
+  "w": [
+   "uçurtma",
+   "ziyaret etmek",
+   "yapboz"
+  ],
+  "d": "now = şimdi",
+  "g": "tr"
+ },
+ {
+  "q": "“şimdi” İngilizcede nasıl söylenir?",
+  "c": "now",
+  "w": [
+   "walk the dog",
+   "garden",
+   "card game"
+  ],
+  "d": "şimdi = now",
+  "g": "en"
+ },
+ {
+  "q": "“at the moment” ne demektir?",
+  "c": "şu anda",
+  "w": [
+   "hafta sonu",
+   "kestirmek",
+   "elektrikli süpürgeyle süpürmek"
+  ],
+  "d": "at the moment = şu anda",
+  "g": "tr"
+ },
+ {
+  "q": "“şu anda” İngilizcede nasıl söylenir?",
+  "c": "at the moment",
+  "w": [
+   "jigsaw puzzle",
+   "guest",
+   "noisy"
+  ],
+  "d": "şu anda = at the moment",
+  "g": "en"
+ }
+]

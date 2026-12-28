@@ -1,1 +1,2807 @@
-
+[
+ {
+  "q": "Boşluğu doldur: Mum ___ dinner at the moment.",
+  "c": "is cooking",
+  "w": [
+   "cooks",
+   "cook",
+   "cooked"
+  ],
+  "d": "Mum is cooking dinner at the moment.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Mum ___ dinner every evening.",
+  "c": "cooks",
+  "w": [
+   "is cooking",
+   "cook",
+   "cooking"
+  ],
+  "d": "Mum cooks dinner every evening.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Look! The baby ___ .",
+  "c": "is crawling",
+  "w": [
+   "crawls",
+   "crawl",
+   "crawled"
+  ],
+  "d": "Look! The baby is crawling .",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Dad ___ the newspaper now.",
+  "c": "is reading",
+  "w": [
+   "reads",
+   "read",
+   "to read"
+  ],
+  "d": "Dad is reading the newspaper now.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Dad ___ a newspaper on Sundays.",
+  "c": "reads",
+  "w": [
+   "is reading",
+   "read",
+   "reading"
+  ],
+  "d": "Dad reads a newspaper on Sundays.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ a picnic right now.",
+  "c": "are having",
+  "w": [
+   "have",
+   "has",
+   "having"
+  ],
+  "d": "We are having a picnic right now.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We often ___ picnics in May.",
+  "c": "have",
+  "w": [
+   "are having",
+   "has",
+   "having"
+  ],
+  "d": "We often have picnics in May.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Listen! My sister ___ the violin.",
+  "c": "is playing",
+  "w": [
+   "plays",
+   "play",
+   "played"
+  ],
+  "d": "Listen! My sister is playing the violin.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My sister ___ the violin twice a week.",
+  "c": "plays",
+  "w": [
+   "is playing",
+   "play",
+   "playing"
+  ],
+  "d": "My sister plays the violin twice a week.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The twins ___ in the garden now.",
+  "c": "are hiding",
+  "w": [
+   "hides",
+   "hide",
+   "is hiding"
+  ],
+  "d": "The twins are hiding in the garden now.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ my cousin at the moment.",
+  "c": "am phoning",
+  "w": [
+   "phone",
+   "phones",
+   "is phoning"
+  ],
+  "d": "I am phoning my cousin at the moment.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandma usually ___ in the afternoon.",
+  "c": "knits",
+  "w": [
+   "is knitting",
+   "knit",
+   "knitting"
+  ],
+  "d": "Grandma usually knits in the afternoon.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Shh! Grandpa ___ on the sofa.",
+  "c": "is sleeping",
+  "w": [
+   "sleeps",
+   "sleep",
+   "slept"
+  ],
+  "d": "Shh! Grandpa is sleeping on the sofa.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa ___ early every night.",
+  "c": "sleeps",
+  "w": [
+   "is sleeping",
+   "sleep",
+   "sleeping"
+  ],
+  "d": "Grandpa sleeps early every night.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: They ___ TV now; they are in the garden.",
+  "c": "aren’t watching",
+  "w": [
+   "don’t watch",
+   "doesn’t watch",
+   "isn’t watching"
+  ],
+  "d": "They aren’t watching TV now; they are in the garden.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: He ___ fishing in winter.",
+  "c": "doesn’t go",
+  "w": [
+   "isn’t going",
+   "don’t go",
+   "not goes"
+  ],
+  "d": "He doesn’t go fishing in winter.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ my homework now, I am playing.",
+  "c": "am not doing",
+  "w": [
+   "don’t do",
+   "doesn’t do",
+   "not doing"
+  ],
+  "d": "I am not doing my homework now, I am playing.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your dad washing the car now?",
+  "c": "Is",
+  "w": [
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "d": "Is your dad washing the car now?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your dad wash the car on Saturdays?",
+  "c": "Does",
+  "w": [
+   "Is",
+   "Do",
+   "Are"
+  ],
+  "d": "Does your dad wash the car on Saturdays?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the children playing hide and seek?",
+  "c": "Are",
+  "w": [
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "d": "Are the children playing hide and seek?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your parents like camping?",
+  "c": "Do",
+  "w": [
+   "Are",
+   "Does",
+   "Is"
+  ],
+  "d": "Do your parents like camping?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ you doing?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "What are you doing?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ your aunt do in her free time?",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "What does your aunt do in her free time?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ Kerem going now?",
+  "c": "is",
+  "w": [
+   "does",
+   "do",
+   "are"
+  ],
+  "d": "Where is Kerem going now?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ they laughing?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "Why are they laughing?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: How often ___ you visit your grandparents?",
+  "c": "do",
+  "w": [
+   "are",
+   "is",
+   "does"
+  ],
+  "d": "How often do you visit your grandparents?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Yes, she ___. She is in the kitchen, cooking.",
+  "c": "is",
+  "w": [
+   "does",
+   "do",
+   "has"
+  ],
+  "d": "Yes, she is. She is in the kitchen, cooking.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Yes, they ___. They swim every Friday.",
+  "c": "do",
+  "w": [
+   "are",
+   "does",
+   "is"
+  ],
+  "d": "Yes, they do. They swim every Friday.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: No, he ___. He is not sleeping.",
+  "c": "isn’t",
+  "w": [
+   "doesn’t",
+   "don’t",
+   "aren’t"
+  ],
+  "d": "No, he isn’t. He is not sleeping.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: No, I ___. I never play cards.",
+  "c": "don’t",
+  "w": [
+   "am not",
+   "doesn’t",
+   "isn’t"
+  ],
+  "d": "No, I don’t. I never play cards.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Your mum is gardening, ___?",
+  "c": "isn’t she",
+  "w": [
+   "doesn’t she",
+   "aren’t you",
+   "is she not it"
+  ],
+  "d": "Your mum is gardening, isn’t she?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Your brother collects stamps, ___?",
+  "c": "doesn’t he",
+  "w": [
+   "isn’t he",
+   "don’t he",
+   "hasn’t it"
+  ],
+  "d": "Your brother collects stamps, doesn’t he?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: You are baking a cake, ___?",
+  "c": "aren’t you",
+  "w": [
+   "don’t you",
+   "isn’t it",
+   "are not it"
+  ],
+  "d": "You are baking a cake, aren’t you?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: They go camping every summer, ___?",
+  "c": "don’t they",
+  "w": [
+   "aren’t they",
+   "doesn’t they",
+   "isn’t it"
+  ],
+  "d": "They go camping every summer, don’t they?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: It’s a lovely photo, ___?",
+  "c": "isn’t it",
+  "w": [
+   "doesn’t it",
+   "aren’t they",
+   "is it not he"
+  ],
+  "d": "It’s a lovely photo, isn’t it?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The dog is barking, ___?",
+  "c": "isn’t it",
+  "w": [
+   "doesn’t it",
+   "aren’t they",
+   "don’t it"
+  ],
+  "d": "The dog is barking, isn’t it?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We can fly the kite, ___?",
+  "c": "can’t we",
+  "w": [
+   "don’t we",
+   "aren’t we",
+   "can’t us"
+  ],
+  "d": "We can fly the kite, can’t we?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa doesn’t like noise, ___?",
+  "c": "does he",
+  "w": [
+   "doesn’t he",
+   "is he",
+   "do he"
+  ],
+  "d": "Grandpa doesn’t like noise, does he?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My aunt is ___ artist.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "My aunt is an artist.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: This is my uncle. ___ wife is a nurse.",
+  "c": "His",
+  "w": [
+   "He",
+   "Her",
+   "Him"
+  ],
+  "d": "This is my uncle. His wife is a nurse.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: This is my aunt. ___ son is my cousin.",
+  "c": "Her",
+  "w": [
+   "She",
+   "His",
+   "Hers"
+  ],
+  "d": "This is my aunt. Her son is my cousin.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We are visiting ___ grandparents.",
+  "c": "our",
+  "w": [
+   "we",
+   "us",
+   "ours"
+  ],
+  "d": "We are visiting our grandparents.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The puppy is chasing ___ tail.",
+  "c": "its",
+  "w": [
+   "it",
+   "it’s",
+   "their’s"
+  ],
+  "d": "The puppy is chasing its tail.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Can you help ___? I am carrying the cake.",
+  "c": "me",
+  "w": [
+   "I",
+   "my",
+   "mine"
+  ],
+  "d": "Can you help me? I am carrying the cake.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My parents love ___ garden.",
+  "c": "their",
+  "w": [
+   "they",
+   "them",
+   "theirs"
+  ],
+  "d": "My parents love their garden.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ bike. (Ali)",
+  "c": "Ali’s",
+  "w": [
+   "Ali",
+   "Alis",
+   "Ali is"
+  ],
+  "d": "This is Ali’s bike. (Ali)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My father’s father is my ___.",
+  "c": "grandfather",
+  "w": [
+   "uncle",
+   "cousin",
+   "nephew"
+  ],
+  "d": "My father’s father is my grandfather.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My mother’s sister is my ___.",
+  "c": "aunt",
+  "w": [
+   "niece",
+   "grandmother",
+   "daughter"
+  ],
+  "d": "My mother’s sister is my aunt.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle’s daughter is my ___.",
+  "c": "cousin",
+  "w": [
+   "sister",
+   "aunt",
+   "niece"
+  ],
+  "d": "My uncle’s daughter is my cousin.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My brother’s son is my ___.",
+  "c": "nephew",
+  "w": [
+   "cousin",
+   "uncle",
+   "niece"
+  ],
+  "d": "My brother’s son is my nephew.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My sister’s daughter is my ___.",
+  "c": "niece",
+  "w": [
+   "nephew",
+   "aunt",
+   "cousin"
+  ],
+  "d": "My sister’s daughter is my niece.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My mother’s mother is my ___.",
+  "c": "grandmother",
+  "w": [
+   "aunt",
+   "sister",
+   "daughter"
+  ],
+  "d": "My mother’s mother is my grandmother.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We are playing ___ the garden.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "We are playing in the garden.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The photo is ___ the wall.",
+  "c": "on",
+  "w": [
+   "in",
+   "between",
+   "from"
+  ],
+  "d": "The photo is on the wall.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: They have a party ___ Saturday.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "They have a party on Saturday.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My birthday is ___ June.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "My birthday is in June.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We watch a film ___ night.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "We watch a film at night.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Dad is good ___ cooking.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "with"
+  ],
+  "d": "Dad is good at cooking.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My sister is interested ___ painting.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "My sister is interested in painting.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: I am waiting ___ my grandma.",
+  "c": "for",
+  "w": [
+   "at",
+   "to",
+   "of"
+  ],
+  "d": "I am waiting for my grandma.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Listen ___ this song.",
+  "c": "to",
+  "w": [
+   "at",
+   "for",
+   "of"
+  ],
+  "d": "Listen to this song.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Look ___ the baby; she is smiling.",
+  "c": "at",
+  "w": [
+   "to",
+   "on",
+   "of"
+  ],
+  "d": "Look at the baby; she is smiling.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I enjoy ___ with my dad.",
+  "c": "fishing",
+  "w": [
+   "fish",
+   "fishes",
+   "fished"
+  ],
+  "d": "I enjoy fishing with my dad.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Mum likes ___ in the evenings.",
+  "c": "jogging",
+  "w": [
+   "jog",
+   "jogs",
+   "jogged"
+  ],
+  "d": "Mum likes jogging in the evenings.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: They love ___ board games.",
+  "c": "playing",
+  "w": [
+   "play",
+   "plays",
+   "played"
+  ],
+  "d": "They love playing board games.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Would you like ___ us?",
+  "c": "to join",
+  "w": [
+   "join",
+   "joining",
+   "joins"
+  ],
+  "d": "Would you like to join us?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We want ___ a tree house.",
+  "c": "to build",
+  "w": [
+   "build",
+   "building",
+   "builds"
+  ],
+  "d": "We want to build a tree house.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Let’s ___ the dishes together.",
+  "c": "wash",
+  "w": [
+   "washes",
+   "washing",
+   "to wash"
+  ],
+  "d": "Let’s wash the dishes together.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Please don’t ___ the baby.",
+  "c": "wake",
+  "w": [
+   "wakes",
+   "waking",
+   "to wake"
+  ],
+  "d": "Please don’t wake the baby.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: You must ___ quiet; Dad is working.",
+  "c": "be",
+  "w": [
+   "is",
+   "being",
+   "to be"
+  ],
+  "d": "You must be quiet; Dad is working.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Can your cousin ___ a horse?",
+  "c": "ride",
+  "w": [
+   "rides",
+   "riding",
+   "to ride"
+  ],
+  "d": "Can your cousin ride a horse?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My little brother can’t ___ yet.",
+  "c": "walk",
+  "w": [
+   "walks",
+   "walking",
+   "to walk"
+  ],
+  "d": "My little brother can’t walk yet.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ five people in my family.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are five people in my family.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a swing in our garden.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is a swing in our garden.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ cousins have you got?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many cousins have you got?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I haven’t got ___ sisters.",
+  "c": "any",
+  "w": [
+   "a",
+   "an",
+   "much"
+  ],
+  "d": "I haven’t got any sisters.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We need ___ flour for the cake.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "We need some flour for the cake.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My brother is ___ than me.",
+  "c": "older",
+  "w": [
+   "old",
+   "oldest",
+   "more old"
+  ],
+  "d": "My brother is older than me.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My grandfather is the ___ person in the family.",
+  "c": "oldest",
+  "w": [
+   "older",
+   "old",
+   "more old"
+  ],
+  "d": "My grandfather is the oldest person in the family.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Painting is ___ fun than ironing.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "many"
+  ],
+  "d": "Painting is more fun than ironing.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: This is the ___ day of the week for us.",
+  "c": "busiest",
+  "w": [
+   "busier",
+   "busy",
+   "more busy"
+  ],
+  "d": "This is the busiest day of the week for us.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: She dances ___.",
+  "c": "beautifully",
+  "w": [
+   "beautiful",
+   "beauty",
+   "more beautiful"
+  ],
+  "d": "She dances beautifully.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: He is running ___.",
+  "c": "quickly",
+  "w": [
+   "quick",
+   "quickness",
+   "quicker than"
+  ],
+  "d": "He is running quickly.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Please speak ___; the baby is asleep.",
+  "c": "quietly",
+  "w": [
+   "quiet",
+   "quietness",
+   "quieting"
+  ],
+  "d": "Please speak quietly; the baby is asleep.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I am tired ___ I am going to have a nap.",
+  "c": "so",
+  "w": [
+   "because",
+   "but",
+   "or"
+  ],
+  "d": "I am tired so I am going to have a nap.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: We stay indoors ___ it is raining.",
+  "c": "because",
+  "w": [
+   "so",
+   "but",
+   "or"
+  ],
+  "d": "We stay indoors because it is raining.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: He likes chess ___ he doesn’t like cards.",
+  "c": "but",
+  "w": [
+   "so",
+   "because",
+   "or"
+  ],
+  "d": "He likes chess but he doesn’t like cards.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Do you want tea ___ juice?",
+  "c": "or",
+  "w": [
+   "so",
+   "because",
+   "but"
+  ],
+  "d": "Do you want tea or juice?",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Kaan is ___ his homework before dinner.",
+  "c": "finishing",
+  "w": [
+   "finish",
+   "finishes",
+   "finished"
+  ],
+  "d": "Kaan is finishing his homework before dinner.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The family ___ lunch together today. (it)",
+  "c": "is eating",
+  "w": [
+   "are eating it",
+   "eat",
+   "eating"
+  ],
+  "d": "The family is eating lunch together today. (it)",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ making that noise?",
+  "c": "is",
+  "w": [
+   "are",
+   "do",
+   "does"
+  ],
+  "d": "Who is making that noise?",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ the cooking in your house?",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "Who does the cooking in your house?",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Right now my cousins ___ to our house.",
+  "c": "are coming",
+  "w": [
+   "come",
+   "comes",
+   "is coming"
+  ],
+  "d": "Right now my cousins are coming to our house.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: My grandparents ___ in a village. It is their home.",
+  "c": "live",
+  "w": [
+   "are living now",
+   "lives",
+   "living"
+  ],
+  "d": "My grandparents live in a village. It is their home.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Water the plants while I ___ the floor.",
+  "c": "am sweeping",
+  "w": [
+   "sweeps",
+   "sweep to",
+   "sweeping"
+  ],
+  "d": "Water the plants while I am sweeping the floor.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Every Sunday we ___ a big breakfast.",
+  "c": "make",
+  "w": [
+   "are making",
+   "makes",
+   "making"
+  ],
+  "d": "Every Sunday we make a big breakfast.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: This week Dad ___ at home, not in the office.",
+  "c": "is working",
+  "w": [
+   "work",
+   "working",
+   "to work"
+  ],
+  "d": "This week Dad is working at home, not in the office.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Look at those clouds! It ___ to rain.",
+  "c": "is starting",
+  "w": [
+   "starts",
+   "start",
+   "started"
+  ],
+  "d": "Look at those clouds! It is starting to rain.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The sun ___ in the east.",
+  "c": "rises",
+  "w": [
+   "is rising",
+   "rise",
+   "rising"
+  ],
+  "d": "The sun rises in the east.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ you wearing Dad’s boots?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "Why are you wearing Dad’s boots?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle ___ for a newspaper. That is his job.",
+  "c": "writes",
+  "w": [
+   "write",
+   "writing",
+   "to write"
+  ],
+  "d": "My uncle writes for a newspaper. That is his job.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Mum can’t come to the phone; she ___ a shower.",
+  "c": "is having",
+  "w": [
+   "has",
+   "have",
+   "having"
+  ],
+  "d": "Mum can’t come to the phone; she is having a shower.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ to the market every Wednesday.",
+  "c": "walk",
+  "w": [
+   "are walking",
+   "walks",
+   "walking"
+  ],
+  "d": "We walk to the market every Wednesday.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Hurry up! The bus ___ .",
+  "c": "is leaving",
+  "w": [
+   "leaves every",
+   "leave",
+   "left"
+  ],
+  "d": "Hurry up! The bus is leaving .",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Water ___ at one hundred degrees.",
+  "c": "boils",
+  "w": [
+   "is boiling",
+   "boil",
+   "boiling"
+  ],
+  "d": "Water boils at one hundred degrees.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandma ___ her glasses at the moment.",
+  "c": "is looking for",
+  "w": [
+   "looks for",
+   "look for",
+   "looked for"
+  ],
+  "d": "Grandma is looking for her glasses at the moment.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My cousin ___ three languages.",
+  "c": "speaks",
+  "w": [
+   "is speak",
+   "speak",
+   "speaking"
+  ],
+  "d": "My cousin speaks three languages.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The kids ___ a snowman in the yard right now.",
+  "c": "are building",
+  "w": [
+   "builds",
+   "build",
+   "is building"
+  ],
+  "d": "The kids are building a snowman in the yard right now.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Dad never ___ sugar in his coffee.",
+  "c": "puts",
+  "w": [
+   "is putting",
+   "put",
+   "putting"
+  ],
+  "d": "Dad never puts sugar in his coffee.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I can’t talk. I ___ the baby.",
+  "c": "am feeding",
+  "w": [
+   "feed",
+   "feeds",
+   "feeding"
+  ],
+  "d": "I can’t talk. I am feeding the baby.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Our neighbour ___ his car every Sunday.",
+  "c": "polishes",
+  "w": [
+   "polish",
+   "polishing",
+   "to polish"
+  ],
+  "d": "Our neighbour polishes his car every Sunday.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: This month my sister ___ to play the flute.",
+  "c": "is learning",
+  "w": [
+   "learn",
+   "learning",
+   "learns every"
+  ],
+  "d": "This month my sister is learning to play the flute.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ your grandma’s garden? Nobody helps her.",
+  "c": "looks after",
+  "w": [
+   "look after",
+   "looking after",
+   "to look after"
+  ],
+  "d": "Who looks after your grandma’s garden? Nobody helps her.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Can you smell that? Somebody ___ bread.",
+  "c": "is baking",
+  "w": [
+   "bake",
+   "baked",
+   "to bake"
+  ],
+  "d": "Can you smell that? Somebody is baking bread.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The baby usually ___ twice during the day.",
+  "c": "naps",
+  "w": [
+   "is napping",
+   "nap",
+   "napping"
+  ],
+  "d": "The baby usually naps twice during the day.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Where is Ece? She ___ in the attic.",
+  "c": "is exploring",
+  "w": [
+   "explores often",
+   "explore",
+   "exploring"
+  ],
+  "d": "Where is Ece? She is exploring in the attic.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My parents ___ the news every evening.",
+  "c": "watch",
+  "w": [
+   "are watching",
+   "watches",
+   "watching"
+  ],
+  "d": "My parents watch the news every evening.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ it snowing in your village now?",
+  "c": "Is",
+  "w": [
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "d": "Is it snowing in your village now?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your family usually travel by train?",
+  "c": "Does",
+  "w": [
+   "Is",
+   "Are",
+   "Do"
+  ],
+  "d": "Does your family usually travel by train?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you listening to me?",
+  "c": "Are",
+  "w": [
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "d": "Are you listening to me?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ Grandpa remember his school days?",
+  "c": "Does",
+  "w": [
+   "Is",
+   "Do",
+   "Are"
+  ],
+  "d": "Does Grandpa remember his school days?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I standing on your toy?",
+  "c": "Am",
+  "w": [
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "d": "Am I standing on your toy?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ your mother make this jam?",
+  "c": "does",
+  "w": [
+   "is",
+   "are",
+   "do"
+  ],
+  "d": "How does your mother make this jam?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Which film ___ they watching tonight?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "Which film are they watching tonight?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: When ___ your uncle usually arrive?",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "When does your uncle usually arrive?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ he hiding behind his back?",
+  "c": "is",
+  "w": [
+   "does",
+   "do",
+   "are"
+  ],
+  "d": "What is he hiding behind his back?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ the dog barking at the door?",
+  "c": "is",
+  "w": [
+   "does",
+   "do",
+   "are"
+  ],
+  "d": "Why is the dog barking at the door?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ not making any noise.",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "We are not making any noise.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ not like getting wet.",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "She does not like getting wet.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: They ___ not at home this evening.",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "They are not at home this evening.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ not want to miss the wedding.",
+  "c": "do",
+  "w": [
+   "am",
+   "does",
+   "is"
+  ],
+  "d": "I do not want to miss the wedding.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: He ___ not wearing his coat.",
+  "c": "is",
+  "w": [
+   "does",
+   "do",
+   "has"
+  ],
+  "d": "He is not wearing his coat.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Mum is in the garage, ___?",
+  "c": "isn’t she",
+  "w": [
+   "doesn’t she",
+   "aren’t you",
+   "isn’t her"
+  ],
+  "d": "Mum is in the garage, isn’t she?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: You enjoy cooking, ___?",
+  "c": "don’t you",
+  "w": [
+   "aren’t you",
+   "doesn’t he",
+   "do not you it"
+  ],
+  "d": "You enjoy cooking, don’t you?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The twins aren’t asleep, ___?",
+  "c": "are they",
+  "w": [
+   "aren’t they",
+   "do they",
+   "is it"
+  ],
+  "d": "The twins aren’t asleep, are they?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Dad can fix the swing, ___?",
+  "c": "can’t he",
+  "w": [
+   "doesn’t he",
+   "isn’t he",
+   "can’t him"
+  ],
+  "d": "Dad can fix the swing, can’t he?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Selin doesn’t eat fish, ___?",
+  "c": "does she",
+  "w": [
+   "doesn’t she",
+   "is she",
+   "do she"
+  ],
+  "d": "Selin doesn’t eat fish, does she?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We are having fun, ___?",
+  "c": "aren’t we",
+  "w": [
+   "don’t we",
+   "isn’t it",
+   "aren’t us"
+  ],
+  "d": "We are having fun, aren’t we?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Your cousins live abroad, ___?",
+  "c": "don’t they",
+  "w": [
+   "aren’t they",
+   "doesn’t they",
+   "don’t them"
+  ],
+  "d": "Your cousins live abroad, don’t they?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: It isn’t your turn, ___?",
+  "c": "is it",
+  "w": [
+   "isn’t it",
+   "does it",
+   "are you"
+  ],
+  "d": "It isn’t your turn, is it?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My grandmother’s husband is my ___.",
+  "c": "grandfather",
+  "w": [
+   "uncle",
+   "father-in-law",
+   "nephew"
+  ],
+  "d": "My grandmother’s husband is my grandfather.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My aunt’s children are my ___.",
+  "c": "cousins",
+  "w": [
+   "nephews",
+   "siblings",
+   "nieces"
+  ],
+  "d": "My aunt’s children are my cousins.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My mother and father are my ___.",
+  "c": "parents",
+  "w": [
+   "relations-in-law",
+   "grandparents",
+   "cousins"
+  ],
+  "d": "My mother and father are my parents.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My son’s daughter is my ___.",
+  "c": "granddaughter",
+  "w": [
+   "niece",
+   "cousin",
+   "sister"
+  ],
+  "d": "My son’s daughter is my granddaughter.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My father’s brother is my ___.",
+  "c": "uncle",
+  "w": [
+   "aunt",
+   "cousin",
+   "nephew"
+  ],
+  "d": "My father’s brother is my uncle.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: I am my parents’ only boy. I am their ___.",
+  "c": "son",
+  "w": [
+   "daughter",
+   "nephew",
+   "uncle"
+  ],
+  "d": "I am my parents’ only boy. I am their son.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We sit on a ___ in the living room.",
+  "c": "sofa",
+  "w": [
+   "sink",
+   "fridge",
+   "bathtub"
+  ],
+  "d": "We sit on a sofa in the living room.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We cook meals on the ___.",
+  "c": "cooker",
+  "w": [
+   "pillow",
+   "wardrobe",
+   "mirror"
+  ],
+  "d": "We cook meals on the cooker.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Dirty plates go into the ___.",
+  "c": "sink",
+  "w": [
+   "bed",
+   "bookcase",
+   "drawer of socks"
+  ],
+  "d": "Dirty plates go into the sink.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa warms his feet by the ___.",
+  "c": "fireplace",
+  "w": [
+   "freezer",
+   "shower",
+   "window box"
+  ],
+  "d": "Grandpa warms his feet by the fireplace.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You keep milk cold in the ___.",
+  "c": "fridge",
+  "w": [
+   "oven",
+   "cupboard",
+   "washing machine"
+  ],
+  "d": "You keep milk cold in the fridge.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We wash clothes in the ___.",
+  "c": "washing machine",
+  "w": [
+   "dishwasher",
+   "microwave",
+   "toaster"
+  ],
+  "d": "We wash clothes in the washing machine.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My sister ___ the floor with a mop.",
+  "c": "cleans",
+  "w": [
+   "irons",
+   "knits",
+   "paints a picture of"
+  ],
+  "d": "My sister cleans the floor with a mop.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Dad ___ the grass in the garden.",
+  "c": "cuts",
+  "w": [
+   "boils",
+   "sews",
+   "reads"
+  ],
+  "d": "Dad cuts the grass in the garden.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ the table before dinner.",
+  "c": "lay",
+  "w": [
+   "fly",
+   "knit",
+   "plant"
+  ],
+  "d": "We lay the table before dinner.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Mum ___ the plants when the soil is dry.",
+  "c": "waters",
+  "w": [
+   "irons",
+   "sews",
+   "sweeps"
+  ],
+  "d": "Mum waters the plants when the soil is dry.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Grandma ___ a sweater with two needles.",
+  "c": "knits",
+  "w": [
+   "fries",
+   "digs",
+   "mops"
+  ],
+  "d": "Grandma knits a sweater with two needles.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My brother ___ the rubbish out at night.",
+  "c": "takes",
+  "w": [
+   "does",
+   "makes",
+   "plays"
+  ],
+  "d": "My brother takes the rubbish out at night.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ my bed as soon as I get up.",
+  "c": "make",
+  "w": [
+   "do",
+   "take",
+   "cook"
+  ],
+  "d": "I make my bed as soon as I get up.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ the shopping on Saturdays.",
+  "c": "do",
+  "w": [
+   "make",
+   "take",
+   "play"
+  ],
+  "d": "We do the shopping on Saturdays.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: They ___ a party for Grandpa every year.",
+  "c": "have",
+  "w": [
+   "do",
+   "play",
+   "go"
+  ],
+  "d": "They have a party for Grandpa every year.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Let’s ___ a walk after lunch.",
+  "c": "take",
+  "w": [
+   "do",
+   "play",
+   "make up"
+  ],
+  "d": "Let’s take a walk after lunch.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My aunt ___ jogging before work.",
+  "c": "goes",
+  "w": [
+   "does",
+   "plays",
+   "makes"
+  ],
+  "d": "My aunt goes jogging before work.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ cards on winter nights.",
+  "c": "play",
+  "w": [
+   "do",
+   "go",
+   "make"
+  ],
+  "d": "We play cards on winter nights.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ karate on Mondays.",
+  "c": "do",
+  "w": [
+   "play",
+   "go",
+   "make"
+  ],
+  "d": "I do karate on Mondays.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Dad is making ___ omelette.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "Dad is making an omelette.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: She is planting ___ tree for her baby cousin.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "She is planting a tree for her baby cousin.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We have got ___ eight-year-old dog.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "We have got an eight-year-old dog.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ hole in my sock.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "There is a hole in my sock.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle keeps ___ on his farm.",
+  "c": "sheep",
+  "w": [
+   "sheeps",
+   "a sheep are",
+   "sheepes"
+  ],
+  "d": "My uncle keeps sheep on his farm.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Three ___ are playing under the tree.",
+  "c": "children",
+  "w": [
+   "childs",
+   "childrens",
+   "child"
+  ],
+  "d": "Three children are playing under the tree.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The kitten is chasing two ___.",
+  "c": "mice",
+  "w": [
+   "mouses",
+   "mices",
+   "mouse"
+  ],
+  "d": "The kitten is chasing two mice.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Both of our ___ are sharp.",
+  "c": "knives",
+  "w": [
+   "knifes",
+   "knife",
+   "knifs"
+  ],
+  "d": "Both of our knives are sharp.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ toys are all over the floor. (two babies)",
+  "c": "babies’",
+  "w": [
+   "baby’s",
+   "babys",
+   "babies’s"
+  ],
+  "d": "The babies’ toys are all over the floor. (two babies)",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: This is my ___ room. (my parents share it)",
+  "c": "parents’",
+  "w": [
+   "parent",
+   "parents",
+   "parents’s"
+  ],
+  "d": "This is my parents’ room. (my parents share it)",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ umbrella is this? Grandma’s.",
+  "c": "Whose",
+  "w": [
+   "Who’s",
+   "Who",
+   "Which one is"
+  ],
+  "d": "Whose umbrella is this? Grandma’s.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is knocking at the door?",
+  "c": "Who",
+  "w": [
+   "Whose",
+   "Where",
+   "When"
+  ],
+  "d": "Who is knocking at the door?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ long does it take to make the cake?",
+  "c": "How",
+  "w": [
+   "What",
+   "Who",
+   "Which"
+  ],
+  "d": "How long does it take to make the cake?",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: ___ of these scarves is yours?",
+  "c": "Which",
+  "w": [
+   "Who",
+   "Where",
+   "When"
+  ],
+  "d": "Which of these scarves is yours?",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: ___ does your family go on holiday? In August.",
+  "c": "When",
+  "w": [
+   "Where",
+   "Who",
+   "Why"
+  ],
+  "d": "When does your family go on holiday? In August.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do your grandparents keep hens? Behind the house.",
+  "c": "Where",
+  "w": [
+   "When",
+   "Why",
+   "Who"
+  ],
+  "d": "Where do your grandparents keep hens? Behind the house.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: He plays the drums very ___.",
+  "c": "loudly",
+  "w": [
+   "loud",
+   "loudness",
+   "louder than"
+  ],
+  "d": "He plays the drums very loudly.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: My sister draws ___.",
+  "c": "well",
+  "w": [
+   "good",
+   "goodly",
+   "best of"
+  ],
+  "d": "My sister draws well.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Grandma walks ___ because her knee hurts.",
+  "c": "slowly",
+  "w": [
+   "slow",
+   "slowness",
+   "more slow"
+  ],
+  "d": "Grandma walks slowly because her knee hurts.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Please carry the eggs ___.",
+  "c": "carefully",
+  "w": [
+   "careful",
+   "care",
+   "carefuller"
+  ],
+  "d": "Please carry the eggs carefully.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: My room is ___ than my brother’s.",
+  "c": "bigger",
+  "w": [
+   "big",
+   "biggest",
+   "more big"
+  ],
+  "d": "My room is bigger than my brother’s.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: This sofa is ___ comfortable than that chair.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "This sofa is more comfortable than that chair.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Summer is the ___ season for camping.",
+  "c": "best",
+  "w": [
+   "better",
+   "good",
+   "most good"
+  ],
+  "d": "Summer is the best season for camping.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Our cat is the ___ member of the family.",
+  "c": "laziest",
+  "w": [
+   "lazier",
+   "lazy",
+   "more lazy"
+  ],
+  "d": "Our cat is the laziest member of the family.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: We can’t go out ___ we finish tidying.",
+  "c": "until",
+  "w": [
+   "during",
+   "while of",
+   "despite"
+  ],
+  "d": "We can’t go out until we finish tidying.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I set the table ___ Dad cooks.",
+  "c": "while",
+  "w": [
+   "during",
+   "than",
+   "or"
+  ],
+  "d": "I set the table while Dad cooks.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: She was tired, ___ she still helped us.",
+  "c": "but",
+  "w": [
+   "because",
+   "so that",
+   "or"
+  ],
+  "d": "She was tired, but she still helped us.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Take a towel ___ you can dry the dog.",
+  "c": "so",
+  "w": [
+   "but",
+   "or",
+   "than"
+  ],
+  "d": "Take a towel so you can dry the dog.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Neither of my brothers ___ olives.",
+  "c": "likes",
+  "w": [
+   "are liking",
+   "liking",
+   "to like"
+  ],
+  "d": "Neither of my brothers likes olives.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: All of us ___ Grandma’s soup.",
+  "c": "love",
+  "w": [
+   "loves",
+   "loving",
+   "is loving"
+  ],
+  "d": "All of us love Grandma’s soup.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Each of the children ___ a small job.",
+  "c": "has",
+  "w": [
+   "have",
+   "having",
+   "are having"
+  ],
+  "d": "Each of the children has a small job.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ some juice in the jug.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is some juice in the jug.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ some cherries in the bowl.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are some cherries in the bowl.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ rice shall I cook?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "long"
+  ],
+  "d": "How much rice shall I cook?",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ plates do we need?",
+  "c": "many",
+  "w": [
+   "much",
+   "far",
+   "often"
+  ],
+  "d": "How many plates do we need?",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: We haven’t got ___ eggs left.",
+  "c": "any",
+  "w": [
+   "some",
+   "a",
+   "much"
+  ],
+  "d": "We haven’t got any eggs left.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Would you like ___ more salad?",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "Would you like some more salad?",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Only a ___ guests are still here.",
+  "c": "few",
+  "w": [
+   "little",
+   "much",
+   "any"
+  ],
+  "d": "Only a few guests are still here.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Add a ___ salt to the soup.",
+  "c": "little",
+  "w": [
+   "few",
+   "many",
+   "couple"
+  ],
+  "d": "Add a little salt to the soup.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa used a ladder ___ the apples.",
+  "c": "to pick",
+  "w": [
+   "pick",
+   "for pick",
+   "picking to"
+  ],
+  "d": "Grandpa used a ladder to pick the apples.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Thank you for ___ me with the dishes.",
+  "c": "helping",
+  "w": [
+   "help",
+   "to help",
+   "helped"
+  ],
+  "d": "Thank you for helping me with the dishes.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Are you ready ___ the guests?",
+  "c": "for",
+  "w": [
+   "at",
+   "to",
+   "of"
+  ],
+  "d": "Are you ready for the guests?",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: My mum is proud ___ our garden.",
+  "c": "of",
+  "w": [
+   "at",
+   "for",
+   "to"
+  ],
+  "d": "My mum is proud of our garden.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The baby is afraid ___ the hoover.",
+  "c": "of",
+  "w": [
+   "at",
+   "from",
+   "with"
+  ],
+  "d": "The baby is afraid of the hoover.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: We are going to visit them ___ train.",
+  "c": "by",
+  "w": [
+   "with",
+   "on the",
+   "in the"
+  ],
+  "d": "We are going to visit them by train.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The cat is jumping ___ the table. (from the floor up to it)",
+  "c": "onto",
+  "w": [
+   "into",
+   "out of",
+   "from"
+  ],
+  "d": "The cat is jumping onto the table. (from the floor up to it)",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The boys are running ___ the house to the garden.",
+  "c": "out of",
+  "w": [
+   "onto",
+   "into",
+   "at"
+  ],
+  "d": "The boys are running out of the house to the garden.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The baby ___ her first tooth this week.",
+  "c": "is cutting",
+  "w": [
+   "cut",
+   "cuts",
+   "to cut"
+  ],
+  "d": "The baby is cutting her first tooth this week.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Our hens ___ eggs most mornings.",
+  "c": "lay",
+  "w": [
+   "are lay",
+   "lays",
+   "laying"
+  ],
+  "d": "Our hens lay eggs most mornings.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Dad ___ the fence today because it fell down.",
+  "c": "is mending",
+  "w": [
+   "mend",
+   "mends",
+   "to mend"
+  ],
+  "d": "Dad is mending the fence today because it fell down.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My aunt ___ near the sea. She has a house there.",
+  "c": "lives",
+  "w": [
+   "live",
+   "living",
+   "to live"
+  ],
+  "d": "My aunt lives near the sea. She has a house there.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Be careful! You ___ on the wet paint.",
+  "c": "are stepping",
+  "w": [
+   "steps",
+   "step",
+   "stepped"
+  ],
+  "d": "Be careful! You are stepping on the wet paint.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Mum usually ___ us up at seven.",
+  "c": "wakes",
+  "w": [
+   "is waking",
+   "wake",
+   "waking"
+  ],
+  "d": "Mum usually wakes us up at seven.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ this song. Can we hear it again?",
+  "c": "like",
+  "w": [
+   "am like",
+   "likes",
+   "liking"
+  ],
+  "d": "I like this song. Can we hear it again?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa ___ to sing while he shaves.",
+  "c": "likes",
+  "w": [
+   "like",
+   "liking",
+   "is like"
+  ],
+  "d": "Grandpa likes to sing while he shaves.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ what you mean.",
+  "c": "understand",
+  "w": [
+   "understanding",
+   "understands",
+   "are understand"
+  ],
+  "d": "We understand what you mean.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The soup ___ delicious.",
+  "c": "smells",
+  "w": [
+   "is smell",
+   "smell",
+   "smelling"
+  ],
+  "d": "The soup smells delicious.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Sister, why ___ you crying?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "am"
+  ],
+  "d": "Sister, why are you crying?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My brother ___ his room at the moment, so don’t go in.",
+  "c": "is painting",
+  "w": [
+   "paints",
+   "paint",
+   "painted"
+  ],
+  "d": "My brother is painting his room at the moment, so don’t go in.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ to the radio in the kitchen now?",
+  "c": "is listening",
+  "w": [
+   "listen",
+   "listens",
+   "listened"
+  ],
+  "d": "Who is listening to the radio in the kitchen now?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The leaves ___ every autumn.",
+  "c": "fall",
+  "w": [
+   "is falling",
+   "falls",
+   "falling"
+  ],
+  "d": "The leaves fall every autumn.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Our family ___ tea after every meal. (we)",
+  "c": "drinks",
+  "w": [
+   "drink are",
+   "drinking",
+   "to drink"
+  ],
+  "d": "Our family drinks tea after every meal. (we)",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a cat and two dogs in the yard.",
+  "c": "is",
+  "w": [
+   "am",
+   "be",
+   "do"
+  ],
+  "d": "There is a cat and two dogs in the yard.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My sister is the ___ of us three.",
+  "c": "youngest",
+  "w": [
+   "younger",
+   "young",
+   "more young"
+  ],
+  "d": "My sister is the youngest of us three.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Today is ___ than yesterday, so let’s eat outside.",
+  "c": "warmer",
+  "w": [
+   "warm",
+   "warmest",
+   "more warm"
+  ],
+  "d": "Today is warmer than yesterday, so let’s eat outside.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa’s stories are ___ than any film.",
+  "c": "better",
+  "w": [
+   "good",
+   "best",
+   "more good"
+  ],
+  "d": "Grandpa’s stories are better than any film.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The attic is the ___ place in our house.",
+  "c": "dustiest",
+  "w": [
+   "dustier",
+   "dusty",
+   "more dusty"
+  ],
+  "d": "The attic is the dustiest place in our house.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Mum’s bag is as heavy ___ mine.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "so that"
+  ],
+  "d": "Mum’s bag is as heavy as mine.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The kitten is too small ___ outside.",
+  "c": "to go",
+  "w": [
+   "go",
+   "going",
+   "for go"
+  ],
+  "d": "The kitten is too small to go outside.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The soup is not cool ___ to eat.",
+  "c": "enough",
+  "w": [
+   "too",
+   "very",
+   "such"
+  ],
+  "d": "The soup is not cool enough to eat.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Please help ___ to some cake.",
+  "c": "yourself",
+  "w": [
+   "you",
+   "your",
+   "yours"
+  ],
+  "d": "Please help yourself to some cake.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The children made the card by ___.",
+  "c": "themselves",
+  "w": [
+   "theirself",
+   "them",
+   "they"
+  ],
+  "d": "The children made the card by themselves.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Dad cut ___ while he was cooking.",
+  "c": "himself",
+  "w": [
+   "hisself",
+   "him",
+   "his"
+  ],
+  "d": "Dad cut himself while he was cooking.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We enjoyed ___ at the wedding.",
+  "c": "ourselves",
+  "w": [
+   "ourself",
+   "us",
+   "our"
+  ],
+  "d": "We enjoyed ourselves at the wedding.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: This kite is mine, and that one is ___.",
+  "c": "hers",
+  "w": [
+   "her",
+   "she",
+   "she’s"
+  ],
+  "d": "This kite is mine, and that one is hers.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Is this puppy ___? (you and your family)",
+  "c": "yours",
+  "w": [
+   "your",
+   "you",
+   "you’re"
+  ],
+  "d": "Is this puppy yours? (you and your family)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The house with the green door is ___. (we)",
+  "c": "ours",
+  "w": [
+   "our",
+   "us",
+   "we"
+  ],
+  "d": "The house with the green door is ours. (we)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I have two aunts. One is a nurse and the ___ is a chef.",
+  "c": "other",
+  "w": [
+   "another",
+   "others",
+   "else"
+  ],
+  "d": "I have two aunts. One is a nurse and the other is a chef.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I’ve finished my juice. May I have ___ glass?",
+  "c": "another",
+  "w": [
+   "other",
+   "others",
+   "else one"
+  ],
+  "d": "I’ve finished my juice. May I have another glass?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ my brother and I like gardening.",
+  "c": "Both",
+  "w": [
+   "Either",
+   "Neither",
+   "Each"
+  ],
+  "d": "Both my brother and I like gardening.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We can have ___ rice or pasta.",
+  "c": "either",
+  "w": [
+   "both",
+   "neither",
+   "also"
+  ],
+  "d": "We can have either rice or pasta.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: He speaks neither French ___ German.",
+  "c": "nor",
+  "w": [
+   "or",
+   "and",
+   "but"
+  ],
+  "d": "He speaks neither French nor German.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Grandma is coming ___ Friday afternoon.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "Grandma is coming on Friday afternoon.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The guests will stay ___ Monday.",
+  "c": "until",
+  "w": [
+   "at",
+   "on",
+   "in"
+  ],
+  "d": "The guests will stay until Monday.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I have lived with my parents ___ I was born.",
+  "c": "since",
+  "w": [
+   "for",
+   "from",
+   "ago"
+  ],
+  "d": "I have lived with my parents since I was born.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We planted that tree two years ___.",
+  "c": "ago",
+  "w": [
+   "before of",
+   "since",
+   "for"
+  ],
+  "d": "We planted that tree two years ago.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle has a shop ___ the bank and the bakery.",
+  "c": "between",
+  "w": [
+   "among of",
+   "under",
+   "into"
+  ],
+  "d": "My uncle has a shop between the bank and the bakery.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The photo of my great-grandfather hangs ___ the fireplace.",
+  "c": "above",
+  "w": [
+   "between",
+   "into",
+   "onto"
+  ],
+  "d": "The photo of my great-grandfather hangs above the fireplace.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The puppy walked ___ the table and came out the other side.",
+  "c": "under",
+  "w": [
+   "above",
+   "between",
+   "onto"
+  ],
+  "d": "The puppy walked under the table and came out the other side.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Mum is sitting ___ to Dad.",
+  "c": "next",
+  "w": [
+   "near of",
+   "beside to",
+   "close of"
+  ],
+  "d": "Mum is sitting next to Dad.",
+  "g": "m2"
+ }
+]
