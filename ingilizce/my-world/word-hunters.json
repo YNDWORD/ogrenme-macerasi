@@ -1,0 +1,2752 @@
+[
+ {
+  "q": "“head” ne demektir?",
+  "c": "baş",
+  "w": [
+   "genç",
+   "bazen",
+   "spor ayakkabı"
+  ],
+  "d": "head = baş",
+  "g": "tr"
+ },
+ {
+  "q": "“baş” İngilizcede nasıl söylenir?",
+  "c": "head",
+  "w": [
+   "gloves",
+   "back",
+   "young"
+  ],
+  "d": "baş = head",
+  "g": "en"
+ },
+ {
+  "q": "“hair” ne demektir?",
+  "c": "saç",
+  "w": [
+   "genellikle",
+   "ince yapılı",
+   "sık sık"
+  ],
+  "d": "hair = saç",
+  "g": "tr"
+ },
+ {
+  "q": "“saç” İngilizcede nasıl söylenir?",
+  "c": "hair",
+  "w": [
+   "gloves",
+   "old",
+   "towel"
+  ],
+  "d": "saç = hair",
+  "g": "en"
+ },
+ {
+  "q": "“face” ne demektir?",
+  "c": "yüz",
+  "w": [
+   "temiz",
+   "tişört",
+   "eldiven"
+  ],
+  "d": "face = yüz",
+  "g": "tr"
+ },
+ {
+  "q": "“yüz” İngilizcede nasıl söylenir?",
+  "c": "face",
+  "w": [
+   "mirror",
+   "jeans",
+   "go to bed"
+  ],
+  "d": "yüz = face",
+  "g": "en"
+ },
+ {
+  "q": "“eye” ne demektir?",
+  "c": "göz",
+  "w": [
+   "eve gelmek",
+   "eldiven",
+   "şapka"
+  ],
+  "d": "eye = göz",
+  "g": "tr"
+ },
+ {
+  "q": "“göz” İngilizcede nasıl söylenir?",
+  "c": "eye",
+  "w": [
+   "wake up",
+   "glasses",
+   "pocket"
+  ],
+  "d": "göz = eye",
+  "g": "en"
+ },
+ {
+  "q": "“ear” ne demektir?",
+  "c": "kulak",
+  "w": [
+   "saçımı taramak",
+   "kahkül",
+   "gömlek"
+  ],
+  "d": "ear = kulak",
+  "g": "tr"
+ },
+ {
+  "q": "“kulak” İngilizcede nasıl söylenir?",
+  "c": "ear",
+  "w": [
+   "wavy",
+   "sweater",
+   "come home"
+  ],
+  "d": "kulak = ear",
+  "g": "en"
+ },
+ {
+  "q": "“nose” ne demektir?",
+  "c": "burun",
+  "w": [
+   "baş",
+   "erken",
+   "parmak"
+  ],
+  "d": "nose = burun",
+  "g": "tr"
+ },
+ {
+  "q": "“burun” İngilizcede nasıl söylenir?",
+  "c": "nose",
+  "w": [
+   "eye",
+   "cap",
+   "curly"
+  ],
+  "d": "burun = nose",
+  "g": "en"
+ },
+ {
+  "q": "“mouth” ne demektir?",
+  "c": "ağız",
+  "w": [
+   "kulak",
+   "çorap",
+   "kahvaltı yapmak"
+  ],
+  "d": "mouth = ağız",
+  "g": "tr"
+ },
+ {
+  "q": "“ağız” İngilizcede nasıl söylenir?",
+  "c": "mouth",
+  "w": [
+   "always",
+   "toothbrush",
+   "cheek"
+  ],
+  "d": "ağız = mouth",
+  "g": "en"
+ },
+ {
+  "q": "“tooth” ne demektir?",
+  "c": "diş",
+  "w": [
+   "at kuyruğu",
+   "kol (giysi)",
+   "açık renkli"
+  ],
+  "d": "tooth = diş",
+  "g": "tr"
+ },
+ {
+  "q": "“diş” İngilizcede nasıl söylenir?",
+  "c": "tooth",
+  "w": [
+   "beard",
+   "skirt",
+   "watch TV"
+  ],
+  "d": "diş = tooth",
+  "g": "en"
+ },
+ {
+  "q": "“tongue” ne demektir?",
+  "c": "dil",
+  "w": [
+   "bisiklete binmek",
+   "havlu",
+   "erken"
+  ],
+  "d": "tongue = dil",
+  "g": "tr"
+ },
+ {
+  "q": "“dil” İngilizcede nasıl söylenir?",
+  "c": "tongue",
+  "w": [
+   "water the flowers",
+   "brush my teeth",
+   "forehead"
+  ],
+  "d": "dil = tongue",
+  "g": "en"
+ },
+ {
+  "q": "“lip” ne demektir?",
+  "c": "dudak",
+  "w": [
+   "çiçekleri sulamak",
+   "göz",
+   "elbise"
+  ],
+  "d": "lip = dudak",
+  "g": "tr"
+ },
+ {
+  "q": "“dudak” İngilizcede nasıl söylenir?",
+  "c": "lip",
+  "w": [
+   "comb",
+   "sometimes",
+   "stomach"
+  ],
+  "d": "dudak = lip",
+  "g": "en"
+ },
+ {
+  "q": "“neck” ne demektir?",
+  "c": "boyun",
+  "w": [
+   "şort",
+   "saç",
+   "uykulu"
+  ],
+  "d": "neck = boyun",
+  "g": "tr"
+ },
+ {
+  "q": "“boyun” İngilizcede nasıl söylenir?",
+  "c": "neck",
+  "w": [
+   "tooth",
+   "hand",
+   "usually"
+  ],
+  "d": "boyun = neck",
+  "g": "en"
+ },
+ {
+  "q": "“shoulder” ne demektir?",
+  "c": "omuz",
+  "w": [
+   "televizyon izlemek",
+   "genellikle",
+   "yatağımı toplamak"
+  ],
+  "d": "shoulder = omuz",
+  "g": "tr"
+ },
+ {
+  "q": "“omuz” İngilizcede nasıl söylenir?",
+  "c": "shoulder",
+  "w": [
+   "always",
+   "ride a bike",
+   "pocket"
+  ],
+  "d": "omuz = shoulder",
+  "g": "en"
+ },
+ {
+  "q": "“arm” ne demektir?",
+  "c": "kol",
+  "w": [
+   "el",
+   "yanak",
+   "eldiven"
+  ],
+  "d": "arm = kol",
+  "g": "tr"
+ },
+ {
+  "q": "“kol” İngilizcede nasıl söylenir?",
+  "c": "arm",
+  "w": [
+   "toothpaste",
+   "jeans",
+   "soap"
+  ],
+  "d": "kol = arm",
+  "g": "en"
+ },
+ {
+  "q": "“elbow” ne demektir?",
+  "c": "dirsek",
+  "w": [
+   "yüz",
+   "okula gitmek",
+   "yağmurluk"
+  ],
+  "d": "elbow = dirsek",
+  "g": "tr"
+ },
+ {
+  "q": "“dirsek” İngilizcede nasıl söylenir?",
+  "c": "elbow",
+  "w": [
+   "soap",
+   "jacket",
+   "sleepy"
+  ],
+  "d": "dirsek = elbow",
+  "g": "en"
+ },
+ {
+  "q": "“hand” ne demektir?",
+  "c": "el",
+  "w": [
+   "kaş",
+   "tarak",
+   "sakal"
+  ],
+  "d": "hand = el",
+  "g": "tr"
+ },
+ {
+  "q": "“el” İngilizcede nasıl söylenir?",
+  "c": "hand",
+  "w": [
+   "finger",
+   "shoes",
+   "tired"
+  ],
+  "d": "el = hand",
+  "g": "en"
+ },
+ {
+  "q": "“finger” ne demektir?",
+  "c": "parmak",
+  "w": [
+   "eldiven",
+   "kitap okumak",
+   "yanak"
+  ],
+  "d": "finger = parmak",
+  "g": "tr"
+ },
+ {
+  "q": "“parmak” İngilizcede nasıl söylenir?",
+  "c": "finger",
+  "w": [
+   "pocket",
+   "plait",
+   "skirt"
+  ],
+  "d": "parmak = finger",
+  "g": "en"
+ },
+ {
+  "q": "“thumb” ne demektir?",
+  "c": "baş parmak",
+  "w": [
+   "bot",
+   "parmak",
+   "sandalet"
+  ],
+  "d": "thumb = baş parmak",
+  "g": "tr"
+ },
+ {
+  "q": "“baş parmak” İngilizcede nasıl söylenir?",
+  "c": "thumb",
+  "w": [
+   "water the flowers",
+   "dress",
+   "brush my teeth"
+  ],
+  "d": "baş parmak = thumb",
+  "g": "en"
+ },
+ {
+  "q": "“leg” ne demektir?",
+  "c": "bacak",
+  "w": [
+   "saç",
+   "yağmurluk",
+   "sık sık"
+  ],
+  "d": "leg = bacak",
+  "g": "tr"
+ },
+ {
+  "q": "“bacak” İngilizcede nasıl söylenir?",
+  "c": "leg",
+  "w": [
+   "scarf",
+   "watch TV",
+   "nose"
+  ],
+  "d": "bacak = leg",
+  "g": "en"
+ },
+ {
+  "q": "“knee” ne demektir?",
+  "c": "diz",
+  "w": [
+   "şort",
+   "sabun",
+   "terlik"
+  ],
+  "d": "knee = diz",
+  "g": "tr"
+ },
+ {
+  "q": "“diz” İngilizcede nasıl söylenir?",
+  "c": "knee",
+  "w": [
+   "wash my face",
+   "never",
+   "scarf"
+  ],
+  "d": "diz = knee",
+  "g": "en"
+ },
+ {
+  "q": "“foot” ne demektir?",
+  "c": "ayak",
+  "w": [
+   "kol",
+   "şapka",
+   "aileme yardım etmek"
+  ],
+  "d": "foot = ayak",
+  "g": "tr"
+ },
+ {
+  "q": "“ayak” İngilizcede nasıl söylenir?",
+  "c": "foot",
+  "w": [
+   "always",
+   "beautiful",
+   "towel"
+  ],
+  "d": "ayak = foot",
+  "g": "en"
+ },
+ {
+  "q": "“toe” ne demektir?",
+  "c": "ayak parmağı",
+  "w": [
+   "kep",
+   "sık sık",
+   "pantolon"
+  ],
+  "d": "toe = ayak parmağı",
+  "g": "tr"
+ },
+ {
+  "q": "“ayak parmağı” İngilizcede nasıl söylenir?",
+  "c": "toe",
+  "w": [
+   "sometimes",
+   "go to school",
+   "eye"
+  ],
+  "d": "ayak parmağı = toe",
+  "g": "en"
+ },
+ {
+  "q": "“back” ne demektir?",
+  "c": "sırt",
+  "w": [
+   "sevimli",
+   "ceket",
+   "şapka"
+  ],
+  "d": "back = sırt",
+  "g": "tr"
+ },
+ {
+  "q": "“sırt” İngilizcede nasıl söylenir?",
+  "c": "back",
+  "w": [
+   "shoulder",
+   "dirty",
+   "swimsuit"
+  ],
+  "d": "sırt = back",
+  "g": "en"
+ },
+ {
+  "q": "“stomach” ne demektir?",
+  "c": "mide",
+  "w": [
+   "geç",
+   "mayo",
+   "hırka"
+  ],
+  "d": "stomach = mide",
+  "g": "tr"
+ },
+ {
+  "q": "“mide” İngilizcede nasıl söylenir?",
+  "c": "stomach",
+  "w": [
+   "belt",
+   "thirsty",
+   "early"
+  ],
+  "d": "mide = stomach",
+  "g": "en"
+ },
+ {
+  "q": "“cheek” ne demektir?",
+  "c": "yanak",
+  "w": [
+   "dalgalı",
+   "kısa",
+   "yorgun"
+  ],
+  "d": "cheek = yanak",
+  "g": "tr"
+ },
+ {
+  "q": "“yanak” İngilizcede nasıl söylenir?",
+  "c": "cheek",
+  "w": [
+   "go to bed",
+   "shorts",
+   "pocket"
+  ],
+  "d": "yanak = cheek",
+  "g": "en"
+ },
+ {
+  "q": "“chin” ne demektir?",
+  "c": "çene",
+  "w": [
+   "çorap",
+   "uzun boylu",
+   "aileme yardım etmek"
+  ],
+  "d": "chin = çene",
+  "g": "tr"
+ },
+ {
+  "q": "“çene” İngilizcede nasıl söylenir?",
+  "c": "chin",
+  "w": [
+   "scarf",
+   "mouth",
+   "cute"
+  ],
+  "d": "çene = chin",
+  "g": "en"
+ },
+ {
+  "q": "“forehead” ne demektir?",
+  "c": "alın",
+  "w": [
+   "kot pantolon",
+   "güzel",
+   "kep"
+  ],
+  "d": "forehead = alın",
+  "g": "tr"
+ },
+ {
+  "q": "“alın” İngilizcede nasıl söylenir?",
+  "c": "forehead",
+  "w": [
+   "get dressed",
+   "button",
+   "dress"
+  ],
+  "d": "alın = forehead",
+  "g": "en"
+ },
+ {
+  "q": "“eyebrow” ne demektir?",
+  "c": "kaş",
+  "w": [
+   "alın",
+   "eldiven",
+   "saç örgüsü"
+  ],
+  "d": "eyebrow = kaş",
+  "g": "tr"
+ },
+ {
+  "q": "“kaş” İngilizcede nasıl söylenir?",
+  "c": "eyebrow",
+  "w": [
+   "hungry",
+   "have dinner",
+   "dark"
+  ],
+  "d": "kaş = eyebrow",
+  "g": "en"
+ },
+ {
+  "q": "“eyelash” ne demektir?",
+  "c": "kirpik",
+  "w": [
+   "yaşlı",
+   "çorap",
+   "kitap okumak"
+  ],
+  "d": "eyelash = kirpik",
+  "g": "tr"
+ },
+ {
+  "q": "“kirpik” İngilizcede nasıl söylenir?",
+  "c": "eyelash",
+  "w": [
+   "knee",
+   "gloves",
+   "get up"
+  ],
+  "d": "kirpik = eyelash",
+  "g": "en"
+ },
+ {
+  "q": "“tall” ne demektir?",
+  "c": "uzun boylu",
+  "w": [
+   "aç",
+   "palto",
+   "televizyon izlemek"
+  ],
+  "d": "tall = uzun boylu",
+  "g": "tr"
+ },
+ {
+  "q": "“uzun boylu” İngilizcede nasıl söylenir?",
+  "c": "tall",
+  "w": [
+   "stomach",
+   "hand",
+   "fair"
+  ],
+  "d": "uzun boylu = tall",
+  "g": "en"
+ },
+ {
+  "q": "“short” ne demektir?",
+  "c": "kısa",
+  "w": [
+   "kot pantolon",
+   "kirli",
+   "tarak"
+  ],
+  "d": "short = kısa",
+  "g": "tr"
+ },
+ {
+  "q": "“kısa” İngilizcede nasıl söylenir?",
+  "c": "short",
+  "w": [
+   "make my bed",
+   "hair",
+   "get dressed"
+  ],
+  "d": "kısa = short",
+  "g": "en"
+ },
+ {
+  "q": "“slim” ne demektir?",
+  "c": "ince yapılı",
+  "w": [
+   "saçımı taramak",
+   "ayak parmağı",
+   "kahvaltı yapmak"
+  ],
+  "d": "slim = ince yapılı",
+  "g": "tr"
+ },
+ {
+  "q": "“ince yapılı” İngilizcede nasıl söylenir?",
+  "c": "slim",
+  "w": [
+   "jacket",
+   "take a shower",
+   "lip"
+  ],
+  "d": "ince yapılı = slim",
+  "g": "en"
+ },
+ {
+  "q": "“plump” ne demektir?",
+  "c": "tombul",
+  "w": [
+   "kemer",
+   "spor ayakkabı",
+   "kediyi beslemek"
+  ],
+  "d": "plump = tombul",
+  "g": "tr"
+ },
+ {
+  "q": "“tombul” İngilizcede nasıl söylenir?",
+  "c": "plump",
+  "w": [
+   "comb",
+   "toothpaste",
+   "blonde"
+  ],
+  "d": "tombul = plump",
+  "g": "en"
+ },
+ {
+  "q": "“young” ne demektir?",
+  "c": "genç",
+  "w": [
+   "mayo",
+   "ödev yapmak",
+   "cep"
+  ],
+  "d": "young = genç",
+  "g": "tr"
+ },
+ {
+  "q": "“genç” İngilizcede nasıl söylenir?",
+  "c": "young",
+  "w": [
+   "get dressed",
+   "dress",
+   "go to bed"
+  ],
+  "d": "genç = young",
+  "g": "en"
+ },
+ {
+  "q": "“old” ne demektir?",
+  "c": "yaşlı",
+  "w": [
+   "etek",
+   "çorap",
+   "bıyık"
+  ],
+  "d": "old = yaşlı",
+  "g": "tr"
+ },
+ {
+  "q": "“yaşlı” İngilizcede nasıl söylenir?",
+  "c": "old",
+  "w": [
+   "face",
+   "get up",
+   "read a book"
+  ],
+  "d": "yaşlı = old",
+  "g": "en"
+ },
+ {
+  "q": "“curly” ne demektir?",
+  "c": "kıvırcık",
+  "w": [
+   "öğle yemeği yemek",
+   "dalgalı",
+   "bacak"
+  ],
+  "d": "curly = kıvırcık",
+  "g": "tr"
+ },
+ {
+  "q": "“kıvırcık” İngilizcede nasıl söylenir?",
+  "c": "curly",
+  "w": [
+   "watch TV",
+   "go to school",
+   "read a book"
+  ],
+  "d": "kıvırcık = curly",
+  "g": "en"
+ },
+ {
+  "q": "“straight” ne demektir?",
+  "c": "düz",
+  "w": [
+   "kazak",
+   "yorgun",
+   "erken"
+  ],
+  "d": "straight = düz",
+  "g": "tr"
+ },
+ {
+  "q": "“düz” İngilizcede nasıl söylenir?",
+  "c": "straight",
+  "w": [
+   "get up",
+   "shirt",
+   "handsome"
+  ],
+  "d": "düz = straight",
+  "g": "en"
+ },
+ {
+  "q": "“wavy” ne demektir?",
+  "c": "dalgalı",
+  "w": [
+   "yakışıklı",
+   "kazak",
+   "pijama"
+  ],
+  "d": "wavy = dalgalı",
+  "g": "tr"
+ },
+ {
+  "q": "“dalgalı” İngilizcede nasıl söylenir?",
+  "c": "wavy",
+  "w": [
+   "brush my teeth",
+   "go to school",
+   "freckles"
+  ],
+  "d": "dalgalı = wavy",
+  "g": "en"
+ },
+ {
+  "q": "“blonde” ne demektir?",
+  "c": "sarışın",
+  "w": [
+   "eldiven",
+   "pantolon",
+   "hırka"
+  ],
+  "d": "blonde = sarışın",
+  "g": "tr"
+ },
+ {
+  "q": "“sarışın” İngilizcede nasıl söylenir?",
+  "c": "blonde",
+  "w": [
+   "slippers",
+   "tidy my room",
+   "pocket"
+  ],
+  "d": "sarışın = blonde",
+  "g": "en"
+ },
+ {
+  "q": "“dark” ne demektir?",
+  "c": "koyu",
+  "w": [
+   "sevimli",
+   "çorap",
+   "fermuar"
+  ],
+  "d": "dark = koyu",
+  "g": "tr"
+ },
+ {
+  "q": "“koyu” İngilizcede nasıl söylenir?",
+  "c": "dark",
+  "w": [
+   "finger",
+   "head",
+   "toothbrush"
+  ],
+  "d": "koyu = dark",
+  "g": "en"
+ },
+ {
+  "q": "“fair” ne demektir?",
+  "c": "açık renkli",
+  "w": [
+   "baş parmak",
+   "tişört",
+   "temiz"
+  ],
+  "d": "fair = açık renkli",
+  "g": "tr"
+ },
+ {
+  "q": "“açık renkli” İngilizcede nasıl söylenir?",
+  "c": "fair",
+  "w": [
+   "toothpaste",
+   "eyelash",
+   "help my parents"
+  ],
+  "d": "açık renkli = fair",
+  "g": "en"
+ },
+ {
+  "q": "“beautiful” ne demektir?",
+  "c": "güzel",
+  "w": [
+   "hırka",
+   "yaşlı",
+   "ağız"
+  ],
+  "d": "beautiful = güzel",
+  "g": "tr"
+ },
+ {
+  "q": "“güzel” İngilizcede nasıl söylenir?",
+  "c": "beautiful",
+  "w": [
+   "T-shirt",
+   "water the flowers",
+   "belt"
+  ],
+  "d": "güzel = beautiful",
+  "g": "en"
+ },
+ {
+  "q": "“handsome” ne demektir?",
+  "c": "yakışıklı",
+  "w": [
+   "çil",
+   "genellikle",
+   "ağız"
+  ],
+  "d": "handsome = yakışıklı",
+  "g": "tr"
+ },
+ {
+  "q": "“yakışıklı” İngilizcede nasıl söylenir?",
+  "c": "handsome",
+  "w": [
+   "hat",
+   "straight",
+   "ear"
+  ],
+  "d": "yakışıklı = handsome",
+  "g": "en"
+ },
+ {
+  "q": "“cute” ne demektir?",
+  "c": "sevimli",
+  "w": [
+   "sabun",
+   "yakışıklı",
+   "kediyi beslemek"
+  ],
+  "d": "cute = sevimli",
+  "g": "tr"
+ },
+ {
+  "q": "“sevimli” İngilizcede nasıl söylenir?",
+  "c": "cute",
+  "w": [
+   "towel",
+   "head",
+   "blonde"
+  ],
+  "d": "sevimli = cute",
+  "g": "en"
+ },
+ {
+  "q": "“freckles” ne demektir?",
+  "c": "çil",
+  "w": [
+   "tarak",
+   "etek",
+   "dudak"
+  ],
+  "d": "freckles = çil",
+  "g": "tr"
+ },
+ {
+  "q": "“çil” İngilizcede nasıl söylenir?",
+  "c": "freckles",
+  "w": [
+   "button",
+   "socks",
+   "go to bed"
+  ],
+  "d": "çil = freckles",
+  "g": "en"
+ },
+ {
+  "q": "“glasses” ne demektir?",
+  "c": "gözlük",
+  "w": [
+   "kep",
+   "kirli",
+   "televizyon izlemek"
+  ],
+  "d": "glasses = gözlük",
+  "g": "tr"
+ },
+ {
+  "q": "“gözlük” İngilizcede nasıl söylenir?",
+  "c": "glasses",
+  "w": [
+   "gloves",
+   "knee",
+   "ponytail"
+  ],
+  "d": "gözlük = glasses",
+  "g": "en"
+ },
+ {
+  "q": "“ponytail” ne demektir?",
+  "c": "at kuyruğu",
+  "w": [
+   "genellikle",
+   "uykulu",
+   "düz"
+  ],
+  "d": "ponytail = at kuyruğu",
+  "g": "tr"
+ },
+ {
+  "q": "“at kuyruğu” İngilizcede nasıl söylenir?",
+  "c": "ponytail",
+  "w": [
+   "neck",
+   "make my bed",
+   "shoes"
+  ],
+  "d": "at kuyruğu = ponytail",
+  "g": "en"
+ },
+ {
+  "q": "“plait” ne demektir?",
+  "c": "saç örgüsü",
+  "w": [
+   "havlu",
+   "spor ayakkabı",
+   "cep"
+  ],
+  "d": "plait = saç örgüsü",
+  "g": "tr"
+ },
+ {
+  "q": "“saç örgüsü” İngilizcede nasıl söylenir?",
+  "c": "plait",
+  "w": [
+   "sometimes",
+   "head",
+   "slim"
+  ],
+  "d": "saç örgüsü = plait",
+  "g": "en"
+ },
+ {
+  "q": "“fringe” ne demektir?",
+  "c": "kahkül",
+  "w": [
+   "giyinmek",
+   "sofrayı kurmak",
+   "yağmurluk"
+  ],
+  "d": "fringe = kahkül",
+  "g": "tr"
+ },
+ {
+  "q": "“kahkül” İngilizcede nasıl söylenir?",
+  "c": "fringe",
+  "w": [
+   "cheek",
+   "go to bed",
+   "play outside"
+  ],
+  "d": "kahkül = fringe",
+  "g": "en"
+ },
+ {
+  "q": "“beard” ne demektir?",
+  "c": "sakal",
+  "w": [
+   "televizyon izlemek",
+   "yorgun",
+   "dirsek"
+  ],
+  "d": "beard = sakal",
+  "g": "tr"
+ },
+ {
+  "q": "“sakal” İngilizcede nasıl söylenir?",
+  "c": "beard",
+  "w": [
+   "dirty",
+   "tie",
+   "toothbrush"
+  ],
+  "d": "sakal = beard",
+  "g": "en"
+ },
+ {
+  "q": "“moustache” ne demektir?",
+  "c": "bıyık",
+  "w": [
+   "yüzümü yıkamak",
+   "duş almak",
+   "havlu"
+  ],
+  "d": "moustache = bıyık",
+  "g": "tr"
+ },
+ {
+  "q": "“bıyık” İngilizcede nasıl söylenir?",
+  "c": "moustache",
+  "w": [
+   "hair",
+   "sleeve",
+   "hat"
+  ],
+  "d": "bıyık = moustache",
+  "g": "en"
+ },
+ {
+  "q": "“shirt” ne demektir?",
+  "c": "gömlek",
+  "w": [
+   "kol (giysi)",
+   "yatmaya gitmek",
+   "sofrayı kurmak"
+  ],
+  "d": "shirt = gömlek",
+  "g": "tr"
+ },
+ {
+  "q": "“gömlek” İngilizcede nasıl söylenir?",
+  "c": "shirt",
+  "w": [
+   "often",
+   "toe",
+   "late"
+  ],
+  "d": "gömlek = shirt",
+  "g": "en"
+ },
+ {
+  "q": "“T-shirt” ne demektir?",
+  "c": "tişört",
+  "w": [
+   "sofrayı kurmak",
+   "mayo",
+   "çorap"
+  ],
+  "d": "T-shirt = tişört",
+  "g": "tr"
+ },
+ {
+  "q": "“tişört” İngilizcede nasıl söylenir?",
+  "c": "T-shirt",
+  "w": [
+   "get up",
+   "leg",
+   "foot"
+  ],
+  "d": "tişört = T-shirt",
+  "g": "en"
+ },
+ {
+  "q": "“sweater” ne demektir?",
+  "c": "kazak",
+  "w": [
+   "genellikle",
+   "sandalet",
+   "kep"
+  ],
+  "d": "sweater = kazak",
+  "g": "tr"
+ },
+ {
+  "q": "“kazak” İngilizcede nasıl söylenir?",
+  "c": "sweater",
+  "w": [
+   "cardigan",
+   "jacket",
+   "eyebrow"
+  ],
+  "d": "kazak = sweater",
+  "g": "en"
+ },
+ {
+  "q": "“cardigan” ne demektir?",
+  "c": "hırka",
+  "w": [
+   "ayakkabı",
+   "diş fırçası",
+   "ağız"
+  ],
+  "d": "cardigan = hırka",
+  "g": "tr"
+ },
+ {
+  "q": "“hırka” İngilizcede nasıl söylenir?",
+  "c": "cardigan",
+  "w": [
+   "never",
+   "trousers",
+   "T-shirt"
+  ],
+  "d": "hırka = cardigan",
+  "g": "en"
+ },
+ {
+  "q": "“jacket” ne demektir?",
+  "c": "ceket",
+  "w": [
+   "dudak",
+   "eldiven",
+   "burun"
+  ],
+  "d": "jacket = ceket",
+  "g": "tr"
+ },
+ {
+  "q": "“ceket” İngilizcede nasıl söylenir?",
+  "c": "jacket",
+  "w": [
+   "finger",
+   "blonde",
+   "trainers"
+  ],
+  "d": "ceket = jacket",
+  "g": "en"
+ },
+ {
+  "q": "“coat” ne demektir?",
+  "c": "palto",
+  "w": [
+   "dudak",
+   "kravat",
+   "çene"
+  ],
+  "d": "coat = palto",
+  "g": "tr"
+ },
+ {
+  "q": "“palto” İngilizcede nasıl söylenir?",
+  "c": "coat",
+  "w": [
+   "early",
+   "knee",
+   "brush my teeth"
+  ],
+  "d": "palto = coat",
+  "g": "en"
+ },
+ {
+  "q": "“raincoat” ne demektir?",
+  "c": "yağmurluk",
+  "w": [
+   "dil",
+   "fermuar",
+   "asla"
+  ],
+  "d": "raincoat = yağmurluk",
+  "g": "tr"
+ },
+ {
+  "q": "“yağmurluk” İngilizcede nasıl söylenir?",
+  "c": "raincoat",
+  "w": [
+   "slippers",
+   "forehead",
+   "water the flowers"
+  ],
+  "d": "yağmurluk = raincoat",
+  "g": "en"
+ },
+ {
+  "q": "“dress” ne demektir?",
+  "c": "elbise",
+  "w": [
+   "her zaman",
+   "yağmurluk",
+   "at kuyruğu"
+  ],
+  "d": "dress = elbise",
+  "g": "tr"
+ },
+ {
+  "q": "“elbise” İngilizcede nasıl söylenir?",
+  "c": "dress",
+  "w": [
+   "tall",
+   "ride a bike",
+   "help my parents"
+  ],
+  "d": "elbise = dress",
+  "g": "en"
+ },
+ {
+  "q": "“skirt” ne demektir?",
+  "c": "etek",
+  "w": [
+   "diş macunu",
+   "bazen",
+   "ayakkabı"
+  ],
+  "d": "skirt = etek",
+  "g": "tr"
+ },
+ {
+  "q": "“etek” İngilizcede nasıl söylenir?",
+  "c": "skirt",
+  "w": [
+   "short",
+   "neck",
+   "get dressed"
+  ],
+  "d": "etek = skirt",
+  "g": "en"
+ },
+ {
+  "q": "“trousers” ne demektir?",
+  "c": "pantolon",
+  "w": [
+   "dil",
+   "çorap",
+   "ayna"
+  ],
+  "d": "trousers = pantolon",
+  "g": "tr"
+ },
+ {
+  "q": "“pantolon” İngilizcede nasıl söylenir?",
+  "c": "trousers",
+  "w": [
+   "scarf",
+   "eyebrow",
+   "back"
+  ],
+  "d": "pantolon = trousers",
+  "g": "en"
+ },
+ {
+  "q": "“jeans” ne demektir?",
+  "c": "kot pantolon",
+  "w": [
+   "dışarıda oynamak",
+   "bıyık",
+   "çene"
+  ],
+  "d": "jeans = kot pantolon",
+  "g": "tr"
+ },
+ {
+  "q": "“kot pantolon” İngilizcede nasıl söylenir?",
+  "c": "jeans",
+  "w": [
+   "gloves",
+   "tall",
+   "hand"
+  ],
+  "d": "kot pantolon = jeans",
+  "g": "en"
+ },
+ {
+  "q": "“shorts” ne demektir?",
+  "c": "şort",
+  "w": [
+   "ayak parmağı",
+   "susamış",
+   "her zaman"
+  ],
+  "d": "shorts = şort",
+  "g": "tr"
+ },
+ {
+  "q": "“şort” İngilizcede nasıl söylenir?",
+  "c": "shorts",
+  "w": [
+   "belt",
+   "shoulder",
+   "never"
+  ],
+  "d": "şort = shorts",
+  "g": "en"
+ },
+ {
+  "q": "“socks” ne demektir?",
+  "c": "çorap",
+  "w": [
+   "kot pantolon",
+   "yatmaya gitmek",
+   "aileme yardım etmek"
+  ],
+  "d": "socks = çorap",
+  "g": "tr"
+ },
+ {
+  "q": "“çorap” İngilizcede nasıl söylenir?",
+  "c": "socks",
+  "w": [
+   "jeans",
+   "hat",
+   "face"
+  ],
+  "d": "çorap = socks",
+  "g": "en"
+ },
+ {
+  "q": "“shoes” ne demektir?",
+  "c": "ayakkabı",
+  "w": [
+   "saç",
+   "çene",
+   "yüz"
+  ],
+  "d": "shoes = ayakkabı",
+  "g": "tr"
+ },
+ {
+  "q": "“ayakkabı” İngilizcede nasıl söylenir?",
+  "c": "shoes",
+  "w": [
+   "cute",
+   "often",
+   "soap"
+  ],
+  "d": "ayakkabı = shoes",
+  "g": "en"
+ },
+ {
+  "q": "“boots” ne demektir?",
+  "c": "bot",
+  "w": [
+   "koyu",
+   "boyun",
+   "ayak parmağı"
+  ],
+  "d": "boots = bot",
+  "g": "tr"
+ },
+ {
+  "q": "“bot” İngilizcede nasıl söylenir?",
+  "c": "boots",
+  "w": [
+   "hat",
+   "late",
+   "watch TV"
+  ],
+  "d": "bot = boots",
+  "g": "en"
+ },
+ {
+  "q": "“trainers” ne demektir?",
+  "c": "spor ayakkabı",
+  "w": [
+   "yatmaya gitmek",
+   "koyu",
+   "kol"
+  ],
+  "d": "trainers = spor ayakkabı",
+  "g": "tr"
+ },
+ {
+  "q": "“spor ayakkabı” İngilizcede nasıl söylenir?",
+  "c": "trainers",
+  "w": [
+   "leg",
+   "hair",
+   "cheek"
+  ],
+  "d": "spor ayakkabı = trainers",
+  "g": "en"
+ },
+ {
+  "q": "“slippers” ne demektir?",
+  "c": "terlik",
+  "w": [
+   "diş",
+   "kot pantolon",
+   "yatmaya gitmek"
+  ],
+  "d": "slippers = terlik",
+  "g": "tr"
+ },
+ {
+  "q": "“terlik” İngilizcede nasıl söylenir?",
+  "c": "slippers",
+  "w": [
+   "read a book",
+   "handsome",
+   "neck"
+  ],
+  "d": "terlik = slippers",
+  "g": "en"
+ },
+ {
+  "q": "“sandals” ne demektir?",
+  "c": "sandalet",
+  "w": [
+   "kol",
+   "çiçekleri sulamak",
+   "erken"
+  ],
+  "d": "sandals = sandalet",
+  "g": "tr"
+ },
+ {
+  "q": "“sandalet” İngilizcede nasıl söylenir?",
+  "c": "sandals",
+  "w": [
+   "go to school",
+   "play outside",
+   "belt"
+  ],
+  "d": "sandalet = sandals",
+  "g": "en"
+ },
+ {
+  "q": "“hat” ne demektir?",
+  "c": "şapka",
+  "w": [
+   "yatağımı toplamak",
+   "bıyık",
+   "dalgalı"
+  ],
+  "d": "hat = şapka",
+  "g": "tr"
+ },
+ {
+  "q": "“şapka” İngilizcede nasıl söylenir?",
+  "c": "hat",
+  "w": [
+   "ear",
+   "get up",
+   "boots"
+  ],
+  "d": "şapka = hat",
+  "g": "en"
+ },
+ {
+  "q": "“cap” ne demektir?",
+  "c": "kep",
+  "w": [
+   "genellikle",
+   "kazak",
+   "yakışıklı"
+  ],
+  "d": "cap = kep",
+  "g": "tr"
+ },
+ {
+  "q": "“kep” İngilizcede nasıl söylenir?",
+  "c": "cap",
+  "w": [
+   "have breakfast",
+   "pocket",
+   "tooth"
+  ],
+  "d": "kep = cap",
+  "g": "en"
+ },
+ {
+  "q": "“scarf” ne demektir?",
+  "c": "atkı",
+  "w": [
+   "yağmurluk",
+   "sırt",
+   "burun"
+  ],
+  "d": "scarf = atkı",
+  "g": "tr"
+ },
+ {
+  "q": "“atkı” İngilizcede nasıl söylenir?",
+  "c": "scarf",
+  "w": [
+   "face",
+   "dark",
+   "socks"
+  ],
+  "d": "atkı = scarf",
+  "g": "en"
+ },
+ {
+  "q": "“gloves” ne demektir?",
+  "c": "eldiven",
+  "w": [
+   "yakışıklı",
+   "diş",
+   "ödev yapmak"
+  ],
+  "d": "gloves = eldiven",
+  "g": "tr"
+ },
+ {
+  "q": "“eldiven” İngilizcede nasıl söylenir?",
+  "c": "gloves",
+  "w": [
+   "hat",
+   "nose",
+   "coat"
+  ],
+  "d": "eldiven = gloves",
+  "g": "en"
+ },
+ {
+  "q": "“belt” ne demektir?",
+  "c": "kemer",
+  "w": [
+   "yataktan kalkmak",
+   "sevimli",
+   "aç"
+  ],
+  "d": "belt = kemer",
+  "g": "tr"
+ },
+ {
+  "q": "“kemer” İngilizcede nasıl söylenir?",
+  "c": "belt",
+  "w": [
+   "chin",
+   "get up",
+   "healthy"
+  ],
+  "d": "kemer = belt",
+  "g": "en"
+ },
+ {
+  "q": "“tie” ne demektir?",
+  "c": "kravat",
+  "w": [
+   "yakışıklı",
+   "şort",
+   "kediyi beslemek"
+  ],
+  "d": "tie = kravat",
+  "g": "tr"
+ },
+ {
+  "q": "“kravat” İngilizcede nasıl söylenir?",
+  "c": "tie",
+  "w": [
+   "elbow",
+   "mirror",
+   "pyjamas"
+  ],
+  "d": "kravat = tie",
+  "g": "en"
+ },
+ {
+  "q": "“pyjamas” ne demektir?",
+  "c": "pijama",
+  "w": [
+   "havlu",
+   "çiçekleri sulamak",
+   "hırka"
+  ],
+  "d": "pyjamas = pijama",
+  "g": "tr"
+ },
+ {
+  "q": "“pijama” İngilizcede nasıl söylenir?",
+  "c": "pyjamas",
+  "w": [
+   "socks",
+   "nose",
+   "thirsty"
+  ],
+  "d": "pijama = pyjamas",
+  "g": "en"
+ },
+ {
+  "q": "“swimsuit” ne demektir?",
+  "c": "mayo",
+  "w": [
+   "sarışın",
+   "bazen",
+   "ağız"
+  ],
+  "d": "swimsuit = mayo",
+  "g": "tr"
+ },
+ {
+  "q": "“mayo” İngilizcede nasıl söylenir?",
+  "c": "swimsuit",
+  "w": [
+   "go to school",
+   "forehead",
+   "eye"
+  ],
+  "d": "mayo = swimsuit",
+  "g": "en"
+ },
+ {
+  "q": "“pocket” ne demektir?",
+  "c": "cep",
+  "w": [
+   "etek",
+   "tişört",
+   "yataktan kalkmak"
+  ],
+  "d": "pocket = cep",
+  "g": "tr"
+ },
+ {
+  "q": "“cep” İngilizcede nasıl söylenir?",
+  "c": "pocket",
+  "w": [
+   "trainers",
+   "toothbrush",
+   "back"
+  ],
+  "d": "cep = pocket",
+  "g": "en"
+ },
+ {
+  "q": "“button” ne demektir?",
+  "c": "düğme",
+  "w": [
+   "mide",
+   "ayakkabı",
+   "şort"
+  ],
+  "d": "button = düğme",
+  "g": "tr"
+ },
+ {
+  "q": "“düğme” İngilizcede nasıl söylenir?",
+  "c": "button",
+  "w": [
+   "get dressed",
+   "help my parents",
+   "feed the cat"
+  ],
+  "d": "düğme = button",
+  "g": "en"
+ },
+ {
+  "q": "“zip” ne demektir?",
+  "c": "fermuar",
+  "w": [
+   "omuz",
+   "çiçekleri sulamak",
+   "yataktan kalkmak"
+  ],
+  "d": "zip = fermuar",
+  "g": "tr"
+ },
+ {
+  "q": "“fermuar” İngilizcede nasıl söylenir?",
+  "c": "zip",
+  "w": [
+   "tidy my room",
+   "coat",
+   "dark"
+  ],
+  "d": "fermuar = zip",
+  "g": "en"
+ },
+ {
+  "q": "“sleeve” ne demektir?",
+  "c": "kol (giysi)",
+  "w": [
+   "aileme yardım etmek",
+   "fermuar",
+   "aç"
+  ],
+  "d": "sleeve = kol (giysi)",
+  "g": "tr"
+ },
+ {
+  "q": "“kol (giysi)” İngilizcede nasıl söylenir?",
+  "c": "sleeve",
+  "w": [
+   "boots",
+   "thirsty",
+   "water the flowers"
+  ],
+  "d": "kol (giysi) = sleeve",
+  "g": "en"
+ },
+ {
+  "q": "“collar” ne demektir?",
+  "c": "yaka",
+  "w": [
+   "parmak",
+   "göz",
+   "mide"
+  ],
+  "d": "collar = yaka",
+  "g": "tr"
+ },
+ {
+  "q": "“yaka” İngilizcede nasıl söylenir?",
+  "c": "collar",
+  "w": [
+   "T-shirt",
+   "have dinner",
+   "fair"
+  ],
+  "d": "yaka = collar",
+  "g": "en"
+ },
+ {
+  "q": "“wake up” ne demektir?",
+  "c": "uyanmak",
+  "w": [
+   "duş almak",
+   "elbise",
+   "kısa"
+  ],
+  "d": "wake up = uyanmak",
+  "g": "tr"
+ },
+ {
+  "q": "“uyanmak” İngilizcede nasıl söylenir?",
+  "c": "wake up",
+  "w": [
+   "cute",
+   "set the table",
+   "fair"
+  ],
+  "d": "uyanmak = wake up",
+  "g": "en"
+ },
+ {
+  "q": "“get up” ne demektir?",
+  "c": "yataktan kalkmak",
+  "w": [
+   "kitap okumak",
+   "yüzümü yıkamak",
+   "kravat"
+  ],
+  "d": "get up = yataktan kalkmak",
+  "g": "tr"
+ },
+ {
+  "q": "“yataktan kalkmak” İngilizcede nasıl söylenir?",
+  "c": "get up",
+  "w": [
+   "trousers",
+   "wash my face",
+   "tooth"
+  ],
+  "d": "yataktan kalkmak = get up",
+  "g": "en"
+ },
+ {
+  "q": "“wash my face” ne demektir?",
+  "c": "yüzümü yıkamak",
+  "w": [
+   "diş",
+   "kısa",
+   "kol"
+  ],
+  "d": "wash my face = yüzümü yıkamak",
+  "g": "tr"
+ },
+ {
+  "q": "“yüzümü yıkamak” İngilizcede nasıl söylenir?",
+  "c": "wash my face",
+  "w": [
+   "water the flowers",
+   "soap",
+   "jacket"
+  ],
+  "d": "yüzümü yıkamak = wash my face",
+  "g": "en"
+ },
+ {
+  "q": "“brush my teeth” ne demektir?",
+  "c": "dişlerimi fırçalamak",
+  "w": [
+   "sırt",
+   "asla",
+   "kulak"
+  ],
+  "d": "brush my teeth = dişlerimi fırçalamak",
+  "g": "tr"
+ },
+ {
+  "q": "“dişlerimi fırçalamak” İngilizcede nasıl söylenir?",
+  "c": "brush my teeth",
+  "w": [
+   "always",
+   "glasses",
+   "toothbrush"
+  ],
+  "d": "dişlerimi fırçalamak = brush my teeth",
+  "g": "en"
+ },
+ {
+  "q": "“comb my hair” ne demektir?",
+  "c": "saçımı taramak",
+  "w": [
+   "diş fırçası",
+   "yatağımı toplamak",
+   "kirpik"
+  ],
+  "d": "comb my hair = saçımı taramak",
+  "g": "tr"
+ },
+ {
+  "q": "“saçımı taramak” İngilizcede nasıl söylenir?",
+  "c": "comb my hair",
+  "w": [
+   "back",
+   "soap",
+   "have lunch"
+  ],
+  "d": "saçımı taramak = comb my hair",
+  "g": "en"
+ },
+ {
+  "q": "“get dressed” ne demektir?",
+  "c": "giyinmek",
+  "w": [
+   "televizyon izlemek",
+   "koyu",
+   "bazen"
+  ],
+  "d": "get dressed = giyinmek",
+  "g": "tr"
+ },
+ {
+  "q": "“giyinmek” İngilizcede nasıl söylenir?",
+  "c": "get dressed",
+  "w": [
+   "ponytail",
+   "help my parents",
+   "have breakfast"
+  ],
+  "d": "giyinmek = get dressed",
+  "g": "en"
+ },
+ {
+  "q": "“have breakfast” ne demektir?",
+  "c": "kahvaltı yapmak",
+  "w": [
+   "alın",
+   "kirpik",
+   "palto"
+  ],
+  "d": "have breakfast = kahvaltı yapmak",
+  "g": "tr"
+ },
+ {
+  "q": "“kahvaltı yapmak” İngilizcede nasıl söylenir?",
+  "c": "have breakfast",
+  "w": [
+   "shoulder",
+   "shirt",
+   "collar"
+  ],
+  "d": "kahvaltı yapmak = have breakfast",
+  "g": "en"
+ },
+ {
+  "q": "“go to school” ne demektir?",
+  "c": "okula gitmek",
+  "w": [
+   "saçımı taramak",
+   "kitap okumak",
+   "at kuyruğu"
+  ],
+  "d": "go to school = okula gitmek",
+  "g": "tr"
+ },
+ {
+  "q": "“okula gitmek” İngilizcede nasıl söylenir?",
+  "c": "go to school",
+  "w": [
+   "collar",
+   "go to bed",
+   "fair"
+  ],
+  "d": "okula gitmek = go to school",
+  "g": "en"
+ },
+ {
+  "q": "“have lunch” ne demektir?",
+  "c": "öğle yemeği yemek",
+  "w": [
+   "göz",
+   "dalgalı",
+   "uzun boylu"
+  ],
+  "d": "have lunch = öğle yemeği yemek",
+  "g": "tr"
+ },
+ {
+  "q": "“öğle yemeği yemek” İngilizcede nasıl söylenir?",
+  "c": "have lunch",
+  "w": [
+   "mouth",
+   "tall",
+   "curly"
+  ],
+  "d": "öğle yemeği yemek = have lunch",
+  "g": "en"
+ },
+ {
+  "q": "“come home” ne demektir?",
+  "c": "eve gelmek",
+  "w": [
+   "sırt",
+   "yakışıklı",
+   "odamı toplamak"
+  ],
+  "d": "come home = eve gelmek",
+  "g": "tr"
+ },
+ {
+  "q": "“eve gelmek” İngilizcede nasıl söylenir?",
+  "c": "come home",
+  "w": [
+   "elbow",
+   "dirty",
+   "hat"
+  ],
+  "d": "eve gelmek = come home",
+  "g": "en"
+ },
+ {
+  "q": "“do homework” ne demektir?",
+  "c": "ödev yapmak",
+  "w": [
+   "kol",
+   "kol (giysi)",
+   "şort"
+  ],
+  "d": "do homework = ödev yapmak",
+  "g": "tr"
+ },
+ {
+  "q": "“ödev yapmak” İngilizcede nasıl söylenir?",
+  "c": "do homework",
+  "w": [
+   "wavy",
+   "hair",
+   "trousers"
+  ],
+  "d": "ödev yapmak = do homework",
+  "g": "en"
+ },
+ {
+  "q": "“have dinner” ne demektir?",
+  "c": "akşam yemeği yemek",
+  "w": [
+   "tombul",
+   "düğme",
+   "diz"
+  ],
+  "d": "have dinner = akşam yemeği yemek",
+  "g": "tr"
+ },
+ {
+  "q": "“akşam yemeği yemek” İngilizcede nasıl söylenir?",
+  "c": "have dinner",
+  "w": [
+   "go to school",
+   "arm",
+   "sometimes"
+  ],
+  "d": "akşam yemeği yemek = have dinner",
+  "g": "en"
+ },
+ {
+  "q": "“take a shower” ne demektir?",
+  "c": "duş almak",
+  "w": [
+   "tombul",
+   "bazen",
+   "düz"
+  ],
+  "d": "take a shower = duş almak",
+  "g": "tr"
+ },
+ {
+  "q": "“duş almak” İngilizcede nasıl söylenir?",
+  "c": "take a shower",
+  "w": [
+   "cardigan",
+   "sweater",
+   "early"
+  ],
+  "d": "duş almak = take a shower",
+  "g": "en"
+ },
+ {
+  "q": "“go to bed” ne demektir?",
+  "c": "yatmaya gitmek",
+  "w": [
+   "kısa",
+   "ödev yapmak",
+   "dişlerimi fırçalamak"
+  ],
+  "d": "go to bed = yatmaya gitmek",
+  "g": "tr"
+ },
+ {
+  "q": "“yatmaya gitmek” İngilizcede nasıl söylenir?",
+  "c": "go to bed",
+  "w": [
+   "handsome",
+   "short",
+   "head"
+  ],
+  "d": "yatmaya gitmek = go to bed",
+  "g": "en"
+ },
+ {
+  "q": "“make my bed” ne demektir?",
+  "c": "yatağımı toplamak",
+  "w": [
+   "sofrayı kurmak",
+   "ödev yapmak",
+   "kot pantolon"
+  ],
+  "d": "make my bed = yatağımı toplamak",
+  "g": "tr"
+ },
+ {
+  "q": "“yatağımı toplamak” İngilizcede nasıl söylenir?",
+  "c": "make my bed",
+  "w": [
+   "scarf",
+   "sometimes",
+   "clean"
+  ],
+  "d": "yatağımı toplamak = make my bed",
+  "g": "en"
+ },
+ {
+  "q": "“tidy my room” ne demektir?",
+  "c": "odamı toplamak",
+  "w": [
+   "burun",
+   "havlu",
+   "ağız"
+  ],
+  "d": "tidy my room = odamı toplamak",
+  "g": "tr"
+ },
+ {
+  "q": "“odamı toplamak” İngilizcede nasıl söylenir?",
+  "c": "tidy my room",
+  "w": [
+   "curly",
+   "young",
+   "have dinner"
+  ],
+  "d": "odamı toplamak = tidy my room",
+  "g": "en"
+ },
+ {
+  "q": "“feed the cat” ne demektir?",
+  "c": "kediyi beslemek",
+  "w": [
+   "yaka",
+   "kıvırcık",
+   "koyu"
+  ],
+  "d": "feed the cat = kediyi beslemek",
+  "g": "tr"
+ },
+ {
+  "q": "“kediyi beslemek” İngilizcede nasıl söylenir?",
+  "c": "feed the cat",
+  "w": [
+   "hair",
+   "scarf",
+   "never"
+  ],
+  "d": "kediyi beslemek = feed the cat",
+  "g": "en"
+ },
+ {
+  "q": "“water the flowers” ne demektir?",
+  "c": "çiçekleri sulamak",
+  "w": [
+   "aç",
+   "çene",
+   "dalgalı"
+  ],
+  "d": "water the flowers = çiçekleri sulamak",
+  "g": "tr"
+ },
+ {
+  "q": "“çiçekleri sulamak” İngilizcede nasıl söylenir?",
+  "c": "water the flowers",
+  "w": [
+   "wavy",
+   "young",
+   "do homework"
+  ],
+  "d": "çiçekleri sulamak = water the flowers",
+  "g": "en"
+ },
+ {
+  "q": "“set the table” ne demektir?",
+  "c": "sofrayı kurmak",
+  "w": [
+   "uykulu",
+   "asla",
+   "genç"
+  ],
+  "d": "set the table = sofrayı kurmak",
+  "g": "tr"
+ },
+ {
+  "q": "“sofrayı kurmak” İngilizcede nasıl söylenir?",
+  "c": "set the table",
+  "w": [
+   "moustache",
+   "often",
+   "do homework"
+  ],
+  "d": "sofrayı kurmak = set the table",
+  "g": "en"
+ },
+ {
+  "q": "“read a book” ne demektir?",
+  "c": "kitap okumak",
+  "w": [
+   "yüzümü yıkamak",
+   "gömlek",
+   "yüz"
+  ],
+  "d": "read a book = kitap okumak",
+  "g": "tr"
+ },
+ {
+  "q": "“kitap okumak” İngilizcede nasıl söylenir?",
+  "c": "read a book",
+  "w": [
+   "cute",
+   "scarf",
+   "jeans"
+  ],
+  "d": "kitap okumak = read a book",
+  "g": "en"
+ },
+ {
+  "q": "“watch TV” ne demektir?",
+  "c": "televizyon izlemek",
+  "w": [
+   "mide",
+   "genellikle",
+   "kaş"
+  ],
+  "d": "watch TV = televizyon izlemek",
+  "g": "tr"
+ },
+ {
+  "q": "“televizyon izlemek” İngilizcede nasıl söylenir?",
+  "c": "watch TV",
+  "w": [
+   "swimsuit",
+   "sweater",
+   "leg"
+  ],
+  "d": "televizyon izlemek = watch TV",
+  "g": "en"
+ },
+ {
+  "q": "“ride a bike” ne demektir?",
+  "c": "bisiklete binmek",
+  "w": [
+   "yataktan kalkmak",
+   "kahkül",
+   "uzun boylu"
+  ],
+  "d": "ride a bike = bisiklete binmek",
+  "g": "tr"
+ },
+ {
+  "q": "“bisiklete binmek” İngilizcede nasıl söylenir?",
+  "c": "ride a bike",
+  "w": [
+   "make my bed",
+   "tall",
+   "finger"
+  ],
+  "d": "bisiklete binmek = ride a bike",
+  "g": "en"
+ },
+ {
+  "q": "“play outside” ne demektir?",
+  "c": "dışarıda oynamak",
+  "w": [
+   "kravat",
+   "düz",
+   "erken"
+  ],
+  "d": "play outside = dışarıda oynamak",
+  "g": "tr"
+ },
+ {
+  "q": "“dışarıda oynamak” İngilizcede nasıl söylenir?",
+  "c": "play outside",
+  "w": [
+   "gloves",
+   "thumb",
+   "get dressed"
+  ],
+  "d": "dışarıda oynamak = play outside",
+  "g": "en"
+ },
+ {
+  "q": "“help my parents” ne demektir?",
+  "c": "aileme yardım etmek",
+  "w": [
+   "kazak",
+   "açık renkli",
+   "temiz"
+  ],
+  "d": "help my parents = aileme yardım etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“aileme yardım etmek” İngilizcede nasıl söylenir?",
+  "c": "help my parents",
+  "w": [
+   "thirsty",
+   "have lunch",
+   "mirror"
+  ],
+  "d": "aileme yardım etmek = help my parents",
+  "g": "en"
+ },
+ {
+  "q": "“always” ne demektir?",
+  "c": "her zaman",
+  "w": [
+   "etek",
+   "burun",
+   "saç"
+  ],
+  "d": "always = her zaman",
+  "g": "tr"
+ },
+ {
+  "q": "“her zaman” İngilizcede nasıl söylenir?",
+  "c": "always",
+  "w": [
+   "tongue",
+   "late",
+   "elbow"
+  ],
+  "d": "her zaman = always",
+  "g": "en"
+ },
+ {
+  "q": "“usually” ne demektir?",
+  "c": "genellikle",
+  "w": [
+   "fermuar",
+   "çorap",
+   "sofrayı kurmak"
+  ],
+  "d": "usually = genellikle",
+  "g": "tr"
+ },
+ {
+  "q": "“genellikle” İngilizcede nasıl söylenir?",
+  "c": "usually",
+  "w": [
+   "dark",
+   "get dressed",
+   "take a shower"
+  ],
+  "d": "genellikle = usually",
+  "g": "en"
+ },
+ {
+  "q": "“often” ne demektir?",
+  "c": "sık sık",
+  "w": [
+   "at kuyruğu",
+   "sarışın",
+   "etek"
+  ],
+  "d": "often = sık sık",
+  "g": "tr"
+ },
+ {
+  "q": "“sık sık” İngilizcede nasıl söylenir?",
+  "c": "often",
+  "w": [
+   "do homework",
+   "straight",
+   "leg"
+  ],
+  "d": "sık sık = often",
+  "g": "en"
+ },
+ {
+  "q": "“sometimes” ne demektir?",
+  "c": "bazen",
+  "w": [
+   "uzun boylu",
+   "dudak",
+   "uykulu"
+  ],
+  "d": "sometimes = bazen",
+  "g": "tr"
+ },
+ {
+  "q": "“bazen” İngilizcede nasıl söylenir?",
+  "c": "sometimes",
+  "w": [
+   "cardigan",
+   "help my parents",
+   "mirror"
+  ],
+  "d": "bazen = sometimes",
+  "g": "en"
+ },
+ {
+  "q": "“never” ne demektir?",
+  "c": "asla",
+  "w": [
+   "kirli",
+   "odamı toplamak",
+   "her zaman"
+  ],
+  "d": "never = asla",
+  "g": "tr"
+ },
+ {
+  "q": "“asla” İngilizcede nasıl söylenir?",
+  "c": "never",
+  "w": [
+   "dress",
+   "dark",
+   "make my bed"
+  ],
+  "d": "asla = never",
+  "g": "en"
+ },
+ {
+  "q": "“early” ne demektir?",
+  "c": "erken",
+  "w": [
+   "bazen",
+   "çil",
+   "diz"
+  ],
+  "d": "early = erken",
+  "g": "tr"
+ },
+ {
+  "q": "“erken” İngilizcede nasıl söylenir?",
+  "c": "early",
+  "w": [
+   "do homework",
+   "go to school",
+   "short"
+  ],
+  "d": "erken = early",
+  "g": "en"
+ },
+ {
+  "q": "“late” ne demektir?",
+  "c": "geç",
+  "w": [
+   "kahkül",
+   "yaka",
+   "kep"
+  ],
+  "d": "late = geç",
+  "g": "tr"
+ },
+ {
+  "q": "“geç” İngilizcede nasıl söylenir?",
+  "c": "late",
+  "w": [
+   "finger",
+   "belt",
+   "short"
+  ],
+  "d": "geç = late",
+  "g": "en"
+ },
+ {
+  "q": "“clean” ne demektir?",
+  "c": "temiz",
+  "w": [
+   "tombul",
+   "tarak",
+   "yüz"
+  ],
+  "d": "clean = temiz",
+  "g": "tr"
+ },
+ {
+  "q": "“temiz” İngilizcede nasıl söylenir?",
+  "c": "clean",
+  "w": [
+   "soap",
+   "make my bed",
+   "sleepy"
+  ],
+  "d": "temiz = clean",
+  "g": "en"
+ },
+ {
+  "q": "“dirty” ne demektir?",
+  "c": "kirli",
+  "w": [
+   "kediyi beslemek",
+   "kol",
+   "kol (giysi)"
+  ],
+  "d": "dirty = kirli",
+  "g": "tr"
+ },
+ {
+  "q": "“kirli” İngilizcede nasıl söylenir?",
+  "c": "dirty",
+  "w": [
+   "handsome",
+   "fair",
+   "cute"
+  ],
+  "d": "kirli = dirty",
+  "g": "en"
+ },
+ {
+  "q": "“hungry” ne demektir?",
+  "c": "aç",
+  "w": [
+   "kazak",
+   "yaka",
+   "parmak"
+  ],
+  "d": "hungry = aç",
+  "g": "tr"
+ },
+ {
+  "q": "“aç” İngilizcede nasıl söylenir?",
+  "c": "hungry",
+  "w": [
+   "fringe",
+   "stomach",
+   "make my bed"
+  ],
+  "d": "aç = hungry",
+  "g": "en"
+ },
+ {
+  "q": "“thirsty” ne demektir?",
+  "c": "susamış",
+  "w": [
+   "ince yapılı",
+   "terlik",
+   "kahkül"
+  ],
+  "d": "thirsty = susamış",
+  "g": "tr"
+ },
+ {
+  "q": "“susamış” İngilizcede nasıl söylenir?",
+  "c": "thirsty",
+  "w": [
+   "sandals",
+   "collar",
+   "never"
+  ],
+  "d": "susamış = thirsty",
+  "g": "en"
+ },
+ {
+  "q": "“tired” ne demektir?",
+  "c": "yorgun",
+  "w": [
+   "duş almak",
+   "parmak",
+   "pijama"
+  ],
+  "d": "tired = yorgun",
+  "g": "tr"
+ },
+ {
+  "q": "“yorgun” İngilizcede nasıl söylenir?",
+  "c": "tired",
+  "w": [
+   "eyebrow",
+   "watch TV",
+   "slippers"
+  ],
+  "d": "yorgun = tired",
+  "g": "en"
+ },
+ {
+  "q": "“sleepy” ne demektir?",
+  "c": "uykulu",
+  "w": [
+   "kot pantolon",
+   "asla",
+   "yağmurluk"
+  ],
+  "d": "sleepy = uykulu",
+  "g": "tr"
+ },
+ {
+  "q": "“uykulu” İngilizcede nasıl söylenir?",
+  "c": "sleepy",
+  "w": [
+   "healthy",
+   "clean",
+   "wavy"
+  ],
+  "d": "uykulu = sleepy",
+  "g": "en"
+ },
+ {
+  "q": "“healthy” ne demektir?",
+  "c": "sağlıklı",
+  "w": [
+   "alın",
+   "spor ayakkabı",
+   "güzel"
+  ],
+  "d": "healthy = sağlıklı",
+  "g": "tr"
+ },
+ {
+  "q": "“sağlıklı” İngilizcede nasıl söylenir?",
+  "c": "healthy",
+  "w": [
+   "T-shirt",
+   "plump",
+   "beautiful"
+  ],
+  "d": "sağlıklı = healthy",
+  "g": "en"
+ },
+ {
+  "q": "“towel” ne demektir?",
+  "c": "havlu",
+  "w": [
+   "kısa",
+   "güzel",
+   "mide"
+  ],
+  "d": "towel = havlu",
+  "g": "tr"
+ },
+ {
+  "q": "“havlu” İngilizcede nasıl söylenir?",
+  "c": "towel",
+  "w": [
+   "help my parents",
+   "foot",
+   "dress"
+  ],
+  "d": "havlu = towel",
+  "g": "en"
+ },
+ {
+  "q": "“soap” ne demektir?",
+  "c": "sabun",
+  "w": [
+   "aileme yardım etmek",
+   "kıvırcık",
+   "terlik"
+  ],
+  "d": "soap = sabun",
+  "g": "tr"
+ },
+ {
+  "q": "“sabun” İngilizcede nasıl söylenir?",
+  "c": "soap",
+  "w": [
+   "shoulder",
+   "come home",
+   "sleeve"
+  ],
+  "d": "sabun = soap",
+  "g": "en"
+ },
+ {
+  "q": "“toothbrush” ne demektir?",
+  "c": "diş fırçası",
+  "w": [
+   "dil",
+   "kediyi beslemek",
+   "at kuyruğu"
+  ],
+  "d": "toothbrush = diş fırçası",
+  "g": "tr"
+ },
+ {
+  "q": "“diş fırçası” İngilizcede nasıl söylenir?",
+  "c": "toothbrush",
+  "w": [
+   "towel",
+   "belt",
+   "scarf"
+  ],
+  "d": "diş fırçası = toothbrush",
+  "g": "en"
+ },
+ {
+  "q": "“toothpaste” ne demektir?",
+  "c": "diş macunu",
+  "w": [
+   "ayna",
+   "kısa",
+   "sabun"
+  ],
+  "d": "toothpaste = diş macunu",
+  "g": "tr"
+ },
+ {
+  "q": "“diş macunu” İngilizcede nasıl söylenir?",
+  "c": "toothpaste",
+  "w": [
+   "sweater",
+   "boots",
+   "raincoat"
+  ],
+  "d": "diş macunu = toothpaste",
+  "g": "en"
+ },
+ {
+  "q": "“comb” ne demektir?",
+  "c": "tarak",
+  "w": [
+   "havlu",
+   "ayak parmağı",
+   "sık sık"
+  ],
+  "d": "comb = tarak",
+  "g": "tr"
+ },
+ {
+  "q": "“tarak” İngilizcede nasıl söylenir?",
+  "c": "comb",
+  "w": [
+   "scarf",
+   "tired",
+   "water the flowers"
+  ],
+  "d": "tarak = comb",
+  "g": "en"
+ },
+ {
+  "q": "“mirror” ne demektir?",
+  "c": "ayna",
+  "w": [
+   "aç",
+   "yakışıklı",
+   "televizyon izlemek"
+  ],
+  "d": "mirror = ayna",
+  "g": "tr"
+ },
+ {
+  "q": "“ayna” İngilizcede nasıl söylenir?",
+  "c": "mirror",
+  "w": [
+   "eye",
+   "hat",
+   "arm"
+  ],
+  "d": "ayna = mirror",
+  "g": "en"
+ }
+]

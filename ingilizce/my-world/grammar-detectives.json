@@ -1,1 +1,2733 @@
-
+[
+ {
+  "q": "Boşluğu doldur: I ___ up at seven every day.",
+  "c": "get",
+  "w": [
+   "gets",
+   "getting",
+   "to get"
+  ],
+  "d": "I get up at seven every day."
+ },
+ {
+  "q": "Boşluğu doldur: My sister ___ her hair before school.",
+  "c": "combs",
+  "w": [
+   "comb",
+   "combing",
+   "to comb"
+  ],
+  "d": "My sister combs her hair before school."
+ },
+ {
+  "q": "Boşluğu doldur: We ___ breakfast together.",
+  "c": "have",
+  "w": [
+   "has",
+   "having",
+   "to have"
+  ],
+  "d": "We have breakfast together."
+ },
+ {
+  "q": "Boşluğu doldur: Tom ___ his teeth twice a day.",
+  "c": "brushes",
+  "w": [
+   "brush",
+   "brushing",
+   "to brush"
+  ],
+  "d": "Tom brushes his teeth twice a day."
+ },
+ {
+  "q": "Boşluğu doldur: She ___ a red dress at parties.",
+  "c": "wears",
+  "w": [
+   "wear",
+   "wearing",
+   "to wear"
+  ],
+  "d": "She wears a red dress at parties."
+ },
+ {
+  "q": "Boşluğu doldur: My brother ___ his face with cold water.",
+  "c": "washes",
+  "w": [
+   "wash",
+   "washing",
+   "to wash"
+  ],
+  "d": "My brother washes his face with cold water."
+ },
+ {
+  "q": "Boşluğu doldur: They ___ to bed early on weekdays.",
+  "c": "go",
+  "w": [
+   "goes",
+   "going",
+   "to go"
+  ],
+  "d": "They go to bed early on weekdays."
+ },
+ {
+  "q": "Boşluğu doldur: He ___ his bed in the morning.",
+  "c": "makes",
+  "w": [
+   "make",
+   "making",
+   "to make"
+  ],
+  "d": "He makes his bed in the morning."
+ },
+ {
+  "q": "Boşluğu doldur: I ___ my own shoes.",
+  "c": "tie",
+  "w": [
+   "ties",
+   "tying",
+   "to tie"
+  ],
+  "d": "I tie my own shoes."
+ },
+ {
+  "q": "Boşluğu doldur: Ayla ___ long, curly hair.",
+  "c": "has",
+  "w": [
+   "have",
+   "having",
+   "to have"
+  ],
+  "d": "Ayla has long, curly hair."
+ },
+ {
+  "q": "Boşluğu doldur: My parents ___ brown eyes.",
+  "c": "have",
+  "w": [
+   "has",
+   "having",
+   "to have"
+  ],
+  "d": "My parents have brown eyes."
+ },
+ {
+  "q": "Boşluğu doldur: The baby ___ very small hands.",
+  "c": "has",
+  "w": [
+   "have",
+   "having",
+   "to have"
+  ],
+  "d": "The baby has very small hands."
+ },
+ {
+  "q": "Boşluğu doldur: ___ you take a shower at night?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "d": "Do you take a shower at night?"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your dad wear glasses?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "d": "Does your dad wear glasses?"
+ },
+ {
+  "q": "Boşluğu doldur: What time ___ you get up?",
+  "c": "do",
+  "w": [
+   "does",
+   "are",
+   "is"
+  ],
+  "d": "What time do you get up?"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ Ece usually wear?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "What does Ece usually wear?"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ like wearing hats.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "am not",
+   "isn’t"
+  ],
+  "d": "I don’t like wearing hats."
+ },
+ {
+  "q": "Boşluğu doldur: My cat ___ like water.",
+  "c": "doesn’t",
+  "w": [
+   "don’t",
+   "aren’t",
+   "am not"
+  ],
+  "d": "My cat doesn’t like water."
+ },
+ {
+  "q": "Boşluğu doldur: You’re ten, ___?",
+  "c": "aren’t you",
+  "w": [
+   "don’t you",
+   "isn’t it",
+   "are you not it"
+  ],
+  "d": "You’re ten, aren’t you?"
+ },
+ {
+  "q": "Boşluğu doldur: She’s tall, ___?",
+  "c": "isn’t she",
+  "w": [
+   "doesn’t she",
+   "aren’t you",
+   "is she not it"
+  ],
+  "d": "She’s tall, isn’t she?"
+ },
+ {
+  "q": "Boşluğu doldur: You like jeans, ___?",
+  "c": "don’t you",
+  "w": [
+   "aren’t you",
+   "doesn’t it",
+   "do not you it"
+  ],
+  "d": "You like jeans, don’t you?"
+ },
+ {
+  "q": "Boşluğu doldur: He wears a cap, ___?",
+  "c": "doesn’t he",
+  "w": [
+   "isn’t he",
+   "don’t you",
+   "does not it he"
+  ],
+  "d": "He wears a cap, doesn’t he?"
+ },
+ {
+  "q": "Boşluğu doldur: They are twins, ___?",
+  "c": "aren’t they",
+  "w": [
+   "don’t they",
+   "isn’t it",
+   "are they it"
+  ],
+  "d": "They are twins, aren’t they?"
+ },
+ {
+  "q": "Boşluğu doldur: Your hair is wavy, ___?",
+  "c": "isn’t it",
+  "w": [
+   "aren’t you",
+   "doesn’t it",
+   "is it not he"
+  ],
+  "d": "Your hair is wavy, isn’t it?"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ eat breakfast. I do it every single day.",
+  "c": "always",
+  "w": [
+   "never",
+   "sometimes",
+   "rarely"
+  ],
+  "d": "I always eat breakfast. I do it every single day."
+ },
+ {
+  "q": "Boşluğu doldur: He ___ wears shorts in winter because it is freezing.",
+  "c": "never",
+  "w": [
+   "always",
+   "usually",
+   "often"
+  ],
+  "d": "He never wears shorts in winter because it is freezing."
+ },
+ {
+  "q": "Boşluğu doldur: ___ are your shoes? They are under the bed.",
+  "c": "Where",
+  "w": [
+   "Who",
+   "When",
+   "How old"
+  ],
+  "d": "Where are your shoes? They are under the bed."
+ },
+ {
+  "q": "Boşluğu doldur: ___ colour is your sweater? It’s navy blue.",
+  "c": "What",
+  "w": [
+   "Who",
+   "When",
+   "Where"
+  ],
+  "d": "What colour is your sweater? It’s navy blue."
+ },
+ {
+  "q": "Boşluğu doldur: ___ is that girl with the ponytail? She’s Mina.",
+  "c": "Who",
+  "w": [
+   "What time",
+   "Where",
+   "How much"
+  ],
+  "d": "Who is that girl with the ponytail? She’s Mina."
+ },
+ {
+  "q": "Boşluğu doldur: ___ hair is longer, yours or mine?",
+  "c": "Whose",
+  "w": [
+   "Who",
+   "When",
+   "How"
+  ],
+  "d": "Whose hair is longer, yours or mine?"
+ },
+ {
+  "q": "Boşluğu doldur: These jeans ___ too big for me.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "These jeans are too big for me."
+ },
+ {
+  "q": "Boşluğu doldur: This skirt ___ very pretty.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "This skirt is very pretty."
+ },
+ {
+  "q": "Boşluğu doldur: My trousers ___ dirty.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "My trousers are dirty."
+ },
+ {
+  "q": "Boşluğu doldur: It is cold. ___ your coat on.",
+  "c": "Put",
+  "w": [
+   "Puts",
+   "Putting",
+   "Puted"
+  ],
+  "d": "It is cold. Put your coat on."
+ },
+ {
+  "q": "Boşluğu doldur: Wash your hands ___ you eat.",
+  "c": "before",
+  "w": [
+   "under",
+   "between",
+   "next"
+  ],
+  "d": "Wash your hands before you eat."
+ },
+ {
+  "q": "Boşluğu doldur: I brush my teeth ___ I go to bed.",
+  "c": "before",
+  "w": [
+   "under",
+   "behind",
+   "among"
+  ],
+  "d": "I brush my teeth before I go to bed."
+ },
+ {
+  "q": "Boşluğu doldur: She has got ___ oval face.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "She has got an oval face."
+ },
+ {
+  "q": "Boşluğu doldur: He has got ___ small nose.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "He has got a small nose."
+ },
+ {
+  "q": "Boşluğu doldur: We have two ___.",
+  "c": "feet",
+  "w": [
+   "foot",
+   "foots",
+   "feets"
+  ],
+  "d": "We have two feet."
+ },
+ {
+  "q": "Boşluğu doldur: A child has twenty milk ___.",
+  "c": "teeth",
+  "w": [
+   "tooth",
+   "tooths",
+   "teeths"
+  ],
+  "d": "A child has twenty milk teeth."
+ },
+ {
+  "q": "Boşluğu doldur: We wear gloves on our ___.",
+  "c": "hands",
+  "w": [
+   "knees",
+   "ears",
+   "shoulders"
+  ],
+  "d": "We wear gloves on our hands."
+ },
+ {
+  "q": "Boşluğu doldur: We wear a scarf around our ___.",
+  "c": "neck",
+  "w": [
+   "knee",
+   "thumb",
+   "toe"
+  ],
+  "d": "We wear a scarf around our neck."
+ },
+ {
+  "q": "Boşluğu doldur: We wear socks on our ___.",
+  "c": "feet",
+  "w": [
+   "hands",
+   "ears",
+   "elbows"
+  ],
+  "d": "We wear socks on our feet."
+ },
+ {
+  "q": "Boşluğu doldur: You smell flowers with your ___.",
+  "c": "nose",
+  "w": [
+   "ear",
+   "elbow",
+   "knee"
+  ],
+  "d": "You smell flowers with your nose."
+ },
+ {
+  "q": "Boşluğu doldur: You hear music with your ___.",
+  "c": "ears",
+  "w": [
+   "eyes",
+   "knees",
+   "lips"
+  ],
+  "d": "You hear music with your ears."
+ },
+ {
+  "q": "Boşluğu doldur: You taste food with your ___.",
+  "c": "tongue",
+  "w": [
+   "elbow",
+   "eyebrow",
+   "shoulder"
+  ],
+  "d": "You taste food with your tongue."
+ },
+ {
+  "q": "Boşluğu doldur: We see with our ___.",
+  "c": "eyes",
+  "w": [
+   "ears",
+   "toes",
+   "knees"
+  ],
+  "d": "We see with our eyes."
+ },
+ {
+  "q": "Boşluğu doldur: My arm bends at the ___.",
+  "c": "elbow",
+  "w": [
+   "knee",
+   "chin",
+   "neck"
+  ],
+  "d": "My arm bends at the elbow."
+ },
+ {
+  "q": "Boşluğu doldur: My leg bends at the ___.",
+  "c": "knee",
+  "w": [
+   "elbow",
+   "wrist",
+   "chin"
+  ],
+  "d": "My leg bends at the knee."
+ },
+ {
+  "q": "Boşluğu doldur: You wear ___ when you sleep.",
+  "c": "pyjamas",
+  "w": [
+   "a raincoat",
+   "boots",
+   "a tie"
+  ],
+  "d": "You wear pyjamas when you sleep."
+ },
+ {
+  "q": "Boşluğu doldur: You wear ___ when you swim.",
+  "c": "a swimsuit",
+  "w": [
+   "a coat",
+   "boots",
+   "a scarf"
+  ],
+  "d": "You wear a swimsuit when you swim."
+ },
+ {
+  "q": "Boşluğu doldur: You wear ___ when it rains.",
+  "c": "a raincoat",
+  "w": [
+   "sandals",
+   "pyjamas",
+   "shorts"
+  ],
+  "d": "You wear a raincoat when it rains."
+ },
+ {
+  "q": "Boşluğu doldur: She ___ her teeth after lunch.",
+  "c": "brushes",
+  "w": [
+   "brush",
+   "brushing",
+   "to brush"
+  ],
+  "d": "She brushes her teeth after lunch.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ my pyjamas at nine.",
+  "c": "put on",
+  "w": [
+   "puts on",
+   "putting on",
+   "to put on"
+  ],
+  "d": "I put on my pyjamas at nine.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Dad ___ early and makes tea.",
+  "c": "wakes",
+  "w": [
+   "wake",
+   "waking",
+   "to wake"
+  ],
+  "d": "Dad wakes early and makes tea.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The children ___ their coats on the hooks.",
+  "c": "hang",
+  "w": [
+   "hangs",
+   "hanging",
+   "to hang"
+  ],
+  "d": "The children hang their coats on the hooks.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My aunt ___ lovely scarves.",
+  "c": "knits",
+  "w": [
+   "knit",
+   "knitting",
+   "to knit"
+  ],
+  "d": "My aunt knits lovely scarves.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ our shoes at the door.",
+  "c": "take off",
+  "w": [
+   "takes off",
+   "taking off",
+   "to take off"
+  ],
+  "d": "We take off our shoes at the door.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Kaya ___ the dog before dinner.",
+  "c": "walks",
+  "w": [
+   "walk",
+   "walking",
+   "to walk"
+  ],
+  "d": "Kaya walks the dog before dinner.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ very smart today.",
+  "c": "look",
+  "w": [
+   "looks",
+   "looking",
+   "to look"
+  ],
+  "d": "You look very smart today.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Emma ___ her room on Saturdays.",
+  "c": "tidies",
+  "w": [
+   "tidy",
+   "tidying",
+   "to tidy"
+  ],
+  "d": "Emma tidies her room on Saturdays.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The baby ___ all afternoon.",
+  "c": "sleeps",
+  "w": [
+   "sleep",
+   "sleeping",
+   "to sleep"
+  ],
+  "d": "The baby sleeps all afternoon.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandma ___ glasses to sew.",
+  "c": "needs",
+  "w": [
+   "need",
+   "needing",
+   "to need"
+  ],
+  "d": "Grandma needs glasses to sew.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The boys ___ football after school.",
+  "c": "play",
+  "w": [
+   "plays",
+   "playing",
+   "to play"
+  ],
+  "d": "The boys play football after school.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Mum ___ my hair in the mornings.",
+  "c": "plaits",
+  "w": [
+   "plait",
+   "plaiting",
+   "to plait"
+  ],
+  "d": "Mum plaits my hair in the mornings.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: He ___ his jacket before going out.",
+  "c": "zips",
+  "w": [
+   "zip",
+   "zipping",
+   "to zip"
+  ],
+  "d": "He zips his jacket before going out.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ milk before bed.",
+  "c": "drink",
+  "w": [
+   "drinks",
+   "drinking",
+   "to drink"
+  ],
+  "d": "I drink milk before bed.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Defne ___ a bath on Sundays.",
+  "c": "takes",
+  "w": [
+   "take",
+   "taking",
+   "to take"
+  ],
+  "d": "Defne takes a bath on Sundays.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle ___ every morning.",
+  "c": "jogs",
+  "w": [
+   "jog",
+   "jogging",
+   "to jog"
+  ],
+  "d": "My uncle jogs every morning.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The twins ___ the same size.",
+  "c": "wear",
+  "w": [
+   "wears",
+   "wearing",
+   "to wear"
+  ],
+  "d": "The twins wear the same size.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Our cat ___ on my slippers.",
+  "c": "sits",
+  "w": [
+   "sit",
+   "sitting",
+   "to sit"
+  ],
+  "d": "Our cat sits on my slippers.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Ali ___ to music while dressing.",
+  "c": "listens",
+  "w": [
+   "listen",
+   "listening",
+   "to listen"
+  ],
+  "d": "Ali listens to music while dressing.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you make your own bed?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "d": "Do you make your own bed?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your sister like dresses?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "d": "Does your sister like dresses?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ they get up late on Sundays?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "d": "Do they get up late on Sundays?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ Kerem need a new belt?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "d": "Does Kerem need a new belt?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: How often ___ you wash your hair?",
+  "c": "do",
+  "w": [
+   "does",
+   "are",
+   "is"
+  ],
+  "d": "How often do you wash your hair?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: When ___ your mother leave home?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "When does your mother leave home?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ he always wear black?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "Why does he always wear black?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ you keep your gloves?",
+  "c": "do",
+  "w": [
+   "does",
+   "are",
+   "is"
+  ],
+  "d": "Where do you keep your gloves?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ wear sandals in winter.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "am not",
+   "isn’t"
+  ],
+  "d": "I don’t wear sandals in winter.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ have short hair.",
+  "c": "doesn’t",
+  "w": [
+   "don’t",
+   "isn’t",
+   "aren’t"
+  ],
+  "d": "She doesn’t have short hair.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ skip breakfast.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "aren’t",
+   "not"
+  ],
+  "d": "We don’t skip breakfast.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My brother ___ enjoy shopping.",
+  "c": "doesn’t",
+  "w": [
+   "don’t",
+   "isn’t",
+   "not"
+  ],
+  "d": "My brother doesn’t enjoy shopping.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: You’re hungry, ___?",
+  "c": "aren’t you",
+  "w": [
+   "don’t you",
+   "isn’t it",
+   "aren’t it"
+  ],
+  "d": "You’re hungry, aren’t you?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: He’s your cousin, ___?",
+  "c": "isn’t he",
+  "w": [
+   "doesn’t he",
+   "aren’t you",
+   "isn’t she"
+  ],
+  "d": "He’s your cousin, isn’t he?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She sleeps early, ___?",
+  "c": "doesn’t she",
+  "w": [
+   "isn’t she",
+   "don’t she",
+   "aren’t she"
+  ],
+  "d": "She sleeps early, doesn’t she?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: They have blue eyes, ___?",
+  "c": "don’t they",
+  "w": [
+   "aren’t they",
+   "doesn’t they",
+   "haven’t it"
+  ],
+  "d": "They have blue eyes, don’t they?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The coat is warm, ___?",
+  "c": "isn’t it",
+  "w": [
+   "doesn’t it",
+   "aren’t they",
+   "isn’t he"
+  ],
+  "d": "The coat is warm, isn’t it?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We look alike, ___?",
+  "c": "don’t we",
+  "w": [
+   "aren’t we",
+   "doesn’t it",
+   "isn’t we"
+  ],
+  "d": "We look alike, don’t we?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Lina walks to school, ___?",
+  "c": "doesn’t she",
+  "w": [
+   "isn’t she",
+   "don’t they",
+   "doesn’t he"
+  ],
+  "d": "Lina walks to school, doesn’t she?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Those are your boots, ___?",
+  "c": "aren’t they",
+  "w": [
+   "isn’t it",
+   "don’t they",
+   "aren’t those"
+  ],
+  "d": "Those are your boots, aren’t they?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: You can swim, ___?",
+  "c": "can’t you",
+  "w": [
+   "don’t you",
+   "aren’t you",
+   "can’t it"
+  ],
+  "d": "You can swim, can’t you?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Efe can’t tie laces, ___?",
+  "c": "can he",
+  "w": [
+   "can’t he",
+   "does he",
+   "is he"
+  ],
+  "d": "Efe can’t tie laces, can he?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: She isn’t very tall, ___?",
+  "c": "is she",
+  "w": [
+   "isn’t she",
+   "does she",
+   "are you"
+  ],
+  "d": "She isn’t very tall, is she?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You don’t like hats, ___?",
+  "c": "do you",
+  "w": [
+   "don’t you",
+   "are you",
+   "does it"
+  ],
+  "d": "You don’t like hats, do you?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Omar has a sister, ___?",
+  "c": "doesn’t he",
+  "w": [
+   "isn’t he",
+   "don’t he",
+   "hasn’t it"
+  ],
+  "d": "Omar has a sister, doesn’t he?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: This is your scarf, ___?",
+  "c": "isn’t it",
+  "w": [
+   "aren’t this",
+   "doesn’t it",
+   "is this not he"
+  ],
+  "d": "This is your scarf, isn’t it?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ hair is curly? Mina’s.",
+  "c": "Whose",
+  "w": [
+   "Who",
+   "Which one is",
+   "How"
+  ],
+  "d": "Whose hair is curly? Mina’s.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ tall is your father?",
+  "c": "How",
+  "w": [
+   "What",
+   "Who",
+   "Which"
+  ],
+  "d": "How tall is your father?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ does she look like? She is slim and tall.",
+  "c": "What",
+  "w": [
+   "How many",
+   "Who",
+   "Whose"
+  ],
+  "d": "What does she look like? She is slim and tall.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is your grandfather? He is seventy.",
+  "c": "How old",
+  "w": [
+   "How many",
+   "How often",
+   "How much"
+  ],
+  "d": "How old is your grandfather? He is seventy.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ socks do you want, red or blue?",
+  "c": "Which",
+  "w": [
+   "Who",
+   "Where",
+   "How"
+  ],
+  "d": "Which socks do you want, red or blue?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ pairs of shoes have you got?",
+  "c": "How many",
+  "w": [
+   "How much",
+   "How old",
+   "How long"
+  ],
+  "d": "How many pairs of shoes have you got?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ helps you get dressed? Nobody.",
+  "c": "Who",
+  "w": [
+   "Whose",
+   "When",
+   "Where"
+  ],
+  "d": "Who helps you get dressed? Nobody.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do you go to bed? At half past nine.",
+  "c": "When",
+  "w": [
+   "Where",
+   "Who",
+   "Why"
+  ],
+  "d": "When do you go to bed? At half past nine.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ are you wearing gloves? Because it is cold.",
+  "c": "Why",
+  "w": [
+   "Who",
+   "Whose",
+   "How many"
+  ],
+  "d": "Why are you wearing gloves? Because it is cold.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: His eyes ___ hazel.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "His eyes are hazel.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Her nose ___ small.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Her nose is small.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ ten years old.",
+  "c": "am",
+  "w": [
+   "is",
+   "are",
+   "be"
+  ],
+  "d": "I am ten years old.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My cousins ___ very tall.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "My cousins are very tall.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Her hair ___ long and straight.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Her hair is long and straight.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your gloves new?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Do",
+   "Am"
+  ],
+  "d": "Are your gloves new?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your shirt clean?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Do",
+   "Am"
+  ],
+  "d": "Is your shirt clean?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I too late for breakfast?",
+  "c": "Am",
+  "w": [
+   "Is",
+   "Are",
+   "Do"
+  ],
+  "d": "Am I too late for breakfast?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Yes, I ___. I get up at seven.",
+  "c": "do",
+  "w": [
+   "am",
+   "is",
+   "does"
+  ],
+  "d": "Yes, I do. I get up at seven.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: No, he ___. He never wears ties.",
+  "c": "doesn’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "aren’t"
+  ],
+  "d": "No, he doesn’t. He never wears ties.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Yes, they ___. They are twins.",
+  "c": "are",
+  "w": [
+   "do",
+   "is",
+   "does"
+  ],
+  "d": "Yes, they are. They are twins.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I have got two ___.",
+  "c": "arms",
+  "w": [
+   "arm",
+   "armes",
+   "an arm"
+  ],
+  "d": "I have got two arms.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Wash your ___ before you eat.",
+  "c": "hands",
+  "w": [
+   "hand’s",
+   "handes",
+   "a hands"
+  ],
+  "d": "Wash your hands before you eat.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We brush our ___ twice a day.",
+  "c": "teeth",
+  "w": [
+   "tooths",
+   "teeths",
+   "toothes"
+  ],
+  "d": "We brush our teeth twice a day.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: She has tiny ___.",
+  "c": "feet",
+  "w": [
+   "foots",
+   "feets",
+   "footes"
+  ],
+  "d": "She has tiny feet.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Put on your ___; it is snowing.",
+  "c": "boots",
+  "w": [
+   "sandals",
+   "swimsuit",
+   "shorts"
+  ],
+  "d": "Put on your boots; it is snowing.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The sun is bright. Wear a ___.",
+  "c": "hat",
+  "w": [
+   "glove",
+   "boot",
+   "pyjama"
+  ],
+  "d": "The sun is bright. Wear a hat.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: You tie a ___ around your neck.",
+  "c": "scarf",
+  "w": [
+   "belt",
+   "sock",
+   "glove"
+  ],
+  "d": "You tie a scarf around your neck.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We wear a ___ around the waist.",
+  "c": "belt",
+  "w": [
+   "cap",
+   "scarf",
+   "mitten"
+  ],
+  "d": "We wear a belt around the waist.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: A shirt has small ___ on the front.",
+  "c": "buttons",
+  "w": [
+   "sleeves",
+   "socks",
+   "laces"
+  ],
+  "d": "A shirt has small buttons on the front.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Trainers often have ___.",
+  "c": "laces",
+  "w": [
+   "collars",
+   "sleeves",
+   "fringes"
+  ],
+  "d": "Trainers often have laces.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: You keep coins in your ___.",
+  "c": "pocket",
+  "w": [
+   "collar",
+   "sleeve",
+   "button"
+  ],
+  "d": "You keep coins in your pocket.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We use a ___ to dry our bodies.",
+  "c": "towel",
+  "w": [
+   "comb",
+   "toothbrush",
+   "pillow"
+  ],
+  "d": "We use a towel to dry our bodies.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We use a ___ to tidy our hair.",
+  "c": "comb",
+  "w": [
+   "towel",
+   "soap",
+   "spoon"
+  ],
+  "d": "We use a comb to tidy our hair.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: You see your face in a ___.",
+  "c": "mirror",
+  "w": [
+   "towel",
+   "drawer",
+   "pillow"
+  ],
+  "d": "You see your face in a mirror.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We sleep with our head on a ___.",
+  "c": "pillow",
+  "w": [
+   "towel",
+   "plate",
+   "chair"
+  ],
+  "d": "We sleep with our head on a pillow.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I hang my clothes in the ___.",
+  "c": "wardrobe",
+  "w": [
+   "fridge",
+   "sink",
+   "oven"
+  ],
+  "d": "I hang my clothes in the wardrobe.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The alarm ___ rings at seven.",
+  "c": "clock",
+  "w": [
+   "mirror",
+   "brush",
+   "towel"
+  ],
+  "d": "The alarm clock rings at seven.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: We put ___ on the toothbrush.",
+  "c": "toothpaste",
+  "w": [
+   "soap",
+   "shampoo",
+   "jam"
+  ],
+  "d": "We put toothpaste on the toothbrush.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I wash my hair with ___.",
+  "c": "shampoo",
+  "w": [
+   "toothpaste",
+   "butter",
+   "glue"
+  ],
+  "d": "I wash my hair with shampoo.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: She has got ___ umbrella.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "She has got an umbrella.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: He is wearing ___ old jacket.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "He is wearing an old jacket.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I need ___ new pair of jeans.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "I need a new pair of jeans.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: My sister has ___ elegant dress.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "My sister has an elegant dress.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: ___ coat is this? It’s mine.",
+  "c": "Whose",
+  "w": [
+   "Who",
+   "When",
+   "Where"
+  ],
+  "d": "Whose coat is this? It’s mine.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: This is my brother. ___ hair is red.",
+  "c": "His",
+  "w": [
+   "He",
+   "Him",
+   "He’s"
+  ],
+  "d": "This is my brother. His hair is red.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I love Grandma. I often visit ___.",
+  "c": "her",
+  "w": [
+   "she",
+   "hers’",
+   "his"
+  ],
+  "d": "I love Grandma. I often visit her.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: These are our hats. They are ___.",
+  "c": "ours",
+  "w": [
+   "our",
+   "we",
+   "us"
+  ],
+  "d": "These are our hats. They are ours.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: That is their towel. It is ___.",
+  "c": "theirs",
+  "w": [
+   "their",
+   "they",
+   "them"
+  ],
+  "d": "That is their towel. It is theirs.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Can you help ___ find my shoe?",
+  "c": "me",
+  "w": [
+   "I",
+   "my",
+   "mine"
+  ],
+  "d": "Can you help me find my shoe?",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The girl washes ___ face.",
+  "c": "her",
+  "w": [
+   "she",
+   "hers’",
+   "him"
+  ],
+  "d": "The girl washes her face.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: We comb ___ hair.",
+  "c": "our",
+  "w": [
+   "us",
+   "we",
+   "ours"
+  ],
+  "d": "We comb our hair.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: You should change ___ socks.",
+  "c": "your",
+  "w": [
+   "you",
+   "yours",
+   "you’re"
+  ],
+  "d": "You should change your socks.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The dog licks ___ paw.",
+  "c": "its",
+  "w": [
+   "it",
+   "it’s",
+   "their’s"
+  ],
+  "d": "The dog licks its paw.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Ali’s cap is bigger ___ mine.",
+  "c": "than",
+  "w": [
+   "then",
+   "that",
+   "as of"
+  ],
+  "d": "Ali’s cap is bigger than mine.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: She is the ___ girl in her family.",
+  "c": "tallest",
+  "w": [
+   "taller",
+   "tall than",
+   "more tall"
+  ],
+  "d": "She is the tallest girl in her family.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: My hair is ___ than yours.",
+  "c": "longer",
+  "w": [
+   "long",
+   "longest",
+   "more long"
+  ],
+  "d": "My hair is longer than yours.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: This sweater is ___ than that one.",
+  "c": "warmer",
+  "w": [
+   "warm",
+   "warmest",
+   "more warm"
+  ],
+  "d": "This sweater is warmer than that one.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: I get dressed ___ I wake up.",
+  "c": "after",
+  "w": [
+   "under",
+   "between",
+   "behind"
+  ],
+  "d": "I get dressed after I wake up.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: We have dinner ___ seven o’clock.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "We have dinner at seven o’clock.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: I take a shower ___ the evening.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "I take a shower in the evening.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: She wears a skirt ___ Fridays.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "She wears a skirt on Fridays.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your coat, it is warm inside.",
+  "c": "Take off",
+  "w": [
+   "Takes off",
+   "Taking off",
+   "To taking"
+  ],
+  "d": "Take off your coat, it is warm inside.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: ___ forget your gloves.",
+  "c": "Don’t",
+  "w": [
+   "Doesn’t",
+   "Isn’t",
+   "Aren’t"
+  ],
+  "d": "Don’t forget your gloves.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Please ___ quiet; the baby is asleep.",
+  "c": "be",
+  "w": [
+   "is",
+   "are",
+   "being"
+  ],
+  "d": "Please be quiet; the baby is asleep.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Let’s ___ the table together.",
+  "c": "set",
+  "w": [
+   "sets",
+   "setting",
+   "to set"
+  ],
+  "d": "Let’s set the table together.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: You must ___ your hands.",
+  "c": "wash",
+  "w": [
+   "washes",
+   "washing",
+   "to wash"
+  ],
+  "d": "You must wash your hands.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: I like ___ my own clothes.",
+  "c": "choosing",
+  "w": [
+   "choose",
+   "chooses",
+   "chose"
+  ],
+  "d": "I like choosing my own clothes.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: He hates ___ up early.",
+  "c": "getting",
+  "w": [
+   "get",
+   "gets",
+   "got"
+  ],
+  "d": "He hates getting up early.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: She loves ___ long walks.",
+  "c": "taking",
+  "w": [
+   "take",
+   "takes",
+   "took"
+  ],
+  "d": "She loves taking long walks.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Lina ___ a yellow raincoat.",
+  "c": "has got",
+  "w": [
+   "have got",
+   "having got",
+   "to got"
+  ],
+  "d": "Lina has got a yellow raincoat.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: They ___ got the same nose.",
+  "c": "have",
+  "w": [
+   "has",
+   "is",
+   "are"
+  ],
+  "d": "They have got the same nose.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ he got a beard?",
+  "c": "Has",
+  "w": [
+   "Have",
+   "Is",
+   "Does"
+  ],
+  "d": "Has he got a beard?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you got a hairbrush?",
+  "c": "Have",
+  "w": [
+   "Has",
+   "Are",
+   "Is"
+  ],
+  "d": "Have you got a hairbrush?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I haven’t ___ a watch.",
+  "c": "got",
+  "w": [
+   "get",
+   "getting",
+   "gets"
+  ],
+  "d": "I haven’t got a watch.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My friend and I ___ walk to school.",
+  "c": "usually",
+  "w": [
+   "usual",
+   "use",
+   "usualy"
+  ],
+  "d": "My friend and I usually walk to school.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: He is ___ late; he is on time every day.",
+  "c": "never",
+  "w": [
+   "always",
+   "often",
+   "usually"
+  ],
+  "d": "He is never late; he is on time every day.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ forget my lunch, maybe once a year.",
+  "c": "rarely",
+  "w": [
+   "always",
+   "usually",
+   "every day"
+  ],
+  "d": "I rarely forget my lunch, maybe once a year.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: She brushes her teeth ___ a day.",
+  "c": "twice",
+  "w": [
+   "two",
+   "second",
+   "twos"
+  ],
+  "d": "She brushes her teeth twice a day.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We have PE three ___ a week.",
+  "c": "times",
+  "w": [
+   "time",
+   "timely",
+   "timed"
+  ],
+  "d": "We have PE three times a week.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Get ___! It’s seven o’clock.",
+  "c": "up",
+  "w": [
+   "on",
+   "in",
+   "off"
+  ],
+  "d": "Get up! It’s seven o’clock.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Put ___ your gloves; it’s cold.",
+  "c": "on",
+  "w": [
+   "up",
+   "of",
+   "at"
+  ],
+  "d": "Put on your gloves; it’s cold.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Take ___ your wet socks.",
+  "c": "off",
+  "w": [
+   "of",
+   "up",
+   "at"
+  ],
+  "d": "Take off your wet socks.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Turn ___ the tap after washing.",
+  "c": "off",
+  "w": [
+   "of",
+   "out",
+   "at"
+  ],
+  "d": "Turn off the tap after washing.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Look ___ yourself in the mirror.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "Look at yourself in the mirror.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My shirt goes well ___ these jeans.",
+  "c": "with",
+  "w": [
+   "at",
+   "on",
+   "of"
+  ],
+  "d": "My shirt goes well with these jeans.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Are you good ___ tying knots?",
+  "c": "at",
+  "w": [
+   "on",
+   "with",
+   "of"
+  ],
+  "d": "Are you good at tying knots?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Wait ___ me while I find my shoes.",
+  "c": "for",
+  "w": [
+   "at",
+   "to",
+   "of"
+  ],
+  "d": "Wait for me while I find my shoes.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: She is dressed ___ white.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "She is dressed in white.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: What time do you go ___ bed?",
+  "c": "to",
+  "w": [
+   "at",
+   "in",
+   "on"
+  ],
+  "d": "What time do you go to bed?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ many teeth has the baby got?",
+  "c": "How",
+  "w": [
+   "What",
+   "Who",
+   "Which"
+  ],
+  "d": "How many teeth has the baby got?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is the matter? My foot hurts.",
+  "c": "What",
+  "w": [
+   "Who",
+   "Where",
+   "When"
+  ],
+  "d": "What is the matter? My foot hurts.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do you feel today? Fine.",
+  "c": "How",
+  "w": [
+   "What",
+   "Who",
+   "Which"
+  ],
+  "d": "How do you feel today? Fine.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ shoes are these by the door?",
+  "c": "Whose",
+  "w": [
+   "Who",
+   "Where",
+   "When"
+  ],
+  "d": "Whose shoes are these by the door?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I’m tired, ___ I go to bed early.",
+  "c": "so",
+  "w": [
+   "because",
+   "but",
+   "or"
+  ],
+  "d": "I’m tired, so I go to bed early.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I wear a hat ___ it is sunny.",
+  "c": "because",
+  "w": [
+   "so",
+   "but",
+   "or"
+  ],
+  "d": "I wear a hat because it is sunny.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She likes skirts, ___ she never wears them to PE.",
+  "c": "but",
+  "w": [
+   "so",
+   "because",
+   "or"
+  ],
+  "d": "She likes skirts, but she never wears them to PE.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Would you like the red one ___ the blue one?",
+  "c": "or",
+  "w": [
+   "so",
+   "because",
+   "but"
+  ],
+  "d": "Would you like the red one or the blue one?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: He washes ___ before dinner. (himself)",
+  "c": "himself",
+  "w": [
+   "hisself",
+   "him self",
+   "he self"
+  ],
+  "d": "He washes himself before dinner. (himself)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I can get dressed by ___.",
+  "c": "myself",
+  "w": [
+   "meself",
+   "my self",
+   "I self"
+  ],
+  "d": "I can get dressed by myself.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: They look at ___ in the window.",
+  "c": "themselves",
+  "w": [
+   "theirselves",
+   "themself",
+   "they self"
+  ],
+  "d": "They look at themselves in the window.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a toothbrush in the cup.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is a toothbrush in the cup.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ three towels on the rail.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are three towels on the rail.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Is there any soap? Yes, there ___.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "does"
+  ],
+  "d": "Is there any soap? Yes, there is.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: These ___ my favourite trousers.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "These are my favourite trousers.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: That ___ a nice haircut.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "That is a nice haircut.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My hair is getting ___.",
+  "c": "longer",
+  "w": [
+   "long",
+   "longest",
+   "more long"
+  ],
+  "d": "My hair is getting longer.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Your room is ___ than mine.",
+  "c": "tidier",
+  "w": [
+   "tidy",
+   "tidiest",
+   "more tidy"
+  ],
+  "d": "Your room is tidier than mine.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: This is the ___ coat in the shop.",
+  "c": "cheapest",
+  "w": [
+   "cheaper",
+   "cheap",
+   "more cheap"
+  ],
+  "d": "This is the cheapest coat in the shop.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Ali is as tall ___ his father.",
+  "c": "as",
+  "w": [
+   "than",
+   "then",
+   "like as"
+  ],
+  "d": "Ali is as tall as his father.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: He is too small ___ wear that jacket.",
+  "c": "to",
+  "w": [
+   "for",
+   "of",
+   "at"
+  ],
+  "d": "He is too small to wear that jacket.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The water is hot ___ for a bath.",
+  "c": "enough",
+  "w": [
+   "too",
+   "very",
+   "much"
+  ],
+  "d": "The water is hot enough for a bath.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: These boots are ___ big for me.",
+  "c": "too",
+  "w": [
+   "enough",
+   "many",
+   "much"
+  ],
+  "d": "These boots are too big for me.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ water do you drink?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "far"
+  ],
+  "d": "How much water do you drink?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ scarves does she own?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many scarves does she own?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: There isn’t ___ toothpaste left.",
+  "c": "much",
+  "w": [
+   "many",
+   "a",
+   "an"
+  ],
+  "d": "There isn’t much toothpaste left.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: I need ___ clean socks.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "much"
+  ],
+  "d": "I need some clean socks.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Have you got ___ sisters?",
+  "c": "any",
+  "w": [
+   "a",
+   "an",
+   "much"
+  ],
+  "d": "Have you got any sisters?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Each child ___ a locker.",
+  "c": "has",
+  "w": [
+   "have",
+   "having",
+   "are"
+  ],
+  "d": "Each child has a locker.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Nobody ___ my secret hiding place.",
+  "c": "knows",
+  "w": [
+   "know",
+   "knowing",
+   "to know"
+  ],
+  "d": "Nobody knows my secret hiding place.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Everybody ___ clean hands before lunch.",
+  "c": "needs",
+  "w": [
+   "need",
+   "needing",
+   "to need"
+  ],
+  "d": "Everybody needs clean hands before lunch.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: One of my friends ___ braces.",
+  "c": "wears",
+  "w": [
+   "wear",
+   "wearing",
+   "to wear"
+  ],
+  "d": "One of my friends wears braces.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My family ___ early on Sundays. (it)",
+  "c": "eats",
+  "w": [
+   "eat",
+   "eating",
+   "to eat"
+  ],
+  "d": "My family eats early on Sundays. (it)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ your parents work?",
+  "c": "do",
+  "w": [
+   "does",
+   "is",
+   "are"
+  ],
+  "d": "Where do your parents work?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ your sister get to school?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "How does your sister get to school?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ they eat in the morning?",
+  "c": "do",
+  "w": [
+   "does",
+   "is",
+   "are"
+  ],
+  "d": "What do they eat in the morning?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ Zeynep enjoy getting up early?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Are"
+  ],
+  "d": "Does Zeynep enjoy getting up early?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your friends live near you?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Is",
+   "Are"
+  ],
+  "d": "Do your friends live near you?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: My mum doesn’t ___ coffee at night.",
+  "c": "drink",
+  "w": [
+   "drinks",
+   "drinking",
+   "to drink"
+  ],
+  "d": "My mum doesn’t drink coffee at night.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: I don’t ___ a tie at weekends.",
+  "c": "wear",
+  "w": [
+   "wears",
+   "wearing",
+   "to wear"
+  ],
+  "d": "I don’t wear a tie at weekends.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: She can ___ her own hair.",
+  "c": "plait",
+  "w": [
+   "plaits",
+   "plaiting",
+   "to plait"
+  ],
+  "d": "She can plait her own hair.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We must ___ warm in winter.",
+  "c": "dress",
+  "w": [
+   "dresses",
+   "dressing",
+   "to dress"
+  ],
+  "d": "We must dress warm in winter.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: You should ___ more fruit.",
+  "c": "eat",
+  "w": [
+   "eats",
+   "eating",
+   "to eat"
+  ],
+  "d": "You should eat more fruit.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t ___ your new shoes in the mud.",
+  "c": "wear",
+  "w": [
+   "wears",
+   "wearing",
+   "to wear"
+  ],
+  "d": "Don’t wear your new shoes in the mud.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Ege’s eyes are the ___ colour as mine.",
+  "c": "same",
+  "w": [
+   "like",
+   "equal",
+   "as"
+  ],
+  "d": "Ege’s eyes are the same colour as mine.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: She has got her mother’s ___.",
+  "c": "smile",
+  "w": [
+   "smiles to",
+   "smiling a",
+   "to smile"
+  ],
+  "d": "She has got her mother’s smile.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The children ___ coats are red are twins.",
+  "c": "whose",
+  "w": [
+   "who",
+   "which",
+   "what"
+  ],
+  "d": "The children whose coats are red are twins.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I know a girl ___ has green eyes.",
+  "c": "who",
+  "w": [
+   "which",
+   "whose",
+   "where"
+  ],
+  "d": "I know a girl who has green eyes.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: This is the room ___ I get dressed.",
+  "c": "where",
+  "w": [
+   "who",
+   "which one",
+   "whose"
+  ],
+  "d": "This is the room where I get dressed.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Before ___ to bed, I read a page.",
+  "c": "going",
+  "w": [
+   "go",
+   "goes",
+   "went"
+  ],
+  "d": "Before going to bed, I read a page.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: After ___ my face, I comb my hair.",
+  "c": "washing",
+  "w": [
+   "wash",
+   "washes",
+   "washed"
+  ],
+  "d": "After washing my face, I comb my hair.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Is this your glove ___ mine?",
+  "c": "or",
+  "w": [
+   "so",
+   "because",
+   "than"
+  ],
+  "d": "Is this your glove or mine?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: He is wearing a shirt ___ short sleeves.",
+  "c": "with",
+  "w": [
+   "at",
+   "of",
+   "for"
+  ],
+  "d": "He is wearing a shirt with short sleeves.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The girl ___ the ponytail is my cousin.",
+  "c": "with",
+  "w": [
+   "at",
+   "of",
+   "from"
+  ],
+  "d": "The girl with the ponytail is my cousin.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My hands are cold, so I ___ my gloves on.",
+  "c": "put",
+  "w": [
+   "puts",
+   "putting",
+   "to put"
+  ],
+  "d": "My hands are cold, so I put my gloves on.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ a ribbon in her hair today.",
+  "c": "has got",
+  "w": [
+   "have got",
+   "have",
+   "having"
+  ],
+  "d": "She has got a ribbon in her hair today.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I can’t find ___ other sock.",
+  "c": "the",
+  "w": [
+   "a",
+   "an",
+   "some"
+  ],
+  "d": "I can’t find the other sock.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ orange towel on the chair.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "There is an orange towel on the chair.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Do you want ___ help with your laces?",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "Do you want some help with your laces?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: His shoes are new, but ___ are old.",
+  "c": "mine",
+  "w": [
+   "my",
+   "me",
+   "I"
+  ],
+  "d": "His shoes are new, but mine are old.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ this comb belong to?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "Who does this comb belong to?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ times do you wash your hands?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many times do you wash your hands?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ our teeth before we sleep.",
+  "c": "clean",
+  "w": [
+   "cleans",
+   "cleaning",
+   "to clean"
+  ],
+  "d": "We clean our teeth before we sleep.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The girl ___ long hair is my neighbour.",
+  "c": "with",
+  "w": [
+   "at",
+   "of",
+   "for"
+  ],
+  "d": "The girl with long hair is my neighbour.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: It’s freezing, so don’t forget ___ scarf.",
+  "c": "your",
+  "w": [
+   "you",
+   "yours",
+   "you’re"
+  ],
+  "d": "It’s freezing, so don’t forget your scarf.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa likes ___ a warm bath.",
+  "c": "having",
+  "w": [
+   "have",
+   "has",
+   "had"
+  ],
+  "d": "Grandpa likes having a warm bath.",
+  "g": "m0"
+ }
+]

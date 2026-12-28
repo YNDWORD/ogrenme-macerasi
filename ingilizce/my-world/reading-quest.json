@@ -1,0 +1,2502 @@
+[
+ {
+  "q": "Ela wakes up at seven, but she does not get up at once. She listens to one song first. Then she opens the curtains and washes her face.\n\nWhat does Ela do before getting up?",
+  "c": "Listens to a song",
+  "w": [
+   "Eats an egg",
+   "Does homework",
+   "Takes a bus"
+  ],
+  "d": "Doğru cevap: Listens to a song"
+ },
+ {
+  "q": "Ela wakes up at seven, but she does not get up at once. She listens to one song first. Then she opens the curtains and washes her face.\n\nWhat does she open?",
+  "c": "The curtains",
+  "w": [
+   "Her schoolbag",
+   "The fridge",
+   "A present"
+  ],
+  "d": "Doğru cevap: The curtains"
+ },
+ {
+  "q": "Ela wakes up at seven, but she does not get up at once. She listens to one song first. Then she opens the curtains and washes her face.\n\nWhen does she wake up?",
+  "c": "At seven",
+  "w": [
+   "At nine",
+   "At noon",
+   "At five"
+  ],
+  "d": "Doğru cevap: At seven"
+ },
+ {
+  "q": "Can has a twin brother, Cem. They look the same, but Can wears glasses and Cem has a small freckle on his nose.\n\nWho wears glasses?",
+  "c": "Can",
+  "w": [
+   "Cem",
+   "Their mother",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: Can"
+ },
+ {
+  "q": "Can has a twin brother, Cem. They look the same, but Can wears glasses and Cem has a small freckle on his nose.\n\nWhere is Cem’s freckle?",
+  "c": "On his nose",
+  "w": [
+   "On his hand",
+   "On his ear",
+   "On his knee"
+  ],
+  "d": "Doğru cevap: On his nose"
+ },
+ {
+  "q": "Can has a twin brother, Cem. They look the same, but Can wears glasses and Cem has a small freckle on his nose.\n\nWhat are Can and Cem?",
+  "c": "Twins",
+  "w": [
+   "Classmates from abroad",
+   "Father and son",
+   "Teachers"
+  ],
+  "d": "Doğru cevap: Twins"
+ },
+ {
+  "q": "It is snowing today. Lina puts on her boots, her purple scarf and two pairs of socks. She forgets her gloves, so her hands are cold.\n\nWhat is the weather like?",
+  "c": "Snowy",
+  "w": [
+   "Sunny",
+   "Windy and hot",
+   "Rainy and warm"
+  ],
+  "d": "Doğru cevap: Snowy"
+ },
+ {
+  "q": "It is snowing today. Lina puts on her boots, her purple scarf and two pairs of socks. She forgets her gloves, so her hands are cold.\n\nWhat does Lina forget?",
+  "c": "Her gloves",
+  "w": [
+   "Her boots",
+   "Her scarf",
+   "Her socks"
+  ],
+  "d": "Doğru cevap: Her gloves"
+ },
+ {
+  "q": "It is snowing today. Lina puts on her boots, her purple scarf and two pairs of socks. She forgets her gloves, so her hands are cold.\n\nWhy are her hands cold?",
+  "c": "She has no gloves on.",
+  "w": [
+   "She is eating ice cream.",
+   "She washes them in snow.",
+   "Her coat is wet."
+  ],
+  "d": "Doğru cevap: She has no gloves on."
+ },
+ {
+  "q": "Grandpa Ali has white hair and a thick moustache. He is not very tall, but he walks fast. Every morning he waters his flowers.\n\nWhat does Grandpa Ali have?",
+  "c": "A thick moustache",
+  "w": [
+   "Long plaits",
+   "A blue fringe",
+   "Curly red hair"
+  ],
+  "d": "Doğru cevap: A thick moustache"
+ },
+ {
+  "q": "Grandpa Ali has white hair and a thick moustache. He is not very tall, but he walks fast. Every morning he waters his flowers.\n\nHow does he walk?",
+  "c": "Fast",
+  "w": [
+   "Very slowly",
+   "With two sticks",
+   "Backwards"
+  ],
+  "d": "Doğru cevap: Fast"
+ },
+ {
+  "q": "Grandpa Ali has white hair and a thick moustache. He is not very tall, but he walks fast. Every morning he waters his flowers.\n\nWhat does he water?",
+  "c": "His flowers",
+  "w": [
+   "His shoes",
+   "The road",
+   "His glasses"
+  ],
+  "d": "Doğru cevap: His flowers"
+ },
+ {
+  "q": "Before school, Mert feeds the cat. After school, he takes it to the window and brushes its fur. The cat loves this.\n\nWhat does Mert do before school?",
+  "c": "Feeds the cat",
+  "w": [
+   "Walks a horse",
+   "Cooks dinner",
+   "Washes the car"
+  ],
+  "d": "Doğru cevap: Feeds the cat"
+ },
+ {
+  "q": "Before school, Mert feeds the cat. After school, he takes it to the window and brushes its fur. The cat loves this.\n\nWhat does he brush?",
+  "c": "The cat’s fur",
+  "w": [
+   "The window",
+   "His father’s shoes",
+   "The carpet"
+  ],
+  "d": "Doğru cevap: The cat’s fur"
+ },
+ {
+  "q": "Before school, Mert feeds the cat. After school, he takes it to the window and brushes its fur. The cat loves this.\n\nHow does the cat feel about it?",
+  "c": "It loves it.",
+  "w": [
+   "It hates it.",
+   "It is afraid.",
+   "It does not notice."
+  ],
+  "d": "Doğru cevap: It loves it."
+ },
+ {
+  "q": "Nil has a school play tonight. She is a queen, so she wears a long golden dress and a paper crown that her brother made.\n\nWho is Nil in the play?",
+  "c": "A queen",
+  "w": [
+   "A doctor",
+   "A farmer",
+   "A pilot"
+  ],
+  "d": "Doğru cevap: A queen"
+ },
+ {
+  "q": "Nil has a school play tonight. She is a queen, so she wears a long golden dress and a paper crown that her brother made.\n\nWhat colour is her dress?",
+  "c": "Golden",
+  "w": [
+   "Black",
+   "Green",
+   "Grey"
+  ],
+  "d": "Doğru cevap: Golden"
+ },
+ {
+  "q": "Nil has a school play tonight. She is a queen, so she wears a long golden dress and a paper crown that her brother made.\n\nWho made the crown?",
+  "c": "Her brother",
+  "w": [
+   "Her aunt",
+   "The headmaster",
+   "A tailor"
+  ],
+  "d": "Doğru cevap: Her brother"
+ },
+ {
+  "q": "Efe always puts his school clothes on a chair at night. In the morning he gets ready in ten minutes and never misses the bus.\n\nWhere does Efe put his clothes?",
+  "c": "On a chair",
+  "w": [
+   "Under the bed",
+   "In the washing machine",
+   "On the balcony"
+  ],
+  "d": "Doğru cevap: On a chair"
+ },
+ {
+  "q": "Efe always puts his school clothes on a chair at night. In the morning he gets ready in ten minutes and never misses the bus.\n\nHow long does he need to get ready?",
+  "c": "Ten minutes",
+  "w": [
+   "One hour",
+   "Two minutes",
+   "Half a day"
+  ],
+  "d": "Doğru cevap: Ten minutes"
+ },
+ {
+  "q": "Efe always puts his school clothes on a chair at night. In the morning he gets ready in ten minutes and never misses the bus.\n\nWhat never happens to him?",
+  "c": "Missing the bus",
+  "w": [
+   "Eating lunch",
+   "Going to school",
+   "Wearing clothes"
+  ],
+  "d": "Doğru cevap: Missing the bus"
+ },
+ {
+  "q": "Sara’s shoes hurt her toes. Her feet are bigger than last year. On Saturday she and her father will buy a new pair.\n\nWhy do Sara’s shoes hurt?",
+  "c": "Her feet have grown.",
+  "w": [
+   "She wears no socks.",
+   "The shoes are wet.",
+   "She ran all night."
+  ],
+  "d": "Doğru cevap: Her feet have grown."
+ },
+ {
+  "q": "Sara’s shoes hurt her toes. Her feet are bigger than last year. On Saturday she and her father will buy a new pair.\n\nWhen will they buy new shoes?",
+  "c": "On Saturday",
+  "w": [
+   "Tonight",
+   "Last year",
+   "On Monday morning"
+  ],
+  "d": "Doğru cevap: On Saturday"
+ },
+ {
+  "q": "Sara’s shoes hurt her toes. Her feet are bigger than last year. On Saturday she and her father will buy a new pair.\n\nWho will go with her?",
+  "c": "Her father",
+  "w": [
+   "Her neighbour",
+   "Her teacher",
+   "Her sister’s friend"
+  ],
+  "d": "Doğru cevap: Her father"
+ },
+ {
+  "q": "On Sunday Arda woke up late. He could not find his blue football shirt anywhere. At last he saw it on the washing line, still wet. He wore his old green one and ran to the park. His team did not mind at all.\n\nWhat day is it in the story?",
+  "c": "Sunday",
+  "w": [
+   "Monday",
+   "Friday",
+   "Wednesday"
+  ],
+  "d": "Doğru cevap: Sunday"
+ },
+ {
+  "q": "On Sunday Arda woke up late. He could not find his blue football shirt anywhere. At last he saw it on the washing line, still wet. He wore his old green one and ran to the park. His team did not mind at all.\n\nWhat was Arda looking for?",
+  "c": "His football shirt",
+  "w": [
+   "His left boot",
+   "His new cap",
+   "His bus card"
+  ],
+  "d": "Doğru cevap: His football shirt"
+ },
+ {
+  "q": "On Sunday Arda woke up late. He could not find his blue football shirt anywhere. At last he saw it on the washing line, still wet. He wore his old green one and ran to the park. His team did not mind at all.\n\nWhere did he find it?",
+  "c": "On the washing line",
+  "w": [
+   "Under his bed",
+   "In his school bag",
+   "Behind the door"
+  ],
+  "d": "Doğru cevap: On the washing line"
+ },
+ {
+  "q": "On Sunday Arda woke up late. He could not find his blue football shirt anywhere. At last he saw it on the washing line, still wet. He wore his old green one and ran to the park. His team did not mind at all.\n\nWhy could he not wear it?",
+  "c": "It was still wet.",
+  "w": [
+   "It was too small.",
+   "It was torn.",
+   "It was his cousin’s."
+  ],
+  "d": "Doğru cevap: It was still wet."
+ },
+ {
+  "q": "On Sunday Arda woke up late. He could not find his blue football shirt anywhere. At last he saw it on the washing line, still wet. He wore his old green one and ran to the park. His team did not mind at all.\n\nWhat did he wear instead?",
+  "c": "A green shirt",
+  "w": [
+   "A white coat",
+   "A red jumper",
+   "Pyjama bottoms"
+  ],
+  "d": "Doğru cevap: A green shirt"
+ },
+ {
+  "q": "On Sunday Arda woke up late. He could not find his blue football shirt anywhere. At last he saw it on the washing line, still wet. He wore his old green one and ran to the park. His team did not mind at all.\n\nHow did his team feel about it?",
+  "c": "They did not mind.",
+  "w": [
+   "They were angry.",
+   "They sent him home.",
+   "They laughed all day."
+  ],
+  "d": "Doğru cevap: They did not mind."
+ },
+ {
+  "q": "Ece wants to grow a sunflower as tall as herself. Every morning she measures it with a ribbon. In June it reached her knees. In July it reached her shoulders. In August she had to look up at it.\n\nWhat is Ece growing?",
+  "c": "A sunflower",
+  "w": [
+   "A tomato",
+   "An apple tree",
+   "A cactus"
+  ],
+  "d": "Doğru cevap: A sunflower"
+ },
+ {
+  "q": "Ece wants to grow a sunflower as tall as herself. Every morning she measures it with a ribbon. In June it reached her knees. In July it reached her shoulders. In August she had to look up at it.\n\nWhat does she use to measure it?",
+  "c": "A ribbon",
+  "w": [
+   "A ruler made of glass",
+   "A shoe",
+   "A clock"
+  ],
+  "d": "Doğru cevap: A ribbon"
+ },
+ {
+  "q": "Ece wants to grow a sunflower as tall as herself. Every morning she measures it with a ribbon. In June it reached her knees. In July it reached her shoulders. In August she had to look up at it.\n\nHow high was it in June?",
+  "c": "Up to her knees",
+  "w": [
+   "Up to her shoulders",
+   "Above her head",
+   "Up to her ears"
+  ],
+  "d": "Doğru cevap: Up to her knees"
+ },
+ {
+  "q": "Ece wants to grow a sunflower as tall as herself. Every morning she measures it with a ribbon. In June it reached her knees. In July it reached her shoulders. In August she had to look up at it.\n\nWhat happened in August?",
+  "c": "It grew taller than her.",
+  "w": [
+   "It lost all its leaves.",
+   "She moved it indoors.",
+   "It stopped at her knees."
+  ],
+  "d": "Doğru cevap: It grew taller than her."
+ },
+ {
+  "q": "Ece wants to grow a sunflower as tall as herself. Every morning she measures it with a ribbon. In June it reached her knees. In July it reached her shoulders. In August she had to look up at it.\n\nWhen does she measure it?",
+  "c": "Every morning",
+  "w": [
+   "Once a month",
+   "At midnight",
+   "Only on holidays"
+  ],
+  "d": "Doğru cevap: Every morning"
+ },
+ {
+  "q": "Ece wants to grow a sunflower as tall as herself. Every morning she measures it with a ribbon. In June it reached her knees. In July it reached her shoulders. In August she had to look up at it.\n\nWhat is her aim?",
+  "c": "A flower as tall as she is",
+  "w": [
+   "A basket full of seeds",
+   "A garden full of roses",
+   "A prize for painting"
+  ],
+  "d": "Doğru cevap: A flower as tall as she is"
+ },
+ {
+  "q": "Kerem’s grandmother lives with his family. She cannot bend easily, so Kerem puts her slippers beside her bed. In return, she tells him a story while he combs his hair. They both enjoy this little deal.\n\nWho lives with the family?",
+  "c": "Kerem’s grandmother",
+  "w": [
+   "Kerem’s uncle",
+   "A lodger",
+   "His teacher"
+  ],
+  "d": "Doğru cevap: Kerem’s grandmother"
+ },
+ {
+  "q": "Kerem’s grandmother lives with his family. She cannot bend easily, so Kerem puts her slippers beside her bed. In return, she tells him a story while he combs his hair. They both enjoy this little deal.\n\nWhy does Kerem help her?",
+  "c": "She cannot bend easily.",
+  "w": [
+   "She cannot see at all.",
+   "She is always asleep.",
+   "She asks for money."
+  ],
+  "d": "Doğru cevap: She cannot bend easily."
+ },
+ {
+  "q": "Kerem’s grandmother lives with his family. She cannot bend easily, so Kerem puts her slippers beside her bed. In return, she tells him a story while he combs his hair. They both enjoy this little deal.\n\nWhat does he put beside her bed?",
+  "c": "Her slippers",
+  "w": [
+   "Her hat",
+   "A glass of juice",
+   "His comb"
+  ],
+  "d": "Doğru cevap: Her slippers"
+ },
+ {
+  "q": "Kerem’s grandmother lives with his family. She cannot bend easily, so Kerem puts her slippers beside her bed. In return, she tells him a story while he combs his hair. They both enjoy this little deal.\n\nWhat does she do for him?",
+  "c": "Tells him a story",
+  "w": [
+   "Cooks him soup at night",
+   "Irons his socks",
+   "Buys him a bike"
+  ],
+  "d": "Doğru cevap: Tells him a story"
+ },
+ {
+  "q": "Kerem’s grandmother lives with his family. She cannot bend easily, so Kerem puts her slippers beside her bed. In return, she tells him a story while he combs his hair. They both enjoy this little deal.\n\nWhat is he doing during the story?",
+  "c": "Combing his hair",
+  "w": [
+   "Having a bath",
+   "Riding to school",
+   "Feeding a cat"
+  ],
+  "d": "Doğru cevap: Combing his hair"
+ },
+ {
+  "q": "Kerem’s grandmother lives with his family. She cannot bend easily, so Kerem puts her slippers beside her bed. In return, she tells him a story while he combs his hair. They both enjoy this little deal.\n\nHow do they feel about the deal?",
+  "c": "They both like it.",
+  "w": [
+   "Only she likes it.",
+   "They find it boring.",
+   "He wants to stop."
+  ],
+  "d": "Doğru cevap: They both like it."
+ },
+ {
+  "q": "Selin has two school shirts, but today both are dirty. Her brother offers his shirt. The sleeves cover her hands and everyone at home laughs. Her mother quickly washes one shirt and dries it with the iron.\n\nWhat is Selin’s problem?",
+  "c": "Both her shirts are dirty.",
+  "w": [
+   "She has lost her shoes.",
+   "Her hair is too short.",
+   "She has no breakfast."
+  ],
+  "d": "Doğru cevap: Both her shirts are dirty."
+ },
+ {
+  "q": "Selin has two school shirts, but today both are dirty. Her brother offers his shirt. The sleeves cover her hands and everyone at home laughs. Her mother quickly washes one shirt and dries it with the iron.\n\nWho offers to help first?",
+  "c": "Her brother",
+  "w": [
+   "Her father",
+   "Her neighbour",
+   "Her aunt"
+  ],
+  "d": "Doğru cevap: Her brother"
+ },
+ {
+  "q": "Selin has two school shirts, but today both are dirty. Her brother offers his shirt. The sleeves cover her hands and everyone at home laughs. Her mother quickly washes one shirt and dries it with the iron.\n\nWhy does everyone laugh?",
+  "c": "The sleeves are far too long.",
+  "w": [
+   "The shirt is bright pink.",
+   "She puts it on a cat.",
+   "The buttons fly off."
+  ],
+  "d": "Doğru cevap: The sleeves are far too long."
+ },
+ {
+  "q": "Selin has two school shirts, but today both are dirty. Her brother offers his shirt. The sleeves cover her hands and everyone at home laughs. Her mother quickly washes one shirt and dries it with the iron.\n\nWhat does her mother do?",
+  "c": "Washes and dries a shirt",
+  "w": [
+   "Buys a new uniform",
+   "Calls the school",
+   "Sews a skirt"
+  ],
+  "d": "Doğru cevap: Washes and dries a shirt"
+ },
+ {
+  "q": "Selin has two school shirts, but today both are dirty. Her brother offers his shirt. The sleeves cover her hands and everyone at home laughs. Her mother quickly washes one shirt and dries it with the iron.\n\nWhat dries the shirt?",
+  "c": "An iron",
+  "w": [
+   "The sun on the roof",
+   "A fridge",
+   "A paper fan"
+  ],
+  "d": "Doğru cevap: An iron"
+ },
+ {
+  "q": "Selin has two school shirts, but today both are dirty. Her brother offers his shirt. The sleeves cover her hands and everyone at home laughs. Her mother quickly washes one shirt and dries it with the iron.\n\nHow many school shirts does Selin have?",
+  "c": "Two",
+  "w": [
+   "One",
+   "Five",
+   "Seven"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "Mr Tan is a clown at weekends. Before a show he paints his face white and draws big red lips. He puts on enormous shoes and a curly orange wig. Without these things, he looks like a quiet bank worker.\n\nWhat is Mr Tan at weekends?",
+  "c": "A clown",
+  "w": [
+   "A painter of houses",
+   "A chef",
+   "A goalkeeper"
+  ],
+  "d": "Doğru cevap: A clown"
+ },
+ {
+  "q": "Mr Tan is a clown at weekends. Before a show he paints his face white and draws big red lips. He puts on enormous shoes and a curly orange wig. Without these things, he looks like a quiet bank worker.\n\nWhat colour does he paint his face?",
+  "c": "White",
+  "w": [
+   "Blue",
+   "Green",
+   "Black"
+  ],
+  "d": "Doğru cevap: White"
+ },
+ {
+  "q": "Mr Tan is a clown at weekends. Before a show he paints his face white and draws big red lips. He puts on enormous shoes and a curly orange wig. Without these things, he looks like a quiet bank worker.\n\nWhat are his shoes like?",
+  "c": "Enormous",
+  "w": [
+   "Tiny",
+   "Made of glass",
+   "Very neat and small"
+  ],
+  "d": "Doğru cevap: Enormous"
+ },
+ {
+  "q": "Mr Tan is a clown at weekends. Before a show he paints his face white and draws big red lips. He puts on enormous shoes and a curly orange wig. Without these things, he looks like a quiet bank worker.\n\nWhat is his wig like?",
+  "c": "Curly and orange",
+  "w": [
+   "Straight and black",
+   "Short and grey",
+   "Long and blue"
+  ],
+  "d": "Doğru cevap: Curly and orange"
+ },
+ {
+  "q": "Mr Tan is a clown at weekends. Before a show he paints his face white and draws big red lips. He puts on enormous shoes and a curly orange wig. Without these things, he looks like a quiet bank worker.\n\nHow does he look without these things?",
+  "c": "Like a quiet bank worker",
+  "w": [
+   "Like a famous singer",
+   "Like a young child",
+   "Like a tall sailor"
+  ],
+  "d": "Doğru cevap: Like a quiet bank worker"
+ },
+ {
+  "q": "Mr Tan is a clown at weekends. Before a show he paints his face white and draws big red lips. He puts on enormous shoes and a curly orange wig. Without these things, he looks like a quiet bank worker.\n\nWhen does he do his shows?",
+  "c": "At weekends",
+  "w": [
+   "On school mornings",
+   "Only in winter",
+   "Every night at three"
+  ],
+  "d": "Doğru cevap: At weekends"
+ },
+ {
+  "q": "Nehir has braces on her teeth. At first she did not want to smile in photos. Then her best friend got braces too. Now they take funny photos together and count the days until the braces come off.\n\nWhat does Nehir have on her teeth?",
+  "c": "Braces",
+  "w": [
+   "Paint",
+   "A sticker",
+   "Chocolate"
+  ],
+  "d": "Doğru cevap: Braces"
+ },
+ {
+  "q": "Nehir has braces on her teeth. At first she did not want to smile in photos. Then her best friend got braces too. Now they take funny photos together and count the days until the braces come off.\n\nHow did she feel about photos at first?",
+  "c": "She did not want to smile.",
+  "w": [
+   "She loved posing.",
+   "She was the photographer.",
+   "She had no camera."
+  ],
+  "d": "Doğru cevap: She did not want to smile."
+ },
+ {
+  "q": "Nehir has braces on her teeth. At first she did not want to smile in photos. Then her best friend got braces too. Now they take funny photos together and count the days until the braces come off.\n\nWhat changed things?",
+  "c": "Her friend got braces too.",
+  "w": [
+   "She moved to a new city.",
+   "Her teeth fell out.",
+   "She bought a mask."
+  ],
+  "d": "Doğru cevap: Her friend got braces too."
+ },
+ {
+  "q": "Nehir has braces on her teeth. At first she did not want to smile in photos. Then her best friend got braces too. Now they take funny photos together and count the days until the braces come off.\n\nWhat do they do now?",
+  "c": "Take funny photos",
+  "w": [
+   "Hide from cameras",
+   "Draw on walls",
+   "Stop talking"
+  ],
+  "d": "Doğru cevap: Take funny photos"
+ },
+ {
+  "q": "Nehir has braces on her teeth. At first she did not want to smile in photos. Then her best friend got braces too. Now they take funny photos together and count the days until the braces come off.\n\nWhat are they waiting for?",
+  "c": "The day the braces come off",
+  "w": [
+   "The summer exam",
+   "A new school bus",
+   "Their next haircut"
+  ],
+  "d": "Doğru cevap: The day the braces come off"
+ },
+ {
+  "q": "Nehir has braces on her teeth. At first she did not want to smile in photos. Then her best friend got braces too. Now they take funny photos together and count the days until the braces come off.\n\nWho is the other girl?",
+  "c": "Her best friend",
+  "w": [
+   "Her dentist",
+   "Her baby sister",
+   "Her grandmother"
+  ],
+  "d": "Doğru cevap: Her best friend"
+ },
+ {
+  "q": "Burak does not like mornings. His father has a trick: he plays Burak’s favourite song very softly, then louder and louder. By the end of the song, Burak is usually sitting up and smiling.\n\nWhat doesn’t Burak like?",
+  "c": "Mornings",
+  "w": [
+   "Music",
+   "His father",
+   "Breakfast"
+  ],
+  "d": "Doğru cevap: Mornings"
+ },
+ {
+  "q": "Burak does not like mornings. His father has a trick: he plays Burak’s favourite song very softly, then louder and louder. By the end of the song, Burak is usually sitting up and smiling.\n\nWho has a trick?",
+  "c": "His father",
+  "w": [
+   "His teacher",
+   "His little sister",
+   "A neighbour"
+  ],
+  "d": "Doğru cevap: His father"
+ },
+ {
+  "q": "Burak does not like mornings. His father has a trick: he plays Burak’s favourite song very softly, then louder and louder. By the end of the song, Burak is usually sitting up and smiling.\n\nWhat is the trick?",
+  "c": "Playing a favourite song",
+  "w": [
+   "Pulling off the blanket",
+   "Ringing a big bell",
+   "Pouring cold water"
+  ],
+  "d": "Doğru cevap: Playing a favourite song"
+ },
+ {
+  "q": "Burak does not like mornings. His father has a trick: he plays Burak’s favourite song very softly, then louder and louder. By the end of the song, Burak is usually sitting up and smiling.\n\nHow does the music change?",
+  "c": "It gets louder.",
+  "w": [
+   "It gets slower.",
+   "It stops at once.",
+   "It turns into a story."
+  ],
+  "d": "Doğru cevap: It gets louder."
+ },
+ {
+  "q": "Burak does not like mornings. His father has a trick: he plays Burak’s favourite song very softly, then louder and louder. By the end of the song, Burak is usually sitting up and smiling.\n\nHow does Burak usually feel at the end?",
+  "c": "Cheerful",
+  "w": [
+   "Frightened",
+   "Furious",
+   "Ill"
+  ],
+  "d": "Doğru cevap: Cheerful"
+ },
+ {
+  "q": "Burak does not like mornings. His father has a trick: he plays Burak’s favourite song very softly, then louder and louder. By the end of the song, Burak is usually sitting up and smiling.\n\nWhat is Burak doing by then?",
+  "c": "Sitting up",
+  "w": [
+   "Running to school",
+   "Cooking eggs",
+   "Still snoring"
+  ],
+  "d": "Doğru cevap: Sitting up"
+ },
+ {
+  "q": "Aylin cut her own fringe with paper scissors. One side was short and the other was very short. She hid under a woolly hat all day. In the evening a hairdresser fixed it, and Aylin promised never to try again.\n\nWhat did Aylin cut?",
+  "c": "Her fringe",
+  "w": [
+   "Her dress",
+   "Her nails",
+   "A curtain"
+  ],
+  "d": "Doğru cevap: Her fringe"
+ },
+ {
+  "q": "Aylin cut her own fringe with paper scissors. One side was short and the other was very short. She hid under a woolly hat all day. In the evening a hairdresser fixed it, and Aylin promised never to try again.\n\nWhat did she use?",
+  "c": "Paper scissors",
+  "w": [
+   "A bread knife",
+   "A lawn mower",
+   "Nail clippers"
+  ],
+  "d": "Doğru cevap: Paper scissors"
+ },
+ {
+  "q": "Aylin cut her own fringe with paper scissors. One side was short and the other was very short. She hid under a woolly hat all day. In the evening a hairdresser fixed it, and Aylin promised never to try again.\n\nWhat was wrong with the result?",
+  "c": "The two sides did not match.",
+  "w": [
+   "It was too long.",
+   "It turned green.",
+   "It did not change at all."
+  ],
+  "d": "Doğru cevap: The two sides did not match."
+ },
+ {
+  "q": "Aylin cut her own fringe with paper scissors. One side was short and the other was very short. She hid under a woolly hat all day. In the evening a hairdresser fixed it, and Aylin promised never to try again.\n\nHow did she hide it?",
+  "c": "Under a woolly hat",
+  "w": [
+   "Behind a book",
+   "With a fake beard",
+   "Under a table"
+  ],
+  "d": "Doğru cevap: Under a woolly hat"
+ },
+ {
+  "q": "Aylin cut her own fringe with paper scissors. One side was short and the other was very short. She hid under a woolly hat all day. In the evening a hairdresser fixed it, and Aylin promised never to try again.\n\nWho fixed it?",
+  "c": "A hairdresser",
+  "w": [
+   "Her brother",
+   "A tailor",
+   "The school nurse"
+  ],
+  "d": "Doğru cevap: A hairdresser"
+ },
+ {
+  "q": "Aylin cut her own fringe with paper scissors. One side was short and the other was very short. She hid under a woolly hat all day. In the evening a hairdresser fixed it, and Aylin promised never to try again.\n\nWhat did she promise?",
+  "c": "Not to try it again",
+  "w": [
+   "To cut her friend’s hair",
+   "To wear the hat forever",
+   "To buy more scissors"
+  ],
+  "d": "Doğru cevap: Not to try it again"
+ },
+ {
+  "q": "The Kaya family has one bathroom and five people. To stop the morning queue, they made a chart. Grandpa goes first at six, and little Poyraz is last at half past seven. Nobody is allowed to sing for more than one song.\n\nHow many people are in the family?",
+  "c": "Five",
+  "w": [
+   "Three",
+   "Eight",
+   "Two"
+  ],
+  "d": "Doğru cevap: Five"
+ },
+ {
+  "q": "The Kaya family has one bathroom and five people. To stop the morning queue, they made a chart. Grandpa goes first at six, and little Poyraz is last at half past seven. Nobody is allowed to sing for more than one song.\n\nWhat did they make?",
+  "c": "A chart",
+  "w": [
+   "A second bathroom",
+   "A poster about animals",
+   "A cake"
+  ],
+  "d": "Doğru cevap: A chart"
+ },
+ {
+  "q": "The Kaya family has one bathroom and five people. To stop the morning queue, they made a chart. Grandpa goes first at six, and little Poyraz is last at half past seven. Nobody is allowed to sing for more than one song.\n\nWhy did they make it?",
+  "c": "To stop the morning queue",
+  "w": [
+   "To save on soap only",
+   "To decorate the kitchen",
+   "To learn the clock"
+  ],
+  "d": "Doğru cevap: To stop the morning queue"
+ },
+ {
+  "q": "The Kaya family has one bathroom and five people. To stop the morning queue, they made a chart. Grandpa goes first at six, and little Poyraz is last at half past seven. Nobody is allowed to sing for more than one song.\n\nWho goes first?",
+  "c": "Grandpa",
+  "w": [
+   "Poyraz",
+   "Mum",
+   "The cat"
+  ],
+  "d": "Doğru cevap: Grandpa"
+ },
+ {
+  "q": "The Kaya family has one bathroom and five people. To stop the morning queue, they made a chart. Grandpa goes first at six, and little Poyraz is last at half past seven. Nobody is allowed to sing for more than one song.\n\nWhen does Poyraz go?",
+  "c": "At half past seven",
+  "w": [
+   "At six",
+   "At noon",
+   "At nine at night"
+  ],
+  "d": "Doğru cevap: At half past seven"
+ },
+ {
+  "q": "The Kaya family has one bathroom and five people. To stop the morning queue, they made a chart. Grandpa goes first at six, and little Poyraz is last at half past seven. Nobody is allowed to sing for more than one song.\n\nWhat is the rule about singing?",
+  "c": "No more than one song",
+  "w": [
+   "Sing as long as you like",
+   "Only Grandpa may sing",
+   "No water while singing"
+  ],
+  "d": "Doğru cevap: No more than one song"
+ },
+ {
+  "q": "Defne wants to look like her favourite scientist at the costume party. She borrows her mother’s white coat, ties her hair in a bun and draws round glasses from wire. In her pocket there is a small notebook for ideas.\n\nWho does Defne want to look like?",
+  "c": "A scientist",
+  "w": [
+   "A princess",
+   "A pirate",
+   "A footballer"
+  ],
+  "d": "Doğru cevap: A scientist"
+ },
+ {
+  "q": "Defne wants to look like her favourite scientist at the costume party. She borrows her mother’s white coat, ties her hair in a bun and draws round glasses from wire. In her pocket there is a small notebook for ideas.\n\nWhat does she borrow?",
+  "c": "A white coat",
+  "w": [
+   "A silver crown",
+   "Football boots",
+   "A fishing net"
+  ],
+  "d": "Doğru cevap: A white coat"
+ },
+ {
+  "q": "Defne wants to look like her favourite scientist at the costume party. She borrows her mother’s white coat, ties her hair in a bun and draws round glasses from wire. In her pocket there is a small notebook for ideas.\n\nHow does she wear her hair?",
+  "c": "In a bun",
+  "w": [
+   "In two plaits",
+   "Cut very short",
+   "Under a helmet"
+  ],
+  "d": "Doğru cevap: In a bun"
+ },
+ {
+  "q": "Defne wants to look like her favourite scientist at the costume party. She borrows her mother’s white coat, ties her hair in a bun and draws round glasses from wire. In her pocket there is a small notebook for ideas.\n\nWhat are the glasses made from?",
+  "c": "Wire",
+  "w": [
+   "Chocolate",
+   "Real gold",
+   "Leaves"
+  ],
+  "d": "Doğru cevap: Wire"
+ },
+ {
+  "q": "Defne wants to look like her favourite scientist at the costume party. She borrows her mother’s white coat, ties her hair in a bun and draws round glasses from wire. In her pocket there is a small notebook for ideas.\n\nWhat is in her pocket?",
+  "c": "A small notebook",
+  "w": [
+   "A frog",
+   "A sandwich",
+   "A mobile phone"
+  ],
+  "d": "Doğru cevap: A small notebook"
+ },
+ {
+  "q": "Defne wants to look like her favourite scientist at the costume party. She borrows her mother’s white coat, ties her hair in a bun and draws round glasses from wire. In her pocket there is a small notebook for ideas.\n\nWhat is the occasion?",
+  "c": "A costume party",
+  "w": [
+   "A swimming race",
+   "A maths exam",
+   "A wedding"
+  ],
+  "d": "Doğru cevap: A costume party"
+ },
+ {
+  "q": "Lale counts her steps from her bed to the bathroom: nine steps. One night she walks there with her eyes closed to test it. At step seven she meets the laundry basket, which somebody has moved.\n\nHow many steps is it usually?",
+  "c": "Nine",
+  "w": [
+   "Seven",
+   "Twenty",
+   "Two"
+  ],
+  "d": "Doğru cevap: Nine"
+ },
+ {
+  "q": "Lale counts her steps from her bed to the bathroom: nine steps. One night she walks there with her eyes closed to test it. At step seven she meets the laundry basket, which somebody has moved.\n\nWhat does she test one night?",
+  "c": "Walking with closed eyes",
+  "w": [
+   "Running up the stairs",
+   "Sleeping on the floor",
+   "Counting the stars"
+  ],
+  "d": "Doğru cevap: Walking with closed eyes"
+ },
+ {
+  "q": "Lale counts her steps from her bed to the bathroom: nine steps. One night she walks there with her eyes closed to test it. At step seven she meets the laundry basket, which somebody has moved.\n\nWhat does she bump into?",
+  "c": "The laundry basket",
+  "w": [
+   "The family dog",
+   "Her father",
+   "A chair leg"
+  ],
+  "d": "Doğru cevap: The laundry basket"
+ },
+ {
+  "q": "Lale counts her steps from her bed to the bathroom: nine steps. One night she walks there with her eyes closed to test it. At step seven she meets the laundry basket, which somebody has moved.\n\nAt which step does it happen?",
+  "c": "At step seven",
+  "w": [
+   "At step nine",
+   "At the first step",
+   "At step twelve"
+  ],
+  "d": "Doğru cevap: At step seven"
+ },
+ {
+  "q": "Lale counts her steps from her bed to the bathroom: nine steps. One night she walks there with her eyes closed to test it. At step seven she meets the laundry basket, which somebody has moved.\n\nWhy is the basket a surprise?",
+  "c": "Somebody has moved it.",
+  "w": [
+   "It is completely new.",
+   "It can walk.",
+   "It is full of food."
+  ],
+  "d": "Doğru cevap: Somebody has moved it."
+ },
+ {
+  "q": "Ozan and his sister share a mirror. He needs it for two minutes; she needs it for twenty. Their mother puts a second mirror in the hall, and now the arguments have stopped.\n\nWhat do the two children share?",
+  "c": "A mirror",
+  "w": [
+   "A bicycle",
+   "A bedroom lamp",
+   "A pair of shoes"
+  ],
+  "d": "Doğru cevap: A mirror"
+ },
+ {
+  "q": "Ozan and his sister share a mirror. He needs it for two minutes; she needs it for twenty. Their mother puts a second mirror in the hall, and now the arguments have stopped.\n\nWho needs more time?",
+  "c": "His sister",
+  "w": [
+   "Ozan",
+   "Their mother",
+   "Their father"
+  ],
+  "d": "Doğru cevap: His sister"
+ },
+ {
+  "q": "Ozan and his sister share a mirror. He needs it for two minutes; she needs it for twenty. Their mother puts a second mirror in the hall, and now the arguments have stopped.\n\nHow long does Ozan need?",
+  "c": "Two minutes",
+  "w": [
+   "Twenty minutes",
+   "An hour",
+   "Ten seconds"
+  ],
+  "d": "Doğru cevap: Two minutes"
+ },
+ {
+  "q": "Ozan and his sister share a mirror. He needs it for two minutes; she needs it for twenty. Their mother puts a second mirror in the hall, and now the arguments have stopped.\n\nWhat is the mother’s solution?",
+  "c": "A second mirror",
+  "w": [
+   "A louder clock",
+   "A new door",
+   "A list of rules"
+  ],
+  "d": "Doğru cevap: A second mirror"
+ },
+ {
+  "q": "Ozan and his sister share a mirror. He needs it for two minutes; she needs it for twenty. Their mother puts a second mirror in the hall, and now the arguments have stopped.\n\nWhere does she put it?",
+  "c": "In the hall",
+  "w": [
+   "In the garden",
+   "In the fridge",
+   "In the car"
+  ],
+  "d": "Doğru cevap: In the hall"
+ },
+ {
+  "q": "Ozan and his sister share a mirror. He needs it for two minutes; she needs it for twenty. Their mother puts a second mirror in the hall, and now the arguments have stopped.\n\nWhat is the result?",
+  "c": "No more arguments",
+  "w": [
+   "A broken mirror",
+   "Longer queues",
+   "A sad brother"
+  ],
+  "d": "Doğru cevap: No more arguments"
+ },
+ {
+  "q": "Yağmur’s puppy loves socks. It never takes two from the same pair. By Friday Yağmur has one spotted sock, one striped sock and a very happy dog.\n\nWhat does the puppy love?",
+  "c": "Socks",
+  "w": [
+   "Carrots",
+   "Hats",
+   "Books"
+  ],
+  "d": "Doğru cevap: Socks"
+ },
+ {
+  "q": "Yağmur’s puppy loves socks. It never takes two from the same pair. By Friday Yağmur has one spotted sock, one striped sock and a very happy dog.\n\nHow does it take them?",
+  "c": "Never two from one pair",
+  "w": [
+   "Always the whole drawer",
+   "Only clean white ones",
+   "Only at night in pairs"
+  ],
+  "d": "Doğru cevap: Never two from one pair"
+ },
+ {
+  "q": "Yağmur’s puppy loves socks. It never takes two from the same pair. By Friday Yağmur has one spotted sock, one striped sock and a very happy dog.\n\nWhich day is mentioned?",
+  "c": "Friday",
+  "w": [
+   "Monday",
+   "Sunday",
+   "Tuesday"
+  ],
+  "d": "Doğru cevap: Friday"
+ },
+ {
+  "q": "Yağmur’s puppy loves socks. It never takes two from the same pair. By Friday Yağmur has one spotted sock, one striped sock and a very happy dog.\n\nWhat patterns are the socks left?",
+  "c": "Spotted and striped",
+  "w": [
+   "Plain black",
+   "Checked and flowery",
+   "Golden"
+  ],
+  "d": "Doğru cevap: Spotted and striped"
+ },
+ {
+  "q": "Yağmur’s puppy loves socks. It never takes two from the same pair. By Friday Yağmur has one spotted sock, one striped sock and a very happy dog.\n\nHow does the dog feel?",
+  "c": "Very happy",
+  "w": [
+   "Very sleepy",
+   "Frightened",
+   "Angry"
+  ],
+  "d": "Doğru cevap: Very happy"
+ },
+ {
+  "q": "Before the class photo, Mina spills juice on her white blouse. Her friend Su lends her a cardigan. Mina buttons it to the top, and in the photo nobody can see the stain.\n\nWhat happens before the photo?",
+  "c": "Mina spills juice.",
+  "w": [
+   "The camera breaks.",
+   "Su goes home.",
+   "The lights go out."
+  ],
+  "d": "Doğru cevap: Mina spills juice."
+ },
+ {
+  "q": "Before the class photo, Mina spills juice on her white blouse. Her friend Su lends her a cardigan. Mina buttons it to the top, and in the photo nobody can see the stain.\n\nWhat colour is the blouse?",
+  "c": "White",
+  "w": [
+   "Red",
+   "Brown",
+   "Black"
+  ],
+  "d": "Doğru cevap: White"
+ },
+ {
+  "q": "Before the class photo, Mina spills juice on her white blouse. Her friend Su lends her a cardigan. Mina buttons it to the top, and in the photo nobody can see the stain.\n\nWhat does Su lend her?",
+  "c": "A cardigan",
+  "w": [
+   "A pair of boots",
+   "A comb",
+   "A hat"
+  ],
+  "d": "Doğru cevap: A cardigan"
+ },
+ {
+  "q": "Before the class photo, Mina spills juice on her white blouse. Her friend Su lends her a cardigan. Mina buttons it to the top, and in the photo nobody can see the stain.\n\nHow does Mina wear it?",
+  "c": "Buttoned to the top",
+  "w": [
+   "Inside out",
+   "Around her waist",
+   "Over her head"
+  ],
+  "d": "Doğru cevap: Buttoned to the top"
+ },
+ {
+  "q": "Before the class photo, Mina spills juice on her white blouse. Her friend Su lends her a cardigan. Mina buttons it to the top, and in the photo nobody can see the stain.\n\nWhat can nobody see?",
+  "c": "The stain",
+  "w": [
+   "Mina’s face",
+   "The teacher",
+   "The cardigan"
+  ],
+  "d": "Doğru cevap: The stain"
+ },
+ {
+  "q": "Great-grandma Emine is ninety. In old photos her hair is as black as coal; today it is as white as milk. Her laugh, says the family, has not changed at all.\n\nHow old is Great-grandma Emine?",
+  "c": "Ninety",
+  "w": [
+   "Nineteen",
+   "Sixty",
+   "One hundred and ten"
+  ],
+  "d": "Doğru cevap: Ninety"
+ },
+ {
+  "q": "Great-grandma Emine is ninety. In old photos her hair is as black as coal; today it is as white as milk. Her laugh, says the family, has not changed at all.\n\nWhat was her hair like before?",
+  "c": "Black",
+  "w": [
+   "Red",
+   "Blonde",
+   "Grey"
+  ],
+  "d": "Doğru cevap: Black"
+ },
+ {
+  "q": "Great-grandma Emine is ninety. In old photos her hair is as black as coal; today it is as white as milk. Her laugh, says the family, has not changed at all.\n\nWhat is it like now?",
+  "c": "White",
+  "w": [
+   "Green",
+   "Brown",
+   "Still black"
+  ],
+  "d": "Doğru cevap: White"
+ },
+ {
+  "q": "Great-grandma Emine is ninety. In old photos her hair is as black as coal; today it is as white as milk. Her laugh, says the family, has not changed at all.\n\nWhat has stayed the same?",
+  "c": "Her laugh",
+  "w": [
+   "Her hair colour",
+   "Her height as a child",
+   "Her shoes"
+  ],
+  "d": "Doğru cevap: Her laugh"
+ },
+ {
+  "q": "Great-grandma Emine is ninety. In old photos her hair is as black as coal; today it is as white as milk. Her laugh, says the family, has not changed at all.\n\nWhere can we see her old hair colour?",
+  "c": "In old photos",
+  "w": [
+   "On the television",
+   "In a school book",
+   "In the mirror today"
+  ],
+  "d": "Doğru cevap: In old photos"
+ },
+ {
+  "q": "Tolga has a new habit. He puts his phone in the kitchen at nine and reads in bed. After two weeks he falls asleep faster and does not feel so tired in the morning.\n\nWhere does Tolga leave his phone?",
+  "c": "In the kitchen",
+  "w": [
+   "Under his pillow",
+   "In his shoe",
+   "At school"
+  ],
+  "d": "Doğru cevap: In the kitchen"
+ },
+ {
+  "q": "Tolga has a new habit. He puts his phone in the kitchen at nine and reads in bed. After two weeks he falls asleep faster and does not feel so tired in the morning.\n\nAt what time?",
+  "c": "At nine",
+  "w": [
+   "At noon",
+   "At six in the morning",
+   "At midnight"
+  ],
+  "d": "Doğru cevap: At nine"
+ },
+ {
+  "q": "Tolga has a new habit. He puts his phone in the kitchen at nine and reads in bed. After two weeks he falls asleep faster and does not feel so tired in the morning.\n\nWhat does he do in bed now?",
+  "c": "Reads",
+  "w": [
+   "Plays games",
+   "Eats crisps",
+   "Watches films"
+  ],
+  "d": "Doğru cevap: Reads"
+ },
+ {
+  "q": "Tolga has a new habit. He puts his phone in the kitchen at nine and reads in bed. After two weeks he falls asleep faster and does not feel so tired in the morning.\n\nHow long has it been?",
+  "c": "Two weeks",
+  "w": [
+   "Two days",
+   "A year",
+   "Ten minutes"
+  ],
+  "d": "Doğru cevap: Two weeks"
+ },
+ {
+  "q": "Tolga has a new habit. He puts his phone in the kitchen at nine and reads in bed. After two weeks he falls asleep faster and does not feel so tired in the morning.\n\nWhat is different at night?",
+  "c": "He falls asleep faster.",
+  "w": [
+   "He stays up longer.",
+   "He sleeps on the floor.",
+   "He snores loudly."
+  ],
+  "d": "Doğru cevap: He falls asleep faster."
+ },
+ {
+  "q": "Tolga has a new habit. He puts his phone in the kitchen at nine and reads in bed. After two weeks he falls asleep faster and does not feel so tired in the morning.\n\nHow are his mornings?",
+  "c": "He is less tired.",
+  "w": [
+   "He is more sleepy.",
+   "He misses them.",
+   "He skips washing."
+  ],
+  "d": "Doğru cevap: He is less tired."
+ },
+ {
+  "q": "Asya borrows her brother’s huge boots to cross the muddy garden. Halfway across, one boot stays in the mud, and her clean sock goes in. She hops all the way back on one foot.\n\nWhose boots does Asya borrow?",
+  "c": "Her brother’s",
+  "w": [
+   "Her mother’s",
+   "Her teacher’s",
+   "Her own"
+  ],
+  "d": "Doğru cevap: Her brother’s"
+ },
+ {
+  "q": "Asya borrows her brother’s huge boots to cross the muddy garden. Halfway across, one boot stays in the mud, and her clean sock goes in. She hops all the way back on one foot.\n\nWhat is the garden like?",
+  "c": "Muddy",
+  "w": [
+   "Dry and sandy",
+   "Covered in snow",
+   "Full of stones"
+  ],
+  "d": "Doğru cevap: Muddy"
+ },
+ {
+  "q": "Asya borrows her brother’s huge boots to cross the muddy garden. Halfway across, one boot stays in the mud, and her clean sock goes in. She hops all the way back on one foot.\n\nWhat gets stuck?",
+  "c": "One boot",
+  "w": [
+   "Her hat",
+   "A wheelbarrow",
+   "Both gloves"
+  ],
+  "d": "Doğru cevap: One boot"
+ },
+ {
+  "q": "Asya borrows her brother’s huge boots to cross the muddy garden. Halfway across, one boot stays in the mud, and her clean sock goes in. She hops all the way back on one foot.\n\nWhat gets dirty?",
+  "c": "Her sock",
+  "w": [
+   "Her hair",
+   "Her glasses",
+   "Her scarf"
+  ],
+  "d": "Doğru cevap: Her sock"
+ },
+ {
+  "q": "Asya borrows her brother’s huge boots to cross the muddy garden. Halfway across, one boot stays in the mud, and her clean sock goes in. She hops all the way back on one foot.\n\nHow does she return?",
+  "c": "Hopping on one foot",
+  "w": [
+   "On a bicycle",
+   "Carried by the dog",
+   "Swimming"
+  ],
+  "d": "Doğru cevap: Hopping on one foot"
+ },
+ {
+  "q": "The school asks every pupil to wear something yellow on Thursday. Barış has nothing yellow. He cuts a paper sun, pins it on his jumper and wins the prize for the best idea.\n\nWhat colour must pupils wear?",
+  "c": "Yellow",
+  "w": [
+   "Purple",
+   "Grey",
+   "Orange and black"
+  ],
+  "d": "Doğru cevap: Yellow"
+ },
+ {
+  "q": "The school asks every pupil to wear something yellow on Thursday. Barış has nothing yellow. He cuts a paper sun, pins it on his jumper and wins the prize for the best idea.\n\nWhat is Barış’s problem?",
+  "c": "He has nothing yellow.",
+  "w": [
+   "He has lost his jumper.",
+   "He is ill at home.",
+   "He forgot the day."
+  ],
+  "d": "Doğru cevap: He has nothing yellow."
+ },
+ {
+  "q": "The school asks every pupil to wear something yellow on Thursday. Barış has nothing yellow. He cuts a paper sun, pins it on his jumper and wins the prize for the best idea.\n\nWhat does he make?",
+  "c": "A paper sun",
+  "w": [
+   "A clay pot",
+   "A wool hat",
+   "A toy boat"
+  ],
+  "d": "Doğru cevap: A paper sun"
+ },
+ {
+  "q": "The school asks every pupil to wear something yellow on Thursday. Barış has nothing yellow. He cuts a paper sun, pins it on his jumper and wins the prize for the best idea.\n\nWhere does he pin it?",
+  "c": "On his jumper",
+  "w": [
+   "On the wall",
+   "On his shoe",
+   "On a tree"
+  ],
+  "d": "Doğru cevap: On his jumper"
+ },
+ {
+  "q": "The school asks every pupil to wear something yellow on Thursday. Barış has nothing yellow. He cuts a paper sun, pins it on his jumper and wins the prize for the best idea.\n\nWhat does he win?",
+  "c": "A prize for the best idea",
+  "w": [
+   "A running medal",
+   "A new bike",
+   "A school trip abroad"
+  ],
+  "d": "Doğru cevap: A prize for the best idea"
+ },
+ {
+  "q": "Emir ties a red string on his bag because three boys have the same black one. Now he finds it in two seconds.\n\nWhat does Emir tie on his bag?",
+  "c": "A red string",
+  "w": [
+   "A blue bell",
+   "A green tie",
+   "A paper star"
+  ],
+  "d": "Doğru cevap: A red string"
+ },
+ {
+  "q": "Emir ties a red string on his bag because three boys have the same black one. Now he finds it in two seconds.\n\nHow many boys have the same bag?",
+  "c": "Three",
+  "w": [
+   "Two",
+   "Six",
+   "Ten"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "Emir ties a red string on his bag because three boys have the same black one. Now he finds it in two seconds.\n\nWhat colour is the bag?",
+  "c": "Black",
+  "w": [
+   "Yellow",
+   "White",
+   "Pink"
+  ],
+  "d": "Doğru cevap: Black"
+ },
+ {
+  "q": "Emir ties a red string on his bag because three boys have the same black one. Now he finds it in two seconds.\n\nWhy does he do it?",
+  "c": "To find his bag easily",
+  "w": [
+   "To make it heavier",
+   "To close a hole",
+   "To win a game"
+  ],
+  "d": "Doğru cevap: To find his bag easily"
+ },
+ {
+  "q": "Emir ties a red string on his bag because three boys have the same black one. Now he finds it in two seconds.\n\nHow long does finding it take now?",
+  "c": "Two seconds",
+  "w": [
+   "Ten minutes",
+   "All morning",
+   "One hour"
+  ],
+  "d": "Doğru cevap: Two seconds"
+ },
+ {
+  "q": "Emir ties a red string on his bag because three boys have the same black one. Now he finds it in two seconds.\n\nWhere is the string?",
+  "c": "On his bag",
+  "w": [
+   "On his wrist",
+   "On the door",
+   "In his pocket"
+  ],
+  "d": "Doğru cevap: On his bag"
+ },
+ {
+  "q": "Zara wakes before her alarm on her birthday. She puts on her party dress at six o’clock, but the party is at four in the afternoon. Her mother sends her to change.\n\nWhat special day is it?",
+  "c": "Her birthday",
+  "w": [
+   "A sports day",
+   "New Year’s Eve",
+   "A market day"
+  ],
+  "d": "Doğru cevap: Her birthday"
+ },
+ {
+  "q": "Zara wakes before her alarm on her birthday. She puts on her party dress at six o’clock, but the party is at four in the afternoon. Her mother sends her to change.\n\nWhen does she put on the dress?",
+  "c": "At six o’clock",
+  "w": [
+   "At four o’clock",
+   "At noon",
+   "At nine at night"
+  ],
+  "d": "Doğru cevap: At six o’clock"
+ },
+ {
+  "q": "Zara wakes before her alarm on her birthday. She puts on her party dress at six o’clock, but the party is at four in the afternoon. Her mother sends her to change.\n\nWhen is the party?",
+  "c": "In the afternoon",
+  "w": [
+   "Before sunrise",
+   "Next month",
+   "At midnight"
+  ],
+  "d": "Doğru cevap: In the afternoon"
+ },
+ {
+  "q": "Zara wakes before her alarm on her birthday. She puts on her party dress at six o’clock, but the party is at four in the afternoon. Her mother sends her to change.\n\nHow does Zara probably feel?",
+  "c": "Excited",
+  "w": [
+   "Bored",
+   "Sleepy",
+   "Angry at cakes"
+  ],
+  "d": "Doğru cevap: Excited"
+ },
+ {
+  "q": "Zara wakes before her alarm on her birthday. She puts on her party dress at six o’clock, but the party is at four in the afternoon. Her mother sends her to change.\n\nWhat does her mother tell her to do?",
+  "c": "Change her clothes",
+  "w": [
+   "Go to the party now",
+   "Wash the car",
+   "Cancel the day"
+  ],
+  "d": "Doğru cevap: Change her clothes"
+ },
+ {
+  "q": "Zara wakes before her alarm on her birthday. She puts on her party dress at six o’clock, but the party is at four in the afternoon. Her mother sends her to change.\n\nWhich wakes first, Zara or the alarm?",
+  "c": "Zara",
+  "w": [
+   "The alarm",
+   "Both together",
+   "The alarm rings twice first"
+  ],
+  "d": "Doğru cevap: Zara"
+ },
+ {
+  "q": "Deniz has a loose tooth. He wiggles it all week. On Saturday he bites a crunchy apple and the tooth stays in the fruit.\n\nWhat is loose?",
+  "c": "A tooth",
+  "w": [
+   "A button",
+   "A shoelace",
+   "A wheel"
+  ],
+  "d": "Doğru cevap: A tooth"
+ },
+ {
+  "q": "Deniz has a loose tooth. He wiggles it all week. On Saturday he bites a crunchy apple and the tooth stays in the fruit.\n\nWhat does he do all week?",
+  "c": "Wiggles it",
+  "w": [
+   "Paints it",
+   "Hides it",
+   "Forgets it"
+  ],
+  "d": "Doğru cevap: Wiggles it"
+ },
+ {
+  "q": "Deniz has a loose tooth. He wiggles it all week. On Saturday he bites a crunchy apple and the tooth stays in the fruit.\n\nWhen does it come out?",
+  "c": "On Saturday",
+  "w": [
+   "On Monday",
+   "On Tuesday",
+   "At New Year"
+  ],
+  "d": "Doğru cevap: On Saturday"
+ },
+ {
+  "q": "Deniz has a loose tooth. He wiggles it all week. On Saturday he bites a crunchy apple and the tooth stays in the fruit.\n\nWhat is he eating?",
+  "c": "An apple",
+  "w": [
+   "A banana",
+   "Soup",
+   "Ice cream"
+  ],
+  "d": "Doğru cevap: An apple"
+ },
+ {
+  "q": "Deniz has a loose tooth. He wiggles it all week. On Saturday he bites a crunchy apple and the tooth stays in the fruit.\n\nWhere does the tooth stay?",
+  "c": "In the fruit",
+  "w": [
+   "On the floor",
+   "In his sock",
+   "Under the sink"
+  ],
+  "d": "Doğru cevap: In the fruit"
+ },
+ {
+  "q": "Deniz has a loose tooth. He wiggles it all week. On Saturday he bites a crunchy apple and the tooth stays in the fruit.\n\nWhat is the apple like?",
+  "c": "Crunchy",
+  "w": [
+   "Soft as bread",
+   "Frozen solid",
+   "Rotten"
+  ],
+  "d": "Doğru cevap: Crunchy"
+ },
+ {
+  "q": "Before the race, Ada ties her laces in double knots. Last year her shoe flew off near the finish line and she came last.\n\nWhat does Ada tie?",
+  "c": "Her laces",
+  "w": [
+   "Her hair ribbon",
+   "A kite",
+   "Her scarf"
+  ],
+  "d": "Doğru cevap: Her laces"
+ },
+ {
+  "q": "Before the race, Ada ties her laces in double knots. Last year her shoe flew off near the finish line and she came last.\n\nWhat kind of knots does she use?",
+  "c": "Double knots",
+  "w": [
+   "No knots",
+   "Loose bows of wool",
+   "Paper clips"
+  ],
+  "d": "Doğru cevap: Double knots"
+ },
+ {
+  "q": "Before the race, Ada ties her laces in double knots. Last year her shoe flew off near the finish line and she came last.\n\nWhat happened last year?",
+  "c": "Her shoe flew off.",
+  "w": [
+   "Her socks were stolen.",
+   "She won a cup.",
+   "It snowed heavily."
+  ],
+  "d": "Doğru cevap: Her shoe flew off."
+ },
+ {
+  "q": "Before the race, Ada ties her laces in double knots. Last year her shoe flew off near the finish line and she came last.\n\nWhere did it happen?",
+  "c": "Near the finish line",
+  "w": [
+   "In the changing room",
+   "At home",
+   "On the bus"
+  ],
+  "d": "Doğru cevap: Near the finish line"
+ },
+ {
+  "q": "Before the race, Ada ties her laces in double knots. Last year her shoe flew off near the finish line and she came last.\n\nWhat place did she get then?",
+  "c": "Last",
+  "w": [
+   "First",
+   "Second",
+   "Third"
+  ],
+  "d": "Doğru cevap: Last"
+ },
+ {
+  "q": "Before the race, Ada ties her laces in double knots. Last year her shoe flew off near the finish line and she came last.\n\nWhy is she careful this time?",
+  "c": "She does not want it to happen again.",
+  "w": [
+   "She wants to lose.",
+   "Her shoes are new hats.",
+   "The race is indoors at night."
+  ],
+  "d": "Doğru cevap: She does not want it to happen again."
+ },
+ {
+  "q": "Mert’s grandfather shaves every morning, even on holidays. Mert copies him with a spoon and lots of foam, and they laugh together.\n\nWho shaves every morning?",
+  "c": "Mert’s grandfather",
+  "w": [
+   "Mert’s brother",
+   "His teacher",
+   "The postman"
+  ],
+  "d": "Doğru cevap: Mert’s grandfather"
+ },
+ {
+  "q": "Mert’s grandfather shaves every morning, even on holidays. Mert copies him with a spoon and lots of foam, and they laugh together.\n\nWhen does he skip it?",
+  "c": "Never",
+  "w": [
+   "On Sundays",
+   "On holidays",
+   "Every other day"
+  ],
+  "d": "Doğru cevap: Never"
+ },
+ {
+  "q": "Mert’s grandfather shaves every morning, even on holidays. Mert copies him with a spoon and lots of foam, and they laugh together.\n\nWhat does Mert use?",
+  "c": "A spoon",
+  "w": [
+   "A real razor",
+   "A fork",
+   "A paintbrush"
+  ],
+  "d": "Doğru cevap: A spoon"
+ },
+ {
+  "q": "Mert’s grandfather shaves every morning, even on holidays. Mert copies him with a spoon and lots of foam, and they laugh together.\n\nWhat else does he use?",
+  "c": "Foam",
+  "w": [
+   "Jam",
+   "Sand",
+   "Glue"
+  ],
+  "d": "Doğru cevap: Foam"
+ },
+ {
+  "q": "Mert’s grandfather shaves every morning, even on holidays. Mert copies him with a spoon and lots of foam, and they laugh together.\n\nWhat do they do together?",
+  "c": "Laugh",
+  "w": [
+   "Argue",
+   "Sleep",
+   "Cry"
+  ],
+  "d": "Doğru cevap: Laugh"
+ },
+ {
+  "q": "Mert’s grandfather shaves every morning, even on holidays. Mert copies him with a spoon and lots of foam, and they laugh together.\n\nWhat is Mert doing?",
+  "c": "Copying his grandfather",
+  "w": [
+   "Cooking breakfast",
+   "Washing a dog",
+   "Fixing a chair"
+  ],
+  "d": "Doğru cevap: Copying his grandfather"
+ },
+ {
+  "q": "Ela wants short hair for summer. She has long hair down to her waist. She gives the cut hair to a group that makes wigs for sick children.\n\nWhy does Ela cut her hair?",
+  "c": "She wants it short for summer.",
+  "w": [
+   "It is painted blue.",
+   "Her teacher orders it.",
+   "She lost a game."
+  ],
+  "d": "Doğru cevap: She wants it short for summer."
+ },
+ {
+  "q": "Ela wants short hair for summer. She has long hair down to her waist. She gives the cut hair to a group that makes wigs for sick children.\n\nHow long was it?",
+  "c": "Down to her waist",
+  "w": [
+   "Up to her ears",
+   "To her chin only",
+   "Down to her feet"
+  ],
+  "d": "Doğru cevap: Down to her waist"
+ },
+ {
+  "q": "Ela wants short hair for summer. She has long hair down to her waist. She gives the cut hair to a group that makes wigs for sick children.\n\nWhere does the cut hair go?",
+  "c": "To a wig-making group",
+  "w": [
+   "Into the bin",
+   "To a museum of shoes",
+   "To a bird’s cage"
+  ],
+  "d": "Doğru cevap: To a wig-making group"
+ },
+ {
+  "q": "Ela wants short hair for summer. She has long hair down to her waist. She gives the cut hair to a group that makes wigs for sick children.\n\nWho are the wigs for?",
+  "c": "Sick children",
+  "w": [
+   "Theatre dogs",
+   "Old clowns",
+   "Football fans"
+  ],
+  "d": "Doğru cevap: Sick children"
+ },
+ {
+  "q": "Ela wants short hair for summer. She has long hair down to her waist. She gives the cut hair to a group that makes wigs for sick children.\n\nWhat kind of act is this?",
+  "c": "A kind one",
+  "w": [
+   "A careless one",
+   "A selfish one",
+   "A dangerous one"
+  ],
+  "d": "Doğru cevap: A kind one"
+ },
+ {
+  "q": "Ela wants short hair for summer. She has long hair down to her waist. She gives the cut hair to a group that makes wigs for sick children.\n\nWhich season is coming?",
+  "c": "Summer",
+  "w": [
+   "Winter",
+   "Autumn",
+   "Spring"
+  ],
+  "d": "Doğru cevap: Summer"
+ },
+ {
+  "q": "On cold mornings, Can puts his socks on the heater for five minutes. One day he forgets them, and his mother says the house smells like warm wool.\n\nWhere does Can put his socks?",
+  "c": "On the heater",
+  "w": [
+   "In the freezer",
+   "On the roof",
+   "Under the bed"
+  ],
+  "d": "Doğru cevap: On the heater"
+ },
+ {
+  "q": "On cold mornings, Can puts his socks on the heater for five minutes. One day he forgets them, and his mother says the house smells like warm wool.\n\nFor how long, usually?",
+  "c": "Five minutes",
+  "w": [
+   "Five hours",
+   "A whole week",
+   "One second"
+  ],
+  "d": "Doğru cevap: Five minutes"
+ },
+ {
+  "q": "On cold mornings, Can puts his socks on the heater for five minutes. One day he forgets them, and his mother says the house smells like warm wool.\n\nWhen does he do this?",
+  "c": "On cold mornings",
+  "w": [
+   "On hot afternoons",
+   "At midnight",
+   "Only in July"
+  ],
+  "d": "Doğru cevap: On cold mornings"
+ },
+ {
+  "q": "On cold mornings, Can puts his socks on the heater for five minutes. One day he forgets them, and his mother says the house smells like warm wool.\n\nWhat happens one day?",
+  "c": "He forgets them.",
+  "w": [
+   "He loses the heater.",
+   "He wears two hats.",
+   "He sells them."
+  ],
+  "d": "Doğru cevap: He forgets them."
+ },
+ {
+  "q": "On cold mornings, Can puts his socks on the heater for five minutes. One day he forgets them, and his mother says the house smells like warm wool.\n\nWho notices the smell?",
+  "c": "His mother",
+  "w": [
+   "His dog",
+   "A neighbour",
+   "His dentist"
+  ],
+  "d": "Doğru cevap: His mother"
+ },
+ {
+  "q": "On cold mornings, Can puts his socks on the heater for five minutes. One day he forgets them, and his mother says the house smells like warm wool.\n\nWhat does the house smell like?",
+  "c": "Warm wool",
+  "w": [
+   "Fresh fish",
+   "Lemon soap",
+   "Wet paint"
+  ],
+  "d": "Doğru cevap: Warm wool"
+ },
+ {
+  "q": "Nisa cannot sleep, so she does not look at a screen. She drinks warm milk, writes three good things from her day and turns off the lamp.\n\nWhat is Nisa’s problem?",
+  "c": "She cannot sleep.",
+  "w": [
+   "She cannot see.",
+   "She is late for school.",
+   "She has lost a book."
+  ],
+  "d": "Doğru cevap: She cannot sleep."
+ },
+ {
+  "q": "Nisa cannot sleep, so she does not look at a screen. She drinks warm milk, writes three good things from her day and turns off the lamp.\n\nWhat does she drink?",
+  "c": "Warm milk",
+  "w": [
+   "Cold cola",
+   "Strong coffee",
+   "Salty water"
+  ],
+  "d": "Doğru cevap: Warm milk"
+ },
+ {
+  "q": "Nisa cannot sleep, so she does not look at a screen. She drinks warm milk, writes three good things from her day and turns off the lamp.\n\nHow many good things does she write?",
+  "c": "Three",
+  "w": [
+   "One",
+   "Ten",
+   "Thirty"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "Nisa cannot sleep, so she does not look at a screen. She drinks warm milk, writes three good things from her day and turns off the lamp.\n\nWhat does she avoid?",
+  "c": "Screens",
+  "w": [
+   "Her pillow",
+   "Milk",
+   "Pencils"
+  ],
+  "d": "Doğru cevap: Screens"
+ },
+ {
+  "q": "Nisa cannot sleep, so she does not look at a screen. She drinks warm milk, writes three good things from her day and turns off the lamp.\n\nWhat is the last thing she does?",
+  "c": "Turns off the lamp",
+  "w": [
+   "Eats a pizza",
+   "Phones a friend",
+   "Goes jogging"
+  ],
+  "d": "Doğru cevap: Turns off the lamp"
+ },
+ {
+  "q": "Nisa cannot sleep, so she does not look at a screen. She drinks warm milk, writes three good things from her day and turns off the lamp.\n\nWhat are the good things about?",
+  "c": "Her day",
+  "w": [
+   "Her shopping list",
+   "A football team",
+   "Next year’s exams"
+  ],
+  "d": "Doğru cevap: Her day"
+ },
+ {
+  "q": "Kuzey’s cousin from Germany is coming. Kuzey has never met him. The message says: “Tall boy, orange backpack, round glasses.” Kuzey spots him at once.\n\nWho is coming?",
+  "c": "Kuzey’s cousin",
+  "w": [
+   "Kuzey’s uncle",
+   "A new doctor",
+   "His pen friend’s cat"
+  ],
+  "d": "Doğru cevap: Kuzey’s cousin"
+ },
+ {
+  "q": "Kuzey’s cousin from Germany is coming. Kuzey has never met him. The message says: “Tall boy, orange backpack, round glasses.” Kuzey spots him at once.\n\nWhere does he come from?",
+  "c": "Germany",
+  "w": [
+   "Japan",
+   "Egypt",
+   "Mexico"
+  ],
+  "d": "Doğru cevap: Germany"
+ },
+ {
+  "q": "Kuzey’s cousin from Germany is coming. Kuzey has never met him. The message says: “Tall boy, orange backpack, round glasses.” Kuzey spots him at once.\n\nHow tall is he?",
+  "c": "Tall",
+  "w": [
+   "Very short",
+   "Smaller than a child",
+   "Not mentioned at all"
+  ],
+  "d": "Doğru cevap: Tall"
+ },
+ {
+  "q": "Kuzey’s cousin from Germany is coming. Kuzey has never met him. The message says: “Tall boy, orange backpack, round glasses.” Kuzey spots him at once.\n\nWhat colour is his backpack?",
+  "c": "Orange",
+  "w": [
+   "Green",
+   "Silver",
+   "Brown"
+  ],
+  "d": "Doğru cevap: Orange"
+ },
+ {
+  "q": "Kuzey’s cousin from Germany is coming. Kuzey has never met him. The message says: “Tall boy, orange backpack, round glasses.” Kuzey spots him at once.\n\nWhat shape are his glasses?",
+  "c": "Round",
+  "w": [
+   "Square",
+   "Triangular",
+   "Star-shaped"
+  ],
+  "d": "Doğru cevap: Round"
+ },
+ {
+  "q": "Kuzey’s cousin from Germany is coming. Kuzey has never met him. The message says: “Tall boy, orange backpack, round glasses.” Kuzey spots him at once.\n\nWhy can Kuzey find him?",
+  "c": "He has a description.",
+  "w": [
+   "He has met him often.",
+   "The cousin is singing.",
+   "There is nobody else in town."
+  ],
+  "d": "Doğru cevap: He has a description."
+ },
+ {
+  "q": "Poyraz wears his T-shirt inside out all morning. Nobody tells him until lunch, when his friend points at the label under his chin and smiles.\n\nWhat is wrong with the T-shirt?",
+  "c": "It is inside out.",
+  "w": [
+   "It is on fire.",
+   "It has no sleeves.",
+   "It belongs to a baby."
+  ],
+  "d": "Doğru cevap: It is inside out."
+ },
+ {
+  "q": "Poyraz wears his T-shirt inside out all morning. Nobody tells him until lunch, when his friend points at the label under his chin and smiles.\n\nWhen does someone tell him?",
+  "c": "At lunch",
+  "w": [
+   "Before breakfast",
+   "At bedtime",
+   "The next year"
+  ],
+  "d": "Doğru cevap: At lunch"
+ },
+ {
+  "q": "Poyraz wears his T-shirt inside out all morning. Nobody tells him until lunch, when his friend points at the label under his chin and smiles.\n\nWho tells him?",
+  "c": "His friend",
+  "w": [
+   "The head teacher",
+   "His mother",
+   "A stranger"
+  ],
+  "d": "Doğru cevap: His friend"
+ },
+ {
+  "q": "Poyraz wears his T-shirt inside out all morning. Nobody tells him until lunch, when his friend points at the label under his chin and smiles.\n\nWhat does the friend point at?",
+  "c": "The label",
+  "w": [
+   "A stain of soup",
+   "A hole",
+   "A badge"
+  ],
+  "d": "Doğru cevap: The label"
+ },
+ {
+  "q": "Poyraz wears his T-shirt inside out all morning. Nobody tells him until lunch, when his friend points at the label under his chin and smiles.\n\nWhere is the label?",
+  "c": "Under his chin",
+  "w": [
+   "On his back pocket",
+   "On his shoe",
+   "On his cap"
+  ],
+  "d": "Doğru cevap: Under his chin"
+ },
+ {
+  "q": "Poyraz wears his T-shirt inside out all morning. Nobody tells him until lunch, when his friend points at the label under his chin and smiles.\n\nHow does the friend react?",
+  "c": "Smiles",
+  "w": [
+   "Shouts",
+   "Runs away",
+   "Cries"
+  ],
+  "d": "Doğru cevap: Smiles"
+ },
+ {
+  "q": "Sude plants her feet in the sand and her brother draws around them. A wave comes, and the drawing disappears. They start again, farther from the sea.\n\nWhere are the children?",
+  "c": "At the beach",
+  "w": [
+   "In a library",
+   "On a mountain",
+   "In a lift"
+  ],
+  "d": "Doğru cevap: At the beach"
+ },
+ {
+  "q": "Sude plants her feet in the sand and her brother draws around them. A wave comes, and the drawing disappears. They start again, farther from the sea.\n\nWhat does her brother draw around?",
+  "c": "Her feet",
+  "w": [
+   "Her hands",
+   "A shell",
+   "Their towel"
+  ],
+  "d": "Doğru cevap: Her feet"
+ },
+ {
+  "q": "Sude plants her feet in the sand and her brother draws around them. A wave comes, and the drawing disappears. They start again, farther from the sea.\n\nWhat removes the drawing?",
+  "c": "A wave",
+  "w": [
+   "The wind from a fan",
+   "A broom",
+   "A seagull’s beak"
+  ],
+  "d": "Doğru cevap: A wave"
+ },
+ {
+  "q": "Sude plants her feet in the sand and her brother draws around them. A wave comes, and the drawing disappears. They start again, farther from the sea.\n\nWhere do they try again?",
+  "c": "Farther from the sea",
+  "w": [
+   "In the water",
+   "At the same wet spot",
+   "At school"
+  ],
+  "d": "Doğru cevap: Farther from the sea"
+ },
+ {
+  "q": "Sude plants her feet in the sand and her brother draws around them. A wave comes, and the drawing disappears. They start again, farther from the sea.\n\nWho is drawing?",
+  "c": "Her brother",
+  "w": [
+   "Sude",
+   "Their father",
+   "A painter"
+  ],
+  "d": "Doğru cevap: Her brother"
+ },
+ {
+  "q": "Sude plants her feet in the sand and her brother draws around them. A wave comes, and the drawing disappears. They start again, farther from the sea.\n\nWhat do they do after the wave?",
+  "c": "Start again",
+  "w": [
+   "Go to bed",
+   "Call the police",
+   "Stop for ever"
+  ],
+  "d": "Doğru cevap: Start again"
+ },
+ {
+  "q": "Efe’s left ear hurts after swimming. The nurse looks inside and says a little water is still there. He tilts his head and hops, and soon he feels better.\n\nWhat hurts?",
+  "c": "His left ear",
+  "w": [
+   "His right knee",
+   "His back",
+   "His nose"
+  ],
+  "d": "Doğru cevap: His left ear"
+ },
+ {
+  "q": "Efe’s left ear hurts after swimming. The nurse looks inside and says a little water is still there. He tilts his head and hops, and soon he feels better.\n\nAfter what activity?",
+  "c": "Swimming",
+  "w": [
+   "Painting",
+   "Reading",
+   "Cycling"
+  ],
+  "d": "Doğru cevap: Swimming"
+ },
+ {
+  "q": "Efe’s left ear hurts after swimming. The nurse looks inside and says a little water is still there. He tilts his head and hops, and soon he feels better.\n\nWho checks him?",
+  "c": "The nurse",
+  "w": [
+   "The coach’s dog",
+   "His cousin",
+   "A baker"
+  ],
+  "d": "Doğru cevap: The nurse"
+ },
+ {
+  "q": "Efe’s left ear hurts after swimming. The nurse looks inside and says a little water is still there. He tilts his head and hops, and soon he feels better.\n\nWhat is the cause?",
+  "c": "Water in the ear",
+  "w": [
+   "A lost tooth",
+   "Too much bread",
+   "A loud hat"
+  ],
+  "d": "Doğru cevap: Water in the ear"
+ },
+ {
+  "q": "Efe’s left ear hurts after swimming. The nurse looks inside and says a little water is still there. He tilts his head and hops, and soon he feels better.\n\nWhat does he do?",
+  "c": "Tilts his head and hops",
+  "w": [
+   "Sleeps under water",
+   "Shouts for an hour",
+   "Puts milk in it"
+  ],
+  "d": "Doğru cevap: Tilts his head and hops"
+ },
+ {
+  "q": "Efe’s left ear hurts after swimming. The nurse looks inside and says a little water is still there. He tilts his head and hops, and soon he feels better.\n\nHow does he feel in the end?",
+  "c": "Better",
+  "w": [
+   "Much worse",
+   "Hungry and cross",
+   "Dizzy all week"
+  ],
+  "d": "Doğru cevap: Better"
+ },
+ {
+  "q": "Lina’s family takes a photo in the same spot every September. In the first one she is a baby in her father’s arms. In the last one she is up to his shoulder.\n\nWhen do they take the photo?",
+  "c": "Every September",
+  "w": [
+   "Every morning",
+   "Only once",
+   "Each February"
+  ],
+  "d": "Doğru cevap: Every September"
+ },
+ {
+  "q": "Lina’s family takes a photo in the same spot every September. In the first one she is a baby in her father’s arms. In the last one she is up to his shoulder.\n\nWhere do they stand?",
+  "c": "In the same spot",
+  "w": [
+   "In a new country",
+   "On a moving bus",
+   "In a dark cave"
+  ],
+  "d": "Doğru cevap: In the same spot"
+ },
+ {
+  "q": "Lina’s family takes a photo in the same spot every September. In the first one she is a baby in her father’s arms. In the last one she is up to his shoulder.\n\nHow is Lina in the first photo?",
+  "c": "A baby",
+  "w": [
+   "A teenager",
+   "A grandmother",
+   "A bride"
+  ],
+  "d": "Doğru cevap: A baby"
+ },
+ {
+  "q": "Lina’s family takes a photo in the same spot every September. In the first one she is a baby in her father’s arms. In the last one she is up to his shoulder.\n\nWho holds her then?",
+  "c": "Her father",
+  "w": [
+   "Her aunt",
+   "A nurse",
+   "Her teacher"
+  ],
+  "d": "Doğru cevap: Her father"
+ },
+ {
+  "q": "Lina’s family takes a photo in the same spot every September. In the first one she is a baby in her father’s arms. In the last one she is up to his shoulder.\n\nHow tall is she in the last one?",
+  "c": "Up to his shoulder",
+  "w": [
+   "Taller than the house",
+   "Up to his knee",
+   "The same as a cat"
+  ],
+  "d": "Doğru cevap: Up to his shoulder"
+ },
+ {
+  "q": "Lina’s family takes a photo in the same spot every September. In the first one she is a baby in her father’s arms. In the last one she is up to his shoulder.\n\nWhat do the photos show?",
+  "c": "How she has grown",
+  "w": [
+   "How to cook",
+   "The price of cameras",
+   "A football score"
+  ],
+  "d": "Doğru cevap: How she has grown"
+ },
+ {
+  "q": "Nil’s watch is her father’s old one. It is too big, so he makes a new hole in the strap with a nail.\n\nWhose watch was it?",
+  "c": "Her father’s",
+  "w": [
+   "Her cousin’s",
+   "Her doctor’s",
+   "Her own as a baby"
+  ],
+  "d": "Doğru cevap: Her father’s"
+ },
+ {
+  "q": "Nil’s watch is her father’s old one. It is too big, so he makes a new hole in the strap with a nail.\n\nWhat is the problem?",
+  "c": "It is too big.",
+  "w": [
+   "It has no hands.",
+   "It is too hot.",
+   "It sings at night."
+  ],
+  "d": "Doğru cevap: It is too big."
+ },
+ {
+  "q": "Nil’s watch is her father’s old one. It is too big, so he makes a new hole in the strap with a nail.\n\nWhich part does he change?",
+  "c": "The strap",
+  "w": [
+   "The glass",
+   "The numbers",
+   "The battery door"
+  ],
+  "d": "Doğru cevap: The strap"
+ },
+ {
+  "q": "Nil’s watch is her father’s old one. It is too big, so he makes a new hole in the strap with a nail.\n\nWhat does he use?",
+  "c": "A nail",
+  "w": [
+   "A spoon",
+   "Glue",
+   "A comb"
+  ],
+  "d": "Doğru cevap: A nail"
+ },
+ {
+  "q": "Nil’s watch is her father’s old one. It is too big, so he makes a new hole in the strap with a nail.\n\nWhat does he make?",
+  "c": "A new hole",
+  "w": [
+   "A second watch",
+   "A paper box",
+   "A longer arm"
+  ],
+  "d": "Doğru cevap: A new hole"
+ },
+ {
+  "q": "Alp eats so fast that he gets hiccups. His aunt tells him to sip water slowly. The hiccups stop before dessert.\n\nHow does Alp eat?",
+  "c": "Very fast",
+  "w": [
+   "Very slowly",
+   "With his eyes shut",
+   "Standing on a chair"
+  ],
+  "d": "Doğru cevap: Very fast"
+ },
+ {
+  "q": "Alp eats so fast that he gets hiccups. His aunt tells him to sip water slowly. The hiccups stop before dessert.\n\nWhat does he get?",
+  "c": "Hiccups",
+  "w": [
+   "A sunburn",
+   "A broken tooth",
+   "A sore foot"
+  ],
+  "d": "Doğru cevap: Hiccups"
+ },
+ {
+  "q": "Alp eats so fast that he gets hiccups. His aunt tells him to sip water slowly. The hiccups stop before dessert.\n\nWho helps him?",
+  "c": "His aunt",
+  "w": [
+   "His coach",
+   "His sister",
+   "A waiter"
+  ],
+  "d": "Doğru cevap: His aunt"
+ },
+ {
+  "q": "Alp eats so fast that he gets hiccups. His aunt tells him to sip water slowly. The hiccups stop before dessert.\n\nWhat should he sip?",
+  "c": "Water",
+  "w": [
+   "Soup",
+   "Cola",
+   "Oil"
+  ],
+  "d": "Doğru cevap: Water"
+ },
+ {
+  "q": "Alp eats so fast that he gets hiccups. His aunt tells him to sip water slowly. The hiccups stop before dessert.\n\nWhen do they stop?",
+  "c": "Before dessert",
+  "w": [
+   "The next morning",
+   "At bedtime",
+   "After a week"
+  ],
+  "d": "Doğru cevap: Before dessert"
+ },
+ {
+  "q": "Ece keeps her winter clothes in a box all summer. In October she tries her old coat and laughs: the sleeves stop far above her wrists.\n\nWhere are the winter clothes in summer?",
+  "c": "In a box",
+  "w": [
+   "In the fridge",
+   "On the line",
+   "In her school bag"
+  ],
+  "d": "Doğru cevap: In a box"
+ },
+ {
+  "q": "Ece keeps her winter clothes in a box all summer. In October she tries her old coat and laughs: the sleeves stop far above her wrists.\n\nWhen does she try the coat?",
+  "c": "In October",
+  "w": [
+   "In July",
+   "In April",
+   "On New Year’s Day"
+  ],
+  "d": "Doğru cevap: In October"
+ },
+ {
+  "q": "Ece keeps her winter clothes in a box all summer. In October she tries her old coat and laughs: the sleeves stop far above her wrists.\n\nWhy does she laugh?",
+  "c": "The coat is now too short.",
+  "w": [
+   "The coat has turned pink.",
+   "A cat is inside it.",
+   "It has three sleeves."
+  ],
+  "d": "Doğru cevap: The coat is now too short."
+ },
+ {
+  "q": "Ece keeps her winter clothes in a box all summer. In October she tries her old coat and laughs: the sleeves stop far above her wrists.\n\nWhat has probably happened?",
+  "c": "She has grown.",
+  "w": [
+   "The coat has grown.",
+   "The box was wet paint.",
+   "She lost a sleeve."
+  ],
+  "d": "Doğru cevap: She has grown."
+ },
+ {
+  "q": "Ece keeps her winter clothes in a box all summer. In October she tries her old coat and laughs: the sleeves stop far above her wrists.\n\nWhich part is too short?",
+  "c": "The sleeves",
+  "w": [
+   "The collar",
+   "The pockets",
+   "The buttons"
+  ],
+  "d": "Doğru cevap: The sleeves"
+ },
+ {
+  "q": "Baran brushes his teeth while a two-minute song plays. When the song ends, he stops. His dentist says this is a clever idea.\n\nWhat does Baran do during the song?",
+  "c": "Brushes his teeth",
+  "w": [
+   "Ties his shoes",
+   "Eats breakfast",
+   "Washes a window"
+  ],
+  "d": "Doğru cevap: Brushes his teeth"
+ },
+ {
+  "q": "Baran brushes his teeth while a two-minute song plays. When the song ends, he stops. His dentist says this is a clever idea.\n\nHow long is the song?",
+  "c": "Two minutes",
+  "w": [
+   "Twenty minutes",
+   "Ten seconds",
+   "One hour"
+  ],
+  "d": "Doğru cevap: Two minutes"
+ },
+ {
+  "q": "Baran brushes his teeth while a two-minute song plays. When the song ends, he stops. His dentist says this is a clever idea.\n\nWhen does he stop?",
+  "c": "When the song ends",
+  "w": [
+   "When the water is cold",
+   "When his mother sings",
+   "At noon"
+  ],
+  "d": "Doğru cevap: When the song ends"
+ },
+ {
+  "q": "Baran brushes his teeth while a two-minute song plays. When the song ends, he stops. His dentist says this is a clever idea.\n\nWho likes the idea?",
+  "c": "His dentist",
+  "w": [
+   "His barber",
+   "His neighbour",
+   "His driver"
+  ],
+  "d": "Doğru cevap: His dentist"
+ },
+ {
+  "q": "Baran brushes his teeth while a two-minute song plays. When the song ends, he stops. His dentist says this is a clever idea.\n\nWhat is the song used for?",
+  "c": "Measuring time",
+  "w": [
+   "Waking the baby",
+   "Calling the dog",
+   "Learning to dance"
+  ],
+  "d": "Doğru cevap: Measuring time"
+ },
+ {
+  "q": "Toprak shares a room with his brother. A line of tape on the floor shows each side. Today a marble rolls across, and they both laugh and take the tape away.\n\nWho shares the room?",
+  "c": "Toprak and his brother",
+  "w": [
+   "Two sisters",
+   "Toprak and a lodger",
+   "A boy and his father"
+  ],
+  "d": "Doğru cevap: Toprak and his brother"
+ },
+ {
+  "q": "Toprak shares a room with his brother. A line of tape on the floor shows each side. Today a marble rolls across, and they both laugh and take the tape away.\n\nWhat divides the room?",
+  "c": "A line of tape",
+  "w": [
+   "A brick wall",
+   "A long curtain",
+   "A row of chairs"
+  ],
+  "d": "Doğru cevap: A line of tape"
+ },
+ {
+  "q": "Toprak shares a room with his brother. A line of tape on the floor shows each side. Today a marble rolls across, and they both laugh and take the tape away.\n\nWhat rolls across?",
+  "c": "A marble",
+  "w": [
+   "An orange",
+   "A bicycle",
+   "A drum"
+  ],
+  "d": "Doğru cevap: A marble"
+ },
+ {
+  "q": "Toprak shares a room with his brother. A line of tape on the floor shows each side. Today a marble rolls across, and they both laugh and take the tape away.\n\nWhat do they do in the end?",
+  "c": "Remove the tape",
+  "w": [
+   "Build a fence",
+   "Stop talking",
+   "Move house"
+  ],
+  "d": "Doğru cevap: Remove the tape"
+ },
+ {
+  "q": "Toprak shares a room with his brother. A line of tape on the floor shows each side. Today a marble rolls across, and they both laugh and take the tape away.\n\nHow does the story end?",
+  "c": "Happily",
+  "w": [
+   "With a fight",
+   "With tears",
+   "With a punishment"
+  ],
+  "d": "Doğru cevap: Happily"
+ },
+ {
+  "q": "Meryem’s scarf is so long that it touches the ground. She winds it round her neck four times before school.\n\nWhat is very long?",
+  "c": "Her scarf",
+  "w": [
+   "Her belt",
+   "Her hair band",
+   "Her tie"
+  ],
+  "d": "Doğru cevap: Her scarf"
+ },
+ {
+  "q": "Meryem’s scarf is so long that it touches the ground. She winds it round her neck four times before school.\n\nWhat does it touch?",
+  "c": "The ground",
+  "w": [
+   "The ceiling",
+   "The window",
+   "Her hat"
+  ],
+  "d": "Doğru cevap: The ground"
+ },
+ {
+  "q": "Meryem’s scarf is so long that it touches the ground. She winds it round her neck four times before school.\n\nWhere does she wind it?",
+  "c": "Round her neck",
+  "w": [
+   "Round her knee",
+   "Round a tree",
+   "Round her bag"
+  ],
+  "d": "Doğru cevap: Round her neck"
+ },
+ {
+  "q": "Meryem’s scarf is so long that it touches the ground. She winds it round her neck four times before school.\n\nHow many times?",
+  "c": "Four",
+  "w": [
+   "Two",
+   "Nine",
+   "Once"
+  ],
+  "d": "Doğru cevap: Four"
+ },
+ {
+  "q": "Meryem’s scarf is so long that it touches the ground. She winds it round her neck four times before school.\n\nWhen does she do this?",
+  "c": "Before school",
+  "w": [
+   "After dinner",
+   "In the night",
+   "During a test"
+  ],
+  "d": "Doğru cevap: Before school"
+ },
+ {
+  "q": "Ilgaz finds one grey hair on his mother’s head. She says it is a present from all his questions, and they both giggle.\n\nWhat does Ilgaz find?",
+  "c": "A grey hair",
+  "w": [
+   "A gold ring",
+   "A small insect",
+   "A lost key"
+  ],
+  "d": "Doğru cevap: A grey hair"
+ },
+ {
+  "q": "Ilgaz finds one grey hair on his mother’s head. She says it is a present from all his questions, and they both giggle.\n\nWhere is it?",
+  "c": "On his mother’s head",
+  "w": [
+   "On the pillow of a dog",
+   "In his soup",
+   "On his own coat"
+  ],
+  "d": "Doğru cevap: On his mother’s head"
+ },
+ {
+  "q": "Ilgaz finds one grey hair on his mother’s head. She says it is a present from all his questions, and they both giggle.\n\nWhat does she say it comes from?",
+  "c": "His questions",
+  "w": [
+   "The cold weather",
+   "A new shampoo",
+   "Her hairdresser"
+  ],
+  "d": "Doğru cevap: His questions"
+ },
+ {
+  "q": "Ilgaz finds one grey hair on his mother’s head. She says it is a present from all his questions, and they both giggle.\n\nHow do they react?",
+  "c": "They giggle.",
+  "w": [
+   "They cry.",
+   "They quarrel.",
+   "They call a doctor."
+  ],
+  "d": "Doğru cevap: They giggle."
+ },
+ {
+  "q": "Ilgaz finds one grey hair on his mother’s head. She says it is a present from all his questions, and they both giggle.\n\nIs she serious?",
+  "c": "No, she is joking.",
+  "w": [
+   "Yes, she is very angry.",
+   "Yes, she is frightened.",
+   "No, she is asleep."
+  ],
+  "d": "Doğru cevap: No, she is joking."
+ },
+ {
+  "q": "Duru’s nails are painted like ladybirds: red with black dots. Her cousin did them for a party, and Duru does not want to wash her hands.\n\nWhat do her nails look like?",
+  "c": "Ladybirds",
+  "w": [
+   "Zebras",
+   "Clouds",
+   "Footballs"
+  ],
+  "d": "Doğru cevap: Ladybirds"
+ },
+ {
+  "q": "Duru’s nails are painted like ladybirds: red with black dots. Her cousin did them for a party, and Duru does not want to wash her hands.\n\nWhat colours are they?",
+  "c": "Red and black",
+  "w": [
+   "Blue and white",
+   "Green and gold",
+   "Plain yellow"
+  ],
+  "d": "Doğru cevap: Red and black"
+ },
+ {
+  "q": "Duru’s nails are painted like ladybirds: red with black dots. Her cousin did them for a party, and Duru does not want to wash her hands.\n\nWho painted them?",
+  "c": "Her cousin",
+  "w": [
+   "A robot",
+   "Her brother’s friend",
+   "Duru herself"
+  ],
+  "d": "Doğru cevap: Her cousin"
+ },
+ {
+  "q": "Duru’s nails are painted like ladybirds: red with black dots. Her cousin did them for a party, and Duru does not want to wash her hands.\n\nWhy were they painted?",
+  "c": "For a party",
+  "w": [
+   "For a maths test",
+   "For swimming class",
+   "For a dentist visit"
+  ],
+  "d": "Doğru cevap: For a party"
+ },
+ {
+  "q": "Duru’s nails are painted like ladybirds: red with black dots. Her cousin did them for a party, and Duru does not want to wash her hands.\n\nWhat does she not want to do?",
+  "c": "Wash her hands",
+  "w": [
+   "Go to the party",
+   "See her cousin",
+   "Wear shoes"
+  ],
+  "d": "Doğru cevap: Wash her hands"
+ },
+ {
+  "q": "Rüzgar’s hair stands up after he takes off his woolly hat. His friends say he looks like a hedgehog, and he pats it down with wet hands.\n\nWhat did Rüzgar take off?",
+  "c": "His woolly hat",
+  "w": [
+   "His left boot",
+   "His glasses",
+   "His wristwatch"
+  ],
+  "d": "Doğru cevap: His woolly hat"
+ },
+ {
+  "q": "Rüzgar’s hair stands up after he takes off his woolly hat. His friends say he looks like a hedgehog, and he pats it down with wet hands.\n\nWhat happens to his hair?",
+  "c": "It stands up.",
+  "w": [
+   "It falls out.",
+   "It turns green.",
+   "It grows longer."
+  ],
+  "d": "Doğru cevap: It stands up."
+ },
+ {
+  "q": "Rüzgar’s hair stands up after he takes off his woolly hat. His friends say he looks like a hedgehog, and he pats it down with wet hands.\n\nWhich animal do his friends mention?",
+  "c": "A hedgehog",
+  "w": [
+   "A giraffe",
+   "A dolphin",
+   "A penguin"
+  ],
+  "d": "Doğru cevap: A hedgehog"
+ },
+ {
+  "q": "Rüzgar’s hair stands up after he takes off his woolly hat. His friends say he looks like a hedgehog, and he pats it down with wet hands.\n\nWho says this?",
+  "c": "His friends",
+  "w": [
+   "His barber",
+   "His grandmother",
+   "The bus driver"
+  ],
+  "d": "Doğru cevap: His friends"
+ },
+ {
+  "q": "Rüzgar’s hair stands up after he takes off his woolly hat. His friends say he looks like a hedgehog, and he pats it down with wet hands.\n\nWhat does he use to fix it?",
+  "c": "Wet hands",
+  "w": [
+   "A garden tool",
+   "A sticky plaster",
+   "His shoe"
+  ],
+  "d": "Doğru cevap: Wet hands"
+ },
+ {
+  "q": "Rüzgar’s hair stands up after he takes off his woolly hat. His friends say he looks like a hedgehog, and he pats it down with wet hands.\n\nWhat is the hat made of?",
+  "c": "Wool",
+  "w": [
+   "Paper",
+   "Glass",
+   "Metal"
+  ],
+  "d": "Doğru cevap: Wool"
+ }
+]
