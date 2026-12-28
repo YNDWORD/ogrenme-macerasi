@@ -12,11 +12,13 @@ async function start(id){
  app.textContent='Sorular hazırlanıyor...';let pool;
  try{const r=await fetch('my-world/'+id+'.json',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);pool=await r.json()}catch(e){menu();const m=el('p',location.protocol==='file:'?'⚠️ Sayfa bilgisayardaki dosyadan açıldı. Sorular yalnızca internetteki sitede (GitHub Pages) yüklenir.':'⚠️ Soru dosyası yüklenemedi: turkce/my-world/'+id+'.json ('+e.message+'). Dosyanın GitHub’da bu yolda olduğunu kontrol et.',app,'box');app.prepend(m);return}
  const key='myWorld.'+id;let used=load(key);
- const par=x=>x.k||x.q.split('\n\n')[0],test=[];
+ const par=x=>x.k||x.q.split('\n\n')[0];let test=[];
  const fill=list=>{for(const x of mix(list)){if(test.length<N&&!test.some(y=>par(y)===par(x))&&(!x.g||test.filter(y=>y.g===x.g).length<(x.g==='tr'||x.g==='en'?10:x.g[0]==='t'?2:5)))test.push(x)}};
- fill(pool.filter(x=>!used.includes(x.k||x.q)));
- if(test.length<N){used=[];save(key,used);fill(pool)}
- for(const x of mix(pool)){if(test.length<N&&!test.includes(x))test.push(x)}
+ const id2=x=>x.k||x.q,fresh=mix(pool.filter(x=>!used.includes(id2(x))));
+ fill(fresh);
+ for(const x of fresh){if(test.length<N&&!test.includes(x))test.push(x)}
+ if(test.length<N){used=[];save(key,used);const rest=mix(pool.filter(x=>!test.includes(x)));fill(rest);for(const x of rest){if(test.length<N&&!test.includes(x))test.push(x)}}
+ test=mix(test);
  let i=0,score=0;
  function show(){
   app.innerHTML='';const b=el('div','',app,'box'),t=test[i];
