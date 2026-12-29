@@ -1,0 +1,3038 @@
+[
+ {
+  "q": "“bread” ne demektir?",
+  "c": "ekmek",
+  "w": [
+   "balık",
+   "limon",
+   "elma"
+  ],
+  "d": "bread = ekmek",
+  "g": "tr"
+ },
+ {
+  "q": "“ekmek” İngilizcede nasıl söylenir?",
+  "c": "bread",
+  "w": [
+   "jug",
+   "stir",
+   "fry"
+  ],
+  "d": "ekmek = bread",
+  "g": "en"
+ },
+ {
+  "q": "“butter” ne demektir?",
+  "c": "tereyağı",
+  "w": [
+   "tatmak",
+   "kaşıkla çevirmek",
+   "limonata"
+  ],
+  "d": "butter = tereyağı",
+  "g": "tr"
+ },
+ {
+  "q": "“tereyağı” İngilizcede nasıl söylenir?",
+  "c": "butter",
+  "w": [
+   "juice",
+   "peach",
+   "fork"
+  ],
+  "d": "tereyağı = butter",
+  "g": "en"
+ },
+ {
+  "q": "“cheese” ne demektir?",
+  "c": "peynir",
+  "w": [
+   "lezzetli",
+   "ananas",
+   "tepsi"
+  ],
+  "d": "cheese = peynir",
+  "g": "tr"
+ },
+ {
+  "q": "“peynir” İngilizcede nasıl söylenir?",
+  "c": "cheese",
+  "w": [
+   "meatball",
+   "sausage",
+   "grill"
+  ],
+  "d": "peynir = cheese",
+  "g": "en"
+ },
+ {
+  "q": "“egg” ne demektir?",
+  "c": "yumurta",
+  "w": [
+   "akşam yemeği",
+   "tepsi",
+   "malzeme"
+  ],
+  "d": "egg = yumurta",
+  "g": "tr"
+ },
+ {
+  "q": "“yumurta” İngilizcede nasıl söylenir?",
+  "c": "egg",
+  "w": [
+   "spoon",
+   "pour",
+   "lemon"
+  ],
+  "d": "yumurta = egg",
+  "g": "en"
+ },
+ {
+  "q": "“milk” ne demektir?",
+  "c": "süt",
+  "w": [
+   "bahşiş",
+   "çilek",
+   "tepsi"
+  ],
+  "d": "milk = süt",
+  "g": "tr"
+ },
+ {
+  "q": "“süt” İngilizcede nasıl söylenir?",
+  "c": "milk",
+  "w": [
+   "knife",
+   "melon",
+   "biscuit"
+  ],
+  "d": "süt = milk",
+  "g": "en"
+ },
+ {
+  "q": "“yoghurt” ne demektir?",
+  "c": "yoğurt",
+  "w": [
+   "şeker",
+   "sağlıklı",
+   "sirke"
+  ],
+  "d": "yoghurt = yoğurt",
+  "g": "tr"
+ },
+ {
+  "q": "“yoğurt” İngilizcede nasıl söylenir?",
+  "c": "yoghurt",
+  "w": [
+   "pot",
+   "mix",
+   "grape"
+  ],
+  "d": "yoğurt = yoghurt",
+  "g": "en"
+ },
+ {
+  "q": "“honey” ne demektir?",
+  "c": "bal",
+  "w": [
+   "kayısı",
+   "salata",
+   "kaynatmak"
+  ],
+  "d": "honey = bal",
+  "g": "tr"
+ },
+ {
+  "q": "“bal” İngilizcede nasıl söylenir?",
+  "c": "honey",
+  "w": [
+   "slice",
+   "pizza",
+   "a slice of"
+  ],
+  "d": "bal = honey",
+  "g": "en"
+ },
+ {
+  "q": "“jam” ne demektir?",
+  "c": "reçel",
+  "w": [
+   "tabak",
+   "mantar",
+   "fırında pişirmek"
+  ],
+  "d": "jam = reçel",
+  "g": "tr"
+ },
+ {
+  "q": "“reçel” İngilizcede nasıl söylenir?",
+  "c": "jam",
+  "w": [
+   "order",
+   "roast",
+   "plum"
+  ],
+  "d": "reçel = jam",
+  "g": "en"
+ },
+ {
+  "q": "“olive” ne demektir?",
+  "c": "zeytin",
+  "w": [
+   "yemek tarifi",
+   "fırında pişirmek",
+   "tabak"
+  ],
+  "d": "olive = zeytin",
+  "g": "tr"
+ },
+ {
+  "q": "“zeytin” İngilizcede nasıl söylenir?",
+  "c": "olive",
+  "w": [
+   "vinegar",
+   "slice",
+   "strawberry"
+  ],
+  "d": "zeytin = olive",
+  "g": "en"
+ },
+ {
+  "q": "“rice” ne demektir?",
+  "c": "pirinç",
+  "w": [
+   "susamış",
+   "tatlı yiyecek",
+   "ananas"
+  ],
+  "d": "rice = pirinç",
+  "g": "tr"
+ },
+ {
+  "q": "“pirinç” İngilizcede nasıl söylenir?",
+  "c": "rice",
+  "w": [
+   "healthy",
+   "aubergine",
+   "lentil"
+  ],
+  "d": "pirinç = rice",
+  "g": "en"
+ },
+ {
+  "q": "“pasta” ne demektir?",
+  "c": "makarna",
+  "w": [
+   "kavanoz",
+   "şeker",
+   "peynir"
+  ],
+  "d": "pasta = makarna",
+  "g": "tr"
+ },
+ {
+  "q": "“makarna” İngilizcede nasıl söylenir?",
+  "c": "pasta",
+  "w": [
+   "chef",
+   "corn",
+   "milk"
+  ],
+  "d": "makarna = pasta",
+  "g": "en"
+ },
+ {
+  "q": "“flour” ne demektir?",
+  "c": "un",
+  "w": [
+   "dilimlemek",
+   "peynir",
+   "çiğ"
+  ],
+  "d": "flour = un",
+  "g": "tr"
+ },
+ {
+  "q": "“un” İngilizcede nasıl söylenir?",
+  "c": "flour",
+  "w": [
+   "lunch",
+   "watermelon",
+   "knife"
+  ],
+  "d": "un = flour",
+  "g": "en"
+ },
+ {
+  "q": "“sugar” ne demektir?",
+  "c": "şeker",
+  "w": [
+   "bıçak",
+   "bezelye",
+   "kavanoz"
+  ],
+  "d": "sugar = şeker",
+  "g": "tr"
+ },
+ {
+  "q": "“şeker” İngilizcede nasıl söylenir?",
+  "c": "sugar",
+  "w": [
+   "hazelnut",
+   "juice",
+   "thirsty"
+  ],
+  "d": "şeker = sugar",
+  "g": "en"
+ },
+ {
+  "q": "“salt” ne demektir?",
+  "c": "tuz",
+  "w": [
+   "rendelemek",
+   "karpuz",
+   "su ısıtıcısı"
+  ],
+  "d": "salt = tuz",
+  "g": "tr"
+ },
+ {
+  "q": "“tuz” İngilizcede nasıl söylenir?",
+  "c": "salt",
+  "w": [
+   "crisps",
+   "a slice of",
+   "dessert"
+  ],
+  "d": "tuz = salt",
+  "g": "en"
+ },
+ {
+  "q": "“pepper” ne demektir?",
+  "c": "biber (baharat)",
+  "w": [
+   "çikolata",
+   "çilek",
+   "tuz"
+  ],
+  "d": "pepper = biber (baharat)",
+  "g": "tr"
+ },
+ {
+  "q": "“biber (baharat)” İngilizcede nasıl söylenir?",
+  "c": "pepper",
+  "w": [
+   "courgette",
+   "cucumber",
+   "chop"
+  ],
+  "d": "biber (baharat) = pepper",
+  "g": "en"
+ },
+ {
+  "q": "“oil” ne demektir?",
+  "c": "yağ",
+  "w": [
+   "çilek",
+   "mercimek",
+   "eklemek"
+  ],
+  "d": "oil = yağ",
+  "g": "tr"
+ },
+ {
+  "q": "“yağ” İngilizcede nasıl söylenir?",
+  "c": "oil",
+  "w": [
+   "chop",
+   "meal",
+   "serve"
+  ],
+  "d": "yağ = oil",
+  "g": "en"
+ },
+ {
+  "q": "“vinegar” ne demektir?",
+  "c": "sirke",
+  "w": [
+   "müşteri",
+   "tuzlu",
+   "bir dilim"
+  ],
+  "d": "vinegar = sirke",
+  "g": "tr"
+ },
+ {
+  "q": "“sirke” İngilizcede nasıl söylenir?",
+  "c": "vinegar",
+  "w": [
+   "grate",
+   "watermelon",
+   "hazelnut"
+  ],
+  "d": "sirke = vinegar",
+  "g": "en"
+ },
+ {
+  "q": "“soup” ne demektir?",
+  "c": "çorba",
+  "w": [
+   "bisküvi",
+   "üzüm",
+   "tuz"
+  ],
+  "d": "soup = çorba",
+  "g": "tr"
+ },
+ {
+  "q": "“çorba” İngilizcede nasıl söylenir?",
+  "c": "soup",
+  "w": [
+   "pot",
+   "sandwich",
+   "apple"
+  ],
+  "d": "çorba = soup",
+  "g": "en"
+ },
+ {
+  "q": "“salad” ne demektir?",
+  "c": "salata",
+  "w": [
+   "erik",
+   "sağlıklı",
+   "soymak"
+  ],
+  "d": "salad = salata",
+  "g": "tr"
+ },
+ {
+  "q": "“salata” İngilizcede nasıl söylenir?",
+  "c": "salad",
+  "w": [
+   "ingredient",
+   "waiter",
+   "sweet"
+  ],
+  "d": "salata = salad",
+  "g": "en"
+ },
+ {
+  "q": "“sandwich” ne demektir?",
+  "c": "sandviç",
+  "w": [
+   "salatalık",
+   "pasta",
+   "pizza"
+  ],
+  "d": "sandwich = sandviç",
+  "g": "tr"
+ },
+ {
+  "q": "“sandviç” İngilizcede nasıl söylenir?",
+  "c": "sandwich",
+  "w": [
+   "dessert",
+   "chicken",
+   "nut"
+  ],
+  "d": "sandviç = sandwich",
+  "g": "en"
+ },
+ {
+  "q": "“meat” ne demektir?",
+  "c": "et",
+  "w": [
+   "havuç",
+   "nohut",
+   "fırında pişirmek"
+  ],
+  "d": "meat = et",
+  "g": "tr"
+ },
+ {
+  "q": "“et” İngilizcede nasıl söylenir?",
+  "c": "meat",
+  "w": [
+   "pineapple",
+   "mushroom",
+   "meal"
+  ],
+  "d": "et = meat",
+  "g": "en"
+ },
+ {
+  "q": "“chicken” ne demektir?",
+  "c": "tavuk",
+  "w": [
+   "yumurta",
+   "mantar",
+   "çiğ"
+  ],
+  "d": "chicken = tavuk",
+  "g": "tr"
+ },
+ {
+  "q": "“tavuk” İngilizcede nasıl söylenir?",
+  "c": "chicken",
+  "w": [
+   "chickpea",
+   "order",
+   "raw"
+  ],
+  "d": "tavuk = chicken",
+  "g": "en"
+ },
+ {
+  "q": "“fish” ne demektir?",
+  "c": "balık",
+  "w": [
+   "krep",
+   "domates",
+   "olgun"
+  ],
+  "d": "fish = balık",
+  "g": "tr"
+ },
+ {
+  "q": "“balık” İngilizcede nasıl söylenir?",
+  "c": "fish",
+  "w": [
+   "chef",
+   "pancake",
+   "meal"
+  ],
+  "d": "balık = fish",
+  "g": "en"
+ },
+ {
+  "q": "“sausage” ne demektir?",
+  "c": "sosis",
+  "w": [
+   "tatmak",
+   "tavuk",
+   "pasta"
+  ],
+  "d": "sausage = sosis",
+  "g": "tr"
+ },
+ {
+  "q": "“sosis” İngilizcede nasıl söylenir?",
+  "c": "sausage",
+  "w": [
+   "plate",
+   "rice",
+   "chef"
+  ],
+  "d": "sosis = sausage",
+  "g": "en"
+ },
+ {
+  "q": "“meatball” ne demektir?",
+  "c": "köfte",
+  "w": [
+   "lahana",
+   "armut",
+   "pirinç"
+  ],
+  "d": "meatball = köfte",
+  "g": "tr"
+ },
+ {
+  "q": "“köfte” İngilizcede nasıl söylenir?",
+  "c": "meatball",
+  "w": [
+   "plum",
+   "bean",
+   "apricot"
+  ],
+  "d": "köfte = meatball",
+  "g": "en"
+ },
+ {
+  "q": "“bean” ne demektir?",
+  "c": "fasulye",
+  "w": [
+   "elma",
+   "üzüm",
+   "rendelemek"
+  ],
+  "d": "bean = fasulye",
+  "g": "tr"
+ },
+ {
+  "q": "“fasulye” İngilizcede nasıl söylenir?",
+  "c": "bean",
+  "w": [
+   "tomato",
+   "jam",
+   "kettle"
+  ],
+  "d": "fasulye = bean",
+  "g": "en"
+ },
+ {
+  "q": "“lentil” ne demektir?",
+  "c": "mercimek",
+  "w": [
+   "kavun",
+   "çatal",
+   "tavuk"
+  ],
+  "d": "lentil = mercimek",
+  "g": "tr"
+ },
+ {
+  "q": "“mercimek” İngilizcede nasıl söylenir?",
+  "c": "lentil",
+  "w": [
+   "grill",
+   "chef",
+   "knife"
+  ],
+  "d": "mercimek = lentil",
+  "g": "en"
+ },
+ {
+  "q": "“chickpea” ne demektir?",
+  "c": "nohut",
+  "w": [
+   "aç",
+   "müşteri",
+   "rendelemek"
+  ],
+  "d": "chickpea = nohut",
+  "g": "tr"
+ },
+ {
+  "q": "“nohut” İngilizcede nasıl söylenir?",
+  "c": "chickpea",
+  "w": [
+   "bean",
+   "healthy",
+   "apricot"
+  ],
+  "d": "nohut = chickpea",
+  "g": "en"
+ },
+ {
+  "q": "“pea” ne demektir?",
+  "c": "bezelye",
+  "w": [
+   "turta",
+   "kabak",
+   "bisküvi"
+  ],
+  "d": "pea = bezelye",
+  "g": "tr"
+ },
+ {
+  "q": "“bezelye” İngilizcede nasıl söylenir?",
+  "c": "pea",
+  "w": [
+   "watermelon",
+   "melon",
+   "a slice of"
+  ],
+  "d": "bezelye = pea",
+  "g": "en"
+ },
+ {
+  "q": "“potato” ne demektir?",
+  "c": "patates",
+  "w": [
+   "dondurma",
+   "bir bardak",
+   "muz"
+  ],
+  "d": "potato = patates",
+  "g": "tr"
+ },
+ {
+  "q": "“patates” İngilizcede nasıl söylenir?",
+  "c": "potato",
+  "w": [
+   "salad",
+   "aubergine",
+   "add"
+  ],
+  "d": "patates = potato",
+  "g": "en"
+ },
+ {
+  "q": "“tomato” ne demektir?",
+  "c": "domates",
+  "w": [
+   "kavurmak",
+   "garson",
+   "baharatlı"
+  ],
+  "d": "tomato = domates",
+  "g": "tr"
+ },
+ {
+  "q": "“domates” İngilizcede nasıl söylenir?",
+  "c": "tomato",
+  "w": [
+   "yoghurt",
+   "pepper",
+   "fork"
+  ],
+  "d": "domates = tomato",
+  "g": "en"
+ },
+ {
+  "q": "“cucumber” ne demektir?",
+  "c": "salatalık",
+  "w": [
+   "kavun",
+   "garson",
+   "et"
+  ],
+  "d": "cucumber = salatalık",
+  "g": "tr"
+ },
+ {
+  "q": "“salatalık” İngilizcede nasıl söylenir?",
+  "c": "cucumber",
+  "w": [
+   "aubergine",
+   "pineapple",
+   "mushroom"
+  ],
+  "d": "salatalık = cucumber",
+  "g": "en"
+ },
+ {
+  "q": "“carrot” ne demektir?",
+  "c": "havuç",
+  "w": [
+   "mercimek",
+   "kaşıkla çevirmek",
+   "marul"
+  ],
+  "d": "carrot = havuç",
+  "g": "tr"
+ },
+ {
+  "q": "“havuç” İngilizcede nasıl söylenir?",
+  "c": "carrot",
+  "w": [
+   "sour",
+   "kettle",
+   "soup"
+  ],
+  "d": "havuç = carrot",
+  "g": "en"
+ },
+ {
+  "q": "“onion” ne demektir?",
+  "c": "soğan",
+  "w": [
+   "salata",
+   "çikolata",
+   "çay"
+  ],
+  "d": "onion = soğan",
+  "g": "tr"
+ },
+ {
+  "q": "“soğan” İngilizcede nasıl söylenir?",
+  "c": "onion",
+  "w": [
+   "pan",
+   "chef",
+   "sweet"
+  ],
+  "d": "soğan = onion",
+  "g": "en"
+ },
+ {
+  "q": "“garlic” ne demektir?",
+  "c": "sarımsak",
+  "w": [
+   "zeytin",
+   "ekşi",
+   "salatalık"
+  ],
+  "d": "garlic = sarımsak",
+  "g": "tr"
+ },
+ {
+  "q": "“sarımsak” İngilizcede nasıl söylenir?",
+  "c": "garlic",
+  "w": [
+   "chickpea",
+   "vinegar",
+   "thirsty"
+  ],
+  "d": "sarımsak = garlic",
+  "g": "en"
+ },
+ {
+  "q": "“lettuce” ne demektir?",
+  "c": "marul",
+  "w": [
+   "fırında pişirmek",
+   "sandviç",
+   "çorba"
+  ],
+  "d": "lettuce = marul",
+  "g": "tr"
+ },
+ {
+  "q": "“marul” İngilizcede nasıl söylenir?",
+  "c": "lettuce",
+  "w": [
+   "pineapple",
+   "bowl",
+   "water"
+  ],
+  "d": "marul = lettuce",
+  "g": "en"
+ },
+ {
+  "q": "“spinach” ne demektir?",
+  "c": "ıspanak",
+  "w": [
+   "bir dilim",
+   "karıştırmak",
+   "tok"
+  ],
+  "d": "spinach = ıspanak",
+  "g": "tr"
+ },
+ {
+  "q": "“ıspanak” İngilizcede nasıl söylenir?",
+  "c": "spinach",
+  "w": [
+   "meal",
+   "snack",
+   "sour"
+  ],
+  "d": "ıspanak = spinach",
+  "g": "en"
+ },
+ {
+  "q": "“cabbage” ne demektir?",
+  "c": "lahana",
+  "w": [
+   "tavuk",
+   "bıçak",
+   "turta"
+  ],
+  "d": "cabbage = lahana",
+  "g": "tr"
+ },
+ {
+  "q": "“lahana” İngilizcede nasıl söylenir?",
+  "c": "cabbage",
+  "w": [
+   "fig",
+   "raw",
+   "peach"
+  ],
+  "d": "lahana = cabbage",
+  "g": "en"
+ },
+ {
+  "q": "“aubergine” ne demektir?",
+  "c": "patlıcan",
+  "w": [
+   "sipariş vermek",
+   "cips",
+   "et"
+  ],
+  "d": "aubergine = patlıcan",
+  "g": "tr"
+ },
+ {
+  "q": "“patlıcan” İngilizcede nasıl söylenir?",
+  "c": "aubergine",
+  "w": [
+   "lentil",
+   "stir",
+   "serve"
+  ],
+  "d": "patlıcan = aubergine",
+  "g": "en"
+ },
+ {
+  "q": "“courgette” ne demektir?",
+  "c": "kabak",
+  "w": [
+   "servis etmek",
+   "limonata",
+   "tabak"
+  ],
+  "d": "courgette = kabak",
+  "g": "tr"
+ },
+ {
+  "q": "“kabak” İngilizcede nasıl söylenir?",
+  "c": "courgette",
+  "w": [
+   "strawberry",
+   "jar",
+   "lettuce"
+  ],
+  "d": "kabak = courgette",
+  "g": "en"
+ },
+ {
+  "q": "“mushroom” ne demektir?",
+  "c": "mantar",
+  "w": [
+   "kâse",
+   "ızgara yapmak",
+   "servis etmek"
+  ],
+  "d": "mushroom = mantar",
+  "g": "tr"
+ },
+ {
+  "q": "“mantar” İngilizcede nasıl söylenir?",
+  "c": "mushroom",
+  "w": [
+   "pea",
+   "full",
+   "rice"
+  ],
+  "d": "mantar = mushroom",
+  "g": "en"
+ },
+ {
+  "q": "“corn” ne demektir?",
+  "c": "mısır",
+  "w": [
+   "bezelye",
+   "pasta",
+   "çay"
+  ],
+  "d": "corn = mısır",
+  "g": "tr"
+ },
+ {
+  "q": "“mısır” İngilizcede nasıl söylenir?",
+  "c": "corn",
+  "w": [
+   "biscuit",
+   "rice",
+   "peel"
+  ],
+  "d": "mısır = corn",
+  "g": "en"
+ },
+ {
+  "q": "“apple” ne demektir?",
+  "c": "elma",
+  "w": [
+   "un",
+   "nar",
+   "şişe"
+  ],
+  "d": "apple = elma",
+  "g": "tr"
+ },
+ {
+  "q": "“elma” İngilizcede nasıl söylenir?",
+  "c": "apple",
+  "w": [
+   "a slice of",
+   "pan",
+   "glass"
+  ],
+  "d": "elma = apple",
+  "g": "en"
+ },
+ {
+  "q": "“banana” ne demektir?",
+  "c": "muz",
+  "w": [
+   "ceviz",
+   "kahvaltı",
+   "aç"
+  ],
+  "d": "banana = muz",
+  "g": "tr"
+ },
+ {
+  "q": "“muz” İngilizcede nasıl söylenir?",
+  "c": "banana",
+  "w": [
+   "juice",
+   "spoon",
+   "carrot"
+  ],
+  "d": "muz = banana",
+  "g": "en"
+ },
+ {
+  "q": "“orange” ne demektir?",
+  "c": "portakal",
+  "w": [
+   "hesap",
+   "susamış",
+   "pizza"
+  ],
+  "d": "orange = portakal",
+  "g": "tr"
+ },
+ {
+  "q": "“portakal” İngilizcede nasıl söylenir?",
+  "c": "orange",
+  "w": [
+   "coffee",
+   "chocolate",
+   "pour"
+  ],
+  "d": "portakal = orange",
+  "g": "en"
+ },
+ {
+  "q": "“lemon” ne demektir?",
+  "c": "limon",
+  "w": [
+   "kahvaltı",
+   "çilek",
+   "kahve"
+  ],
+  "d": "lemon = limon",
+  "g": "tr"
+ },
+ {
+  "q": "“limon” İngilizcede nasıl söylenir?",
+  "c": "lemon",
+  "w": [
+   "chickpea",
+   "napkin",
+   "chef"
+  ],
+  "d": "limon = lemon",
+  "g": "en"
+ },
+ {
+  "q": "“strawberry” ne demektir?",
+  "c": "çilek",
+  "w": [
+   "tatlı (lezzet)",
+   "bir dilim",
+   "kabak"
+  ],
+  "d": "strawberry = çilek",
+  "g": "tr"
+ },
+ {
+  "q": "“çilek” İngilizcede nasıl söylenir?",
+  "c": "strawberry",
+  "w": [
+   "cherry",
+   "tomato",
+   "menu"
+  ],
+  "d": "çilek = strawberry",
+  "g": "en"
+ },
+ {
+  "q": "“cherry” ne demektir?",
+  "c": "kiraz",
+  "w": [
+   "kavurmak",
+   "sandviç",
+   "baharatlı"
+  ],
+  "d": "cherry = kiraz",
+  "g": "tr"
+ },
+ {
+  "q": "“kiraz” İngilizcede nasıl söylenir?",
+  "c": "cherry",
+  "w": [
+   "pour",
+   "fig",
+   "lentil"
+  ],
+  "d": "kiraz = cherry",
+  "g": "en"
+ },
+ {
+  "q": "“grape” ne demektir?",
+  "c": "üzüm",
+  "w": [
+   "kaşık",
+   "tava",
+   "kavurmak"
+  ],
+  "d": "grape = üzüm",
+  "g": "tr"
+ },
+ {
+  "q": "“üzüm” İngilizcede nasıl söylenir?",
+  "c": "grape",
+  "w": [
+   "healthy",
+   "pineapple",
+   "bean"
+  ],
+  "d": "üzüm = grape",
+  "g": "en"
+ },
+ {
+  "q": "“peach” ne demektir?",
+  "c": "şeftali",
+  "w": [
+   "sağlıklı",
+   "tatmak",
+   "su"
+  ],
+  "d": "peach = şeftali",
+  "g": "tr"
+ },
+ {
+  "q": "“şeftali” İngilizcede nasıl söylenir?",
+  "c": "peach",
+  "w": [
+   "kettle",
+   "pasta",
+   "aubergine"
+  ],
+  "d": "şeftali = peach",
+  "g": "en"
+ },
+ {
+  "q": "“pear” ne demektir?",
+  "c": "armut",
+  "w": [
+   "muz",
+   "çay",
+   "soymak"
+  ],
+  "d": "pear = armut",
+  "g": "tr"
+ },
+ {
+  "q": "“armut” İngilizcede nasıl söylenir?",
+  "c": "pear",
+  "w": [
+   "add",
+   "fig",
+   "flour"
+  ],
+  "d": "armut = pear",
+  "g": "en"
+ },
+ {
+  "q": "“apricot” ne demektir?",
+  "c": "kayısı",
+  "w": [
+   "çorba",
+   "tabak",
+   "hesap"
+  ],
+  "d": "apricot = kayısı",
+  "g": "tr"
+ },
+ {
+  "q": "“kayısı” İngilizcede nasıl söylenir?",
+  "c": "apricot",
+  "w": [
+   "salty",
+   "bread",
+   "sausage"
+  ],
+  "d": "kayısı = apricot",
+  "g": "en"
+ },
+ {
+  "q": "“plum” ne demektir?",
+  "c": "erik",
+  "w": [
+   "bezelye",
+   "bir dilim",
+   "tencere"
+  ],
+  "d": "plum = erik",
+  "g": "tr"
+ },
+ {
+  "q": "“erik” İngilizcede nasıl söylenir?",
+  "c": "plum",
+  "w": [
+   "water",
+   "watermelon",
+   "bake"
+  ],
+  "d": "erik = plum",
+  "g": "en"
+ },
+ {
+  "q": "“fig” ne demektir?",
+  "c": "incir",
+  "w": [
+   "su ısıtıcısı",
+   "ananas",
+   "kayısı"
+  ],
+  "d": "fig = incir",
+  "g": "tr"
+ },
+ {
+  "q": "“incir” İngilizcede nasıl söylenir?",
+  "c": "fig",
+  "w": [
+   "vinegar",
+   "soup",
+   "pan"
+  ],
+  "d": "incir = fig",
+  "g": "en"
+ },
+ {
+  "q": "“watermelon” ne demektir?",
+  "c": "karpuz",
+  "w": [
+   "tabak",
+   "soymak",
+   "bezelye"
+  ],
+  "d": "watermelon = karpuz",
+  "g": "tr"
+ },
+ {
+  "q": "“karpuz” İngilizcede nasıl söylenir?",
+  "c": "watermelon",
+  "w": [
+   "vinegar",
+   "pie",
+   "taste"
+  ],
+  "d": "karpuz = watermelon",
+  "g": "en"
+ },
+ {
+  "q": "“melon” ne demektir?",
+  "c": "kavun",
+  "w": [
+   "fırında pişirmek",
+   "tatlı (lezzet)",
+   "mercimek"
+  ],
+  "d": "melon = kavun",
+  "g": "tr"
+ },
+ {
+  "q": "“kavun” İngilizcede nasıl söylenir?",
+  "c": "melon",
+  "w": [
+   "potato",
+   "pepper",
+   "serve"
+  ],
+  "d": "kavun = melon",
+  "g": "en"
+ },
+ {
+  "q": "“pineapple” ne demektir?",
+  "c": "ananas",
+  "w": [
+   "cips",
+   "makarna",
+   "zeytin"
+  ],
+  "d": "pineapple = ananas",
+  "g": "tr"
+ },
+ {
+  "q": "“ananas” İngilizcede nasıl söylenir?",
+  "c": "pineapple",
+  "w": [
+   "soup",
+   "a slice of",
+   "mushroom"
+  ],
+  "d": "ananas = pineapple",
+  "g": "en"
+ },
+ {
+  "q": "“pomegranate” ne demektir?",
+  "c": "nar",
+  "w": [
+   "ızgara yapmak",
+   "muz",
+   "şişe"
+  ],
+  "d": "pomegranate = nar",
+  "g": "tr"
+ },
+ {
+  "q": "“nar” İngilizcede nasıl söylenir?",
+  "c": "pomegranate",
+  "w": [
+   "tomato",
+   "full",
+   "breakfast"
+  ],
+  "d": "nar = pomegranate",
+  "g": "en"
+ },
+ {
+  "q": "“nut” ne demektir?",
+  "c": "sert kabuklu yemiş",
+  "w": [
+   "krep",
+   "bal",
+   "tencere"
+  ],
+  "d": "nut = sert kabuklu yemiş",
+  "g": "tr"
+ },
+ {
+  "q": "“sert kabuklu yemiş” İngilizcede nasıl söylenir?",
+  "c": "nut",
+  "w": [
+   "pea",
+   "yoghurt",
+   "bean"
+  ],
+  "d": "sert kabuklu yemiş = nut",
+  "g": "en"
+ },
+ {
+  "q": "“walnut” ne demektir?",
+  "c": "ceviz",
+  "w": [
+   "tencere",
+   "tepsi",
+   "un"
+  ],
+  "d": "walnut = ceviz",
+  "g": "tr"
+ },
+ {
+  "q": "“ceviz” İngilizcede nasıl söylenir?",
+  "c": "walnut",
+  "w": [
+   "tray",
+   "sugar",
+   "ice cream"
+  ],
+  "d": "ceviz = walnut",
+  "g": "en"
+ },
+ {
+  "q": "“hazelnut” ne demektir?",
+  "c": "fındık",
+  "w": [
+   "salatalık",
+   "rendelemek",
+   "akşam yemeği"
+  ],
+  "d": "hazelnut = fındık",
+  "g": "tr"
+ },
+ {
+  "q": "“fındık” İngilizcede nasıl söylenir?",
+  "c": "hazelnut",
+  "w": [
+   "mix",
+   "mushroom",
+   "soup"
+  ],
+  "d": "fındık = hazelnut",
+  "g": "en"
+ },
+ {
+  "q": "“peanut” ne demektir?",
+  "c": "yer fıstığı",
+  "w": [
+   "patates",
+   "kayısı",
+   "pirinç"
+  ],
+  "d": "peanut = yer fıstığı",
+  "g": "tr"
+ },
+ {
+  "q": "“yer fıstığı” İngilizcede nasıl söylenir?",
+  "c": "peanut",
+  "w": [
+   "grill",
+   "egg",
+   "rice"
+  ],
+  "d": "yer fıstığı = peanut",
+  "g": "en"
+ },
+ {
+  "q": "“water” ne demektir?",
+  "c": "su",
+  "w": [
+   "tava",
+   "tepsi",
+   "krep"
+  ],
+  "d": "water = su",
+  "g": "tr"
+ },
+ {
+  "q": "“su” İngilizcede nasıl söylenir?",
+  "c": "water",
+  "w": [
+   "lettuce",
+   "soup",
+   "meal"
+  ],
+  "d": "su = water",
+  "g": "en"
+ },
+ {
+  "q": "“juice” ne demektir?",
+  "c": "meyve suyu",
+  "w": [
+   "tava",
+   "pizza",
+   "patlıcan"
+  ],
+  "d": "juice = meyve suyu",
+  "g": "tr"
+ },
+ {
+  "q": "“meyve suyu” İngilizcede nasıl söylenir?",
+  "c": "juice",
+  "w": [
+   "walnut",
+   "salt",
+   "chips"
+  ],
+  "d": "meyve suyu = juice",
+  "g": "en"
+ },
+ {
+  "q": "“tea” ne demektir?",
+  "c": "çay",
+  "w": [
+   "cips",
+   "ekşi",
+   "çikolata"
+  ],
+  "d": "tea = çay",
+  "g": "tr"
+ },
+ {
+  "q": "“çay” İngilizcede nasıl söylenir?",
+  "c": "tea",
+  "w": [
+   "coffee",
+   "sausage",
+   "olive"
+  ],
+  "d": "çay = tea",
+  "g": "en"
+ },
+ {
+  "q": "“coffee” ne demektir?",
+  "c": "kahve",
+  "w": [
+   "lahana",
+   "ekşi",
+   "sosis"
+  ],
+  "d": "coffee = kahve",
+  "g": "tr"
+ },
+ {
+  "q": "“kahve” İngilizcede nasıl söylenir?",
+  "c": "coffee",
+  "w": [
+   "pizza",
+   "oil",
+   "spoon"
+  ],
+  "d": "kahve = coffee",
+  "g": "en"
+ },
+ {
+  "q": "“lemonade” ne demektir?",
+  "c": "limonata",
+  "w": [
+   "sandviç",
+   "malzeme",
+   "su ısıtıcısı"
+  ],
+  "d": "lemonade = limonata",
+  "g": "tr"
+ },
+ {
+  "q": "“limonata” İngilizcede nasıl söylenir?",
+  "c": "lemonade",
+  "w": [
+   "order",
+   "spoon",
+   "kettle"
+  ],
+  "d": "limonata = lemonade",
+  "g": "en"
+ },
+ {
+  "q": "“cake” ne demektir?",
+  "c": "pasta",
+  "w": [
+   "rendelemek",
+   "öğün",
+   "su ısıtıcısı"
+  ],
+  "d": "cake = pasta",
+  "g": "tr"
+ },
+ {
+  "q": "“pasta” İngilizcede nasıl söylenir?",
+  "c": "cake",
+  "w": [
+   "chop",
+   "dinner",
+   "pea"
+  ],
+  "d": "pasta = cake",
+  "g": "en"
+ },
+ {
+  "q": "“biscuit” ne demektir?",
+  "c": "bisküvi",
+  "w": [
+   "kızartmak",
+   "balık",
+   "hesap"
+  ],
+  "d": "biscuit = bisküvi",
+  "g": "tr"
+ },
+ {
+  "q": "“bisküvi” İngilizcede nasıl söylenir?",
+  "c": "biscuit",
+  "w": [
+   "pizza",
+   "salt",
+   "sweet"
+  ],
+  "d": "bisküvi = biscuit",
+  "g": "en"
+ },
+ {
+  "q": "“chocolate” ne demektir?",
+  "c": "çikolata",
+  "w": [
+   "salatalık",
+   "limonata",
+   "peçete"
+  ],
+  "d": "chocolate = çikolata",
+  "g": "tr"
+ },
+ {
+  "q": "“çikolata” İngilizcede nasıl söylenir?",
+  "c": "chocolate",
+  "w": [
+   "nut",
+   "raw",
+   "mix"
+  ],
+  "d": "çikolata = chocolate",
+  "g": "en"
+ },
+ {
+  "q": "“ice cream” ne demektir?",
+  "c": "dondurma",
+  "w": [
+   "pirinç",
+   "çatal",
+   "kahvaltı"
+  ],
+  "d": "ice cream = dondurma",
+  "g": "tr"
+ },
+ {
+  "q": "“dondurma” İngilizcede nasıl söylenir?",
+  "c": "ice cream",
+  "w": [
+   "glass",
+   "meal",
+   "dessert"
+  ],
+  "d": "dondurma = ice cream",
+  "g": "en"
+ },
+ {
+  "q": "“pie” ne demektir?",
+  "c": "turta",
+  "w": [
+   "pasta",
+   "armut",
+   "hesap"
+  ],
+  "d": "pie = turta",
+  "g": "tr"
+ },
+ {
+  "q": "“turta” İngilizcede nasıl söylenir?",
+  "c": "pie",
+  "w": [
+   "salt",
+   "jam",
+   "walnut"
+  ],
+  "d": "turta = pie",
+  "g": "en"
+ },
+ {
+  "q": "“pancake” ne demektir?",
+  "c": "krep",
+  "w": [
+   "yemek tarifi",
+   "yer fıstığı",
+   "kavun"
+  ],
+  "d": "pancake = krep",
+  "g": "tr"
+ },
+ {
+  "q": "“krep” İngilizcede nasıl söylenir?",
+  "c": "pancake",
+  "w": [
+   "raw",
+   "snack",
+   "grill"
+  ],
+  "d": "krep = pancake",
+  "g": "en"
+ },
+ {
+  "q": "“pizza” ne demektir?",
+  "c": "pizza",
+  "w": [
+   "dilimlemek",
+   "tepsi",
+   "erik"
+  ],
+  "d": "pizza = pizza",
+  "g": "tr"
+ },
+ {
+  "q": "“pizza” İngilizcede nasıl söylenir?",
+  "c": "pizza",
+  "w": [
+   "taste",
+   "hazelnut",
+   "boil"
+  ],
+  "d": "pizza = pizza",
+  "g": "en"
+ },
+ {
+  "q": "“crisps” ne demektir?",
+  "c": "cips",
+  "w": [
+   "muz",
+   "kavanoz",
+   "hesap"
+  ],
+  "d": "crisps = cips",
+  "g": "tr"
+ },
+ {
+  "q": "“cips” İngilizcede nasıl söylenir?",
+  "c": "crisps",
+  "w": [
+   "pomegranate",
+   "hungry",
+   "sour"
+  ],
+  "d": "cips = crisps",
+  "g": "en"
+ },
+ {
+  "q": "“chips” ne demektir?",
+  "c": "patates kızartması",
+  "w": [
+   "çikolata",
+   "menü",
+   "sarımsak"
+  ],
+  "d": "chips = patates kızartması",
+  "g": "tr"
+ },
+ {
+  "q": "“patates kızartması” İngilizcede nasıl söylenir?",
+  "c": "chips",
+  "w": [
+   "flour",
+   "fresh",
+   "lentil"
+  ],
+  "d": "patates kızartması = chips",
+  "g": "en"
+ },
+ {
+  "q": "“breakfast” ne demektir?",
+  "c": "kahvaltı",
+  "w": [
+   "pasta",
+   "patlıcan",
+   "patates kızartması"
+  ],
+  "d": "breakfast = kahvaltı",
+  "g": "tr"
+ },
+ {
+  "q": "“kahvaltı” İngilizcede nasıl söylenir?",
+  "c": "breakfast",
+  "w": [
+   "corn",
+   "ice cream",
+   "rice"
+  ],
+  "d": "kahvaltı = breakfast",
+  "g": "en"
+ },
+ {
+  "q": "“lunch” ne demektir?",
+  "c": "öğle yemeği",
+  "w": [
+   "bezelye",
+   "kayısı",
+   "makarna"
+  ],
+  "d": "lunch = öğle yemeği",
+  "g": "tr"
+ },
+ {
+  "q": "“öğle yemeği” İngilizcede nasıl söylenir?",
+  "c": "lunch",
+  "w": [
+   "dinner",
+   "sour",
+   "lemon"
+  ],
+  "d": "öğle yemeği = lunch",
+  "g": "en"
+ },
+ {
+  "q": "“dinner” ne demektir?",
+  "c": "akşam yemeği",
+  "w": [
+   "bal",
+   "sosis",
+   "rendelemek"
+  ],
+  "d": "dinner = akşam yemeği",
+  "g": "tr"
+ },
+ {
+  "q": "“akşam yemeği” İngilizcede nasıl söylenir?",
+  "c": "dinner",
+  "w": [
+   "pomegranate",
+   "courgette",
+   "onion"
+  ],
+  "d": "akşam yemeği = dinner",
+  "g": "en"
+ },
+ {
+  "q": "“dessert” ne demektir?",
+  "c": "tatlı yiyecek",
+  "w": [
+   "çilek",
+   "fırında pişirmek",
+   "kiraz"
+  ],
+  "d": "dessert = tatlı yiyecek",
+  "g": "tr"
+ },
+ {
+  "q": "“tatlı yiyecek” İngilizcede nasıl söylenir?",
+  "c": "dessert",
+  "w": [
+   "bowl",
+   "chicken",
+   "sour"
+  ],
+  "d": "tatlı yiyecek = dessert",
+  "g": "en"
+ },
+ {
+  "q": "“snack” ne demektir?",
+  "c": "atıştırmalık",
+  "w": [
+   "fırında pişirmek",
+   "marul",
+   "salata"
+  ],
+  "d": "snack = atıştırmalık",
+  "g": "tr"
+ },
+ {
+  "q": "“atıştırmalık” İngilizcede nasıl söylenir?",
+  "c": "snack",
+  "w": [
+   "grate",
+   "fry",
+   "dessert"
+  ],
+  "d": "atıştırmalık = snack",
+  "g": "en"
+ },
+ {
+  "q": "“meal” ne demektir?",
+  "c": "öğün",
+  "w": [
+   "çilek",
+   "patates",
+   "fırında pişirmek"
+  ],
+  "d": "meal = öğün",
+  "g": "tr"
+ },
+ {
+  "q": "“öğün” İngilizcede nasıl söylenir?",
+  "c": "meal",
+  "w": [
+   "rice",
+   "fig",
+   "fork"
+  ],
+  "d": "öğün = meal",
+  "g": "en"
+ },
+ {
+  "q": "“menu” ne demektir?",
+  "c": "menü",
+  "w": [
+   "çiğ",
+   "tabak",
+   "mantar"
+  ],
+  "d": "menu = menü",
+  "g": "tr"
+ },
+ {
+  "q": "“menü” İngilizcede nasıl söylenir?",
+  "c": "menu",
+  "w": [
+   "peel",
+   "bake",
+   "spinach"
+  ],
+  "d": "menü = menu",
+  "g": "en"
+ },
+ {
+  "q": "“waiter” ne demektir?",
+  "c": "garson",
+  "w": [
+   "kaşık",
+   "sosis",
+   "havuç"
+  ],
+  "d": "waiter = garson",
+  "g": "tr"
+ },
+ {
+  "q": "“garson” İngilizcede nasıl söylenir?",
+  "c": "waiter",
+  "w": [
+   "olive",
+   "lentil",
+   "pan"
+  ],
+  "d": "garson = waiter",
+  "g": "en"
+ },
+ {
+  "q": "“chef” ne demektir?",
+  "c": "şef aşçı",
+  "w": [
+   "lezzetli",
+   "muz",
+   "dondurma"
+  ],
+  "d": "chef = şef aşçı",
+  "g": "tr"
+ },
+ {
+  "q": "“şef aşçı” İngilizcede nasıl söylenir?",
+  "c": "chef",
+  "w": [
+   "jar",
+   "menu",
+   "soup"
+  ],
+  "d": "şef aşçı = chef",
+  "g": "en"
+ },
+ {
+  "q": "“customer” ne demektir?",
+  "c": "müşteri",
+  "w": [
+   "yumurta",
+   "et",
+   "mısır"
+  ],
+  "d": "customer = müşteri",
+  "g": "tr"
+ },
+ {
+  "q": "“müşteri” İngilizcede nasıl söylenir?",
+  "c": "customer",
+  "w": [
+   "jam",
+   "waiter",
+   "butter"
+  ],
+  "d": "müşteri = customer",
+  "g": "en"
+ },
+ {
+  "q": "“bill” ne demektir?",
+  "c": "hesap",
+  "w": [
+   "şeker",
+   "kızartmak",
+   "fındık"
+  ],
+  "d": "bill = hesap",
+  "g": "tr"
+ },
+ {
+  "q": "“hesap” İngilizcede nasıl söylenir?",
+  "c": "bill",
+  "w": [
+   "cucumber",
+   "add",
+   "boil"
+  ],
+  "d": "hesap = bill",
+  "g": "en"
+ },
+ {
+  "q": "“tip” ne demektir?",
+  "c": "bahşiş",
+  "w": [
+   "ıspanak",
+   "havuç",
+   "kaynatmak"
+  ],
+  "d": "tip = bahşiş",
+  "g": "tr"
+ },
+ {
+  "q": "“bahşiş” İngilizcede nasıl söylenir?",
+  "c": "tip",
+  "w": [
+   "thirsty",
+   "pear",
+   "meatball"
+  ],
+  "d": "bahşiş = tip",
+  "g": "en"
+ },
+ {
+  "q": "“order” ne demektir?",
+  "c": "sipariş vermek",
+  "w": [
+   "pasta",
+   "süt",
+   "un"
+  ],
+  "d": "order = sipariş vermek",
+  "g": "tr"
+ },
+ {
+  "q": "“sipariş vermek” İngilizcede nasıl söylenir?",
+  "c": "order",
+  "w": [
+   "pineapple",
+   "pizza",
+   "dinner"
+  ],
+  "d": "sipariş vermek = order",
+  "g": "en"
+ },
+ {
+  "q": "“recipe” ne demektir?",
+  "c": "yemek tarifi",
+  "w": [
+   "doğramak",
+   "müşteri",
+   "havuç"
+  ],
+  "d": "recipe = yemek tarifi",
+  "g": "tr"
+ },
+ {
+  "q": "“yemek tarifi” İngilizcede nasıl söylenir?",
+  "c": "recipe",
+  "w": [
+   "pour",
+   "order",
+   "tip"
+  ],
+  "d": "yemek tarifi = recipe",
+  "g": "en"
+ },
+ {
+  "q": "“ingredient” ne demektir?",
+  "c": "malzeme",
+  "w": [
+   "bahşiş",
+   "öğle yemeği",
+   "çilek"
+  ],
+  "d": "ingredient = malzeme",
+  "g": "tr"
+ },
+ {
+  "q": "“malzeme” İngilizcede nasıl söylenir?",
+  "c": "ingredient",
+  "w": [
+   "hungry",
+   "walnut",
+   "plum"
+  ],
+  "d": "malzeme = ingredient",
+  "g": "en"
+ },
+ {
+  "q": "“plate” ne demektir?",
+  "c": "tabak",
+  "w": [
+   "aç",
+   "tatlı (lezzet)",
+   "sosis"
+  ],
+  "d": "plate = tabak",
+  "g": "tr"
+ },
+ {
+  "q": "“tabak” İngilizcede nasıl söylenir?",
+  "c": "plate",
+  "w": [
+   "chickpea",
+   "sandwich",
+   "chop"
+  ],
+  "d": "tabak = plate",
+  "g": "en"
+ },
+ {
+  "q": "“bowl” ne demektir?",
+  "c": "kâse",
+  "w": [
+   "dondurma",
+   "patlıcan",
+   "bayat"
+  ],
+  "d": "bowl = kâse",
+  "g": "tr"
+ },
+ {
+  "q": "“kâse” İngilizcede nasıl söylenir?",
+  "c": "bowl",
+  "w": [
+   "pineapple",
+   "kettle",
+   "lemon"
+  ],
+  "d": "kâse = bowl",
+  "g": "en"
+ },
+ {
+  "q": "“cup” ne demektir?",
+  "c": "fincan",
+  "w": [
+   "karıştırmak",
+   "çatal",
+   "garson"
+  ],
+  "d": "cup = fincan",
+  "g": "tr"
+ },
+ {
+  "q": "“fincan” İngilizcede nasıl söylenir?",
+  "c": "cup",
+  "w": [
+   "courgette",
+   "fork",
+   "milk"
+  ],
+  "d": "fincan = cup",
+  "g": "en"
+ },
+ {
+  "q": "“glass” ne demektir?",
+  "c": "cam bardak",
+  "w": [
+   "domates",
+   "nar",
+   "tok"
+  ],
+  "d": "glass = cam bardak",
+  "g": "tr"
+ },
+ {
+  "q": "“cam bardak” İngilizcede nasıl söylenir?",
+  "c": "glass",
+  "w": [
+   "sausage",
+   "taste",
+   "knife"
+  ],
+  "d": "cam bardak = glass",
+  "g": "en"
+ },
+ {
+  "q": "“fork” ne demektir?",
+  "c": "çatal",
+  "w": [
+   "tatmak",
+   "kayısı",
+   "mercimek"
+  ],
+  "d": "fork = çatal",
+  "g": "tr"
+ },
+ {
+  "q": "“çatal” İngilizcede nasıl söylenir?",
+  "c": "fork",
+  "w": [
+   "onion",
+   "dessert",
+   "full"
+  ],
+  "d": "çatal = fork",
+  "g": "en"
+ },
+ {
+  "q": "“knife” ne demektir?",
+  "c": "bıçak",
+  "w": [
+   "dondurma",
+   "müşteri",
+   "patlıcan"
+  ],
+  "d": "knife = bıçak",
+  "g": "tr"
+ },
+ {
+  "q": "“bıçak” İngilizcede nasıl söylenir?",
+  "c": "knife",
+  "w": [
+   "rice",
+   "taste",
+   "soup"
+  ],
+  "d": "bıçak = knife",
+  "g": "en"
+ },
+ {
+  "q": "“spoon” ne demektir?",
+  "c": "kaşık",
+  "w": [
+   "cam bardak",
+   "balık",
+   "tereyağı"
+  ],
+  "d": "spoon = kaşık",
+  "g": "tr"
+ },
+ {
+  "q": "“kaşık” İngilizcede nasıl söylenir?",
+  "c": "spoon",
+  "w": [
+   "yoghurt",
+   "walnut",
+   "vinegar"
+  ],
+  "d": "kaşık = spoon",
+  "g": "en"
+ },
+ {
+  "q": "“napkin” ne demektir?",
+  "c": "peçete",
+  "w": [
+   "akşam yemeği",
+   "kaynatmak",
+   "krep"
+  ],
+  "d": "napkin = peçete",
+  "g": "tr"
+ },
+ {
+  "q": "“peçete” İngilizcede nasıl söylenir?",
+  "c": "napkin",
+  "w": [
+   "bill",
+   "slice",
+   "cheese"
+  ],
+  "d": "peçete = napkin",
+  "g": "en"
+ },
+ {
+  "q": "“tray” ne demektir?",
+  "c": "tepsi",
+  "w": [
+   "fincan",
+   "biber (baharat)",
+   "tava"
+  ],
+  "d": "tray = tepsi",
+  "g": "tr"
+ },
+ {
+  "q": "“tepsi” İngilizcede nasıl söylenir?",
+  "c": "tray",
+  "w": [
+   "pineapple",
+   "hungry",
+   "waiter"
+  ],
+  "d": "tepsi = tray",
+  "g": "en"
+ },
+ {
+  "q": "“pan” ne demektir?",
+  "c": "tava",
+  "w": [
+   "sağlıklı",
+   "fasulye",
+   "tabak"
+  ],
+  "d": "pan = tava",
+  "g": "tr"
+ },
+ {
+  "q": "“tava” İngilizcede nasıl söylenir?",
+  "c": "pan",
+  "w": [
+   "apple",
+   "healthy",
+   "salad"
+  ],
+  "d": "tava = pan",
+  "g": "en"
+ },
+ {
+  "q": "“pot” ne demektir?",
+  "c": "tencere",
+  "w": [
+   "ıspanak",
+   "rendelemek",
+   "kabak"
+  ],
+  "d": "pot = tencere",
+  "g": "tr"
+ },
+ {
+  "q": "“tencere” İngilizcede nasıl söylenir?",
+  "c": "pot",
+  "w": [
+   "garlic",
+   "pasta",
+   "orange"
+  ],
+  "d": "tencere = pot",
+  "g": "en"
+ },
+ {
+  "q": "“kettle” ne demektir?",
+  "c": "su ısıtıcısı",
+  "w": [
+   "şef aşçı",
+   "karıştırmak",
+   "öğün"
+  ],
+  "d": "kettle = su ısıtıcısı",
+  "g": "tr"
+ },
+ {
+  "q": "“su ısıtıcısı” İngilizcede nasıl söylenir?",
+  "c": "kettle",
+  "w": [
+   "pepper",
+   "fig",
+   "aubergine"
+  ],
+  "d": "su ısıtıcısı = kettle",
+  "g": "en"
+ },
+ {
+  "q": "“jug” ne demektir?",
+  "c": "sürahi",
+  "w": [
+   "muz",
+   "pizza",
+   "kavurmak"
+  ],
+  "d": "jug = sürahi",
+  "g": "tr"
+ },
+ {
+  "q": "“sürahi” İngilizcede nasıl söylenir?",
+  "c": "jug",
+  "w": [
+   "bread",
+   "stir",
+   "cup"
+  ],
+  "d": "sürahi = jug",
+  "g": "en"
+ },
+ {
+  "q": "“bottle” ne demektir?",
+  "c": "şişe",
+  "w": [
+   "tavuk",
+   "un",
+   "tuzlu"
+  ],
+  "d": "bottle = şişe",
+  "g": "tr"
+ },
+ {
+  "q": "“şişe” İngilizcede nasıl söylenir?",
+  "c": "bottle",
+  "w": [
+   "courgette",
+   "jug",
+   "customer"
+  ],
+  "d": "şişe = bottle",
+  "g": "en"
+ },
+ {
+  "q": "“jar” ne demektir?",
+  "c": "kavanoz",
+  "w": [
+   "bisküvi",
+   "tok",
+   "kahve"
+  ],
+  "d": "jar = kavanoz",
+  "g": "tr"
+ },
+ {
+  "q": "“kavanoz” İngilizcede nasıl söylenir?",
+  "c": "jar",
+  "w": [
+   "order",
+   "plum",
+   "bread"
+  ],
+  "d": "kavanoz = jar",
+  "g": "en"
+ },
+ {
+  "q": "“chop” ne demektir?",
+  "c": "doğramak",
+  "w": [
+   "tencere",
+   "limon",
+   "salatalık"
+  ],
+  "d": "chop = doğramak",
+  "g": "tr"
+ },
+ {
+  "q": "“doğramak” İngilizcede nasıl söylenir?",
+  "c": "chop",
+  "w": [
+   "cheese",
+   "cabbage",
+   "lemon"
+  ],
+  "d": "doğramak = chop",
+  "g": "en"
+ },
+ {
+  "q": "“slice” ne demektir?",
+  "c": "dilimlemek",
+  "w": [
+   "fırında pişirmek",
+   "makarna",
+   "çorba"
+  ],
+  "d": "slice = dilimlemek",
+  "g": "tr"
+ },
+ {
+  "q": "“dilimlemek” İngilizcede nasıl söylenir?",
+  "c": "slice",
+  "w": [
+   "chef",
+   "fresh",
+   "raw"
+  ],
+  "d": "dilimlemek = slice",
+  "g": "en"
+ },
+ {
+  "q": "“peel” ne demektir?",
+  "c": "soymak",
+  "w": [
+   "tava",
+   "bezelye",
+   "servis etmek"
+  ],
+  "d": "peel = soymak",
+  "g": "tr"
+ },
+ {
+  "q": "“soymak” İngilizcede nasıl söylenir?",
+  "c": "peel",
+  "w": [
+   "pear",
+   "menu",
+   "ripe"
+  ],
+  "d": "soymak = peel",
+  "g": "en"
+ },
+ {
+  "q": "“grate” ne demektir?",
+  "c": "rendelemek",
+  "w": [
+   "dilimlemek",
+   "erik",
+   "peçete"
+  ],
+  "d": "grate = rendelemek",
+  "g": "tr"
+ },
+ {
+  "q": "“rendelemek” İngilizcede nasıl söylenir?",
+  "c": "grate",
+  "w": [
+   "rice",
+   "a loaf of",
+   "jar"
+  ],
+  "d": "rendelemek = grate",
+  "g": "en"
+ },
+ {
+  "q": "“mix” ne demektir?",
+  "c": "karıştırmak",
+  "w": [
+   "tuzlu",
+   "müşteri",
+   "dondurma"
+  ],
+  "d": "mix = karıştırmak",
+  "g": "tr"
+ },
+ {
+  "q": "“karıştırmak” İngilizcede nasıl söylenir?",
+  "c": "mix",
+  "w": [
+   "chicken",
+   "lentil",
+   "spoon"
+  ],
+  "d": "karıştırmak = mix",
+  "g": "en"
+ },
+ {
+  "q": "“pour” ne demektir?",
+  "c": "dökmek",
+  "w": [
+   "tereyağı",
+   "armut",
+   "domates"
+  ],
+  "d": "pour = dökmek",
+  "g": "tr"
+ },
+ {
+  "q": "“dökmek” İngilizcede nasıl söylenir?",
+  "c": "pour",
+  "w": [
+   "salt",
+   "waiter",
+   "chicken"
+  ],
+  "d": "dökmek = pour",
+  "g": "en"
+ },
+ {
+  "q": "“boil” ne demektir?",
+  "c": "kaynatmak",
+  "w": [
+   "salata",
+   "bal",
+   "dilimlemek"
+  ],
+  "d": "boil = kaynatmak",
+  "g": "tr"
+ },
+ {
+  "q": "“kaynatmak” İngilizcede nasıl söylenir?",
+  "c": "boil",
+  "w": [
+   "mushroom",
+   "chips",
+   "knife"
+  ],
+  "d": "kaynatmak = boil",
+  "g": "en"
+ },
+ {
+  "q": "“fry” ne demektir?",
+  "c": "kızartmak",
+  "w": [
+   "yemek tarifi",
+   "et",
+   "bir somun"
+  ],
+  "d": "fry = kızartmak",
+  "g": "tr"
+ },
+ {
+  "q": "“kızartmak” İngilizcede nasıl söylenir?",
+  "c": "fry",
+  "w": [
+   "cabbage",
+   "flour",
+   "thirsty"
+  ],
+  "d": "kızartmak = fry",
+  "g": "en"
+ },
+ {
+  "q": "“bake” ne demektir?",
+  "c": "fırında pişirmek",
+  "w": [
+   "bisküvi",
+   "mısır",
+   "rendelemek"
+  ],
+  "d": "bake = fırında pişirmek",
+  "g": "tr"
+ },
+ {
+  "q": "“fırında pişirmek” İngilizcede nasıl söylenir?",
+  "c": "bake",
+  "w": [
+   "flour",
+   "cheese",
+   "milk"
+  ],
+  "d": "fırında pişirmek = bake",
+  "g": "en"
+ },
+ {
+  "q": "“grill” ne demektir?",
+  "c": "ızgara yapmak",
+  "w": [
+   "şişe",
+   "karpuz",
+   "bir somun"
+  ],
+  "d": "grill = ızgara yapmak",
+  "g": "tr"
+ },
+ {
+  "q": "“ızgara yapmak” İngilizcede nasıl söylenir?",
+  "c": "grill",
+  "w": [
+   "customer",
+   "jam",
+   "fresh"
+  ],
+  "d": "ızgara yapmak = grill",
+  "g": "en"
+ },
+ {
+  "q": "“roast” ne demektir?",
+  "c": "kavurmak",
+  "w": [
+   "çay",
+   "şeftali",
+   "su ısıtıcısı"
+  ],
+  "d": "roast = kavurmak",
+  "g": "tr"
+ },
+ {
+  "q": "“kavurmak” İngilizcede nasıl söylenir?",
+  "c": "roast",
+  "w": [
+   "nut",
+   "tea",
+   "cake"
+  ],
+  "d": "kavurmak = roast",
+  "g": "en"
+ },
+ {
+  "q": "“add” ne demektir?",
+  "c": "eklemek",
+  "w": [
+   "acı (kahve gibi)",
+   "tatmak",
+   "sürahi"
+  ],
+  "d": "add = eklemek",
+  "g": "tr"
+ },
+ {
+  "q": "“eklemek” İngilizcede nasıl söylenir?",
+  "c": "add",
+  "w": [
+   "bottle",
+   "taste",
+   "bowl"
+  ],
+  "d": "eklemek = add",
+  "g": "en"
+ },
+ {
+  "q": "“stir” ne demektir?",
+  "c": "kaşıkla çevirmek",
+  "w": [
+   "cam bardak",
+   "elma",
+   "tencere"
+  ],
+  "d": "stir = kaşıkla çevirmek",
+  "g": "tr"
+ },
+ {
+  "q": "“kaşıkla çevirmek” İngilizcede nasıl söylenir?",
+  "c": "stir",
+  "w": [
+   "jug",
+   "rice",
+   "chop"
+  ],
+  "d": "kaşıkla çevirmek = stir",
+  "g": "en"
+ },
+ {
+  "q": "“serve” ne demektir?",
+  "c": "servis etmek",
+  "w": [
+   "bayat",
+   "fırında pişirmek",
+   "bir somun"
+  ],
+  "d": "serve = servis etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“servis etmek” İngilizcede nasıl söylenir?",
+  "c": "serve",
+  "w": [
+   "butter",
+   "milk",
+   "peanut"
+  ],
+  "d": "servis etmek = serve",
+  "g": "en"
+ },
+ {
+  "q": "“taste” ne demektir?",
+  "c": "tatmak",
+  "w": [
+   "baharatlı",
+   "tuzlu",
+   "kızartmak"
+  ],
+  "d": "taste = tatmak",
+  "g": "tr"
+ },
+ {
+  "q": "“tatmak” İngilizcede nasıl söylenir?",
+  "c": "taste",
+  "w": [
+   "water",
+   "waiter",
+   "jar"
+  ],
+  "d": "tatmak = taste",
+  "g": "en"
+ },
+ {
+  "q": "“sweet” ne demektir?",
+  "c": "tatlı (lezzet)",
+  "w": [
+   "şef aşçı",
+   "taze",
+   "bayat"
+  ],
+  "d": "sweet = tatlı (lezzet)",
+  "g": "tr"
+ },
+ {
+  "q": "“tatlı (lezzet)” İngilizcede nasıl söylenir?",
+  "c": "sweet",
+  "w": [
+   "vinegar",
+   "thirsty",
+   "apple"
+  ],
+  "d": "tatlı (lezzet) = sweet",
+  "g": "en"
+ },
+ {
+  "q": "“sour” ne demektir?",
+  "c": "ekşi",
+  "w": [
+   "sarımsak",
+   "acı (kahve gibi)",
+   "sert kabuklu yemiş"
+  ],
+  "d": "sour = ekşi",
+  "g": "tr"
+ },
+ {
+  "q": "“ekşi” İngilizcede nasıl söylenir?",
+  "c": "sour",
+  "w": [
+   "cake",
+   "water",
+   "garlic"
+  ],
+  "d": "ekşi = sour",
+  "g": "en"
+ },
+ {
+  "q": "“bitter” ne demektir?",
+  "c": "acı (kahve gibi)",
+  "w": [
+   "akşam yemeği",
+   "kabak",
+   "elma"
+  ],
+  "d": "bitter = acı (kahve gibi)",
+  "g": "tr"
+ },
+ {
+  "q": "“acı (kahve gibi)” İngilizcede nasıl söylenir?",
+  "c": "bitter",
+  "w": [
+   "flour",
+   "mix",
+   "hazelnut"
+  ],
+  "d": "acı (kahve gibi) = bitter",
+  "g": "en"
+ },
+ {
+  "q": "“salty” ne demektir?",
+  "c": "tuzlu",
+  "w": [
+   "öğün",
+   "kabak",
+   "nohut"
+  ],
+  "d": "salty = tuzlu",
+  "g": "tr"
+ },
+ {
+  "q": "“tuzlu” İngilizcede nasıl söylenir?",
+  "c": "salty",
+  "w": [
+   "jam",
+   "banana",
+   "bean"
+  ],
+  "d": "tuzlu = salty",
+  "g": "en"
+ },
+ {
+  "q": "“spicy” ne demektir?",
+  "c": "baharatlı",
+  "w": [
+   "sirke",
+   "tok",
+   "kaşıkla çevirmek"
+  ],
+  "d": "spicy = baharatlı",
+  "g": "tr"
+ },
+ {
+  "q": "“baharatlı” İngilizcede nasıl söylenir?",
+  "c": "spicy",
+  "w": [
+   "a glass of",
+   "lentil",
+   "lemon"
+  ],
+  "d": "baharatlı = spicy",
+  "g": "en"
+ },
+ {
+  "q": "“delicious” ne demektir?",
+  "c": "lezzetli",
+  "w": [
+   "mercimek",
+   "müşteri",
+   "eklemek"
+  ],
+  "d": "delicious = lezzetli",
+  "g": "tr"
+ },
+ {
+  "q": "“lezzetli” İngilizcede nasıl söylenir?",
+  "c": "delicious",
+  "w": [
+   "chef",
+   "healthy",
+   "bill"
+  ],
+  "d": "lezzetli = delicious",
+  "g": "en"
+ },
+ {
+  "q": "“fresh” ne demektir?",
+  "c": "taze",
+  "w": [
+   "dökmek",
+   "şişe",
+   "balık"
+  ],
+  "d": "fresh = taze",
+  "g": "tr"
+ },
+ {
+  "q": "“taze” İngilizcede nasıl söylenir?",
+  "c": "fresh",
+  "w": [
+   "knife",
+   "taste",
+   "lunch"
+  ],
+  "d": "taze = fresh",
+  "g": "en"
+ },
+ {
+  "q": "“stale” ne demektir?",
+  "c": "bayat",
+  "w": [
+   "kabak",
+   "şef aşçı",
+   "menü"
+  ],
+  "d": "stale = bayat",
+  "g": "tr"
+ },
+ {
+  "q": "“bayat” İngilizcede nasıl söylenir?",
+  "c": "stale",
+  "w": [
+   "fresh",
+   "garlic",
+   "meatball"
+  ],
+  "d": "bayat = stale",
+  "g": "en"
+ },
+ {
+  "q": "“ripe” ne demektir?",
+  "c": "olgun",
+  "w": [
+   "bir somun",
+   "krep",
+   "servis etmek"
+  ],
+  "d": "ripe = olgun",
+  "g": "tr"
+ },
+ {
+  "q": "“olgun” İngilizcede nasıl söylenir?",
+  "c": "ripe",
+  "w": [
+   "potato",
+   "peel",
+   "full"
+  ],
+  "d": "olgun = ripe",
+  "g": "en"
+ },
+ {
+  "q": "“raw” ne demektir?",
+  "c": "çiğ",
+  "w": [
+   "sürahi",
+   "tuzlu",
+   "kiraz"
+  ],
+  "d": "raw = çiğ",
+  "g": "tr"
+ },
+ {
+  "q": "“çiğ” İngilizcede nasıl söylenir?",
+  "c": "raw",
+  "w": [
+   "cup",
+   "cabbage",
+   "bread"
+  ],
+  "d": "çiğ = raw",
+  "g": "en"
+ },
+ {
+  "q": "“hungry” ne demektir?",
+  "c": "aç",
+  "w": [
+   "kavanoz",
+   "tuzlu",
+   "patlıcan"
+  ],
+  "d": "hungry = aç",
+  "g": "tr"
+ },
+ {
+  "q": "“aç” İngilizcede nasıl söylenir?",
+  "c": "hungry",
+  "w": [
+   "watermelon",
+   "fig",
+   "fork"
+  ],
+  "d": "aç = hungry",
+  "g": "en"
+ },
+ {
+  "q": "“thirsty” ne demektir?",
+  "c": "susamış",
+  "w": [
+   "meyve suyu",
+   "çorba",
+   "malzeme"
+  ],
+  "d": "thirsty = susamış",
+  "g": "tr"
+ },
+ {
+  "q": "“susamış” İngilizcede nasıl söylenir?",
+  "c": "thirsty",
+  "w": [
+   "watermelon",
+   "breakfast",
+   "water"
+  ],
+  "d": "susamış = thirsty",
+  "g": "en"
+ },
+ {
+  "q": "“full” ne demektir?",
+  "c": "tok",
+  "w": [
+   "tavuk",
+   "limonata",
+   "soymak"
+  ],
+  "d": "full = tok",
+  "g": "tr"
+ },
+ {
+  "q": "“tok” İngilizcede nasıl söylenir?",
+  "c": "full",
+  "w": [
+   "a loaf of",
+   "crisps",
+   "potato"
+  ],
+  "d": "tok = full",
+  "g": "en"
+ },
+ {
+  "q": "“healthy” ne demektir?",
+  "c": "sağlıklı",
+  "w": [
+   "turta",
+   "ceviz",
+   "şef aşçı"
+  ],
+  "d": "healthy = sağlıklı",
+  "g": "tr"
+ },
+ {
+  "q": "“sağlıklı” İngilizcede nasıl söylenir?",
+  "c": "healthy",
+  "w": [
+   "pasta",
+   "garlic",
+   "salty"
+  ],
+  "d": "sağlıklı = healthy",
+  "g": "en"
+ },
+ {
+  "q": "“a slice of” ne demektir?",
+  "c": "bir dilim",
+  "w": [
+   "dondurma",
+   "çorba",
+   "fincan"
+  ],
+  "d": "a slice of = bir dilim",
+  "g": "tr"
+ },
+ {
+  "q": "“bir dilim” İngilizcede nasıl söylenir?",
+  "c": "a slice of",
+  "w": [
+   "spoon",
+   "banana",
+   "pomegranate"
+  ],
+  "d": "bir dilim = a slice of",
+  "g": "en"
+ },
+ {
+  "q": "“a glass of” ne demektir?",
+  "c": "bir bardak",
+  "w": [
+   "rendelemek",
+   "fırında pişirmek",
+   "fincan"
+  ],
+  "d": "a glass of = bir bardak",
+  "g": "tr"
+ },
+ {
+  "q": "“bir bardak” İngilizcede nasıl söylenir?",
+  "c": "a glass of",
+  "w": [
+   "glass",
+   "melon",
+   "pour"
+  ],
+  "d": "bir bardak = a glass of",
+  "g": "en"
+ },
+ {
+  "q": "“a loaf of” ne demektir?",
+  "c": "bir somun",
+  "w": [
+   "rendelemek",
+   "armut",
+   "karıştırmak"
+  ],
+  "d": "a loaf of = bir somun",
+  "g": "tr"
+ },
+ {
+  "q": "“bir somun” İngilizcede nasıl söylenir?",
+  "c": "a loaf of",
+  "w": [
+   "sausage",
+   "roast",
+   "butter"
+  ],
+  "d": "bir somun = a loaf of",
+  "g": "en"
+ }
+]

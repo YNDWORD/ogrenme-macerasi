@@ -1,1 +1,2774 @@
-
+[
+ {
+  "q": "Boşluğu doldur: I ___ got a sweet tooth.",
+  "c": "have",
+  "w": [
+   "has",
+   "am",
+   "is"
+  ],
+  "d": "I have got a sweet tooth.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ got any eggs left.",
+  "c": "hasn’t",
+  "w": [
+   "haven’t",
+   "isn’t",
+   "don’t"
+  ],
+  "d": "She hasn’t got any eggs left.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you got a recipe for soup?",
+  "c": "Have",
+  "w": [
+   "Has",
+   "Are",
+   "Is"
+  ],
+  "d": "Have you got a recipe for soup?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your uncle got a fish shop?",
+  "c": "Has",
+  "w": [
+   "Have",
+   "Does",
+   "Is"
+  ],
+  "d": "Has your uncle got a fish shop?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ got a small oven.",
+  "c": "have",
+  "w": [
+   "has",
+   "are",
+   "is"
+  ],
+  "d": "We have got a small oven.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I use your mixer, please?",
+  "c": "May",
+  "w": [
+   "Am",
+   "Does",
+   "Has"
+  ],
+  "d": "May I use your mixer, please?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ we sit by the window?",
+  "c": "Can",
+  "w": [
+   "Are",
+   "Have",
+   "Am"
+  ],
+  "d": "Can we sit by the window?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ take a biscuit; help yourself.",
+  "c": "may",
+  "w": [
+   "are",
+   "have",
+   "does"
+  ],
+  "d": "You may take a biscuit; help yourself.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Sorry, you ___ bring food into the lab.",
+  "c": "can’t",
+  "w": [
+   "aren’t",
+   "don’t have",
+   "hasn’t"
+  ],
+  "d": "Sorry, you can’t bring food into the lab.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ butter on the plate.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "There is some butter on the plate.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There are ___ plums in the bowl.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "much"
+  ],
+  "d": "There are some plums in the bowl.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Is there ___ jam?",
+  "c": "any",
+  "w": [
+   "a",
+   "many",
+   "an"
+  ],
+  "d": "Is there any jam?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We haven’t got ___ lemons.",
+  "c": "any",
+  "w": [
+   "a",
+   "much",
+   "some of"
+  ],
+  "d": "We haven’t got any lemons.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I would like ___ apple, please.",
+  "c": "an",
+  "w": [
+   "a",
+   "much",
+   "any of"
+  ],
+  "d": "I would like an apple, please.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: He is eating ___ banana.",
+  "c": "a",
+  "w": [
+   "an",
+   "much",
+   "any"
+  ],
+  "d": "He is eating a banana.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Can I have ___ glass of water?",
+  "c": "a",
+  "w": [
+   "an",
+   "some of",
+   "many"
+  ],
+  "d": "Can I have a glass of water?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: She bought ___ onion and two carrots.",
+  "c": "an",
+  "w": [
+   "a",
+   "much",
+   "any"
+  ],
+  "d": "She bought an onion and two carrots.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ bread do we need?",
+  "c": "much",
+  "w": [
+   "many",
+   "far",
+   "often"
+  ],
+  "d": "How much bread do we need?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ tomatoes are there?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many tomatoes are there?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There isn’t ___ cheese in the box.",
+  "c": "much",
+  "w": [
+   "many",
+   "a few",
+   "an"
+  ],
+  "d": "There isn’t much cheese in the box.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There aren’t ___ chairs for the guests.",
+  "c": "many",
+  "w": [
+   "much",
+   "a little",
+   "an"
+  ],
+  "d": "There aren’t many chairs for the guests.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Add a ___ sugar to the tea.",
+  "c": "little",
+  "w": [
+   "few",
+   "many",
+   "couple"
+  ],
+  "d": "Add a little sugar to the tea.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I ate a ___ cherries after lunch.",
+  "c": "few",
+  "w": [
+   "little",
+   "much",
+   "any"
+  ],
+  "d": "I ate a few cherries after lunch.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: There is a lot ___ rice in the pot.",
+  "c": "of",
+  "w": [
+   "off",
+   "for",
+   "with"
+  ],
+  "d": "There is a lot of rice in the pot.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I need a ___ of milk for the pudding.",
+  "c": "litre",
+  "w": [
+   "loaf",
+   "slice",
+   "head"
+  ],
+  "d": "I need a litre of milk for the pudding.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Dad cut a ___ of bread.",
+  "c": "slice",
+  "w": [
+   "bottle",
+   "carton",
+   "head"
+  ],
+  "d": "Dad cut a slice of bread.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We bought a ___ of potatoes, about five kilos.",
+  "c": "sack",
+  "w": [
+   "cup",
+   "slice",
+   "drop"
+  ],
+  "d": "We bought a sack of potatoes, about five kilos.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She drank a ___ of coffee.",
+  "c": "cup",
+  "w": [
+   "loaf",
+   "slice",
+   "bar"
+  ],
+  "d": "She drank a cup of coffee.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Buy a ___ of chocolate on your way.",
+  "c": "bar",
+  "w": [
+   "loaf",
+   "head",
+   "jug"
+  ],
+  "d": "Buy a bar of chocolate on your way.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Mum needs a ___ of lettuce.",
+  "c": "head",
+  "w": [
+   "bar",
+   "cup",
+   "slice"
+  ],
+  "d": "Mum needs a head of lettuce.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Pour a ___ of oil over the salad.",
+  "c": "drop",
+  "w": [
+   "loaf",
+   "head",
+   "bar"
+  ],
+  "d": "Pour a drop of oil over the salad.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: He ate a ___ of soup and went to bed.",
+  "c": "bowl",
+  "w": [
+   "slice",
+   "loaf",
+   "bar"
+  ],
+  "d": "He ate a bowl of soup and went to bed.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The chef ___ onions at the moment.",
+  "c": "is chopping",
+  "w": [
+   "chops",
+   "chop",
+   "chopped"
+  ],
+  "d": "The chef is chopping onions at the moment.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My father ___ breakfast on Sundays.",
+  "c": "makes",
+  "w": [
+   "is making",
+   "make",
+   "making"
+  ],
+  "d": "My father makes breakfast on Sundays.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Look! The milk ___ over.",
+  "c": "is boiling",
+  "w": [
+   "boils",
+   "boil",
+   "boiled"
+  ],
+  "d": "Look! The milk is boiling over.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Italians ___ a lot of pasta.",
+  "c": "eat",
+  "w": [
+   "eats",
+   "is eating",
+   "eating"
+  ],
+  "d": "Italians eat a lot of pasta.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The waiter ___ our order now.",
+  "c": "is taking",
+  "w": [
+   "takes",
+   "take",
+   "took"
+  ],
+  "d": "The waiter is taking our order now.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Honey ___ from bees.",
+  "c": "comes",
+  "w": [
+   "is coming",
+   "come",
+   "coming"
+  ],
+  "d": "Honey comes from bees.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Rice ___ in wet fields.",
+  "c": "grows",
+  "w": [
+   "is growing now",
+   "grow",
+   "growing"
+  ],
+  "d": "Rice grows in wet fields.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ the dough right now, so my hands are sticky.",
+  "c": "am kneading",
+  "w": [
+   "knead",
+   "kneads",
+   "is kneading"
+  ],
+  "d": "I am kneading the dough right now, so my hands are sticky.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your grandma make her own jam?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "d": "Does your grandma make her own jam?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you usually skip lunch?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "d": "Do you usually skip lunch?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the soup burning?",
+  "c": "Is",
+  "w": [
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "d": "Is the soup burning?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the children helping in the kitchen?",
+  "c": "Are",
+  "w": [
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "d": "Are the children helping in the kitchen?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: She can’t drink milk, ___?",
+  "c": "can she",
+  "w": [
+   "can’t she",
+   "does she",
+   "is she"
+  ],
+  "d": "She can’t drink milk, can she?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You like olives, ___?",
+  "c": "don’t you",
+  "w": [
+   "aren’t you",
+   "doesn’t it",
+   "do not you it"
+  ],
+  "d": "You like olives, don’t you?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: This pie is tasty, ___?",
+  "c": "isn’t it",
+  "w": [
+   "doesn’t it",
+   "aren’t they",
+   "is not this it"
+  ],
+  "d": "This pie is tasty, isn’t it?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We need more plates, ___?",
+  "c": "don’t we",
+  "w": [
+   "aren’t we",
+   "doesn’t it",
+   "isn’t we"
+  ],
+  "d": "We need more plates, don’t we?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: They haven’t got a freezer, ___?",
+  "c": "have they",
+  "w": [
+   "haven’t they",
+   "do they have it",
+   "are they"
+  ],
+  "d": "They haven’t got a freezer, have they?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the eggs into the bowl.",
+  "c": "Break",
+  "w": [
+   "Breaks",
+   "Breaking",
+   "Broke"
+  ],
+  "d": "Break the eggs into the bowl.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the oven before you start.",
+  "c": "Heat",
+  "w": [
+   "Heats",
+   "Heating",
+   "To heating"
+  ],
+  "d": "Heat the oven before you start.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: First, ___ the vegetables well.",
+  "c": "wash",
+  "w": [
+   "washes",
+   "washing",
+   "to wash"
+  ],
+  "d": "First, wash the vegetables well.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t ___ the hot pan.",
+  "c": "touch",
+  "w": [
+   "touches",
+   "touching",
+   "to touch"
+  ],
+  "d": "Don’t touch the hot pan.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Please ___ me the napkins.",
+  "c": "pass",
+  "w": [
+   "passes",
+   "passing",
+   "to pass"
+  ],
+  "d": "Please pass me the napkins.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Never ___ with your mouth full.",
+  "c": "talk",
+  "w": [
+   "talks",
+   "talking",
+   "to talk"
+  ],
+  "d": "Never talk with your mouth full.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Let’s ___ a fruit salad.",
+  "c": "prepare",
+  "w": [
+   "prepares",
+   "preparing",
+   "to prepare"
+  ],
+  "d": "Let’s prepare a fruit salad.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You must ___ the milk in the fridge.",
+  "c": "keep",
+  "w": [
+   "keeps",
+   "keeping",
+   "to keep"
+  ],
+  "d": "You must keep the milk in the fridge.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You should ___ less salt.",
+  "c": "use",
+  "w": [
+   "uses",
+   "using",
+   "to use"
+  ],
+  "d": "You should use less salt.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We mustn’t ___ food.",
+  "c": "waste",
+  "w": [
+   "wastes",
+   "wasting",
+   "to waste"
+  ],
+  "d": "We mustn’t waste food.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Can you ___ this jar for me?",
+  "c": "open",
+  "w": [
+   "opens",
+   "opening",
+   "to open"
+  ],
+  "d": "Can you open this jar for me?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Would you like ___ some baklava?",
+  "c": "to try",
+  "w": [
+   "try",
+   "trying to",
+   "tries"
+  ],
+  "d": "Would you like to try some baklava?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I want ___ a cooking course.",
+  "c": "to join",
+  "w": [
+   "join",
+   "joining",
+   "joins"
+  ],
+  "d": "I want to join a cooking course.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My sister enjoys ___ cupcakes.",
+  "c": "decorating",
+  "w": [
+   "decorate",
+   "decorates",
+   "decorated"
+  ],
+  "d": "My sister enjoys decorating cupcakes.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: He hates ___ the dishes.",
+  "c": "drying",
+  "w": [
+   "dry",
+   "dries",
+   "dried"
+  ],
+  "d": "He hates drying the dishes.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We love ___ outside in summer.",
+  "c": "eating",
+  "w": [
+   "eat",
+   "eats",
+   "ate"
+  ],
+  "d": "We love eating outside in summer.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I’m not very good at ___ omelettes.",
+  "c": "flipping",
+  "w": [
+   "flip",
+   "flips",
+   "flipped"
+  ],
+  "d": "I’m not very good at flipping omelettes.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Thank you for ___ me to dinner.",
+  "c": "inviting",
+  "w": [
+   "invite",
+   "to invite",
+   "invited"
+  ],
+  "d": "Thank you for inviting me to dinner.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Mum uses this pot ___ soup.",
+  "c": "for making",
+  "w": [
+   "to making",
+   "make",
+   "made"
+  ],
+  "d": "Mum uses this pot for making soup.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I went to the shop ___ some yeast.",
+  "c": "to get",
+  "w": [
+   "for get",
+   "get",
+   "getting to"
+  ],
+  "d": "I went to the shop to get some yeast.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: This curry is ___ than the last one.",
+  "c": "hotter",
+  "w": [
+   "hot",
+   "hottest",
+   "more hot"
+  ],
+  "d": "This curry is hotter than the last one.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Lemons are ___ than oranges.",
+  "c": "sourer",
+  "w": [
+   "most sour",
+   "sour",
+   "more sourest"
+  ],
+  "d": "Lemons are sourer than oranges.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: That was the ___ meal of the trip.",
+  "c": "tastiest",
+  "w": [
+   "tastier",
+   "tasty",
+   "more tasty"
+  ],
+  "d": "That was the tastiest meal of the trip.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Home-made bread is ___ than shop bread, I think.",
+  "c": "better",
+  "w": [
+   "good",
+   "best",
+   "more good"
+  ],
+  "d": "Home-made bread is better than shop bread, I think.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Vegetables are ___ expensive in summer than in winter.",
+  "c": "less",
+  "w": [
+   "little",
+   "few",
+   "fewer"
+  ],
+  "d": "Vegetables are less expensive in summer than in winter.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: This is the ___ popular café in the area.",
+  "c": "most",
+  "w": [
+   "more",
+   "much",
+   "very"
+  ],
+  "d": "This is the most popular café in the area.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ some more bread, please.",
+  "c": "Have",
+  "w": [
+   "Has",
+   "Having",
+   "To having"
+  ],
+  "d": "Have some more bread, please.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ got time to cook tonight; I’m too busy.",
+  "c": "haven’t",
+  "w": [
+   "hasn’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "I haven’t got time to cook tonight; I’m too busy.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Our kitchen ___ got two windows.",
+  "c": "has",
+  "w": [
+   "have",
+   "is",
+   "are"
+  ],
+  "d": "Our kitchen has got two windows.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you got any brothers who can cook?",
+  "c": "Have",
+  "w": [
+   "Has",
+   "Do",
+   "Are"
+  ],
+  "d": "Have you got any brothers who can cook?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I help you carry the tray?",
+  "c": "Can",
+  "w": [
+   "Am",
+   "Do can",
+   "Have"
+  ],
+  "d": "Can I help you carry the tray?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ not leave the gas on; it is dangerous.",
+  "c": "must",
+  "w": [
+   "may to",
+   "have",
+   "are"
+  ],
+  "d": "You must not leave the gas on; it is dangerous.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I have the bill, please?",
+  "c": "Could",
+  "w": [
+   "Am",
+   "Does",
+   "Have"
+  ],
+  "d": "Could I have the bill, please?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a lot of juice in the carton.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is a lot of juice in the carton.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ some mushrooms in the basket.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are some mushrooms in the basket.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there any honey in the jar?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Am",
+   "Do"
+  ],
+  "d": "Is there any honey in the jar?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there any pancakes left?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Am",
+   "Does"
+  ],
+  "d": "Are there any pancakes left?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: I’d like ___ orange juice, please.",
+  "c": "some",
+  "w": [
+   "an",
+   "many",
+   "a few"
+  ],
+  "d": "I’d like some orange juice, please.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Do we need ___ eggs for this cake?",
+  "c": "any",
+  "w": [
+   "a",
+   "an",
+   "much"
+  ],
+  "d": "Do we need any eggs for this cake?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Would you like ___ omelette?",
+  "c": "an",
+  "w": [
+   "a",
+   "much",
+   "any of"
+  ],
+  "d": "Would you like an omelette?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: We had ___ delicious meal at my uncle’s.",
+  "c": "a",
+  "w": [
+   "an",
+   "much",
+   "some of"
+  ],
+  "d": "We had a delicious meal at my uncle’s.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ olive oil shall I pour?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "long"
+  ],
+  "d": "How much olive oil shall I pour?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ slices of pizza did you eat?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "far"
+  ],
+  "d": "How many slices of pizza did you eat?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: I only take ___ milk in my coffee.",
+  "c": "a little",
+  "w": [
+   "a few",
+   "many",
+   "a couple"
+  ],
+  "d": "I only take a little milk in my coffee.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Only ___ people like raw onions.",
+  "c": "a few",
+  "w": [
+   "a little",
+   "much",
+   "a bit of"
+  ],
+  "d": "Only a few people like raw onions.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Too ___ sugar is bad for your teeth.",
+  "c": "much",
+  "w": [
+   "many",
+   "few",
+   "lot"
+  ],
+  "d": "Too much sugar is bad for your teeth.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: There are too ___ plates to wash by hand.",
+  "c": "many",
+  "w": [
+   "much",
+   "little",
+   "lot"
+  ],
+  "d": "There are too many plates to wash by hand.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: We haven’t got ___ salt; go and buy some.",
+  "c": "enough",
+  "w": [
+   "too",
+   "very",
+   "such"
+  ],
+  "d": "We haven’t got enough salt; go and buy some.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: The tea is ___ hot to drink.",
+  "c": "too",
+  "w": [
+   "enough",
+   "many",
+   "much of"
+  ],
+  "d": "The tea is too hot to drink.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Are the potatoes soft ___?",
+  "c": "enough",
+  "w": [
+   "too",
+   "very",
+   "much"
+  ],
+  "d": "Are the potatoes soft enough?",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Put a ___ of sugar cubes on the tray.",
+  "c": "couple",
+  "w": [
+   "few of a",
+   "little",
+   "much"
+  ],
+  "d": "Put a couple of sugar cubes on the tray.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: I’ll have a ___ of cake, not the whole thing!",
+  "c": "piece",
+  "w": [
+   "loaf",
+   "head",
+   "litre"
+  ],
+  "d": "I’ll have a piece of cake, not the whole thing!",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: He crushed a ___ of garlic.",
+  "c": "clove",
+  "w": [
+   "loaf",
+   "slice",
+   "bar"
+  ],
+  "d": "He crushed a clove of garlic.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: The baker sold the last ___ of bread.",
+  "c": "loaf",
+  "w": [
+   "jar",
+   "tube",
+   "clove"
+  ],
+  "d": "The baker sold the last loaf of bread.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Open a ___ of tuna for the salad.",
+  "c": "tin",
+  "w": [
+   "loaf",
+   "slice",
+   "head"
+  ],
+  "d": "Open a tin of tuna for the salad.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Mum bought a ___ of parsley at the bazaar.",
+  "c": "bunch",
+  "w": [
+   "bar",
+   "slice",
+   "cup"
+  ],
+  "d": "Mum bought a bunch of parsley at the bazaar.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: There is a ___ of yoghurt in the fridge.",
+  "c": "tub",
+  "w": [
+   "slice",
+   "loaf",
+   "clove"
+  ],
+  "d": "There is a tub of yoghurt in the fridge.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: We drank a ___ of lemonade between us.",
+  "c": "jug",
+  "w": [
+   "slice",
+   "bar",
+   "head"
+  ],
+  "d": "We drank a jug of lemonade between us.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: She takes a ___ of honey when her throat hurts.",
+  "c": "spoonful",
+  "w": [
+   "loaf",
+   "head",
+   "slice"
+  ],
+  "d": "She takes a spoonful of honey when her throat hurts.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Rice and beans ___ a filling meal.",
+  "c": "make",
+  "w": [
+   "makes",
+   "is making",
+   "making"
+  ],
+  "d": "Rice and beans make a filling meal.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: This cheese ___ strange; don’t eat it.",
+  "c": "smells",
+  "w": [
+   "is smell",
+   "smell",
+   "smelling"
+  ],
+  "d": "This cheese smells strange; don’t eat it.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: My sister ___ meat at all; she is a vegetarian.",
+  "c": "doesn’t eat",
+  "w": [
+   "don’t eat",
+   "isn’t eat",
+   "not eats"
+  ],
+  "d": "My sister doesn’t eat meat at all; she is a vegetarian.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ usually have dessert on weekdays.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "aren’t",
+   "not"
+  ],
+  "d": "We don’t usually have dessert on weekdays.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Right now Grandpa ___ chestnuts on the stove.",
+  "c": "is roasting",
+  "w": [
+   "roasts",
+   "roast",
+   "roasted"
+  ],
+  "d": "Right now Grandpa is roasting chestnuts on the stove.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Every autumn my family ___ tomato paste. (it)",
+  "c": "makes",
+  "w": [
+   "make are",
+   "making",
+   "to make"
+  ],
+  "d": "Every autumn my family makes tomato paste. (it)",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: The cooks ___ aprons in this restaurant.",
+  "c": "wear",
+  "w": [
+   "wears",
+   "wearing",
+   "to wear"
+  ],
+  "d": "The cooks wear aprons in this restaurant.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ does this soup taste? Wonderful.",
+  "c": "How",
+  "w": [
+   "What",
+   "Who",
+   "Which"
+  ],
+  "d": "How does this soup taste? Wonderful.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ would you like to drink?",
+  "c": "What",
+  "w": [
+   "Who",
+   "When",
+   "Where"
+  ],
+  "d": "What would you like to drink?",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do you buy your spices? At the bazaar.",
+  "c": "Where",
+  "w": [
+   "When",
+   "Who",
+   "Why"
+  ],
+  "d": "Where do you buy your spices? At the bazaar.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ plate is this? It’s Ali’s.",
+  "c": "Whose",
+  "w": [
+   "Who’s",
+   "Who",
+   "Where"
+  ],
+  "d": "Whose plate is this? It’s Ali’s.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do you prefer, figs or dates?",
+  "c": "Which",
+  "w": [
+   "Who",
+   "Where",
+   "When"
+  ],
+  "d": "Which do you prefer, figs or dates?",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is making the salad? Ece is.",
+  "c": "Who",
+  "w": [
+   "Whose",
+   "Where",
+   "When"
+  ],
+  "d": "Who is making the salad? Ece is.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ often do you eat out?",
+  "c": "How",
+  "w": [
+   "What",
+   "Which",
+   "Who"
+  ],
+  "d": "How often do you eat out?",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ are you crying? I’m chopping onions.",
+  "c": "Why",
+  "w": [
+   "Who",
+   "Whose",
+   "How many"
+  ],
+  "d": "Why are you crying? I’m chopping onions.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We cook pasta ___ boiling water.",
+  "c": "in",
+  "w": [
+   "at",
+   "of",
+   "to"
+  ],
+  "d": "We cook pasta in boiling water.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Spread the jam ___ the toast.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "Spread the jam on the toast.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Cut the bread ___ a sharp knife.",
+  "c": "with",
+  "w": [
+   "by",
+   "of",
+   "at"
+  ],
+  "d": "Cut the bread with a sharp knife.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Tea is served ___ small glasses here.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "Tea is served in small glasses here.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: I have soup ___ lunch.",
+  "c": "for",
+  "w": [
+   "at",
+   "to",
+   "of"
+  ],
+  "d": "I have soup for lunch.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Fill the pot ___ water.",
+  "c": "with",
+  "w": [
+   "by",
+   "from of",
+   "at"
+  ],
+  "d": "Fill the pot with water.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: This sauce is made ___ tomatoes.",
+  "c": "from",
+  "w": [
+   "for",
+   "at",
+   "to"
+  ],
+  "d": "This sauce is made from tomatoes.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The baker ___ before dawn every day.",
+  "c": "gets up",
+  "w": [
+   "is getting up",
+   "get up",
+   "getting up"
+  ],
+  "d": "The baker gets up before dawn every day.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: Be quiet, the dough ___.",
+  "c": "is resting",
+  "w": [
+   "rests",
+   "rest",
+   "rested"
+  ],
+  "d": "Be quiet, the dough is resting.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: My parents ___ coffee after dinner.",
+  "c": "have",
+  "w": [
+   "are having",
+   "has",
+   "having"
+  ],
+  "d": "My parents have coffee after dinner.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: The guests ___ at the door now.",
+  "c": "are arriving",
+  "w": [
+   "arrives",
+   "arrive",
+   "is arriving"
+  ],
+  "d": "The guests are arriving at the door now.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: Water ___ into ice in the freezer.",
+  "c": "turns",
+  "w": [
+   "is turning",
+   "turn",
+   "turning"
+  ],
+  "d": "Water turns into ice in the freezer.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ the cherries at the moment, so wait.",
+  "c": "am washing",
+  "w": [
+   "wash",
+   "washes",
+   "washing"
+  ],
+  "d": "I am washing the cherries at the moment, so wait.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: Our cat ___ cucumbers.",
+  "c": "hates",
+  "w": [
+   "is hating",
+   "hate",
+   "hating"
+  ],
+  "d": "Our cat hates cucumbers.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ you stirring so fast?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "Why are you stirring so fast?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ your aunt make such soft bread?",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "How does your aunt make such soft bread?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ they serving at the canteen today?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "What are they serving at the canteen today?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: When ___ your family usually eat on holidays?",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "When does your family usually eat on holidays?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the oven hot enough now?",
+  "c": "Is",
+  "w": [
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "d": "Is the oven hot enough now?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ Turkish people drink much tea?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Is",
+   "Are"
+  ],
+  "d": "Do Turkish people drink much tea?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: He can’t cook at all, ___?",
+  "c": "can he",
+  "w": [
+   "can’t he",
+   "does he",
+   "is he"
+  ],
+  "d": "He can’t cook at all, can he?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: The salad looks fresh, ___?",
+  "c": "doesn’t it",
+  "w": [
+   "isn’t it",
+   "don’t they",
+   "aren’t it"
+  ],
+  "d": "The salad looks fresh, doesn’t it?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: We are out of sugar, ___?",
+  "c": "aren’t we",
+  "w": [
+   "don’t we",
+   "isn’t it",
+   "are not us"
+  ],
+  "d": "We are out of sugar, aren’t we?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: Your mum bakes on Sundays, ___?",
+  "c": "doesn’t she",
+  "w": [
+   "isn’t she",
+   "don’t she",
+   "does not her"
+  ],
+  "d": "Your mum bakes on Sundays, doesn’t she?",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: Let me have ___ look at that recipe.",
+  "c": "a",
+  "w": [
+   "an",
+   "some",
+   "any of"
+  ],
+  "d": "Let me have a look at that recipe.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: It’s ___ easy dish to prepare.",
+  "c": "an",
+  "w": [
+   "a",
+   "some",
+   "many"
+  ],
+  "d": "It’s an easy dish to prepare.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: She added ___ pinch of black pepper.",
+  "c": "a",
+  "w": [
+   "an",
+   "any",
+   "many"
+  ],
+  "d": "She added a pinch of black pepper.",
+  "g": "p0"
+ },
+ {
+  "q": "Boşluğu doldur: We need ___ ice for the drinks.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "We need some ice for the drinks.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: There are no apples, but there are ___ pears.",
+  "c": "some",
+  "w": [
+   "any",
+   "a",
+   "much"
+  ],
+  "d": "There are no apples, but there are some pears.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: Sorry, we don’t have ___ fish today.",
+  "c": "any",
+  "w": [
+   "some of",
+   "a",
+   "many"
+  ],
+  "d": "Sorry, we don’t have any fish today.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ milk left, so I can’t make cocoa.",
+  "c": "no",
+  "w": [
+   "not",
+   "any no",
+   "none of"
+  ],
+  "d": "There is no milk left, so I can’t make cocoa.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ does this pineapple cost?",
+  "c": "much",
+  "w": [
+   "many",
+   "long",
+   "old"
+  ],
+  "d": "How much does this pineapple cost?",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: There is plenty ___ food for everyone.",
+  "c": "of",
+  "w": [
+   "off",
+   "for",
+   "with"
+  ],
+  "d": "There is plenty of food for everyone.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: I drink ___ water than juice.",
+  "c": "more",
+  "w": [
+   "many",
+   "most",
+   "much of"
+  ],
+  "d": "I drink more water than juice.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: This soup has ___ salt than that one.",
+  "c": "less",
+  "w": [
+   "fewer",
+   "few",
+   "little of"
+  ],
+  "d": "This soup has less salt than that one.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: My plate has ___ olives than yours.",
+  "c": "fewer",
+  "w": [
+   "less of",
+   "little",
+   "much"
+  ],
+  "d": "My plate has fewer olives than yours.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: There is too much pepper; I can’t eat ___.",
+  "c": "it",
+  "w": [
+   "them",
+   "him",
+   "her"
+  ],
+  "d": "There is too much pepper; I can’t eat it.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: These cookies are warm. Try ___.",
+  "c": "them",
+  "w": [
+   "it",
+   "they",
+   "their"
+  ],
+  "d": "These cookies are warm. Try them.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa grows herbs. I often help ___.",
+  "c": "him",
+  "w": [
+   "he",
+   "his",
+   "himself’s"
+  ],
+  "d": "Grandpa grows herbs. I often help him.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: This is my sandwich and that one is ___. (you)",
+  "c": "yours",
+  "w": [
+   "your",
+   "you",
+   "you’re"
+  ],
+  "d": "This is my sandwich and that one is yours. (you)",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: Every family has ___ own recipes.",
+  "c": "its",
+  "w": [
+   "it’s",
+   "it",
+   "their’s"
+  ],
+  "d": "Every family has its own recipes.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: The children made lunch by ___.",
+  "c": "themselves",
+  "w": [
+   "theirself",
+   "them",
+   "they"
+  ],
+  "d": "The children made lunch by themselves.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: I burnt ___ on the grill.",
+  "c": "myself",
+  "w": [
+   "me",
+   "my",
+   "mine self"
+  ],
+  "d": "I burnt myself on the grill.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: Please help ___ to the salad.",
+  "c": "yourself",
+  "w": [
+   "you",
+   "your",
+   "yours"
+  ],
+  "d": "Please help yourself to the salad.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ menu is colourful. (children)",
+  "c": "children’s",
+  "w": [
+   "childrens’",
+   "childrens",
+   "children"
+  ],
+  "d": "The children’s menu is colourful. (children)",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: My ___ kitchen is always warm. (grandmother)",
+  "c": "grandmother’s",
+  "w": [
+   "grandmother",
+   "grandmothers",
+   "grandmother is"
+  ],
+  "d": "My grandmother’s kitchen is always warm. (grandmother)",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: An orange is ___ than a lemon.",
+  "c": "sweeter",
+  "w": [
+   "sweet",
+   "sweetest",
+   "more sweet"
+  ],
+  "d": "An orange is sweeter than a lemon.",
+  "g": "p1"
+ },
+ {
+  "q": "Boşluğu doldur: This is the ___ cake I have ever eaten.",
+  "c": "best",
+  "w": [
+   "better",
+   "good",
+   "most good"
+  ],
+  "d": "This is the best cake I have ever eaten.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: The second curry was ___ spicy than the first.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "The second curry was more spicy than the first.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Melons are ___ than plums.",
+  "c": "bigger",
+  "w": [
+   "big",
+   "biggest",
+   "more big"
+  ],
+  "d": "Melons are bigger than plums.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: My cooking is ___ than it was last year.",
+  "c": "better",
+  "w": [
+   "good",
+   "best",
+   "more good"
+  ],
+  "d": "My cooking is better than it was last year.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Of the three soups, this one is the ___.",
+  "c": "thickest",
+  "w": [
+   "thicker",
+   "thick",
+   "most thick"
+  ],
+  "d": "Of the three soups, this one is the thickest.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Your tea is as hot ___ mine.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "so that"
+  ],
+  "d": "Your tea is as hot as mine.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Stir the sauce ___ so that it doesn’t stick.",
+  "c": "slowly",
+  "w": [
+   "slow",
+   "slowness",
+   "more slow"
+  ],
+  "d": "Stir the sauce slowly so that it doesn’t stick.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Hold the knife ___.",
+  "c": "carefully",
+  "w": [
+   "careful",
+   "care",
+   "carefuller"
+  ],
+  "d": "Hold the knife carefully.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: The waiter smiled ___.",
+  "c": "politely",
+  "w": [
+   "polite",
+   "politeness",
+   "more polite"
+  ],
+  "d": "The waiter smiled politely.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: The soup is ready, ___ come and sit down.",
+  "c": "so",
+  "w": [
+   "because",
+   "but",
+   "or"
+  ],
+  "d": "The soup is ready, so come and sit down.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: I can’t eat the soup ___ it is too salty.",
+  "c": "because",
+  "w": [
+   "so",
+   "but",
+   "or"
+  ],
+  "d": "I can’t eat the soup because it is too salty.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: She likes milk, ___ she doesn’t like cheese.",
+  "c": "but",
+  "w": [
+   "so",
+   "because",
+   "or"
+  ],
+  "d": "She likes milk, but she doesn’t like cheese.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Would you like it boiled ___ fried?",
+  "c": "or",
+  "w": [
+   "so",
+   "because",
+   "but"
+  ],
+  "d": "Would you like it boiled or fried?",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Wash the rice ___ you cook it.",
+  "c": "before",
+  "w": [
+   "during",
+   "until of",
+   "despite"
+  ],
+  "d": "Wash the rice before you cook it.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t open the oven ___ the cake is rising.",
+  "c": "while",
+  "w": [
+   "during",
+   "than",
+   "despite"
+  ],
+  "d": "Don’t open the oven while the cake is rising.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: Keep stirring ___ the butter melts.",
+  "c": "until",
+  "w": [
+   "during",
+   "than",
+   "despite"
+  ],
+  "d": "Keep stirring until the butter melts.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: The woman ___ runs this café is very friendly.",
+  "c": "who",
+  "w": [
+   "which",
+   "where",
+   "whose"
+  ],
+  "d": "The woman who runs this café is very friendly.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: The knife ___ is on the board is sharp.",
+  "c": "which",
+  "w": [
+   "who",
+   "where",
+   "whose"
+  ],
+  "d": "The knife which is on the board is sharp.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: This is the market ___ we buy our fish.",
+  "c": "where",
+  "w": [
+   "who",
+   "which one",
+   "whose"
+  ],
+  "d": "This is the market where we buy our fish.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: A man ___ bakery is next door gives us rolls.",
+  "c": "whose",
+  "w": [
+   "who",
+   "which",
+   "that’s"
+  ],
+  "d": "A man whose bakery is next door gives us rolls.",
+  "g": "p2"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a spider in the sugar bowl!",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is a spider in the sugar bowl!",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ two ovens in the school kitchen.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are two ovens in the school kitchen.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Each guest ___ a small present.",
+  "c": "gets",
+  "w": [
+   "get",
+   "getting",
+   "are getting"
+  ],
+  "d": "Each guest gets a small present.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Nobody ___ the last biscuit.",
+  "c": "wants",
+  "w": [
+   "want",
+   "wanting",
+   "to want"
+  ],
+  "d": "Nobody wants the last biscuit.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Everybody ___ Dad’s soup.",
+  "c": "loves",
+  "w": [
+   "love",
+   "loving",
+   "are loving"
+  ],
+  "d": "Everybody loves Dad’s soup.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Both dishes ___ good.",
+  "c": "taste",
+  "w": [
+   "tastes",
+   "tasting",
+   "to taste"
+  ],
+  "d": "Both dishes taste good.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: One of these eggs ___ bad.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "One of these eggs is bad.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: The news about the free lunch ___ great.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "The news about the free lunch is great.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: My glasses ___ covered in steam.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "My glasses are covered in steam.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Breakfast ___ at eight in our house.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Breakfast is at eight in our house.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Would you mind ___ the window? It’s smoky.",
+  "c": "opening",
+  "w": [
+   "open",
+   "to open",
+   "opened"
+  ],
+  "d": "Would you mind opening the window? It’s smoky.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: I’m looking forward to ___ your cooking.",
+  "c": "tasting",
+  "w": [
+   "taste",
+   "tastes",
+   "tasted"
+  ],
+  "d": "I’m looking forward to tasting your cooking.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: You are too young ___ the hob alone.",
+  "c": "to use",
+  "w": [
+   "use",
+   "using",
+   "for use"
+  ],
+  "d": "You are too young to use the hob alone.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: The oven is hot enough ___ pizza.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "The oven is hot enough for pizza.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: We went to the orchard ___ apples.",
+  "c": "to pick",
+  "w": [
+   "for pick",
+   "pick",
+   "picking to"
+  ],
+  "d": "We went to the orchard to pick apples.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: It is important ___ fruit every day.",
+  "c": "to eat",
+  "w": [
+   "eat",
+   "eating to",
+   "ate"
+  ],
+  "d": "It is important to eat fruit every day.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Mum showed me how ___ dumplings.",
+  "c": "to fold",
+  "w": [
+   "fold",
+   "folding to",
+   "folded"
+  ],
+  "d": "Mum showed me how to fold dumplings.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Instead of ___ sweets, try some dried figs.",
+  "c": "eating",
+  "w": [
+   "eat",
+   "to eat",
+   "ate"
+  ],
+  "d": "Instead of eating sweets, try some dried figs.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: Are you keen ___ baking?",
+  "c": "on",
+  "w": [
+   "at",
+   "in",
+   "for"
+  ],
+  "d": "Are you keen on baking?",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: This village is famous ___ its honey.",
+  "c": "for",
+  "w": [
+   "with",
+   "at",
+   "of"
+  ],
+  "d": "This village is famous for its honey.",
+  "g": "p3"
+ },
+ {
+  "q": "Boşluğu doldur: I’m fond ___ rice pudding.",
+  "c": "of",
+  "w": [
+   "to",
+   "at",
+   "for"
+  ],
+  "d": "I’m fond of rice pudding.",
+  "g": "p4"
+ },
+ {
+  "q": "Boşluğu doldur: The fridge is full ___ leftovers.",
+  "c": "of",
+  "w": [
+   "with of",
+   "from",
+   "at"
+  ],
+  "d": "The fridge is full of leftovers.",
+  "g": "p4"
+ },
+ {
+  "q": "Boşluğu doldur: She is squeezing oranges ___ breakfast.",
+  "c": "for",
+  "w": [
+   "at",
+   "to",
+   "of"
+  ],
+  "d": "She is squeezing oranges for breakfast.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: We eat watermelon ___ summer.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "We eat watermelon in summer.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The market opens ___ Thursday.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "The market opens on Thursday.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Lunch is ___ noon.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "Lunch is at noon.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Put the milk back ___ the fridge.",
+  "c": "into",
+  "w": [
+   "onto",
+   "at",
+   "of"
+  ],
+  "d": "Put the milk back into the fridge.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Take the tray ___ of the oven.",
+  "c": "out",
+  "w": [
+   "up to",
+   "in",
+   "at"
+  ],
+  "d": "Take the tray out of the oven.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Sprinkle some mint ___ the soup.",
+  "c": "over",
+  "w": [
+   "under",
+   "between",
+   "from"
+  ],
+  "d": "Sprinkle some mint over the soup.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The cat is hiding ___ the table.",
+  "c": "under",
+  "w": [
+   "between",
+   "into",
+   "along"
+  ],
+  "d": "The cat is hiding under the table.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The sugar is ___ the tea and the coffee.",
+  "c": "between",
+  "w": [
+   "among of",
+   "under",
+   "into"
+  ],
+  "d": "The sugar is between the tea and the coffee.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: A queue formed outside ___ the bakery opened.",
+  "c": "before",
+  "w": [
+   "during",
+   "despite",
+   "until of"
+  ],
+  "d": "A queue formed outside before the bakery opened.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: My grandma sings ___ she kneads.",
+  "c": "while",
+  "w": [
+   "during",
+   "than",
+   "despite"
+  ],
+  "d": "My grandma sings while she kneads.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Buy figs ___ they look ripe.",
+  "c": "if",
+  "w": [
+   "than",
+   "during",
+   "despite"
+  ],
+  "d": "Buy figs if they look ripe.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: I was thirsty, ___ I drank two glasses.",
+  "c": "so",
+  "w": [
+   "because",
+   "but",
+   "or"
+  ],
+  "d": "I was thirsty, so I drank two glasses.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: You can have an apple ___ a pear, not both.",
+  "c": "or",
+  "w": [
+   "and",
+   "but",
+   "so"
+  ],
+  "d": "You can have an apple or a pear, not both.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: We like both tea ___ coffee.",
+  "c": "and",
+  "w": [
+   "or",
+   "but",
+   "nor"
+  ],
+  "d": "We like both tea and coffee.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Neither rice ___ pasta was left.",
+  "c": "nor",
+  "w": [
+   "or",
+   "and",
+   "but"
+  ],
+  "d": "Neither rice nor pasta was left.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Fish and chips ___ popular in that town.",
+  "c": "are",
+  "w": [
+   "am",
+   "be",
+   "is being"
+  ],
+  "d": "Fish and chips are popular in that town.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ too many cooks in this kitchen.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are too many cooks in this kitchen.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: This recipe ___ two cups of flour.",
+  "c": "needs",
+  "w": [
+   "need",
+   "needing",
+   "to need"
+  ],
+  "d": "This recipe needs two cups of flour.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The twins ___ a sandwich every day.",
+  "c": "share",
+  "w": [
+   "shares",
+   "sharing",
+   "to share"
+  ],
+  "d": "The twins share a sandwich every day.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle ___ the best pickles in the village.",
+  "c": "makes",
+  "w": [
+   "make",
+   "making",
+   "to make"
+  ],
+  "d": "My uncle makes the best pickles in the village.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ waiting for the pizza.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "We are waiting for the pizza.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you like a slice of melon?",
+  "c": "Would",
+  "w": [
+   "Are",
+   "Do",
+   "Have"
+  ],
+  "d": "Would you like a slice of melon?",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your sister like to help?",
+  "c": "Would",
+  "w": [
+   "Is",
+   "Does",
+   "Has"
+  ],
+  "d": "Would your sister like to help?",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: I’d rather ___ water than cola.",
+  "c": "have",
+  "w": [
+   "to have",
+   "having",
+   "has"
+  ],
+  "d": "I’d rather have water than cola.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: You had better ___ that milk soon.",
+  "c": "drink",
+  "w": [
+   "to drink",
+   "drinking",
+   "drinks"
+  ],
+  "d": "You had better drink that milk soon.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: It’s time ___ lunch.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "It’s time for lunch.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: It’s time ___ the table.",
+  "c": "to lay",
+  "w": [
+   "lay",
+   "laying",
+   "for lay"
+  ],
+  "d": "It’s time to lay the table.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The chef told us ___ our hands.",
+  "c": "to wash",
+  "w": [
+   "wash",
+   "washing",
+   "washed"
+  ],
+  "d": "The chef told us to wash our hands.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Mum let me ___ the eggs.",
+  "c": "beat",
+  "w": [
+   "to beat",
+   "beating",
+   "beats"
+  ],
+  "d": "Mum let me beat the eggs.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Dad made us ___ our vegetables.",
+  "c": "eat",
+  "w": [
+   "to eat",
+   "eating",
+   "ate"
+  ],
+  "d": "Dad made us eat our vegetables.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: I saw her ___ the honey jar yesterday.",
+  "c": "open",
+  "w": [
+   "to open",
+   "opens",
+   "opened it up"
+  ],
+  "d": "I saw her open the honey jar yesterday.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The smell of bread makes me ___ hungry.",
+  "c": "feel",
+  "w": [
+   "to feel",
+   "feeling",
+   "feels"
+  ],
+  "d": "The smell of bread makes me feel hungry.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Can you show me how ___ this tin?",
+  "c": "to open",
+  "w": [
+   "open",
+   "opening",
+   "opened"
+  ],
+  "d": "Can you show me how to open this tin?",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: We stopped at a stall ___ some corn.",
+  "c": "to buy",
+  "w": [
+   "for buy",
+   "buy",
+   "bought"
+  ],
+  "d": "We stopped at a stall to buy some corn.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The pan is too heavy ___ with one hand.",
+  "c": "to lift",
+  "w": [
+   "lift",
+   "lifting",
+   "for lift"
+  ],
+  "d": "The pan is too heavy to lift with one hand.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: She cooks ___ well that everyone asks for more.",
+  "c": "so",
+  "w": [
+   "such",
+   "very",
+   "too"
+  ],
+  "d": "She cooks so well that everyone asks for more.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: It was ___ a tasty meal that we took photos.",
+  "c": "such",
+  "w": [
+   "so",
+   "very",
+   "too"
+  ],
+  "d": "It was such a tasty meal that we took photos.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: These are the ___ apples we have.",
+  "c": "reddest",
+  "w": [
+   "redder",
+   "red",
+   "most red"
+  ],
+  "d": "These are the reddest apples we have.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: This bread gets ___ every day.",
+  "c": "harder",
+  "w": [
+   "hard",
+   "hardest",
+   "more hard"
+  ],
+  "d": "This bread gets harder every day.",
+  "g": "r1"
+ }
+]

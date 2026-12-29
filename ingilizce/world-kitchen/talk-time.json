@@ -1,0 +1,2669 @@
+[
+ {
+  "q": "Uygun cevabı seç:\n“What would you like to order?”",
+  "c": "A lentil soup and a green salad, please.",
+  "w": [
+   "About thirty-five minutes.",
+   "From an old man at the weekly bazaar.",
+   "My grandfather, he loves his old pan."
+  ],
+  "d": "Uygun karşılık: A lentil soup and a green salad, please."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you hungry?”",
+  "c": "Starving, I skipped breakfast.",
+  "w": [
+   "It is not ripe, it tastes like cucumber.",
+   "They leave a strong taste in my mouth.",
+   "With lemon and no sugar."
+  ],
+  "d": "Uygun karşılık: Starving, I skipped breakfast."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you like some more rice?”",
+  "c": "No thanks, I’m completely full.",
+  "w": [
+   "As soon as my parents get home.",
+   "Excellent, the fish is very tender.",
+   "Pancakes with mashed banana."
+  ],
+  "d": "Uygun karşılık: No thanks, I’m completely full."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I have the menu, please?”",
+  "c": "Certainly, here it is.",
+  "w": [
+   "Spinach, white cheese and dill.",
+   "Sweet pudding with nuts and raisins.",
+   "The tomato one, it has no stock from meat."
+  ],
+  "d": "Uygun karşılık: Certainly, here it is."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your favourite dish?”",
+  "c": "Stuffed peppers with thick yoghurt.",
+  "w": [
+   "Yes, just tap it here.",
+   "No need, I brought my own basket.",
+   "Yes, shelled or whole?"
+  ],
+  "d": "Uygun karşılık: Stuffed peppers with thick yoghurt."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How much is the bill?”",
+  "c": "It comes to ninety liras.",
+  "w": [
+   "Only a little, chilli makes me cry.",
+   "It is not ripe, it tastes like cucumber.",
+   "Sweet pudding with nuts and raisins."
+  ],
+  "d": "Uygun karşılık: It comes to ninety liras."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like spicy food?”",
+  "c": "Only a little, chilli makes me cry.",
+  "w": [
+   "A tray of oat biscuits.",
+   "Cherries and early apricots.",
+   "Butter and a tub of yoghurt."
+  ],
+  "d": "Uygun karşılık: Only a little, chilli makes me cry."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you drink with breakfast?”",
+  "c": "Usually a small glass of black tea.",
+  "w": [
+   "I’ll write it on a card for you.",
+   "The juice has been standing in the sun.",
+   "Yes, and then cut them into cubes."
+  ],
+  "d": "Uygun karşılık: Usually a small glass of black tea."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there any milk in the fridge?”",
+  "c": "Just a drop at the bottom.",
+  "w": [
+   "I forgot the toast in the machine.",
+   "Sweet pudding with nuts and raisins.",
+   "A cheese wrap and some grapes."
+  ],
+  "d": "Uygun karşılık: Just a drop at the bottom."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many eggs do we need?”",
+  "c": "Three should be enough.",
+  "w": [
+   "Pancakes with mashed banana.",
+   "Of course, I’ll bring a jug.",
+   "Perhaps a bit, but both are very sweet."
+  ],
+  "d": "Uygun karşılık: Three should be enough."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I taste the sauce?”",
+  "c": "Go ahead, but blow on it first.",
+  "w": [
+   "They leave a strong taste in my mouth.",
+   "Far more than you might guess.",
+   "You can wash these lettuce leaves."
+  ],
+  "d": "Uygun karşılık: Go ahead, but blow on it first."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are you making?”",
+  "c": "Pancakes with mashed banana.",
+  "w": [
+   "Just a drop at the bottom.",
+   "Twice, with plenty of soap.",
+   "Boiled, with a soft yellow middle."
+  ],
+  "d": "Uygun karşılık: Pancakes with mashed banana."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you make lemonade?”",
+  "c": "Squeeze lemons, then add sugar and water.",
+  "w": [
+   "Yes, shelled or whole?",
+   "The tomato one, it has no stock from meat.",
+   "It comes to ninety liras."
+  ],
+  "d": "Uygun karşılık: Squeeze lemons, then add sugar and water."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you keep the flour?”",
+  "c": "In the blue tin above the sink.",
+  "w": [
+   "Of course, I’ll bring a jug.",
+   "Cherries and early apricots.",
+   "Salad for me, it’s lighter."
+  ],
+  "d": "Uygun karşılık: In the blue tin above the sink."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could you pass the salt?”",
+  "c": "Here you are, don’t use too much.",
+  "w": [
+   "It comes to ninety liras.",
+   "Two scoops of pistachio.",
+   "Let’s cut it in half and share."
+  ],
+  "d": "Uygun karşılık: Here you are, don’t use too much."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How is your meal?”",
+  "c": "Excellent, the fish is very tender.",
+  "w": [
+   "A lentil soup and a green salad, please.",
+   "Two scoops of pistachio.",
+   "Here you are, don’t use too much."
+  ],
+  "d": "Uygun karşılık: Excellent, the fish is very tender."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s for dessert?”",
+  "c": "Baked quince with cream.",
+  "w": [
+   "It could do with another minute.",
+   "Yes, shelled or whole?",
+   "Just a drop at the bottom."
+  ],
+  "d": "Uygun karşılık: Baked quince with cream."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who cooked this?”",
+  "c": "My grandfather, he loves his old pan.",
+  "w": [
+   "Two scoops of pistachio.",
+   "From an old man at the weekly bazaar.",
+   "Vine leaves rolled with rice."
+  ],
+  "d": "Uygun karşılık: My grandfather, he loves his old pan."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shall I peel the potatoes?”",
+  "c": "Yes, and then cut them into cubes.",
+  "w": [
+   "Cherries and early apricots.",
+   "It is not ripe, it tastes like cucumber.",
+   "In the drawer, away from the little ones."
+  ],
+  "d": "Uygun karşılık: Yes, and then cut them into cubes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why don’t you eat onions?”",
+  "c": "They leave a strong taste in my mouth.",
+  "w": [
+   "Certainly, here it is.",
+   "Yes, it came out an hour ago.",
+   "Just a drop at the bottom."
+  ],
+  "d": "Uygun karşılık: They leave a strong taste in my mouth."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have you ever tried sushi?”",
+  "c": "Once, I liked the sticky rice.",
+  "w": [
+   "A cheese wrap and some grapes.",
+   "My grandfather, he loves his old pan.",
+   "Aubergine with minced meat."
+  ],
+  "d": "Uygun karşılık: Once, I liked the sticky rice."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What fruit is in season now?”",
+  "c": "Cherries and early apricots.",
+  "w": [
+   "Not yet, rinse them first.",
+   "Excellent, the fish is very tender.",
+   "Perhaps a bit, but both are very sweet."
+  ],
+  "d": "Uygun karşılık: Cherries and early apricots."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you cook?”",
+  "c": "I can scramble eggs and make toast.",
+  "w": [
+   "They leave a strong taste in my mouth.",
+   "It comes to ninety liras.",
+   "In the blue tin above the sink."
+  ],
+  "d": "Uygun karşılık: I can scramble eggs and make toast."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is this bread fresh?”",
+  "c": "Yes, it came out an hour ago.",
+  "w": [
+   "Stuffed peppers with thick yoghurt.",
+   "My grandfather, he loves his old pan.",
+   "Every Tuesday, when the boat comes in."
+  ],
+  "d": "Uygun karşılık: Yes, it came out an hour ago."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you take for lunch?”",
+  "c": "A cheese wrap and some grapes.",
+  "w": [
+   "Yes, just tap it here.",
+   "That’s very kind, I’d be delighted.",
+   "Just a drop at the bottom."
+  ],
+  "d": "Uygun karşılık: A cheese wrap and some grapes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How would you like your tea?”",
+  "c": "With lemon and no sugar.",
+  "w": [
+   "Twice, with plenty of soap.",
+   "Two scoops of pistachio.",
+   "Perhaps a bit, but both are very sweet."
+  ],
+  "d": "Uygun karşılık: With lemon and no sugar."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you want chips or salad?”",
+  "c": "Salad for me, it’s lighter.",
+  "w": [
+   "Pancakes with mashed banana.",
+   "Baked quince with cream.",
+   "From an old man at the weekly bazaar."
+  ],
+  "d": "Uygun karşılık: Salad for me, it’s lighter."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When do you have dinner?”",
+  "c": "As soon as my parents get home.",
+  "w": [
+   "Sweet pudding with nuts and raisins.",
+   "A lentil soup and a green salad, please.",
+   "A cheese wrap and some grapes."
+  ],
+  "d": "Uygun karşılık: As soon as my parents get home."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is in this pie?”",
+  "c": "Spinach, white cheese and dill.",
+  "w": [
+   "Yes, I can’t eat peanuts.",
+   "Squeeze lemons, then add sugar and water.",
+   "Boiled, with a soft yellow middle."
+  ],
+  "d": "Uygun karşılık: Spinach, white cheese and dill."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you allergic to anything?”",
+  "c": "Yes, I can’t eat peanuts.",
+  "w": [
+   "My brother is counting the forks.",
+   "Cherries and early apricots.",
+   "Usually a small glass of black tea."
+  ],
+  "d": "Uygun karşılık: Yes, I can’t eat peanuts."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which ice-cream flavour do you want?”",
+  "c": "Two scoops of pistachio.",
+  "w": [
+   "I’m afraid it ended at eleven.",
+   "Yes, and then cut them into cubes.",
+   "So sour that my eyes closed."
+  ],
+  "d": "Uygun karşılık: Two scoops of pistachio."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could we have some water?”",
+  "c": "Of course, I’ll bring a jug.",
+  "w": [
+   "Spinach, white cheese and dill.",
+   "Warm milk with a pinch of cinnamon.",
+   "My brother is counting the forks."
+  ],
+  "d": "Uygun karşılık: Of course, I’ll bring a jug."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the soup hot enough?”",
+  "c": "It could do with another minute.",
+  "w": [
+   "Excellent, the fish is very tender.",
+   "So sour that my eyes closed.",
+   "Every Tuesday, when the boat comes in."
+  ],
+  "d": "Uygun karşılık: It could do with another minute."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does your aunt grow?”",
+  "c": "Plump tomatoes and sweet basil.",
+  "w": [
+   "It comes to ninety liras.",
+   "Squeeze lemons, then add sugar and water.",
+   "Twice, with plenty of soap."
+  ],
+  "d": "Uygun karşılık: Plump tomatoes and sweet basil."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where did you buy the olives?”",
+  "c": "From an old man at the weekly bazaar.",
+  "w": [
+   "I forgot the toast in the machine.",
+   "The juice has been standing in the sun.",
+   "Every Tuesday, when the boat comes in."
+  ],
+  "d": "Uygun karşılık: From an old man at the weekly bazaar."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long should the cake bake?”",
+  "c": "About thirty-five minutes.",
+  "w": [
+   "Three should be enough.",
+   "I forgot the toast in the machine.",
+   "It is not ripe, it tastes like cucumber."
+  ],
+  "d": "Uygun karşılık: About thirty-five minutes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you like to join us for supper?”",
+  "c": "That’s very kind, I’d be delighted.",
+  "w": [
+   "Butter and a tub of yoghurt.",
+   "In the blue tin above the sink.",
+   "Squeeze lemons, then add sugar and water."
+  ],
+  "d": "Uygun karşılık: That’s very kind, I’d be delighted."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can I do to help?”",
+  "c": "You can wash these lettuce leaves.",
+  "w": [
+   "Go ahead, but blow on it first.",
+   "In the blue tin above the sink.",
+   "With lemon and no sugar."
+  ],
+  "d": "Uygun karşılık: You can wash these lettuce leaves."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did you enjoy the barbecue?”",
+  "c": "Yes, the grilled corn was the best part.",
+  "w": [
+   "They leave a strong taste in my mouth.",
+   "Butter and a tub of yoghurt.",
+   "Baked quince with cream."
+  ],
+  "d": "Uygun karşılık: Yes, the grilled corn was the best part."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How does the lemon taste?”",
+  "c": "So sour that my eyes closed.",
+  "w": [
+   "Twice, with plenty of soap.",
+   "Here you are, don’t use too much.",
+   "Yes, just tap it here."
+  ],
+  "d": "Uygun karşılık: So sour that my eyes closed."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the kitchen full of smoke?”",
+  "c": "I forgot the toast in the machine.",
+  "w": [
+   "That’s very kind, I’d be delighted.",
+   "Cherries and early apricots.",
+   "A tray of oat biscuits."
+  ],
+  "d": "Uygun karşılık: I forgot the toast in the machine."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do people eat at your festival?”",
+  "c": "Sweet pudding with nuts and raisins.",
+  "w": [
+   "My brother is counting the forks.",
+   "They leave a strong taste in my mouth.",
+   "I can scramble eggs and make toast."
+  ],
+  "d": "Uygun karşılık: Sweet pudding with nuts and raisins."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I have a second helping?”",
+  "c": "Help yourself, there is plenty.",
+  "w": [
+   "In the blue tin above the sink.",
+   "I forgot the toast in the machine.",
+   "They leave a strong taste in my mouth."
+  ],
+  "d": "Uygun karşılık: Help yourself, there is plenty."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is setting the table?”",
+  "c": "My brother is counting the forks.",
+  "w": [
+   "Butter and a tub of yoghurt.",
+   "Stuffed peppers with thick yoghurt.",
+   "Plump tomatoes and sweet basil."
+  ],
+  "d": "Uygun karşılık: My brother is counting the forks."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is honey healthier than sugar?”",
+  "c": "Perhaps a bit, but both are very sweet.",
+  "w": [
+   "Plump tomatoes and sweet basil.",
+   "A lentil soup and a green salad, please.",
+   "Vine leaves rolled with rice."
+  ],
+  "d": "Uygun karşılık: Perhaps a bit, but both are very sweet."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What shall we buy at the dairy?”",
+  "c": "Butter and a tub of yoghurt.",
+  "w": [
+   "It comes to ninety liras.",
+   "Yes, I can’t eat peanuts.",
+   "Yes, and then cut them into cubes."
+  ],
+  "d": "Uygun karşılık: Butter and a tub of yoghurt."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you like your eggs?”",
+  "c": "Boiled, with a soft yellow middle.",
+  "w": [
+   "As soon as my parents get home.",
+   "Spinach, white cheese and dill.",
+   "Yes, it came out an hour ago."
+  ],
+  "d": "Uygun karşılık: Boiled, with a soft yellow middle."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the chef’s special today?”",
+  "c": "Aubergine with minced meat.",
+  "w": [
+   "About thirty-five minutes.",
+   "From an old man at the weekly bazaar.",
+   "That’s very kind, I’d be delighted."
+  ],
+  "d": "Uygun karşılık: Aubergine with minced meat."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you sell walnuts?”",
+  "c": "Yes, shelled or whole?",
+  "w": [
+   "I forgot the toast in the machine.",
+   "Warm milk with a pinch of cinnamon.",
+   "Pancakes with mashed banana."
+  ],
+  "d": "Uygun karşılık: Yes, shelled or whole?"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the sharp knife?”",
+  "c": "In the drawer, away from the little ones.",
+  "w": [
+   "Pancakes with mashed banana.",
+   "Far more than you might guess.",
+   "No thanks, I’m completely full."
+  ],
+  "d": "Uygun karşılık: In the drawer, away from the little ones."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How often do you eat fish?”",
+  "c": "Every Tuesday, when the boat comes in.",
+  "w": [
+   "No need, I brought my own basket.",
+   "Yes, it came out an hour ago.",
+   "Yes, shelled or whole?"
+  ],
+  "d": "Uygun karşılık: Every Tuesday, when the boat comes in."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you bake yesterday?”",
+  "c": "A tray of oat biscuits.",
+  "w": [
+   "About thirty-five minutes.",
+   "So sour that my eyes closed.",
+   "They leave a strong taste in my mouth."
+  ],
+  "d": "Uygun karşılık: A tray of oat biscuits."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are you adding ice?”",
+  "c": "The juice has been standing in the sun.",
+  "w": [
+   "Once, I liked the sticky rice.",
+   "I’m afraid it ended at eleven.",
+   "My brother is counting the forks."
+  ],
+  "d": "Uygun karşılık: The juice has been standing in the sun."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are these grapes washed?”",
+  "c": "Not yet, rinse them first.",
+  "w": [
+   "With lemon and no sugar.",
+   "From an old man at the weekly bazaar.",
+   "Squeeze lemons, then add sugar and water."
+  ],
+  "d": "Uygun karşılık: Not yet, rinse them first."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which soup is vegetarian?”",
+  "c": "The tomato one, it has no stock from meat.",
+  "w": [
+   "No need, I brought my own basket.",
+   "As soon as my parents get home.",
+   "Yes, and then cut them into cubes."
+  ],
+  "d": "Uygun karşılık: The tomato one, it has no stock from meat."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could you tell me the recipe?”",
+  "c": "I’ll write it on a card for you.",
+  "w": [
+   "As soon as my parents get home.",
+   "Sweet pudding with nuts and raisins.",
+   "Plump tomatoes and sweet basil."
+  ],
+  "d": "Uygun karşılık: I’ll write it on a card for you."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your drink of choice in winter?”",
+  "c": "Warm milk with a pinch of cinnamon.",
+  "w": [
+   "So sour that my eyes closed.",
+   "Just a drop at the bottom.",
+   "That’s very kind, I’d be delighted."
+  ],
+  "d": "Uygun karşılık: Warm milk with a pinch of cinnamon."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the café still serving breakfast?”",
+  "c": "I’m afraid it ended at eleven.",
+  "w": [
+   "Spinach, white cheese and dill.",
+   "Three should be enough.",
+   "The juice has been standing in the sun."
+  ],
+  "d": "Uygun karşılık: I’m afraid it ended at eleven."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who wants the last meatball?”",
+  "c": "Let’s cut it in half and share.",
+  "w": [
+   "They leave a strong taste in my mouth.",
+   "Yes, just tap it here.",
+   "Butter and a tub of yoghurt."
+  ],
+  "d": "Uygun karşılık: Let’s cut it in half and share."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How much sugar is in this cola?”",
+  "c": "Far more than you might guess.",
+  "w": [
+   "I’m afraid it ended at eleven.",
+   "I can scramble eggs and make toast.",
+   "The juice has been standing in the sun."
+  ],
+  "d": "Uygun karşılık: Far more than you might guess."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you cook for guests?”",
+  "c": "Vine leaves rolled with rice.",
+  "w": [
+   "Help yourself, there is plenty.",
+   "Yes, shelled or whole?",
+   "Squeeze lemons, then add sugar and water."
+  ],
+  "d": "Uygun karşılık: Vine leaves rolled with rice."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I pay by card?”",
+  "c": "Yes, just tap it here.",
+  "w": [
+   "Spinach, white cheese and dill.",
+   "Boiled, with a soft yellow middle.",
+   "Plump tomatoes and sweet basil."
+  ],
+  "d": "Uygun karşılık: Yes, just tap it here."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you like a bag for that?”",
+  "c": "No need, I brought my own basket.",
+  "w": [
+   "Butter and a tub of yoghurt.",
+   "My grandfather, he loves his old pan.",
+   "Plump tomatoes and sweet basil."
+  ],
+  "d": "Uygun karşılık: No need, I brought my own basket."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s wrong with the melon?”",
+  "c": "It is not ripe, it tastes like cucumber.",
+  "w": [
+   "From an old man at the weekly bazaar.",
+   "Yes, just tap it here.",
+   "Not yet, rinse them first."
+  ],
+  "d": "Uygun karşılık: It is not ripe, it tastes like cucumber."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did you wash your hands?”",
+  "c": "Twice, with plenty of soap.",
+  "w": [
+   "Aubergine with minced meat.",
+   "Cherries and early apricots.",
+   "Sweet pudding with nuts and raisins."
+  ],
+  "d": "Uygun karşılık: Twice, with plenty of soap."
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A lentil soup and a green salad, please.”",
+  "c": "What would you like to order?",
+  "w": [
+   "Are you allergic to anything?",
+   "Who cooked this?",
+   "Could we have some water?"
+  ],
+  "d": "“What would you like to order?” → “A lentil soup and a green salad, please.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Starving, I skipped breakfast.”",
+  "c": "Are you hungry?",
+  "w": [
+   "What would you like to order?",
+   "How does the lemon taste?",
+   "What does your aunt grow?"
+  ],
+  "d": "“Are you hungry?” → “Starving, I skipped breakfast.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No thanks, I’m completely full.”",
+  "c": "Would you like some more rice?",
+  "w": [
+   "What fruit is in season now?",
+   "Who cooked this?",
+   "What is in this pie?"
+  ],
+  "d": "“Would you like some more rice?” → “No thanks, I’m completely full.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Certainly, here it is.”",
+  "c": "Can I have the menu, please?",
+  "w": [
+   "What shall we buy at the dairy?",
+   "How would you like your tea?",
+   "How does the lemon taste?"
+  ],
+  "d": "“Can I have the menu, please?” → “Certainly, here it is.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Stuffed peppers with thick yoghurt.”",
+  "c": "What is your favourite dish?",
+  "w": [
+   "How much sugar is in this cola?",
+   "How long should the cake bake?",
+   "Are you hungry?"
+  ],
+  "d": "“What is your favourite dish?” → “Stuffed peppers with thick yoghurt.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It comes to ninety liras.”",
+  "c": "How much is the bill?",
+  "w": [
+   "Is there any milk in the fridge?",
+   "Where did you buy the olives?",
+   "Would you like to join us for supper?"
+  ],
+  "d": "“How much is the bill?” → “It comes to ninety liras.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only a little, chilli makes me cry.”",
+  "c": "Do you like spicy food?",
+  "w": [
+   "What fruit is in season now?",
+   "What would you like to order?",
+   "Which soup is vegetarian?"
+  ],
+  "d": "“Do you like spicy food?” → “Only a little, chilli makes me cry.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Usually a small glass of black tea.”",
+  "c": "What do you drink with breakfast?",
+  "w": [
+   "Do you want chips or salad?",
+   "Can I pay by card?",
+   "Could you pass the salt?"
+  ],
+  "d": "“What do you drink with breakfast?” → “Usually a small glass of black tea.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Just a drop at the bottom.”",
+  "c": "Is there any milk in the fridge?",
+  "w": [
+   "Why are you adding ice?",
+   "What is the chef’s special today?",
+   "What do you take for lunch?"
+  ],
+  "d": "“Is there any milk in the fridge?” → “Just a drop at the bottom.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Three should be enough.”",
+  "c": "How many eggs do we need?",
+  "w": [
+   "Shall I peel the potatoes?",
+   "Where is the sharp knife?",
+   "What is your drink of choice in winter?"
+  ],
+  "d": "“How many eggs do we need?” → “Three should be enough.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Go ahead, but blow on it first.”",
+  "c": "May I taste the sauce?",
+  "w": [
+   "What shall we buy at the dairy?",
+   "Where is the sharp knife?",
+   "Who wants the last meatball?"
+  ],
+  "d": "“May I taste the sauce?” → “Go ahead, but blow on it first.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Pancakes with mashed banana.”",
+  "c": "What are you making?",
+  "w": [
+   "How do you like your eggs?",
+   "Is the café still serving breakfast?",
+   "Could you tell me the recipe?"
+  ],
+  "d": "“What are you making?” → “Pancakes with mashed banana.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Squeeze lemons, then add sugar and water.”",
+  "c": "How do you make lemonade?",
+  "w": [
+   "Which soup is vegetarian?",
+   "Is honey healthier than sugar?",
+   "Who wants the last meatball?"
+  ],
+  "d": "“How do you make lemonade?” → “Squeeze lemons, then add sugar and water.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the blue tin above the sink.”",
+  "c": "Where do you keep the flour?",
+  "w": [
+   "What did you bake yesterday?",
+   "Why is the kitchen full of smoke?",
+   "Why are you adding ice?"
+  ],
+  "d": "“Where do you keep the flour?” → “In the blue tin above the sink.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Here you are, don’t use too much.”",
+  "c": "Could you pass the salt?",
+  "w": [
+   "What does your aunt grow?",
+   "What fruit is in season now?",
+   "What is your favourite dish?"
+  ],
+  "d": "“Could you pass the salt?” → “Here you are, don’t use too much.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Excellent, the fish is very tender.”",
+  "c": "How is your meal?",
+  "w": [
+   "Do you like spicy food?",
+   "What is your drink of choice in winter?",
+   "What fruit is in season now?"
+  ],
+  "d": "“How is your meal?” → “Excellent, the fish is very tender.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Baked quince with cream.”",
+  "c": "What’s for dessert?",
+  "w": [
+   "Do you like spicy food?",
+   "Why are you adding ice?",
+   "Can I have the menu, please?"
+  ],
+  "d": "“What’s for dessert?” → “Baked quince with cream.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My grandfather, he loves his old pan.”",
+  "c": "Who cooked this?",
+  "w": [
+   "Did you wash your hands?",
+   "Can I have the menu, please?",
+   "When do you have dinner?"
+  ],
+  "d": "“Who cooked this?” → “My grandfather, he loves his old pan.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, and then cut them into cubes.”",
+  "c": "Shall I peel the potatoes?",
+  "w": [
+   "Where did you buy the olives?",
+   "Why is the kitchen full of smoke?",
+   "Who wants the last meatball?"
+  ],
+  "d": "“Shall I peel the potatoes?” → “Yes, and then cut them into cubes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They leave a strong taste in my mouth.”",
+  "c": "Why don’t you eat onions?",
+  "w": [
+   "Can I have a second helping?",
+   "What’s wrong with the melon?",
+   "What is the chef’s special today?"
+  ],
+  "d": "“Why don’t you eat onions?” → “They leave a strong taste in my mouth.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Once, I liked the sticky rice.”",
+  "c": "Have you ever tried sushi?",
+  "w": [
+   "What do you cook for guests?",
+   "How much sugar is in this cola?",
+   "What does your aunt grow?"
+  ],
+  "d": "“Have you ever tried sushi?” → “Once, I liked the sticky rice.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cherries and early apricots.”",
+  "c": "What fruit is in season now?",
+  "w": [
+   "Who cooked this?",
+   "How many eggs do we need?",
+   "How long should the cake bake?"
+  ],
+  "d": "“What fruit is in season now?” → “Cherries and early apricots.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I can scramble eggs and make toast.”",
+  "c": "Can you cook?",
+  "w": [
+   "Who is setting the table?",
+   "Why don’t you eat onions?",
+   "What is in this pie?"
+  ],
+  "d": "“Can you cook?” → “I can scramble eggs and make toast.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, it came out an hour ago.”",
+  "c": "Is this bread fresh?",
+  "w": [
+   "Where is the sharp knife?",
+   "What can I do to help?",
+   "How is your meal?"
+  ],
+  "d": "“Is this bread fresh?” → “Yes, it came out an hour ago.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A cheese wrap and some grapes.”",
+  "c": "What do you take for lunch?",
+  "w": [
+   "How do you make lemonade?",
+   "How does the lemon taste?",
+   "Would you like a bag for that?"
+  ],
+  "d": "“What do you take for lunch?” → “A cheese wrap and some grapes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“With lemon and no sugar.”",
+  "c": "How would you like your tea?",
+  "w": [
+   "Where is the sharp knife?",
+   "When do you have dinner?",
+   "Are you allergic to anything?"
+  ],
+  "d": "“How would you like your tea?” → “With lemon and no sugar.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Salad for me, it’s lighter.”",
+  "c": "Do you want chips or salad?",
+  "w": [
+   "Who wants the last meatball?",
+   "Why don’t you eat onions?",
+   "Why is the kitchen full of smoke?"
+  ],
+  "d": "“Do you want chips or salad?” → “Salad for me, it’s lighter.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“As soon as my parents get home.”",
+  "c": "When do you have dinner?",
+  "w": [
+   "What’s for dessert?",
+   "Where do you keep the flour?",
+   "Who cooked this?"
+  ],
+  "d": "“When do you have dinner?” → “As soon as my parents get home.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Spinach, white cheese and dill.”",
+  "c": "What is in this pie?",
+  "w": [
+   "Why is the kitchen full of smoke?",
+   "How often do you eat fish?",
+   "Would you like a bag for that?"
+  ],
+  "d": "“What is in this pie?” → “Spinach, white cheese and dill.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, I can’t eat peanuts.”",
+  "c": "Are you allergic to anything?",
+  "w": [
+   "What do people eat at your festival?",
+   "Why don’t you eat onions?",
+   "How often do you eat fish?"
+  ],
+  "d": "“Are you allergic to anything?” → “Yes, I can’t eat peanuts.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Two scoops of pistachio.”",
+  "c": "Which ice-cream flavour do you want?",
+  "w": [
+   "How often do you eat fish?",
+   "Is the café still serving breakfast?",
+   "Can I have a second helping?"
+  ],
+  "d": "“Which ice-cream flavour do you want?” → “Two scoops of pistachio.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Of course, I’ll bring a jug.”",
+  "c": "Could we have some water?",
+  "w": [
+   "Who cooked this?",
+   "How many eggs do we need?",
+   "What is your drink of choice in winter?"
+  ],
+  "d": "“Could we have some water?” → “Of course, I’ll bring a jug.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It could do with another minute.”",
+  "c": "Is the soup hot enough?",
+  "w": [
+   "When do you have dinner?",
+   "Where is the sharp knife?",
+   "Which soup is vegetarian?"
+  ],
+  "d": "“Is the soup hot enough?” → “It could do with another minute.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Plump tomatoes and sweet basil.”",
+  "c": "What does your aunt grow?",
+  "w": [
+   "Are you hungry?",
+   "May I taste the sauce?",
+   "Are you allergic to anything?"
+  ],
+  "d": "“What does your aunt grow?” → “Plump tomatoes and sweet basil.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“From an old man at the weekly bazaar.”",
+  "c": "Where did you buy the olives?",
+  "w": [
+   "Are these grapes washed?",
+   "Is the soup hot enough?",
+   "What is your favourite dish?"
+  ],
+  "d": "“Where did you buy the olives?” → “From an old man at the weekly bazaar.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“About thirty-five minutes.”",
+  "c": "How long should the cake bake?",
+  "w": [
+   "What fruit is in season now?",
+   "Who is setting the table?",
+   "Do you sell walnuts?"
+  ],
+  "d": "“How long should the cake bake?” → “About thirty-five minutes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“That’s very kind, I’d be delighted.”",
+  "c": "Would you like to join us for supper?",
+  "w": [
+   "What would you like to order?",
+   "How much sugar is in this cola?",
+   "What is your drink of choice in winter?"
+  ],
+  "d": "“Would you like to join us for supper?” → “That’s very kind, I’d be delighted.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“You can wash these lettuce leaves.”",
+  "c": "What can I do to help?",
+  "w": [
+   "Is this bread fresh?",
+   "Is the café still serving breakfast?",
+   "Are you hungry?"
+  ],
+  "d": "“What can I do to help?” → “You can wash these lettuce leaves.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, the grilled corn was the best part.”",
+  "c": "Did you enjoy the barbecue?",
+  "w": [
+   "What do you cook for guests?",
+   "How long should the cake bake?",
+   "What shall we buy at the dairy?"
+  ],
+  "d": "“Did you enjoy the barbecue?” → “Yes, the grilled corn was the best part.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“So sour that my eyes closed.”",
+  "c": "How does the lemon taste?",
+  "w": [
+   "Shall I peel the potatoes?",
+   "May I taste the sauce?",
+   "Is there any milk in the fridge?"
+  ],
+  "d": "“How does the lemon taste?” → “So sour that my eyes closed.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I forgot the toast in the machine.”",
+  "c": "Why is the kitchen full of smoke?",
+  "w": [
+   "Did you enjoy the barbecue?",
+   "Can I pay by card?",
+   "Can I have the menu, please?"
+  ],
+  "d": "“Why is the kitchen full of smoke?” → “I forgot the toast in the machine.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Sweet pudding with nuts and raisins.”",
+  "c": "What do people eat at your festival?",
+  "w": [
+   "How long should the cake bake?",
+   "Can I have the menu, please?",
+   "How much is the bill?"
+  ],
+  "d": "“What do people eat at your festival?” → “Sweet pudding with nuts and raisins.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Help yourself, there is plenty.”",
+  "c": "Can I have a second helping?",
+  "w": [
+   "What can I do to help?",
+   "Why are you adding ice?",
+   "How would you like your tea?"
+  ],
+  "d": "“Can I have a second helping?” → “Help yourself, there is plenty.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My brother is counting the forks.”",
+  "c": "Who is setting the table?",
+  "w": [
+   "Would you like to join us for supper?",
+   "How often do you eat fish?",
+   "Why don’t you eat onions?"
+  ],
+  "d": "“Who is setting the table?” → “My brother is counting the forks.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Perhaps a bit, but both are very sweet.”",
+  "c": "Is honey healthier than sugar?",
+  "w": [
+   "Who cooked this?",
+   "What is the chef’s special today?",
+   "What do you drink with breakfast?"
+  ],
+  "d": "“Is honey healthier than sugar?” → “Perhaps a bit, but both are very sweet.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Butter and a tub of yoghurt.”",
+  "c": "What shall we buy at the dairy?",
+  "w": [
+   "Would you like a bag for that?",
+   "Would you like to join us for supper?",
+   "Why don’t you eat onions?"
+  ],
+  "d": "“What shall we buy at the dairy?” → “Butter and a tub of yoghurt.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Boiled, with a soft yellow middle.”",
+  "c": "How do you like your eggs?",
+  "w": [
+   "What is your drink of choice in winter?",
+   "Where do you keep the flour?",
+   "What do you drink with breakfast?"
+  ],
+  "d": "“How do you like your eggs?” → “Boiled, with a soft yellow middle.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Aubergine with minced meat.”",
+  "c": "What is the chef’s special today?",
+  "w": [
+   "Who is setting the table?",
+   "Could you pass the salt?",
+   "Is this bread fresh?"
+  ],
+  "d": "“What is the chef’s special today?” → “Aubergine with minced meat.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, shelled or whole?”",
+  "c": "Do you sell walnuts?",
+  "w": [
+   "Which ice-cream flavour do you want?",
+   "Why is the kitchen full of smoke?",
+   "How many eggs do we need?"
+  ],
+  "d": "“Do you sell walnuts?” → “Yes, shelled or whole?”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the drawer, away from the little ones.”",
+  "c": "Where is the sharp knife?",
+  "w": [
+   "What can I do to help?",
+   "Can I pay by card?",
+   "How do you make lemonade?"
+  ],
+  "d": "“Where is the sharp knife?” → “In the drawer, away from the little ones.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Every Tuesday, when the boat comes in.”",
+  "c": "How often do you eat fish?",
+  "w": [
+   "Why are you adding ice?",
+   "What can I do to help?",
+   "What are you making?"
+  ],
+  "d": "“How often do you eat fish?” → “Every Tuesday, when the boat comes in.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A tray of oat biscuits.”",
+  "c": "What did you bake yesterday?",
+  "w": [
+   "Would you like a bag for that?",
+   "Could we have some water?",
+   "Who wants the last meatball?"
+  ],
+  "d": "“What did you bake yesterday?” → “A tray of oat biscuits.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The juice has been standing in the sun.”",
+  "c": "Why are you adding ice?",
+  "w": [
+   "Did you wash your hands?",
+   "Could you tell me the recipe?",
+   "How long should the cake bake?"
+  ],
+  "d": "“Why are you adding ice?” → “The juice has been standing in the sun.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not yet, rinse them first.”",
+  "c": "Are these grapes washed?",
+  "w": [
+   "What are you making?",
+   "Where do you keep the flour?",
+   "How is your meal?"
+  ],
+  "d": "“Are these grapes washed?” → “Not yet, rinse them first.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The tomato one, it has no stock from meat.”",
+  "c": "Which soup is vegetarian?",
+  "w": [
+   "How do you make lemonade?",
+   "Where do you keep the flour?",
+   "Do you sell walnuts?"
+  ],
+  "d": "“Which soup is vegetarian?” → “The tomato one, it has no stock from meat.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’ll write it on a card for you.”",
+  "c": "Could you tell me the recipe?",
+  "w": [
+   "What are you making?",
+   "How much is the bill?",
+   "Why are you adding ice?"
+  ],
+  "d": "“Could you tell me the recipe?” → “I’ll write it on a card for you.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Warm milk with a pinch of cinnamon.”",
+  "c": "What is your drink of choice in winter?",
+  "w": [
+   "Who wants the last meatball?",
+   "Where did you buy the olives?",
+   "Could you pass the salt?"
+  ],
+  "d": "“What is your drink of choice in winter?” → “Warm milk with a pinch of cinnamon.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’m afraid it ended at eleven.”",
+  "c": "Is the café still serving breakfast?",
+  "w": [
+   "How does the lemon taste?",
+   "How would you like your tea?",
+   "What’s wrong with the melon?"
+  ],
+  "d": "“Is the café still serving breakfast?” → “I’m afraid it ended at eleven.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Let’s cut it in half and share.”",
+  "c": "Who wants the last meatball?",
+  "w": [
+   "How often do you eat fish?",
+   "Did you wash your hands?",
+   "Why is the kitchen full of smoke?"
+  ],
+  "d": "“Who wants the last meatball?” → “Let’s cut it in half and share.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Far more than you might guess.”",
+  "c": "How much sugar is in this cola?",
+  "w": [
+   "How do you make lemonade?",
+   "Is this bread fresh?",
+   "What did you bake yesterday?"
+  ],
+  "d": "“How much sugar is in this cola?” → “Far more than you might guess.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Vine leaves rolled with rice.”",
+  "c": "What do you cook for guests?",
+  "w": [
+   "How much is the bill?",
+   "Are you allergic to anything?",
+   "Is the café still serving breakfast?"
+  ],
+  "d": "“What do you cook for guests?” → “Vine leaves rolled with rice.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, just tap it here.”",
+  "c": "Can I pay by card?",
+  "w": [
+   "How do you like your eggs?",
+   "What fruit is in season now?",
+   "Where did you buy the olives?"
+  ],
+  "d": "“Can I pay by card?” → “Yes, just tap it here.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No need, I brought my own basket.”",
+  "c": "Would you like a bag for that?",
+  "w": [
+   "Why don’t you eat onions?",
+   "Where do you keep the flour?",
+   "What’s for dessert?"
+  ],
+  "d": "“Would you like a bag for that?” → “No need, I brought my own basket.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It is not ripe, it tastes like cucumber.”",
+  "c": "What’s wrong with the melon?",
+  "w": [
+   "Who is setting the table?",
+   "Who wants the last meatball?",
+   "How do you like your eggs?"
+  ],
+  "d": "“What’s wrong with the melon?” → “It is not ripe, it tastes like cucumber.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Twice, with plenty of soap.”",
+  "c": "Did you wash your hands?",
+  "w": [
+   "What would you like to order?",
+   "How would you like your tea?",
+   "What do people eat at your festival?"
+  ],
+  "d": "“Did you wash your hands?” → “Twice, with plenty of soap.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you eat at the cinema?”",
+  "c": "Popcorn, though it sticks in my teeth.",
+  "w": [
+   "It comes to ninety liras.",
+   "Go ahead, but blow on it first.",
+   "A neighbour who once ran a small inn."
+  ],
+  "d": "“What do you eat at the cinema?” → “Popcorn, though it sticks in my teeth.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Popcorn, though it sticks in my teeth.”",
+  "c": "What do you eat at the cinema?",
+  "w": [
+   "Are you allergic to anything?",
+   "Would you prefer soup or salad first?",
+   "Are these grapes washed?"
+  ],
+  "d": "“What do you eat at the cinema?” → “Popcorn, though it sticks in my teeth.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who taught you to make soup?”",
+  "c": "A neighbour who once ran a small inn.",
+  "w": [
+   "That is how ayran is usually served.",
+   "Certainly, here it is.",
+   "Squeeze lemons, then add sugar and water."
+  ],
+  "d": "“Who taught you to make soup?” → “A neighbour who once ran a small inn.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A neighbour who once ran a small inn.”",
+  "c": "Who taught you to make soup?",
+  "w": [
+   "How do you open a pomegranate?",
+   "What time does the baker start?",
+   "What’s for dessert?"
+  ],
+  "d": "“Who taught you to make soup?” → “A neighbour who once ran a small inn.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How does your family cook rice?”",
+  "c": "With butter and a few noodles.",
+  "w": [
+   "Three, plus a piece of fruit.",
+   "Yes, I can’t eat peanuts.",
+   "I’m afraid it ended at eleven."
+  ],
+  "d": "“How does your family cook rice?” → “With butter and a few noodles.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“With butter and a few noodles.”",
+  "c": "How does your family cook rice?",
+  "w": [
+   "Are you hungry?",
+   "Are you allergic to anything?",
+   "Would you like to join us for supper?"
+  ],
+  "d": "“How does your family cook rice?” → “With butter and a few noodles.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there room for dessert?”",
+  "c": "There is always room for that.",
+  "w": [
+   "A neighbour who once ran a small inn.",
+   "Cherry juice, all over the white cloth.",
+   "They leave a strong taste in my mouth."
+  ],
+  "d": "“Is there room for dessert?” → “There is always room for that.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“There is always room for that.”",
+  "c": "Is there room for dessert?",
+  "w": [
+   "Who is setting the table?",
+   "How did you make this so crispy?",
+   "What shall we buy at the dairy?"
+  ],
+  "d": "“Is there room for dessert?” → “There is always room for that.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you smell something burning?”",
+  "c": "Oh no, my cookies!",
+  "w": [
+   "Meatballs, bread and a tangerine.",
+   "Boiled, with a soft yellow middle.",
+   "It is not ripe, it tastes like cucumber."
+  ],
+  "d": "“Can you smell something burning?” → “Oh no, my cookies!”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Oh no, my cookies!”",
+  "c": "Can you smell something burning?",
+  "w": [
+   "Who is setting the table?",
+   "What is in your lunch box today?",
+   "How do you like your eggs?"
+  ],
+  "d": "“Can you smell something burning?” → “Oh no, my cookies!”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do bananas grow?”",
+  "c": "In warm places, on very tall plants.",
+  "w": [
+   "No need, I brought my own basket.",
+   "Toast it into crunchy cubes.",
+   "Long before the sun comes up."
+  ],
+  "d": "“Where do bananas grow?” → “In warm places, on very tall plants.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In warm places, on very tall plants.”",
+  "c": "Where do bananas grow?",
+  "w": [
+   "How do you make lemonade?",
+   "Are you a good cook?",
+   "Do you sell walnuts?"
+  ],
+  "d": "“Where do bananas grow?” → “In warm places, on very tall plants.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do cooks wear hats?”",
+  "c": "To stop hair falling into the food.",
+  "w": [
+   "Yes, I can’t eat peanuts.",
+   "I fried it in very hot oil.",
+   "In the blue tin above the sink."
+  ],
+  "d": "“Why do cooks wear hats?” → “To stop hair falling into the food.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To stop hair falling into the food.”",
+  "c": "Why do cooks wear hats?",
+  "w": [
+   "What do you cook for guests?",
+   "What is the loudest thing in your kitchen?",
+   "What is your least favourite vegetable?"
+  ],
+  "d": "“Why do cooks wear hats?” → “To stop hair falling into the food.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your least favourite vegetable?”",
+  "c": "Boiled cabbage, I can’t stand it.",
+  "w": [
+   "No thanks, I’m completely full.",
+   "All right, you have earned it.",
+   "Long before the sun comes up."
+  ],
+  "d": "“What is your least favourite vegetable?” → “Boiled cabbage, I can’t stand it.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Boiled cabbage, I can’t stand it.”",
+  "c": "What is your least favourite vegetable?",
+  "w": [
+   "Where do you keep the flour?",
+   "Could we have some water?",
+   "How heavy is that pumpkin?"
+  ],
+  "d": "“What is your least favourite vegetable?” → “Boiled cabbage, I can’t stand it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you help with the washing-up?”",
+  "c": "I dry while my mother scrubs.",
+  "w": [
+   "A plate of cheese pastries.",
+   "Warm milk with a pinch of cinnamon.",
+   "Vine leaves rolled with rice."
+  ],
+  "d": "“Do you help with the washing-up?” → “I dry while my mother scrubs.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I dry while my mother scrubs.”",
+  "c": "Do you help with the washing-up?",
+  "w": [
+   "Where do you throw vegetable peels?",
+   "How long should the cake bake?",
+   "How long can fish stay fresh?"
+  ],
+  "d": "“Do you help with the washing-up?” → “I dry while my mother scrubs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many meals do you eat a day?”",
+  "c": "Three, plus a piece of fruit.",
+  "w": [
+   "In hives high up in the mountains.",
+   "My older brother, without a doubt.",
+   "As soon as my parents get home."
+  ],
+  "d": "“How many meals do you eat a day?” → “Three, plus a piece of fruit.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Three, plus a piece of fruit.”",
+  "c": "How many meals do you eat a day?",
+  "w": [
+   "What shall we buy at the dairy?",
+   "Do you help with the washing-up?",
+   "Would you like some more rice?"
+  ],
+  "d": "“How many meals do you eat a day?” → “Three, plus a piece of fruit.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When is the pizza arriving?”",
+  "c": "The driver says in ten minutes.",
+  "w": [
+   "Boiled cabbage, I can’t stand it.",
+   "Start with the one on the outside.",
+   "In the blue tin above the sink."
+  ],
+  "d": "“When is the pizza arriving?” → “The driver says in ten minutes.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The driver says in ten minutes.”",
+  "c": "When is the pizza arriving?",
+  "w": [
+   "Is it polite to start now?",
+   "Why is there salt in the sugar pot?",
+   "Is this bread fresh?"
+  ],
+  "d": "“When is the pizza arriving?” → “The driver says in ten minutes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are the figs sweet?”",
+  "c": "As sweet as honey this year.",
+  "w": [
+   "To replace what we lose by sweating.",
+   "So sour that my eyes closed.",
+   "Warm milk with a pinch of cinnamon."
+  ],
+  "d": "“Are the figs sweet?” → “As sweet as honey this year.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“As sweet as honey this year.”",
+  "c": "Are the figs sweet?",
+  "w": [
+   "Where did you buy the olives?",
+   "What is the secret of good dough?",
+   "When do you have dinner?"
+  ],
+  "d": "“Are the figs sweet?” → “As sweet as honey this year.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is in your lunch box today?”",
+  "c": "Meatballs, bread and a tangerine.",
+  "w": [
+   "It comes to ninety liras.",
+   "Yes, and then cut them into cubes.",
+   "Go ahead, but blow on it first."
+  ],
+  "d": "“What is in your lunch box today?” → “Meatballs, bread and a tangerine.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Meatballs, bread and a tangerine.”",
+  "c": "What is in your lunch box today?",
+  "w": [
+   "Can children use this grater?",
+   "How do you make lemonade?",
+   "May I leave the table?"
+  ],
+  "d": "“What is in your lunch box today?” → “Meatballs, bread and a tangerine.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which fork should I use?”",
+  "c": "Start with the one on the outside.",
+  "w": [
+   "Yes, and then cut them into cubes.",
+   "It comes to ninety liras.",
+   "Go ahead, but blow on it first."
+  ],
+  "d": "“Which fork should I use?” → “Start with the one on the outside.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Start with the one on the outside.”",
+  "c": "Which fork should I use?",
+  "w": [
+   "May I taste the sauce?",
+   "Where do you keep the flour?",
+   "Do you want chips or salad?"
+  ],
+  "d": "“Which fork should I use?” → “Start with the one on the outside.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I leave the table?”",
+  "c": "Yes, but take your plate with you.",
+  "w": [
+   "Aubergine with minced meat.",
+   "Boiled, with a soft yellow middle.",
+   "Squeeze lemons, then add sugar and water."
+  ],
+  "d": "“May I leave the table?” → “Yes, but take your plate with you.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, but take your plate with you.”",
+  "c": "May I leave the table?",
+  "w": [
+   "What are you making?",
+   "How much sugar is in this cola?",
+   "Where do bananas grow?"
+  ],
+  "d": "“May I leave the table?” → “Yes, but take your plate with you.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How did you make this so crispy?”",
+  "c": "I fried it in very hot oil.",
+  "w": [
+   "I bit on an olive stone.",
+   "Not long, keep it very cold.",
+   "In warm places, on very tall plants."
+  ],
+  "d": "“How did you make this so crispy?” → “I fried it in very hot oil.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I fried it in very hot oil.”",
+  "c": "How did you make this so crispy?",
+  "w": [
+   "What is in your lunch box today?",
+   "Who eats the most in your house?",
+   "How much sugar is in this cola?"
+  ],
+  "d": "“How did you make this so crispy?” → “I fried it in very hot oil.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you prefer soup or salad first?”",
+  "c": "Soup would warm me up nicely.",
+  "w": [
+   "Usually a small glass of black tea.",
+   "Better than usual, we had baked pasta.",
+   "You can wash these lettuce leaves."
+  ],
+  "d": "“Would you prefer soup or salad first?” → “Soup would warm me up nicely.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Soup would warm me up nicely.”",
+  "c": "Would you prefer soup or salad first?",
+  "w": [
+   "Where is the sharp knife?",
+   "Where do you throw vegetable peels?",
+   "Which juice is in the jug?"
+  ],
+  "d": "“Would you prefer soup or salad first?” → “Soup would warm me up nicely.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do farmers make from milk?”",
+  "c": "Cheese, cream and butter.",
+  "w": [
+   "Guilty, I was looking for ice lollies.",
+   "The juice has been standing in the sun.",
+   "Of course, I’ll bring a jug."
+  ],
+  "d": "“What do farmers make from milk?” → “Cheese, cream and butter.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cheese, cream and butter.”",
+  "c": "What do farmers make from milk?",
+  "w": [
+   "How was lunch at school?",
+   "Can I pay by card?",
+   "Shall I peel the potatoes?"
+  ],
+  "d": "“What do farmers make from milk?” → “Cheese, cream and butter.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the nearest kebab shop?”",
+  "c": "Two doors past the pharmacy.",
+  "w": [
+   "I’m afraid it ended at eleven.",
+   "There is always room for that.",
+   "Long before the sun comes up."
+  ],
+  "d": "“Where is the nearest kebab shop?” → “Two doors past the pharmacy.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Two doors past the pharmacy.”",
+  "c": "Where is the nearest kebab shop?",
+  "w": [
+   "Why do cooks wear hats?",
+   "Do you want chips or salad?",
+   "How do you serve this pudding?"
+  ],
+  "d": "“Where is the nearest kebab shop?” → “Two doors past the pharmacy.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is this yoghurt drink salty?”",
+  "c": "That is how ayran is usually served.",
+  "w": [
+   "One small table near the door.",
+   "The carrot wins easily.",
+   "So strong that I feel wide awake."
+  ],
+  "d": "“Why is this yoghurt drink salty?” → “That is how ayran is usually served.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“That is how ayran is usually served.”",
+  "c": "Why is this yoghurt drink salty?",
+  "w": [
+   "Did you enjoy the barbecue?",
+   "How is your meal?",
+   "What time does the baker start?"
+  ],
+  "d": "“Why is this yoghurt drink salty?” → “That is how ayran is usually served.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who bought these strawberries?”",
+  "c": "I picked them myself this morning.",
+  "w": [
+   "Spinach, white cheese and dill.",
+   "They leave a strong taste in my mouth.",
+   "Squeeze lemons, then add sugar and water."
+  ],
+  "d": "“Who bought these strawberries?” → “I picked them myself this morning.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I picked them myself this morning.”",
+  "c": "Who bought these strawberries?",
+  "w": [
+   "Can I pay by card?",
+   "How does the lemon taste?",
+   "Do you want a napkin?"
+  ],
+  "d": "“Who bought these strawberries?” → “I picked them myself this morning.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How heavy is that pumpkin?”",
+  "c": "At least eight kilos, help me lift it.",
+  "w": [
+   "A cheese wrap and some grapes.",
+   "Crushed green pistachios.",
+   "A plate of cheese pastries."
+  ],
+  "d": "“How heavy is that pumpkin?” → “At least eight kilos, help me lift it.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At least eight kilos, help me lift it.”",
+  "c": "How heavy is that pumpkin?",
+  "w": [
+   "Did you wash your hands?",
+   "Why is the kitchen full of smoke?",
+   "What time does the baker start?"
+  ],
+  "d": "“How heavy is that pumpkin?” → “At least eight kilos, help me lift it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can we do with stale bread?”",
+  "c": "Toast it into crunchy cubes.",
+  "w": [
+   "Yes, and then cut them into cubes.",
+   "Please do, I could do with some mint tea.",
+   "Every Tuesday, when the boat comes in."
+  ],
+  "d": "“What can we do with stale bread?” → “Toast it into crunchy cubes.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Toast it into crunchy cubes.”",
+  "c": "What can we do with stale bread?",
+  "w": [
+   "Who taught you to make soup?",
+   "Is there room for dessert?",
+   "Do you want a napkin?"
+  ],
+  "d": "“What can we do with stale bread?” → “Toast it into crunchy cubes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did the guests like the food?”",
+  "c": "They didn’t leave a single crumb.",
+  "w": [
+   "That is how ayran is usually served.",
+   "Cold, with cinnamon on top.",
+   "A squeeze of lemon does the trick."
+  ],
+  "d": "“Did the guests like the food?” → “They didn’t leave a single crumb.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They didn’t leave a single crumb.”",
+  "c": "Did the guests like the food?",
+  "w": [
+   "How heavy is that pumpkin?",
+   "How many meals do you eat a day?",
+   "What do farmers make from milk?"
+  ],
+  "d": "“Did the guests like the food?” → “They didn’t leave a single crumb.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is your coffee strong?”",
+  "c": "So strong that I feel wide awake.",
+  "w": [
+   "Let’s cut it in half and share.",
+   "A lentil soup and a green salad, please.",
+   "To stop hair falling into the food."
+  ],
+  "d": "“Is your coffee strong?” → “So strong that I feel wide awake.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“So strong that I feel wide awake.”",
+  "c": "Is your coffee strong?",
+  "w": [
+   "Which soup is vegetarian?",
+   "What shall we buy at the dairy?",
+   "Why don’t you eat onions?"
+  ],
+  "d": "“Is your coffee strong?” → “So strong that I feel wide awake.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the secret of good dough?”",
+  "c": "Let it rest under a clean cloth.",
+  "w": [
+   "Here you are, don’t use too much.",
+   "Yes, it came out an hour ago.",
+   "Let’s wait until Grandma sits down."
+  ],
+  "d": "“What is the secret of good dough?” → “Let it rest under a clean cloth.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Let it rest under a clean cloth.”",
+  "c": "What is the secret of good dough?",
+  "w": [
+   "May I leave the table?",
+   "Did the guests like the food?",
+   "Is there room for dessert?"
+  ],
+  "d": "“What is the secret of good dough?” → “Let it rest under a clean cloth.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can children use this grater?”",
+  "c": "Only with an adult watching.",
+  "w": [
+   "A neighbour who once ran a small inn.",
+   "Cherry juice, all over the white cloth.",
+   "A handful of almonds or an apple."
+  ],
+  "d": "“Can children use this grater?” → “Only with an adult watching.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only with an adult watching.”",
+  "c": "Can children use this grater?",
+  "w": [
+   "What do you eat at the cinema?",
+   "Why are you holding your tooth?",
+   "Why are you adding ice?"
+  ],
+  "d": "“Can children use this grater?” → “Only with an adult watching.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you open a pomegranate?”",
+  "c": "Score the skin and pull it apart gently.",
+  "w": [
+   "Ask the man at the counter.",
+   "From an old man at the weekly bazaar.",
+   "Spinach, white cheese and dill."
+  ],
+  "d": "“How do you open a pomegranate?” → “Score the skin and pull it apart gently.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Score the skin and pull it apart gently.”",
+  "c": "How do you open a pomegranate?",
+  "w": [
+   "Are you hungry?",
+   "Can I have the menu, please?",
+   "Do you want chips or salad?"
+  ],
+  "d": "“How do you open a pomegranate?” → “Score the skin and pull it apart gently.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which juice is in the jug?”",
+  "c": "It’s carrot mixed with orange.",
+  "w": [
+   "I fried it in very hot oil.",
+   "I’ll write it on a card for you.",
+   "In the drawer, away from the little ones."
+  ],
+  "d": "“Which juice is in the jug?” → “It’s carrot mixed with orange.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s carrot mixed with orange.”",
+  "c": "Which juice is in the jug?",
+  "w": [
+   "Where do you keep the flour?",
+   "May I leave the table?",
+   "How many meals do you eat a day?"
+  ],
+  "d": "“Which juice is in the jug?” → “It’s carrot mixed with orange.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are you holding your tooth?”",
+  "c": "I bit on an olive stone.",
+  "w": [
+   "Far more than you might guess.",
+   "Once, I liked the sticky rice.",
+   "My family survives, so not too bad."
+  ],
+  "d": "“Why are you holding your tooth?” → “I bit on an olive stone.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I bit on an olive stone.”",
+  "c": "Why are you holding your tooth?",
+  "w": [
+   "Shall I peel the potatoes?",
+   "Do you help with the washing-up?",
+   "Where was this honey made?"
+  ],
+  "d": "“Why are you holding your tooth?” → “I bit on an olive stone.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What time does the baker start?”",
+  "c": "Long before the sun comes up.",
+  "w": [
+   "Yes, it came out an hour ago.",
+   "Let it rest under a clean cloth.",
+   "Cherries and early apricots."
+  ],
+  "d": "“What time does the baker start?” → “Long before the sun comes up.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Long before the sun comes up.”",
+  "c": "What time does the baker start?",
+  "w": [
+   "Can children use this grater?",
+   "Who bought these strawberries?",
+   "What is the chef’s special today?"
+  ],
+  "d": "“What time does the baker start?” → “Long before the sun comes up.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you want a napkin?”",
+  "c": "Yes, I have sauce on my chin.",
+  "w": [
+   "Sweet pudding with nuts and raisins.",
+   "In the drawer, away from the little ones.",
+   "A cheese wrap and some grapes."
+  ],
+  "d": "“Do you want a napkin?” → “Yes, I have sauce on my chin.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, I have sauce on my chin.”",
+  "c": "Do you want a napkin?",
+  "w": [
+   "What is the chef’s special today?",
+   "What shall we buy at the dairy?",
+   "How much is a kilo of cheese?"
+  ],
+  "d": "“Do you want a napkin?” → “Yes, I have sauce on my chin.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you throw vegetable peels?”",
+  "c": "Into the compost bin outside.",
+  "w": [
+   "I picked them myself this morning.",
+   "All right, you have earned it.",
+   "I dozed off in the armchair."
+  ],
+  "d": "“Where do you throw vegetable peels?” → “Into the compost bin outside.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Into the compost bin outside.”",
+  "c": "Where do you throw vegetable peels?",
+  "w": [
+   "Are these grapes washed?",
+   "Is your coffee strong?",
+   "What do you eat at the cinema?"
+  ],
+  "d": "“Where do you throw vegetable peels?” → “Into the compost bin outside.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How was lunch at school?”",
+  "c": "Better than usual, we had baked pasta.",
+  "w": [
+   "My grandfather, he loves his old pan.",
+   "Once, I liked the sticky rice.",
+   "Only a little, chilli makes me cry."
+  ],
+  "d": "“How was lunch at school?” → “Better than usual, we had baked pasta.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Better than usual, we had baked pasta.”",
+  "c": "How was lunch at school?",
+  "w": [
+   "Which spice makes rice yellow?",
+   "Who taught you to make soup?",
+   "What’s for dessert?"
+  ],
+  "d": "“How was lunch at school?” → “Better than usual, we had baked pasta.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is a healthy snack?”",
+  "c": "A handful of almonds or an apple.",
+  "w": [
+   "With lemon and no sugar.",
+   "Not yet, rinse them first.",
+   "Three should be enough."
+  ],
+  "d": "“What is a healthy snack?” → “A handful of almonds or an apple.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A handful of almonds or an apple.”",
+  "c": "What is a healthy snack?",
+  "w": [
+   "How heavy is that pumpkin?",
+   "Why do cooks wear hats?",
+   "Where do you keep the flour?"
+  ],
+  "d": "“What is a healthy snack?” → “A handful of almonds or an apple.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are there any seats in the café?”",
+  "c": "One small table near the door.",
+  "w": [
+   "Three, plus a piece of fruit.",
+   "Long before the sun comes up.",
+   "The carrot wins easily."
+  ],
+  "d": "“Are there any seats in the café?” → “One small table near the door.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“One small table near the door.”",
+  "c": "Are there any seats in the café?",
+  "w": [
+   "How often do you eat fish?",
+   "What do people eat at your festival?",
+   "How do you stop apples turning brown?"
+  ],
+  "d": "“Are there any seats in the café?” → “One small table near the door.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who eats the most in your house?”",
+  "c": "My older brother, without a doubt.",
+  "w": [
+   "Far more than you might guess.",
+   "Not yet, rinse them first.",
+   "Boiled cabbage, I can’t stand it."
+  ],
+  "d": "“Who eats the most in your house?” → “My older brother, without a doubt.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My older brother, without a doubt.”",
+  "c": "Who eats the most in your house?",
+  "w": [
+   "How long should the cake bake?",
+   "How do you open a pomegranate?",
+   "Are you allergic to anything?"
+  ],
+  "d": "“Who eats the most in your house?” → “My older brother, without a doubt.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shall I boil the kettle?”",
+  "c": "Please do, I could do with some mint tea.",
+  "w": [
+   "Meatballs, bread and a tangerine.",
+   "A few threads of saffron.",
+   "Let it rest under a clean cloth."
+  ],
+  "d": "“Shall I boil the kettle?” → “Please do, I could do with some mint tea.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Please do, I could do with some mint tea.”",
+  "c": "Shall I boil the kettle?",
+  "w": [
+   "Why are you adding ice?",
+   "What do you eat at the cinema?",
+   "What is your drink of choice in winter?"
+  ],
+  "d": "“Shall I boil the kettle?” → “Please do, I could do with some mint tea.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you spill?”",
+  "c": "Cherry juice, all over the white cloth.",
+  "w": [
+   "That’s very kind, I’d be delighted.",
+   "My aunt boils it in a big copper pan.",
+   "All right, you have earned it."
+  ],
+  "d": "“What did you spill?” → “Cherry juice, all over the white cloth.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cherry juice, all over the white cloth.”",
+  "c": "What did you spill?",
+  "w": [
+   "Where do bananas grow?",
+   "How many meals do you eat a day?",
+   "May I leave the table?"
+  ],
+  "d": "“What did you spill?” → “Cherry juice, all over the white cloth.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is this jam home-made?”",
+  "c": "My aunt boils it in a big copper pan.",
+  "w": [
+   "A lentil soup and a green salad, please.",
+   "Plump tomatoes and sweet basil.",
+   "A cheese wrap and some grapes."
+  ],
+  "d": "“Is this jam home-made?” → “My aunt boils it in a big copper pan.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My aunt boils it in a big copper pan.”",
+  "c": "Is this jam home-made?",
+  "w": [
+   "How many meals do you eat a day?",
+   "How would you like your tea?",
+   "What did you bake yesterday?"
+  ],
+  "d": "“Is this jam home-made?” → “My aunt boils it in a big copper pan.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long can fish stay fresh?”",
+  "c": "Not long, keep it very cold.",
+  "w": [
+   "Two scoops of pistachio.",
+   "I fried it in very hot oil.",
+   "Certainly, here it is."
+  ],
+  "d": "“How long can fish stay fresh?” → “Not long, keep it very cold.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not long, keep it very cold.”",
+  "c": "How long can fish stay fresh?",
+  "w": [
+   "Do you want chips or salad?",
+   "Can I lick the spoon?",
+   "What is in your lunch box today?"
+  ],
+  "d": "“How long can fish stay fresh?” → “Not long, keep it very cold.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is there salt in the sugar pot?”",
+  "c": "Someone has played a trick on us.",
+  "w": [
+   "No need, I brought my own basket.",
+   "Popcorn, though it sticks in my teeth.",
+   "Once, I liked the sticky rice."
+  ],
+  "d": "“Why is there salt in the sugar pot?” → “Someone has played a trick on us.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Someone has played a trick on us.”",
+  "c": "Why is there salt in the sugar pot?",
+  "w": [
+   "Shall I boil the kettle?",
+   "Do you help with the washing-up?",
+   "Did you sleep after that huge lunch?"
+  ],
+  "d": "“Why is there salt in the sugar pot?” → “Someone has played a trick on us.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What would you cook on a camping trip?”",
+  "c": "Sausages over a little fire.",
+  "w": [
+   "One small table near the door.",
+   "Guilty, I was looking for ice lollies.",
+   "At least eight kilos, help me lift it."
+  ],
+  "d": "“What would you cook on a camping trip?” → “Sausages over a little fire.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Sausages over a little fire.”",
+  "c": "What would you cook on a camping trip?",
+  "w": [
+   "Is your coffee strong?",
+   "Where was this honey made?",
+   "How do you stop apples turning brown?"
+  ],
+  "d": "“What would you cook on a camping trip?” → “Sausages over a little fire.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you eat the skin of a peach?”",
+  "c": "I prefer to peel it off.",
+  "w": [
+   "It comes to ninety liras.",
+   "Cold, with cinnamon on top.",
+   "A lentil soup and a green salad, please."
+  ],
+  "d": "“Do you eat the skin of a peach?” → “I prefer to peel it off.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I prefer to peel it off.”",
+  "c": "Do you eat the skin of a peach?",
+  "w": [
+   "When do you eat soup for breakfast?",
+   "Who forgot to close the freezer?",
+   "How much sugar is in this cola?"
+  ],
+  "d": "“Do you eat the skin of a peach?” → “I prefer to peel it off.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which spice makes rice yellow?”",
+  "c": "A few threads of saffron.",
+  "w": [
+   "The driver says in ten minutes.",
+   "Better than usual, we had baked pasta.",
+   "A neighbour who once ran a small inn."
+  ],
+  "d": "“Which spice makes rice yellow?” → “A few threads of saffron.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A few threads of saffron.”",
+  "c": "Which spice makes rice yellow?",
+  "w": [
+   "Shall I peel the potatoes?",
+   "Can you cook?",
+   "Who eats the most in your house?"
+  ],
+  "d": "“Which spice makes rice yellow?” → “A few threads of saffron.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How much is a kilo of cheese?”",
+  "c": "Ask the man at the counter.",
+  "w": [
+   "Pancakes with mashed banana.",
+   "Please do, I could do with some mint tea.",
+   "The tomato one, it has no stock from meat."
+  ],
+  "d": "“How much is a kilo of cheese?” → “Ask the man at the counter.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Ask the man at the counter.”",
+  "c": "How much is a kilo of cheese?",
+  "w": [
+   "Shall I peel the potatoes?",
+   "Who bought these strawberries?",
+   "What would you cook on a camping trip?"
+  ],
+  "d": "“How much is a kilo of cheese?” → “Ask the man at the counter.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When do you eat soup for breakfast?”",
+  "c": "On frosty winter days.",
+  "w": [
+   "I’m afraid it ended at eleven.",
+   "Far more than you might guess.",
+   "Usually a small glass of black tea."
+  ],
+  "d": "“When do you eat soup for breakfast?” → “On frosty winter days.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On frosty winter days.”",
+  "c": "When do you eat soup for breakfast?",
+  "w": [
+   "How does your family cook rice?",
+   "Would you prefer soup or salad first?",
+   "What did you bake yesterday?"
+  ],
+  "d": "“When do you eat soup for breakfast?” → “On frosty winter days.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I lick the spoon?”",
+  "c": "All right, you have earned it.",
+  "w": [
+   "Long before the sun comes up.",
+   "Two scoops of pistachio.",
+   "Warm milk with a pinch of cinnamon."
+  ],
+  "d": "“Can I lick the spoon?” → “All right, you have earned it.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“All right, you have earned it.”",
+  "c": "Can I lick the spoon?",
+  "w": [
+   "What is a healthy snack?",
+   "How do you make lemonade?",
+   "How many meals do you eat a day?"
+  ],
+  "d": "“Can I lick the spoon?” → “All right, you have earned it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the loudest thing in your kitchen?”",
+  "c": "The old blender, it roars like a lion.",
+  "w": [
+   "Help yourself, there is plenty.",
+   "Yes, shelled or whole?",
+   "Score the skin and pull it apart gently."
+  ],
+  "d": "“What is the loudest thing in your kitchen?” → “The old blender, it roars like a lion.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The old blender, it roars like a lion.”",
+  "c": "What is the loudest thing in your kitchen?",
+  "w": [
+   "Do you want a napkin?",
+   "Who bought these strawberries?",
+   "How do you serve this pudding?"
+  ],
+  "d": "“What is the loudest thing in your kitchen?” → “The old blender, it roars like a lion.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who forgot to close the freezer?”",
+  "c": "Guilty, I was looking for ice lollies.",
+  "w": [
+   "A squeeze of lemon does the trick.",
+   "Boiled cabbage, I can’t stand it.",
+   "Excellent, the fish is very tender."
+  ],
+  "d": "“Who forgot to close the freezer?” → “Guilty, I was looking for ice lollies.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Guilty, I was looking for ice lollies.”",
+  "c": "Who forgot to close the freezer?",
+  "w": [
+   "Where is the nearest kebab shop?",
+   "How much is a kilo of cheese?",
+   "What is your least favourite vegetable?"
+  ],
+  "d": "“Who forgot to close the freezer?” → “Guilty, I was looking for ice lollies.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is it polite to start now?”",
+  "c": "Let’s wait until Grandma sits down.",
+  "w": [
+   "It comes to ninety liras.",
+   "As soon as my parents get home.",
+   "Cold, with cinnamon on top."
+  ],
+  "d": "“Is it polite to start now?” → “Let’s wait until Grandma sits down.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Let’s wait until Grandma sits down.”",
+  "c": "Is it polite to start now?",
+  "w": [
+   "How do you open a pomegranate?",
+   "Which spice makes rice yellow?",
+   "What would you like to order?"
+  ],
+  "d": "“Is it polite to start now?” → “Let’s wait until Grandma sits down.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you stop apples turning brown?”",
+  "c": "A squeeze of lemon does the trick.",
+  "w": [
+   "Not yet, rinse them first.",
+   "I dozed off in the armchair.",
+   "Start with the one on the outside."
+  ],
+  "d": "“How do you stop apples turning brown?” → “A squeeze of lemon does the trick.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A squeeze of lemon does the trick.”",
+  "c": "How do you stop apples turning brown?",
+  "w": [
+   "Do you want a napkin?",
+   "Who eats the most in your house?",
+   "Is honey healthier than sugar?"
+  ],
+  "d": "“How do you stop apples turning brown?” → “A squeeze of lemon does the trick.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s the price of this melon?”",
+  "c": "Three for a hundred today.",
+  "w": [
+   "That is how ayran is usually served.",
+   "No problem, I’ll leave it out.",
+   "Yes, the grilled corn was the best part."
+  ],
+  "d": "“What’s the price of this melon?” → “Three for a hundred today.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Three for a hundred today.”",
+  "c": "What’s the price of this melon?",
+  "w": [
+   "Is the soup hot enough?",
+   "How much sugar is in this cola?",
+   "Can I pay by card?"
+  ],
+  "d": "“What’s the price of this melon?” → “Three for a hundred today.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did you sleep after that huge lunch?”",
+  "c": "I dozed off in the armchair.",
+  "w": [
+   "As soon as my parents get home.",
+   "A cheese wrap and some grapes.",
+   "My older brother, without a doubt."
+  ],
+  "d": "“Did you sleep after that huge lunch?” → “I dozed off in the armchair.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I dozed off in the armchair.”",
+  "c": "Did you sleep after that huge lunch?",
+  "w": [
+   "Who bought these strawberries?",
+   "What did you spill?",
+   "Who taught you to make soup?"
+  ],
+  "d": "“Did you sleep after that huge lunch?” → “I dozed off in the armchair.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do we drink water after sport?”",
+  "c": "To replace what we lose by sweating.",
+  "w": [
+   "Cheese, cream and butter.",
+   "Yes, shelled or whole?",
+   "Aubergine with minced meat."
+  ],
+  "d": "“Why do we drink water after sport?” → “To replace what we lose by sweating.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To replace what we lose by sweating.”",
+  "c": "Why do we drink water after sport?",
+  "w": [
+   "What is in your lunch box today?",
+   "Can I lick the spoon?",
+   "What are you making?"
+  ],
+  "d": "“Why do we drink water after sport?” → “To replace what we lose by sweating.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where was this honey made?”",
+  "c": "In hives high up in the mountains.",
+  "w": [
+   "There is always room for that.",
+   "Sweet pudding with nuts and raisins.",
+   "Yes, but take your plate with you."
+  ],
+  "d": "“Where was this honey made?” → “In hives high up in the mountains.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In hives high up in the mountains.”",
+  "c": "Where was this honey made?",
+  "w": [
+   "Why are you adding ice?",
+   "How many meals do you eat a day?",
+   "Who is setting the table?"
+  ],
+  "d": "“Where was this honey made?” → “In hives high up in the mountains.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What kind of nuts are on top?”",
+  "c": "Crushed green pistachios.",
+  "w": [
+   "Salad for me, it’s lighter.",
+   "No thanks, I’m completely full.",
+   "That is how ayran is usually served."
+  ],
+  "d": "“What kind of nuts are on top?” → “Crushed green pistachios.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Crushed green pistachios.”",
+  "c": "What kind of nuts are on top?",
+  "w": [
+   "How often do you eat fish?",
+   "Where did you buy the olives?",
+   "Can I pay by card?"
+  ],
+  "d": "“What kind of nuts are on top?” → “Crushed green pistachios.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could I have my sandwich without tomato?”",
+  "c": "No problem, I’ll leave it out.",
+  "w": [
+   "The old blender, it roars like a lion.",
+   "It’s carrot mixed with orange.",
+   "It comes to ninety liras."
+  ],
+  "d": "“Could I have my sandwich without tomato?” → “No problem, I’ll leave it out.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No problem, I’ll leave it out.”",
+  "c": "Could I have my sandwich without tomato?",
+  "w": [
+   "Which spice makes rice yellow?",
+   "What do you eat at the cinema?",
+   "Where do you throw vegetable peels?"
+  ],
+  "d": "“Could I have my sandwich without tomato?” → “No problem, I’ll leave it out.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you serve this pudding?”",
+  "c": "Cold, with cinnamon on top.",
+  "w": [
+   "It could do with another minute.",
+   "A neighbour who once ran a small inn.",
+   "Three, plus a piece of fruit."
+  ],
+  "d": "“How do you serve this pudding?” → “Cold, with cinnamon on top.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cold, with cinnamon on top.”",
+  "c": "How do you serve this pudding?",
+  "w": [
+   "What is in this pie?",
+   "Have you ever tried sushi?",
+   "Why is this yoghurt drink salty?"
+  ],
+  "d": "“How do you serve this pudding?” → “Cold, with cinnamon on top.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you a good cook?”",
+  "c": "My family survives, so not too bad.",
+  "w": [
+   "To replace what we lose by sweating.",
+   "In warm places, on very tall plants.",
+   "Let’s cut it in half and share."
+  ],
+  "d": "“Are you a good cook?” → “My family survives, so not too bad.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My family survives, so not too bad.”",
+  "c": "Are you a good cook?",
+  "w": [
+   "How much is a kilo of cheese?",
+   "Which ice-cream flavour do you want?",
+   "What do people eat at your festival?"
+  ],
+  "d": "“Are you a good cook?” → “My family survives, so not too bad.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What will you bring to the class party?”",
+  "c": "A plate of cheese pastries.",
+  "w": [
+   "Someone has played a trick on us.",
+   "Soup would warm me up nicely.",
+   "No need, I brought my own basket."
+  ],
+  "d": "“What will you bring to the class party?” → “A plate of cheese pastries.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A plate of cheese pastries.”",
+  "c": "What will you bring to the class party?",
+  "w": [
+   "Is this bread fresh?",
+   "May I leave the table?",
+   "How do you serve this pudding?"
+  ],
+  "d": "“What will you bring to the class party?” → “A plate of cheese pastries.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which is crunchier, a carrot or a banana?”",
+  "c": "The carrot wins easily.",
+  "w": [
+   "A squeeze of lemon does the trick.",
+   "In hives high up in the mountains.",
+   "I forgot the toast in the machine."
+  ],
+  "d": "“Which is crunchier, a carrot or a banana?” → “The carrot wins easily.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The carrot wins easily.”",
+  "c": "Which is crunchier, a carrot or a banana?",
+  "w": [
+   "Are the figs sweet?",
+   "Who forgot to close the freezer?",
+   "Do you like spicy food?"
+  ],
+  "d": "“Which is crunchier, a carrot or a banana?” → “The carrot wins easily.”",
+  "g": "rev"
+ }
+]

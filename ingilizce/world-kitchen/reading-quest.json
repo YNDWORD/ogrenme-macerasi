@@ -1,0 +1,2522 @@
+[
+ {
+  "q": "Ece wants to make pancakes but there are no eggs. Instead of giving up, she asks Grandma, who shows her how to use a mashed banana.\n\nWhat does Ece want to make?",
+  "c": "Pancakes",
+  "w": [
+   "Soup",
+   "Salad",
+   "Bread"
+  ],
+  "d": "Doğru cevap: Pancakes"
+ },
+ {
+  "q": "Ece wants to make pancakes but there are no eggs. Instead of giving up, she asks Grandma, who shows her how to use a mashed banana.\n\nWhat is missing?",
+  "c": "Eggs",
+  "w": [
+   "Flour",
+   "Milk",
+   "A pan"
+  ],
+  "d": "Doğru cevap: Eggs"
+ },
+ {
+  "q": "Ece wants to make pancakes but there are no eggs. Instead of giving up, she asks Grandma, who shows her how to use a mashed banana.\n\nWho helps her?",
+  "c": "Grandma",
+  "w": [
+   "A chef on television",
+   "Her brother",
+   "A shop owner"
+  ],
+  "d": "Doğru cevap: Grandma"
+ },
+ {
+  "q": "Ece wants to make pancakes but there are no eggs. Instead of giving up, she asks Grandma, who shows her how to use a mashed banana.\n\nWhat do they use instead?",
+  "c": "A mashed banana",
+  "w": [
+   "A boiled potato",
+   "A spoon of salt",
+   "Some ice"
+  ],
+  "d": "Doğru cevap: A mashed banana"
+ },
+ {
+  "q": "Ece wants to make pancakes but there are no eggs. Instead of giving up, she asks Grandma, who shows her how to use a mashed banana.\n\nWhat is Ece like?",
+  "c": "Determined",
+  "w": [
+   "Lazy",
+   "Rude",
+   "Careless"
+  ],
+  "d": "Doğru cevap: Determined"
+ },
+ {
+  "q": "Ece wants to make pancakes but there are no eggs. Instead of giving up, she asks Grandma, who shows her how to use a mashed banana.\n\nWhere does this probably happen?",
+  "c": "In a kitchen",
+  "w": [
+   "On a bus",
+   "At a swimming pool",
+   "In a bank"
+  ],
+  "d": "Doğru cevap: In a kitchen"
+ },
+ {
+  "q": "Mert thinks he hates spinach. At his friend’s house he eats a green pie and asks for more. Then he learns what is inside.\n\nWhat does Mert think he hates?",
+  "c": "Spinach",
+  "w": [
+   "Cheese",
+   "Apples",
+   "Rice"
+  ],
+  "d": "Doğru cevap: Spinach"
+ },
+ {
+  "q": "Mert thinks he hates spinach. At his friend’s house he eats a green pie and asks for more. Then he learns what is inside.\n\nWhere does he eat the pie?",
+  "c": "At his friend’s house",
+  "w": [
+   "At school",
+   "In a train",
+   "At a market"
+  ],
+  "d": "Doğru cevap: At his friend’s house"
+ },
+ {
+  "q": "Mert thinks he hates spinach. At his friend’s house he eats a green pie and asks for more. Then he learns what is inside.\n\nWhat colour is the pie?",
+  "c": "Green",
+  "w": [
+   "Red",
+   "Black",
+   "Blue"
+  ],
+  "d": "Doğru cevap: Green"
+ },
+ {
+  "q": "Mert thinks he hates spinach. At his friend’s house he eats a green pie and asks for more. Then he learns what is inside.\n\nDoes he like it?",
+  "c": "Yes, he wants more.",
+  "w": [
+   "No, he leaves it.",
+   "He does not taste it.",
+   "He gives it to a dog."
+  ],
+  "d": "Doğru cevap: Yes, he wants more."
+ },
+ {
+  "q": "Mert thinks he hates spinach. At his friend’s house he eats a green pie and asks for more. Then he learns what is inside.\n\nWhen does he learn what is inside?",
+  "c": "After eating it",
+  "w": [
+   "Before entering the house",
+   "The year before",
+   "He never learns."
+  ],
+  "d": "Doğru cevap: After eating it"
+ },
+ {
+  "q": "Mert thinks he hates spinach. At his friend’s house he eats a green pie and asks for more. Then he learns what is inside.\n\nWhat might Mert learn from this?",
+  "c": "Trying food can change your mind.",
+  "w": [
+   "Friends cannot cook.",
+   "Pies are always sweet.",
+   "Green food is unsafe."
+  ],
+  "d": "Doğru cevap: Trying food can change your mind."
+ },
+ {
+  "q": "The school canteen throws away a lot of bread. The class weighs it for a week and then asks the cook to cut smaller slices. The waste falls by half.\n\nWhat is being wasted?",
+  "c": "Bread",
+  "w": [
+   "Water",
+   "Paper",
+   "Rice"
+  ],
+  "d": "Doğru cevap: Bread"
+ },
+ {
+  "q": "The school canteen throws away a lot of bread. The class weighs it for a week and then asks the cook to cut smaller slices. The waste falls by half.\n\nWhat does the class do first?",
+  "c": "Weighs it",
+  "w": [
+   "Eats it all",
+   "Hides it",
+   "Sells it"
+  ],
+  "d": "Doğru cevap: Weighs it"
+ },
+ {
+  "q": "The school canteen throws away a lot of bread. The class weighs it for a week and then asks the cook to cut smaller slices. The waste falls by half.\n\nFor how long?",
+  "c": "A week",
+  "w": [
+   "A day",
+   "A year",
+   "An hour"
+  ],
+  "d": "Doğru cevap: A week"
+ },
+ {
+  "q": "The school canteen throws away a lot of bread. The class weighs it for a week and then asks the cook to cut smaller slices. The waste falls by half.\n\nWhat do they ask the cook?",
+  "c": "To cut smaller slices",
+  "w": [
+   "To stop cooking",
+   "To buy a new oven",
+   "To close the canteen"
+  ],
+  "d": "Doğru cevap: To cut smaller slices"
+ },
+ {
+  "q": "The school canteen throws away a lot of bread. The class weighs it for a week and then asks the cook to cut smaller slices. The waste falls by half.\n\nWhat is the result?",
+  "c": "Half as much waste",
+  "w": [
+   "Twice as much waste",
+   "No change",
+   "No bread at all"
+  ],
+  "d": "Doğru cevap: Half as much waste"
+ },
+ {
+  "q": "The school canteen throws away a lot of bread. The class weighs it for a week and then asks the cook to cut smaller slices. The waste falls by half.\n\nWhat helped them decide?",
+  "c": "Measuring the problem",
+  "w": [
+   "Guessing quickly",
+   "Asking a fish",
+   "Waiting until summer"
+  ],
+  "d": "Doğru cevap: Measuring the problem"
+ },
+ {
+  "q": "Kaan’s family eats dinner on the floor around a low table at his grandparents’ house. At home they use chairs. Kaan says soup tastes the same in both places, only happier at Grandma’s.\n\nWhere do they sit on the floor?",
+  "c": "At his grandparents’ house",
+  "w": [
+   "At home",
+   "At school",
+   "In a hotel"
+  ],
+  "d": "Doğru cevap: At his grandparents’ house"
+ },
+ {
+  "q": "Kaan’s family eats dinner on the floor around a low table at his grandparents’ house. At home they use chairs. Kaan says soup tastes the same in both places, only happier at Grandma’s.\n\nWhat kind of table is it?",
+  "c": "Low",
+  "w": [
+   "Very tall",
+   "Made of ice",
+   "A desk"
+  ],
+  "d": "Doğru cevap: Low"
+ },
+ {
+  "q": "Kaan’s family eats dinner on the floor around a low table at his grandparents’ house. At home they use chairs. Kaan says soup tastes the same in both places, only happier at Grandma’s.\n\nWhat do they use at home?",
+  "c": "Chairs",
+  "w": [
+   "Carpets only",
+   "Beds",
+   "Boxes"
+  ],
+  "d": "Doğru cevap: Chairs"
+ },
+ {
+  "q": "Kaan’s family eats dinner on the floor around a low table at his grandparents’ house. At home they use chairs. Kaan says soup tastes the same in both places, only happier at Grandma’s.\n\nWhat food does Kaan mention?",
+  "c": "Soup",
+  "w": [
+   "Pizza",
+   "Cake",
+   "Fish"
+  ],
+  "d": "Doğru cevap: Soup"
+ },
+ {
+  "q": "Kaan’s family eats dinner on the floor around a low table at his grandparents’ house. At home they use chairs. Kaan says soup tastes the same in both places, only happier at Grandma’s.\n\nHow does it feel at Grandma’s?",
+  "c": "Happier",
+  "w": [
+   "Sadder",
+   "Colder",
+   "Noisier and worse"
+  ],
+  "d": "Doğru cevap: Happier"
+ },
+ {
+  "q": "Kaan’s family eats dinner on the floor around a low table at his grandparents’ house. At home they use chairs. Kaan says soup tastes the same in both places, only happier at Grandma’s.\n\nWhat does Kaan enjoy?",
+  "c": "Being with his grandparents",
+  "w": [
+   "Washing the floor",
+   "Buying chairs",
+   "Eating alone"
+  ],
+  "d": "Doğru cevap: Being with his grandparents"
+ },
+ {
+  "q": "A baker leaves a basket of yesterday’s rolls by the door with a sign: “Take what you need.” One morning a note appears in it saying thank you.\n\nWhat is in the basket?",
+  "c": "Rolls",
+  "w": [
+   "Coins",
+   "Books",
+   "Flowers"
+  ],
+  "d": "Doğru cevap: Rolls"
+ },
+ {
+  "q": "A baker leaves a basket of yesterday’s rolls by the door with a sign: “Take what you need.” One morning a note appears in it saying thank you.\n\nWhen were they baked?",
+  "c": "Yesterday",
+  "w": [
+   "Next week",
+   "A month ago",
+   "This afternoon"
+  ],
+  "d": "Doğru cevap: Yesterday"
+ },
+ {
+  "q": "A baker leaves a basket of yesterday’s rolls by the door with a sign: “Take what you need.” One morning a note appears in it saying thank you.\n\nWhere is the basket?",
+  "c": "By the door",
+  "w": [
+   "On the roof",
+   "In the oven",
+   "In a car"
+  ],
+  "d": "Doğru cevap: By the door"
+ },
+ {
+  "q": "A baker leaves a basket of yesterday’s rolls by the door with a sign: “Take what you need.” One morning a note appears in it saying thank you.\n\nWhat does the sign invite people to do?",
+  "c": "Take what they need",
+  "w": [
+   "Pay double",
+   "Keep out",
+   "Bring a cat"
+  ],
+  "d": "Doğru cevap: Take what they need"
+ },
+ {
+  "q": "A baker leaves a basket of yesterday’s rolls by the door with a sign: “Take what you need.” One morning a note appears in it saying thank you.\n\nWhat appears one morning?",
+  "c": "A thank-you note",
+  "w": [
+   "A bill",
+   "A fish",
+   "A broken plate"
+  ],
+  "d": "Doğru cevap: A thank-you note"
+ },
+ {
+  "q": "A baker leaves a basket of yesterday’s rolls by the door with a sign: “Take what you need.” One morning a note appears in it saying thank you.\n\nWhat kind of person is the baker?",
+  "c": "Generous",
+  "w": [
+   "Mean",
+   "Proud of wasting",
+   "Secretive and angry"
+  ],
+  "d": "Doğru cevap: Generous"
+ },
+ {
+  "q": "Sude forgets to add sugar to the lemonade. Her uncle drinks it, makes a terrible face and then asks for the sugar bowl with a laugh.\n\nWhat does Sude forget?",
+  "c": "Sugar",
+  "w": [
+   "Lemons",
+   "Water",
+   "Glasses"
+  ],
+  "d": "Doğru cevap: Sugar"
+ },
+ {
+  "q": "Sude forgets to add sugar to the lemonade. Her uncle drinks it, makes a terrible face and then asks for the sugar bowl with a laugh.\n\nWho drinks it?",
+  "c": "Her uncle",
+  "w": [
+   "Her teacher",
+   "A baby",
+   "Sude only"
+  ],
+  "d": "Doğru cevap: Her uncle"
+ },
+ {
+  "q": "Sude forgets to add sugar to the lemonade. Her uncle drinks it, makes a terrible face and then asks for the sugar bowl with a laugh.\n\nWhat does his face show first?",
+  "c": "It is very sour.",
+  "w": [
+   "It is too sweet.",
+   "It is boiling hot.",
+   "It tastes of fish."
+  ],
+  "d": "Doğru cevap: It is very sour."
+ },
+ {
+  "q": "Sude forgets to add sugar to the lemonade. Her uncle drinks it, makes a terrible face and then asks for the sugar bowl with a laugh.\n\nWhat does he ask for?",
+  "c": "The sugar bowl",
+  "w": [
+   "The salt",
+   "A new house",
+   "More lemons only"
+  ],
+  "d": "Doğru cevap: The sugar bowl"
+ },
+ {
+  "q": "Sude forgets to add sugar to the lemonade. Her uncle drinks it, makes a terrible face and then asks for the sugar bowl with a laugh.\n\nIs he angry?",
+  "c": "No, he laughs.",
+  "w": [
+   "Yes, very.",
+   "He leaves at once.",
+   "He breaks the glass."
+  ],
+  "d": "Doğru cevap: No, he laughs."
+ },
+ {
+  "q": "Sude forgets to add sugar to the lemonade. Her uncle drinks it, makes a terrible face and then asks for the sugar bowl with a laugh.\n\nWhich taste did the drink have?",
+  "c": "Sour",
+  "w": [
+   "Salty",
+   "Spicy",
+   "Meaty"
+  ],
+  "d": "Doğru cevap: Sour"
+ },
+ {
+  "q": "Grandpa sorts beans on a tray and drops the small stones into a cup. Yiğit helps. He counts six stones and pretends they are treasure.\n\nWhat is Grandpa sorting?",
+  "c": "Beans",
+  "w": [
+   "Buttons",
+   "Coins",
+   "Shells"
+  ],
+  "d": "Doğru cevap: Beans"
+ },
+ {
+  "q": "Grandpa sorts beans on a tray and drops the small stones into a cup. Yiğit helps. He counts six stones and pretends they are treasure.\n\nWhere do the stones go?",
+  "c": "Into a cup",
+  "w": [
+   "Into the soup",
+   "On the floor",
+   "Into his shoe"
+  ],
+  "d": "Doğru cevap: Into a cup"
+ },
+ {
+  "q": "Grandpa sorts beans on a tray and drops the small stones into a cup. Yiğit helps. He counts six stones and pretends they are treasure.\n\nWho helps him?",
+  "c": "Yiğit",
+  "w": [
+   "Grandma",
+   "A neighbour",
+   "The baker"
+  ],
+  "d": "Doğru cevap: Yiğit"
+ },
+ {
+  "q": "Grandpa sorts beans on a tray and drops the small stones into a cup. Yiğit helps. He counts six stones and pretends they are treasure.\n\nHow many stones does Yiğit count?",
+  "c": "Six",
+  "w": [
+   "Two",
+   "Twenty",
+   "None"
+  ],
+  "d": "Doğru cevap: Six"
+ },
+ {
+  "q": "Grandpa sorts beans on a tray and drops the small stones into a cup. Yiğit helps. He counts six stones and pretends they are treasure.\n\nWhat does he pretend they are?",
+  "c": "Treasure",
+  "w": [
+   "Sweets",
+   "Marbles of ice",
+   "Seeds"
+  ],
+  "d": "Doğru cevap: Treasure"
+ },
+ {
+  "q": "Grandpa sorts beans on a tray and drops the small stones into a cup. Yiğit helps. He counts six stones and pretends they are treasure.\n\nWhy remove the stones?",
+  "c": "So nobody bites on one",
+  "w": [
+   "To make the beans heavier",
+   "To sell them",
+   "To colour the food"
+  ],
+  "d": "Doğru cevap: So nobody bites on one"
+ },
+ {
+  "q": "It is very hot, and the ice-cream melts faster than Lina can eat it. It runs down her arm to her elbow, and her dog waits underneath, full of hope.\n\nWhat melts?",
+  "c": "The ice-cream",
+  "w": [
+   "The candle",
+   "The snow",
+   "The butter in a pan"
+  ],
+  "d": "Doğru cevap: The ice-cream"
+ },
+ {
+  "q": "It is very hot, and the ice-cream melts faster than Lina can eat it. It runs down her arm to her elbow, and her dog waits underneath, full of hope.\n\nWhy?",
+  "c": "It is very hot.",
+  "w": [
+   "It is in an oven.",
+   "It is raining.",
+   "Lina shakes it."
+  ],
+  "d": "Doğru cevap: It is very hot."
+ },
+ {
+  "q": "It is very hot, and the ice-cream melts faster than Lina can eat it. It runs down her arm to her elbow, and her dog waits underneath, full of hope.\n\nWhere does it run?",
+  "c": "Down her arm",
+  "w": [
+   "Into her bag",
+   "Up to her hair",
+   "Across the road"
+  ],
+  "d": "Doğru cevap: Down her arm"
+ },
+ {
+  "q": "It is very hot, and the ice-cream melts faster than Lina can eat it. It runs down her arm to her elbow, and her dog waits underneath, full of hope.\n\nWho waits underneath?",
+  "c": "Her dog",
+  "w": [
+   "Her brother",
+   "A bird",
+   "A shop owner"
+  ],
+  "d": "Doğru cevap: Her dog"
+ },
+ {
+  "q": "It is very hot, and the ice-cream melts faster than Lina can eat it. It runs down her arm to her elbow, and her dog waits underneath, full of hope.\n\nWhat does the dog hope for?",
+  "c": "A drop to taste",
+  "w": [
+   "A long walk",
+   "A bath",
+   "A nap"
+  ],
+  "d": "Doğru cevap: A drop to taste"
+ },
+ {
+  "q": "It is very hot, and the ice-cream melts faster than Lina can eat it. It runs down her arm to her elbow, and her dog waits underneath, full of hope.\n\nWhich season is it probably?",
+  "c": "Summer",
+  "w": [
+   "Winter",
+   "Late autumn",
+   "Early February"
+  ],
+  "d": "Doğru cevap: Summer"
+ },
+ {
+  "q": "Nil’s mother labels every jar in the cupboard. One day the labels fall off in the steam, and they play a game, guessing each spice by its smell.\n\nWhat does her mother label?",
+  "c": "Jars",
+  "w": [
+   "Shoes",
+   "Books",
+   "Doors"
+  ],
+  "d": "Doğru cevap: Jars"
+ },
+ {
+  "q": "Nil’s mother labels every jar in the cupboard. One day the labels fall off in the steam, and they play a game, guessing each spice by its smell.\n\nWhy do the labels fall off?",
+  "c": "Because of steam",
+  "w": [
+   "Because of wind",
+   "A cat pulls them.",
+   "They are cut with a knife."
+  ],
+  "d": "Doğru cevap: Because of steam"
+ },
+ {
+  "q": "Nil’s mother labels every jar in the cupboard. One day the labels fall off in the steam, and they play a game, guessing each spice by its smell.\n\nWhat do they guess?",
+  "c": "The spices",
+  "w": [
+   "The prices",
+   "The colours of cups",
+   "The time"
+  ],
+  "d": "Doğru cevap: The spices"
+ },
+ {
+  "q": "Nil’s mother labels every jar in the cupboard. One day the labels fall off in the steam, and they play a game, guessing each spice by its smell.\n\nHow do they guess?",
+  "c": "By smell",
+  "w": [
+   "By weight only",
+   "By reading",
+   "By sound"
+  ],
+  "d": "Doğru cevap: By smell"
+ },
+ {
+  "q": "Nil’s mother labels every jar in the cupboard. One day the labels fall off in the steam, and they play a game, guessing each spice by its smell.\n\nAre they upset?",
+  "c": "No, they turn it into a game.",
+  "w": [
+   "Yes, very.",
+   "They throw the jars away.",
+   "They stop cooking for good."
+  ],
+  "d": "Doğru cevap: No, they turn it into a game."
+ },
+ {
+  "q": "Nil’s mother labels every jar in the cupboard. One day the labels fall off in the steam, and they play a game, guessing each spice by its smell.\n\nWhere are the jars?",
+  "c": "In the cupboard",
+  "w": [
+   "In the garden",
+   "Under the bed",
+   "In a car"
+  ],
+  "d": "Doğru cevap: In the cupboard"
+ },
+ {
+  "q": "Arda wants a quick breakfast, but the toaster is broken. Dad warms bread on the pan, and Arda says it is even crunchier than usual.\n\nWhat is broken?",
+  "c": "The toaster",
+  "w": [
+   "The fridge",
+   "The kettle",
+   "The clock"
+  ],
+  "d": "Doğru cevap: The toaster"
+ },
+ {
+  "q": "Arda wants a quick breakfast, but the toaster is broken. Dad warms bread on the pan, and Arda says it is even crunchier than usual.\n\nWhat does Arda want?",
+  "c": "A quick breakfast",
+  "w": [
+   "A long dinner",
+   "A new pan",
+   "A sweet dessert at night"
+  ],
+  "d": "Doğru cevap: A quick breakfast"
+ },
+ {
+  "q": "Arda wants a quick breakfast, but the toaster is broken. Dad warms bread on the pan, and Arda says it is even crunchier than usual.\n\nWhat does Dad use instead?",
+  "c": "A pan",
+  "w": [
+   "A heater",
+   "An iron",
+   "The sun"
+  ],
+  "d": "Doğru cevap: A pan"
+ },
+ {
+  "q": "Arda wants a quick breakfast, but the toaster is broken. Dad warms bread on the pan, and Arda says it is even crunchier than usual.\n\nWhat is warmed?",
+  "c": "Bread",
+  "w": [
+   "Milk",
+   "Soup",
+   "An egg"
+  ],
+  "d": "Doğru cevap: Bread"
+ },
+ {
+  "q": "Arda wants a quick breakfast, but the toaster is broken. Dad warms bread on the pan, and Arda says it is even crunchier than usual.\n\nHow does it taste or feel?",
+  "c": "Crunchier",
+  "w": [
+   "Softer and wet",
+   "Burnt black",
+   "Cold"
+  ],
+  "d": "Doğru cevap: Crunchier"
+ },
+ {
+  "q": "Arda wants a quick breakfast, but the toaster is broken. Dad warms bread on the pan, and Arda says it is even crunchier than usual.\n\nWhat is Dad good at here?",
+  "c": "Finding another way",
+  "w": [
+   "Repairing clocks",
+   "Shopping",
+   "Painting"
+  ],
+  "d": "Doğru cevap: Finding another way"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nWhat do they make?",
+  "c": "Muffins",
+  "w": [
+   "Pizzas",
+   "Pies",
+   "Sandwiches"
+  ],
+  "d": "Doğru cevap: Muffins"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nHow many?",
+  "c": "Twelve",
+  "w": [
+   "Five",
+   "Twenty",
+   "Two"
+  ],
+  "d": "Doğru cevap: Twelve"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nWhat are they for?",
+  "c": "A school fair",
+  "w": [
+   "A birthday at home",
+   "A picnic",
+   "A wedding"
+  ],
+  "d": "Doğru cevap: A school fair"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nWho sits on the box?",
+  "c": "Dad",
+  "w": [
+   "Elif",
+   "A dog",
+   "A teacher"
+  ],
+  "d": "Doğru cevap: Dad"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nHow many stay round?",
+  "c": "Five",
+  "w": [
+   "Seven",
+   "Twelve",
+   "None"
+  ],
+  "d": "Doğru cevap: Five"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nWhat does Elif write on?",
+  "c": "A sign about flat muffins",
+  "w": [
+   "A letter to Dad",
+   "A recipe for soup",
+   "A test paper"
+  ],
+  "d": "Doğru cevap: A sign about flat muffins"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nWhat price does she give?",
+  "c": "Half price",
+  "w": [
+   "Double price",
+   "Free for ever",
+   "Very high"
+  ],
+  "d": "Doğru cevap: Half price"
+ },
+ {
+  "q": "Elif and her dad make twelve muffins for the school fair. On the way Dad sits on the box. Only five stay round, so Elif writes “Flat Muffins, Half Price” and sells them all.\n\nHow many are left at the end?",
+  "c": "None",
+  "w": [
+   "Five",
+   "Seven",
+   "Twelve"
+  ],
+  "d": "Doğru cevap: None"
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nWho cooks?",
+  "c": "Uncle Sami",
+  "w": [
+   "Aunt Ela",
+   "Grandma",
+   "A waiter"
+  ],
+  "d": "Doğru cevap: Uncle Sami"
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nHow often?",
+  "c": "Every Sunday",
+  "w": [
+   "Every morning",
+   "Once a year",
+   "On Fridays"
+  ],
+  "d": "Doğru cevap: Every Sunday"
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nWhere does he look for food?",
+  "c": "In the fridge",
+  "w": [
+   "In a shop",
+   "In the garden shed",
+   "In his bag"
+  ],
+  "d": "Doğru cevap: In the fridge"
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nHow many carrots are there?",
+  "c": "One",
+  "w": [
+   "Two",
+   "Five",
+   "None"
+  ],
+  "d": "Doğru cevap: One"
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nHow many onions?",
+  "c": "Two",
+  "w": [
+   "One",
+   "Ten",
+   "Three"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nWhat else does he find?",
+  "c": "Half a lemon",
+  "w": [
+   "A fish",
+   "A cake",
+   "An egg"
+  ],
+  "d": "Doğru cevap: Half a lemon"
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nWhat does the family think?",
+  "c": "It is his best soup.",
+  "w": [
+   "It is too cold.",
+   "It tastes of soap.",
+   "It is too little."
+  ],
+  "d": "Doğru cevap: It is his best soup."
+ },
+ {
+  "q": "Every Sunday Uncle Sami makes soup from whatever is in the fridge. Today he finds a carrot, two onions and half a lemon. The family says it is his best one.\n\nWhat is Uncle Sami good at?",
+  "c": "Using what he has",
+  "w": [
+   "Buying expensive food",
+   "Washing cars",
+   "Wasting food"
+  ],
+  "d": "Doğru cevap: Using what he has"
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWhat can’t Deniz eat?",
+  "c": "Nuts",
+  "w": [
+   "Bread",
+   "Rice",
+   "Apples"
+  ],
+  "d": "Doğru cevap: Nuts"
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWhere are they?",
+  "c": "At a party",
+  "w": [
+   "In class only",
+   "On a train",
+   "At a bank"
+  ],
+  "d": "Doğru cevap: At a party"
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWho helps him?",
+  "c": "Ada",
+  "w": [
+   "His uncle",
+   "A baker",
+   "A stranger"
+  ],
+  "d": "Doğru cevap: Ada"
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWhat does she read?",
+  "c": "Labels",
+  "w": [
+   "Story books",
+   "Road signs",
+   "Text messages"
+  ],
+  "d": "Doğru cevap: Labels"
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWhat does she put on safe packets?",
+  "c": "A green sticker",
+  "w": [
+   "A red ribbon",
+   "A black mark",
+   "A coin"
+  ],
+  "d": "Doğru cevap: A green sticker"
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWhy is this important?",
+  "c": "Nuts could make him ill.",
+  "w": [
+   "He dislikes colours.",
+   "The packets are heavy.",
+   "The party is short."
+  ],
+  "d": "Doğru cevap: Nuts could make him ill."
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWhat kind of friend is Ada?",
+  "c": "Careful and caring",
+  "w": [
+   "Selfish",
+   "Careless",
+   "Jealous"
+  ],
+  "d": "Doğru cevap: Careful and caring"
+ },
+ {
+  "q": "Deniz cannot eat nuts. At the party his friend Ada reads the label on every packet and puts a green sticker on the safe ones.\n\nWhich food should Deniz avoid?",
+  "c": "One without a sticker",
+  "w": [
+   "One with a green sticker",
+   "Water",
+   "Plain fruit"
+  ],
+  "d": "Doğru cevap: One without a sticker"
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nWhat does Grandma use to measure?",
+  "c": "A blue cup",
+  "w": [
+   "A clock",
+   "A spoon of silver",
+   "A ruler"
+  ],
+  "d": "Doğru cevap: A blue cup"
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nWhat does she measure?",
+  "c": "Flour",
+  "w": [
+   "Cloth",
+   "Milk only",
+   "Time"
+  ],
+  "d": "Doğru cevap: Flour"
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nWhat happens to the cup?",
+  "c": "It breaks.",
+  "w": [
+   "It melts.",
+   "It is sold.",
+   "It flies off."
+  ],
+  "d": "Doğru cevap: It breaks."
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nWhat is the problem then?",
+  "c": "Nobody knows the amount.",
+  "w": [
+   "There is no oven.",
+   "The flour is wet.",
+   "Grandma is away."
+  ],
+  "d": "Doğru cevap: Nobody knows the amount."
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nWho finds a new one?",
+  "c": "Grandpa",
+  "w": [
+   "Mum",
+   "A child",
+   "The postman"
+  ],
+  "d": "Doğru cevap: Grandpa"
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nWhere?",
+  "c": "At a market",
+  "w": [
+   "In the sea",
+   "At school",
+   "Under the bed"
+  ],
+  "d": "Doğru cevap: At a market"
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nIs the new cup different?",
+  "c": "No, it is the same kind.",
+  "w": [
+   "Yes, it is huge.",
+   "It is made of bread.",
+   "It has no inside."
+  ],
+  "d": "Doğru cevap: No, it is the same kind."
+ },
+ {
+  "q": "Grandma measures flour with her old blue cup. When it breaks, nobody knows how much to use. Grandpa finds the same cup at a market.\n\nHow might Grandma feel?",
+  "c": "Relieved",
+  "w": [
+   "Furious",
+   "Frightened",
+   "Bored"
+  ],
+  "d": "Doğru cevap: Relieved"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nWhat does the class do?",
+  "c": "Cooks family foods",
+  "w": [
+   "Plays football",
+   "Paints walls",
+   "Visits a farm"
+  ],
+  "d": "Doğru cevap: Cooks family foods"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nWhat does Can bring?",
+  "c": "Stuffed vine leaves",
+  "w": [
+   "Rice balls",
+   "A chocolate cake",
+   "Fish soup"
+  ],
+  "d": "Doğru cevap: Stuffed vine leaves"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nWhat does Sofia bring?",
+  "c": "Rice balls",
+  "w": [
+   "Vine leaves",
+   "Pancakes",
+   "A salad"
+  ],
+  "d": "Doğru cevap: Rice balls"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nWhat do they swap?",
+  "c": "Recipes",
+  "w": [
+   "Shoes",
+   "Seats",
+   "Homework"
+  ],
+  "d": "Doğru cevap: Recipes"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nWhere do the foods come from?",
+  "c": "Different families",
+  "w": [
+   "One factory",
+   "A single shop",
+   "A film"
+  ],
+  "d": "Doğru cevap: Different families"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nWhat can the class learn?",
+  "c": "About other cultures",
+  "w": [
+   "How to drive",
+   "The alphabet",
+   "How to swim"
+  ],
+  "d": "Doğru cevap: About other cultures"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nHow do Can and Sofia get on?",
+  "c": "Well",
+  "w": [
+   "Badly",
+   "They never speak.",
+   "They argue all day."
+  ],
+  "d": "Doğru cevap: Well"
+ },
+ {
+  "q": "Can’s class cooks food from different families. Can brings stuffed vine leaves and Sofia brings rice balls. Soon the two are swapping recipes.\n\nWho is sharing?",
+  "c": "Both of them",
+  "w": [
+   "Only the teacher",
+   "Nobody",
+   "Just Sofia’s dog"
+  ],
+  "d": "Doğru cevap: Both of them"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWho gives the fish?",
+  "c": "A fisherman",
+  "w": [
+   "A butcher",
+   "A florist",
+   "Mert"
+  ],
+  "d": "Doğru cevap: A fisherman"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWho receives it?",
+  "c": "Mert’s mother",
+  "w": [
+   "A waiter",
+   "Grandpa",
+   "The school"
+  ],
+  "d": "Doğru cevap: Mert’s mother"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWhat does the fish look like?",
+  "c": "Shining",
+  "w": [
+   "Grey and dry",
+   "Frozen in a box",
+   "Burnt"
+  ],
+  "d": "Doğru cevap: Shining"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWho is learning?",
+  "c": "Mert",
+  "w": [
+   "The fisherman",
+   "The mother’s boss",
+   "The cat"
+  ],
+  "d": "Doğru cevap: Mert"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWhat are fresh fish eyes like?",
+  "c": "Clear",
+  "w": [
+   "Cloudy",
+   "Closed",
+   "Painted"
+  ],
+  "d": "Doğru cevap: Clear"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWhat does fresh fish smell of?",
+  "c": "The sea",
+  "w": [
+   "Old socks",
+   "Flowers",
+   "Smoke"
+  ],
+  "d": "Doğru cevap: The sea"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWhat is the lesson about?",
+  "c": "Choosing fresh food",
+  "w": [
+   "Mending nets",
+   "Sailing a boat",
+   "Cooking cakes"
+  ],
+  "d": "Doğru cevap: Choosing fresh food"
+ },
+ {
+  "q": "The fisherman gives Mert’s mother a fish that is still shining. She shows Mert how fresh fish has clear eyes and smells of the sea.\n\nWhere does the fish come from?",
+  "c": "The sea",
+  "w": [
+   "A tree",
+   "A field",
+   "A factory of toys"
+  ],
+  "d": "Doğru cevap: The sea"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nWhat does Ela do?",
+  "c": "Sets the table",
+  "w": [
+   "Cooks the meal",
+   "Washes the floor",
+   "Buys bread"
+  ],
+  "d": "Doğru cevap: Sets the table"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nIs it her first time alone?",
+  "c": "Yes",
+  "w": [
+   "No, she does it daily.",
+   "She has never seen a table.",
+   "The story says tenth"
+  ],
+  "d": "Doğru cevap: Yes"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nWhere does she put the forks?",
+  "c": "On the right",
+  "w": [
+   "Under the chairs",
+   "In the glasses",
+   "On the floor"
+  ],
+  "d": "Doğru cevap: On the right"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nWhere do the spoons go?",
+  "c": "On the plates",
+  "w": [
+   "In the fridge",
+   "Behind the door",
+   "In her pocket"
+  ],
+  "d": "Doğru cevap: On the plates"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nWhen is she corrected?",
+  "c": "After the meal",
+  "w": [
+   "Before she starts",
+   "A year later",
+   "During the soup, loudly"
+  ],
+  "d": "Doğru cevap: After the meal"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nWhy might they wait?",
+  "c": "So she can feel proud first",
+  "w": [
+   "Because they are asleep",
+   "To punish her",
+   "Because there is no food"
+  ],
+  "d": "Doğru cevap: So she can feel proud first"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nWhat does she learn later?",
+  "c": "The usual places",
+  "w": [
+   "How to fry",
+   "How to sew",
+   "A new language"
+  ],
+  "d": "Doğru cevap: The usual places"
+ },
+ {
+  "q": "Ela is allowed to set the table alone for the first time. She puts the forks on the right and the spoons on plates. Nobody corrects her until after the meal.\n\nWho trusts Ela?",
+  "c": "Her family",
+  "w": [
+   "A stranger",
+   "Her doctor only",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: Her family"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nWhat does Bora put in water?",
+  "c": "An avocado stone",
+  "w": [
+   "A potato peel",
+   "A coin",
+   "A shell"
+  ],
+  "d": "Doğru cevap: An avocado stone"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nWhere is the glass?",
+  "c": "On the windowsill",
+  "w": [
+   "In a cupboard",
+   "In the freezer",
+   "On the floor of a car"
+  ],
+  "d": "Doğru cevap: On the windowsill"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nHow long before something appears?",
+  "c": "A month",
+  "w": [
+   "A minute",
+   "Ten years",
+   "One night"
+  ],
+  "d": "Doğru cevap: A month"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nWhat appears first?",
+  "c": "A white root",
+  "w": [
+   "A red flower",
+   "A fruit",
+   "A leaf of gold"
+  ],
+  "d": "Doğru cevap: A white root"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nWhen does he measure it?",
+  "c": "Every Saturday",
+  "w": [
+   "Every hour",
+   "On Mondays",
+   "Never"
+  ],
+  "d": "Doğru cevap: Every Saturday"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nWhat does Bora need to have?",
+  "c": "Patience",
+  "w": [
+   "A loud voice",
+   "A lot of money",
+   "A fishing rod"
+  ],
+  "d": "Doğru cevap: Patience"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nWhat is he watching?",
+  "c": "A plant starting to grow",
+  "w": [
+   "A stone melting",
+   "Water boiling",
+   "A bird nesting"
+  ],
+  "d": "Doğru cevap: A plant starting to grow"
+ },
+ {
+  "q": "Bora puts an avocado stone in a glass of water on the windowsill. After a month a white root appears, and he measures it every Saturday.\n\nWhich room thing gives light?",
+  "c": "The window",
+  "w": [
+   "The cupboard",
+   "The drawer",
+   "The oven door"
+  ],
+  "d": "Doğru cevap: The window"
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nWhere is the café?",
+  "c": "On the corner",
+  "w": [
+   "In a forest",
+   "On a ship",
+   "Inside a school"
+  ],
+  "d": "Doğru cevap: On the corner"
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nWhat does the board say to do?",
+  "c": "Ask Leyla",
+  "w": [
+   "Go home",
+   "Pay first",
+   "Read a book"
+  ],
+  "d": "Doğru cevap: Ask Leyla"
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nWho is Leyla?",
+  "c": "The cook’s daughter",
+  "w": [
+   "A customer’s aunt",
+   "The waiter’s teacher",
+   "A baker from abroad"
+  ],
+  "d": "Doğru cevap: The cook’s daughter"
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nWhat does she describe?",
+  "c": "The soups",
+  "w": [
+   "The chairs",
+   "The weather",
+   "The prices of houses"
+  ],
+  "d": "Doğru cevap: The soups"
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nHow does she describe them?",
+  "c": "Like adventures",
+  "w": [
+   "Very briefly and sadly",
+   "Only with numbers",
+   "In a whisper of one word"
+  ],
+  "d": "Doğru cevap: Like adventures"
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nWhy might customers enjoy this?",
+  "c": "It makes ordering fun.",
+  "w": [
+   "It is free of food.",
+   "It saves them from eating.",
+   "It closes the café."
+  ],
+  "d": "Doğru cevap: It makes ordering fun."
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nWhat changes daily, probably?",
+  "c": "The soup",
+  "w": [
+   "The corner",
+   "Leyla’s name",
+   "The cook’s family"
+  ],
+  "d": "Doğru cevap: The soup"
+ },
+ {
+  "q": "The café on the corner has a board: “Soup today: ask Leyla.” Leyla is the cook’s daughter, and she describes each soup as if it were an adventure.\n\nWhat is Leyla like?",
+  "c": "Imaginative",
+  "w": [
+   "Silent",
+   "Grumpy",
+   "Forgetful of soup"
+  ],
+  "d": "Doğru cevap: Imaginative"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nWhat does Lale plant?",
+  "c": "Parsley",
+  "w": [
+   "Roses",
+   "Potatoes",
+   "Corn"
+  ],
+  "d": "Doğru cevap: Parsley"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nWhere?",
+  "c": "In an old teapot",
+  "w": [
+   "In a shoe",
+   "In a field",
+   "In a bathtub"
+  ],
+  "d": "Doğru cevap: In an old teapot"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nWhat is broken?",
+  "c": "The lid",
+  "w": [
+   "The window",
+   "The spoon",
+   "The table"
+  ],
+  "d": "Doğru cevap: The lid"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nWhen can she cut some?",
+  "c": "By June",
+  "w": [
+   "The same hour",
+   "In deep winter",
+   "Never"
+  ],
+  "d": "Doğru cevap: By June"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nWhat does she put it in?",
+  "c": "Salads",
+  "w": [
+   "Tea only",
+   "Ice cream",
+   "Her school bag"
+  ],
+  "d": "Doğru cevap: Salads"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nHow much does she cut?",
+  "c": "A little",
+  "w": [
+   "All at once, always",
+   "None",
+   "A whole sack"
+  ],
+  "d": "Doğru cevap: A little"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nIs the teapot still useful?",
+  "c": "Yes, as a pot",
+  "w": [
+   "No, she throws it away.",
+   "Yes, for coffee",
+   "Only as a hat"
+  ],
+  "d": "Doğru cevap: Yes, as a pot"
+ },
+ {
+  "q": "Lale plants parsley in an old teapot with a broken lid. By June she cuts a little for every salad.\n\nWhat does this show?",
+  "c": "Old things can have new uses.",
+  "w": [
+   "Teapots grow food alone.",
+   "Parsley dislikes pots.",
+   "Lids are essential to plants."
+  ],
+  "d": "Doğru cevap: Old things can have new uses."
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhere is Yusuf?",
+  "c": "At the market",
+  "w": [
+   "At the library",
+   "On a farm in space",
+   "In a hospital"
+  ],
+  "d": "Doğru cevap: At the market"
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhat can he afford?",
+  "c": "A kilo of cherries",
+  "w": [
+   "Ten melons",
+   "A sack of rice",
+   "A cake"
+  ],
+  "d": "Doğru cevap: A kilo of cherries"
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhat does the seller add?",
+  "c": "A handful more",
+  "w": [
+   "A bag of salt",
+   "A coin",
+   "A live fish"
+  ],
+  "d": "Doğru cevap: A handful more"
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhy?",
+  "c": "Yusuf helped him.",
+  "w": [
+   "It is Yusuf’s wedding.",
+   "The cherries are bad.",
+   "The seller is leaving the country."
+  ],
+  "d": "Doğru cevap: Yusuf helped him."
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhat had fallen?",
+  "c": "Apples",
+  "w": [
+   "Eggs",
+   "Cherries",
+   "Bottles"
+  ],
+  "d": "Doğru cevap: Apples"
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhat did Yusuf do with them?",
+  "c": "Picked them up",
+  "w": [
+   "Ate them all",
+   "Stepped on them",
+   "Sold them"
+  ],
+  "d": "Doğru cevap: Picked them up"
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhat is the seller like?",
+  "c": "Grateful",
+  "w": [
+   "Dishonest",
+   "Cross",
+   "Lazy"
+  ],
+  "d": "Doğru cevap: Grateful"
+ },
+ {
+  "q": "At the market, Yusuf has money for one kilo of cherries. The seller adds a handful more because Yusuf helped him pick up fallen apples.\n\nWhat kind of action was Yusuf’s?",
+  "c": "Helpful",
+  "w": [
+   "Rude",
+   "Greedy",
+   "Careless"
+  ],
+  "d": "Doğru cevap: Helpful"
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nWhat is left?",
+  "c": "One pancake",
+  "w": [
+   "Two apples",
+   "A whole cake",
+   "Three eggs"
+  ],
+  "d": "Doğru cevap: One pancake"
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nWho disagrees?",
+  "c": "The twins",
+  "w": [
+   "Mum and Dad",
+   "Two neighbours",
+   "The cooks"
+  ],
+  "d": "Doğru cevap: The twins"
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nWho gives a solution?",
+  "c": "Mum",
+  "w": [
+   "A teacher",
+   "Grandpa",
+   "The dog"
+  ],
+  "d": "Doğru cevap: Mum"
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nWhat does one twin get?",
+  "c": "The knife",
+  "w": [
+   "The pan",
+   "The bill",
+   "The plate only"
+  ],
+  "d": "Doğru cevap: The knife"
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nWhat does the other get?",
+  "c": "The first choice",
+  "w": [
+   "Both pieces",
+   "Nothing",
+   "A new pancake"
+  ],
+  "d": "Doğru cevap: The first choice"
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nHow are the pieces?",
+  "c": "Equal",
+  "w": [
+   "Very different",
+   "Burnt",
+   "Frozen"
+  ],
+  "d": "Doğru cevap: Equal"
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nWhy is the cutter careful?",
+  "c": "The other one chooses first.",
+  "w": [
+   "The knife is a toy.",
+   "Mum eats it.",
+   "The pancake is made of paper."
+  ],
+  "d": "Doğru cevap: The other one chooses first."
+ },
+ {
+  "q": "The twins cannot agree about one last pancake. Mum gives one twin the knife and lets the other choose first. The pieces are perfectly equal.\n\nWhat is this method?",
+  "c": "Fair",
+  "w": [
+   "Unkind",
+   "Silly and useless",
+   "Secret"
+  ],
+  "d": "Doğru cevap: Fair"
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nWhat does Grandpa talk about?",
+  "c": "When soup is ready",
+  "w": [
+   "How to sail",
+   "When to sleep",
+   "How to draw"
+  ],
+  "d": "Doğru cevap: When soup is ready"
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nWhat should stand up?",
+  "c": "The spoon",
+  "w": [
+   "The bowl",
+   "The chef",
+   "The table"
+  ],
+  "d": "Doğru cevap: The spoon"
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nWho tries it?",
+  "c": "Kaan",
+  "w": [
+   "His sister",
+   "Grandma",
+   "A waiter"
+  ],
+  "d": "Doğru cevap: Kaan"
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nWhat spoon does he use?",
+  "c": "A teaspoon",
+  "w": [
+   "A wooden ladle of iron",
+   "A fork",
+   "A spade"
+  ],
+  "d": "Doğru cevap: A teaspoon"
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nWhat happens to it?",
+  "c": "It falls over.",
+  "w": [
+   "It stands at once.",
+   "It melts away.",
+   "It flies."
+  ],
+  "d": "Doğru cevap: It falls over."
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nHow long does he wait then?",
+  "c": "Ten minutes",
+  "w": [
+   "One day",
+   "Two seconds",
+   "A week"
+  ],
+  "d": "Doğru cevap: Ten minutes"
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nWhat kind of soup does Grandpa like?",
+  "c": "Thick",
+  "w": [
+   "Very thin",
+   "Cold and sweet",
+   "Clear as water"
+  ],
+  "d": "Doğru cevap: Thick"
+ },
+ {
+  "q": "Grandpa says soup is ready “when the spoon stands up”. Kaan tries it with his teaspoon, which falls over, so he waits another ten minutes.\n\nWhat is Kaan learning?",
+  "c": "A family way of cooking",
+  "w": [
+   "A card game",
+   "Spelling",
+   "A dance"
+  ],
+  "d": "Doğru cevap: A family way of cooking"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nWho is new?",
+  "c": "Amal",
+  "w": [
+   "The teacher",
+   "The cook",
+   "A parent"
+  ],
+  "d": "Doğru cevap: Amal"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nWhat is in her box?",
+  "c": "Bread with thyme",
+  "w": [
+   "A burger",
+   "A bowl of jelly",
+   "Fish fingers"
+  ],
+  "d": "Doğru cevap: Bread with thyme"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nHow many classmates ask first?",
+  "c": "Three",
+  "w": [
+   "One",
+   "Ten",
+   "None"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nBy which day are they sharing?",
+  "c": "Friday",
+  "w": [
+   "Monday",
+   "Sunday",
+   "The next year"
+  ],
+  "d": "Doğru cevap: Friday"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nWhat are they trading?",
+  "c": "Bites of food",
+  "w": [
+   "Pencils",
+   "Shoes",
+   "Stamps"
+  ],
+  "d": "Doğru cevap: Bites of food"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nHow might Amal feel now?",
+  "c": "Welcome",
+  "w": [
+   "Lonely",
+   "Ashamed",
+   "Angry"
+  ],
+  "d": "Doğru cevap: Welcome"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nWhat started the friendship?",
+  "c": "Curiosity about food",
+  "w": [
+   "A football match",
+   "A quarrel",
+   "A test"
+  ],
+  "d": "Doğru cevap: Curiosity about food"
+ },
+ {
+  "q": "A new pupil, Amal, has flat bread with thyme in her box. Three classmates ask about it, and by Friday they are all trading bites.\n\nWhat should we do with unfamiliar food?",
+  "c": "Ask politely",
+  "w": [
+   "Laugh at it",
+   "Throw it away",
+   "Hide it"
+  ],
+  "d": "Doğru cevap: Ask politely"
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nWho reads the recipe?",
+  "c": "Dad",
+  "w": [
+   "Mum",
+   "A chef",
+   "The baby"
+  ],
+  "d": "Doğru cevap: Dad"
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nWhat is he missing?",
+  "c": "His glasses",
+  "w": [
+   "His apron",
+   "His shoes",
+   "The pan"
+  ],
+  "d": "Doğru cevap: His glasses"
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nHow much pepper should it be?",
+  "c": "One spoon",
+  "w": [
+   "Ten spoons",
+   "A kilo",
+   "None"
+  ],
+  "d": "Doğru cevap: One spoon"
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nHow much does he add?",
+  "c": "Ten spoons",
+  "w": [
+   "One spoon",
+   "Two pinches",
+   "A cup of sugar"
+  ],
+  "d": "Doğru cevap: Ten spoons"
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nWhat happens to everyone?",
+  "c": "They sneeze.",
+  "w": [
+   "They sing.",
+   "They sleep.",
+   "They shrink."
+  ],
+  "d": "Doğru cevap: They sneeze."
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nWhat do they have instead?",
+  "c": "Bread and cheese",
+  "w": [
+   "The same dish",
+   "Ice cream",
+   "Nothing for a week"
+  ],
+  "d": "Doğru cevap: Bread and cheese"
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nWhat was the cause of the mistake?",
+  "c": "He could not see well.",
+  "w": [
+   "The oven broke.",
+   "The pepper was sweet.",
+   "A cat cooked."
+  ],
+  "d": "Doğru cevap: He could not see well."
+ },
+ {
+  "q": "Dad reads the recipe without his glasses and puts in ten spoons of pepper instead of one. Everyone sneezes, and they order bread and cheese.\n\nWhat could help next time?",
+  "c": "Wearing his glasses",
+  "w": [
+   "Using more pepper",
+   "Cooking in the dark",
+   "Hiding the recipe"
+  ],
+  "d": "Doğru cevap: Wearing his glasses"
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nWhat does Sude save?",
+  "c": "Orange peels",
+  "w": [
+   "Egg shells",
+   "Coins",
+   "Fish bones"
+  ],
+  "d": "Doğru cevap: Orange peels"
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nWhere does she dry them?",
+  "c": "On the heater",
+  "w": [
+   "In the fridge",
+   "In the sink",
+   "Under her pillow"
+  ],
+  "d": "Doğru cevap: On the heater"
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nHow does the kitchen smell?",
+  "c": "Wonderful",
+  "w": [
+   "Terrible",
+   "Of petrol",
+   "Of nothing at all"
+  ],
+  "d": "Doğru cevap: Wonderful"
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nWhen does Mum use them?",
+  "c": "In winter",
+  "w": [
+   "Only in summer",
+   "At breakfast on a beach",
+   "Never"
+  ],
+  "d": "Doğru cevap: In winter"
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nWhat does she put them in?",
+  "c": "Tea",
+  "w": [
+   "Soap",
+   "The washing machine",
+   "Salad oil for cars"
+  ],
+  "d": "Doğru cevap: Tea"
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nWhat would happen to peels otherwise?",
+  "c": "They might be thrown away.",
+  "w": [
+   "They would become oranges.",
+   "They would turn into tea cups.",
+   "They would grow teeth."
+  ],
+  "d": "Doğru cevap: They might be thrown away."
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nWho benefits?",
+  "c": "The family",
+  "w": [
+   "Only a shop",
+   "Nobody",
+   "A stranger"
+  ],
+  "d": "Doğru cevap: The family"
+ },
+ {
+  "q": "Sude saves orange peels and dries them on the heater. The kitchen smells wonderful, and in winter Mum puts them in the tea.\n\nWhat is Sude doing?",
+  "c": "Reducing waste",
+  "w": [
+   "Wasting fruit",
+   "Selling heaters",
+   "Painting the kitchen"
+  ],
+  "d": "Doğru cevap: Reducing waste"
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nWhat goes into the pot?",
+  "c": "A toy duck",
+  "w": [
+   "A real hen",
+   "A shoe",
+   "A spoon of sand"
+  ],
+  "d": "Doğru cevap: A toy duck"
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nWho puts it there?",
+  "c": "Mina’s little brother",
+  "w": [
+   "Mina",
+   "Mum",
+   "A guest"
+  ],
+  "d": "Doğru cevap: Mina’s little brother"
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nIs the stove on?",
+  "c": "No",
+  "w": [
+   "Yes, very hot",
+   "There is no stove at all.",
+   "The story says it burns."
+  ],
+  "d": "Doğru cevap: No"
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nWho washes the duck?",
+  "c": "Mum",
+  "w": [
+   "Mina’s teacher",
+   "The brother alone",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: Mum"
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nWhat else is washed?",
+  "c": "The pot",
+  "w": [
+   "The floor of the street",
+   "A car",
+   "The curtains"
+  ],
+  "d": "Doğru cevap: The pot"
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nWhy is it lucky?",
+  "c": "The pot is not hot.",
+  "w": [
+   "The duck can swim.",
+   "The soup is free.",
+   "The boy is grown."
+  ],
+  "d": "Doğru cevap: The pot is not hot."
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nHow old might the brother be?",
+  "c": "Very young",
+  "w": [
+   "Very old",
+   "A university student",
+   "A parent"
+  ],
+  "d": "Doğru cevap: Very young"
+ },
+ {
+  "q": "Mina’s little brother puts his toy duck in the soup pot. Luckily the stove is off, and Mum washes the duck and the pot.\n\nWhat should the family watch?",
+  "c": "The child near the cooker",
+  "w": [
+   "The duck’s colour",
+   "The price of soup",
+   "The television"
+  ],
+  "d": "Doğru cevap: The child near the cooker"
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWhat must Ege buy?",
+  "c": "Yeast",
+  "w": [
+   "Salt",
+   "Honey",
+   "Vinegar"
+  ],
+  "d": "Doğru cevap: Yeast"
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWho sends him?",
+  "c": "Grandma",
+  "w": [
+   "His father",
+   "A neighbour’s cat",
+   "His coach"
+  ],
+  "d": "Doğru cevap: Grandma"
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWhat happens on the way?",
+  "c": "He forgets the word.",
+  "w": [
+   "He loses his shoes.",
+   "It starts to snow.",
+   "He meets a horse."
+  ],
+  "d": "Doğru cevap: He forgets the word."
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWhat does he say instead?",
+  "c": "A description of it",
+  "w": [
+   "A song",
+   "Nothing at all",
+   "A number"
+  ],
+  "d": "Doğru cevap: A description of it"
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWho understands him?",
+  "c": "The baker",
+  "w": [
+   "The postman",
+   "A tourist",
+   "His dentist"
+  ],
+  "d": "Doğru cevap: The baker"
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWhat does yeast do to bread?",
+  "c": "Makes it rise",
+  "w": [
+   "Makes it salty",
+   "Turns it blue",
+   "Keeps it frozen"
+  ],
+  "d": "Doğru cevap: Makes it rise"
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWhat is clever about Ege?",
+  "c": "He explains in other words.",
+  "w": [
+   "He goes home at once.",
+   "He shouts loudly.",
+   "He buys everything."
+  ],
+  "d": "Doğru cevap: He explains in other words."
+ },
+ {
+  "q": "Grandma sends Ege for “a little yeast”. He forgets the word on the way, so he says “the thing that makes bread fat”. The baker understands.\n\nWhere does he go?",
+  "c": "To a baker",
+  "w": [
+   "To a bank",
+   "To a museum",
+   "To a garage"
+  ],
+  "d": "Doğru cevap: To a baker"
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nWhat does Nur write down?",
+  "c": "The water she drinks",
+  "w": [
+   "The books she reads",
+   "Her marks",
+   "The buses she sees"
+  ],
+  "d": "Doğru cevap: The water she drinks"
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nFor how long?",
+  "c": "A week",
+  "w": [
+   "A day",
+   "A year",
+   "An hour"
+  ],
+  "d": "Doğru cevap: A week"
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nWhat does she discover?",
+  "c": "She drinks very little.",
+  "w": [
+   "She drinks too much tea.",
+   "Her bottle leaks.",
+   "Water is expensive."
+  ],
+  "d": "Doğru cevap: She drinks very little."
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nWhat does she tie on the bottle?",
+  "c": "A ribbon",
+  "w": [
+   "A bell",
+   "A key",
+   "A sock"
+  ],
+  "d": "Doğru cevap: A ribbon"
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nWhy?",
+  "c": "To remind herself to drink",
+  "w": [
+   "To stop it from falling",
+   "To show it is hers at a race",
+   "To make it heavier"
+  ],
+  "d": "Doğru cevap: To remind herself to drink"
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nWhat is she trying to be?",
+  "c": "Healthier",
+  "w": [
+   "Richer",
+   "Faster at maths",
+   "Quieter"
+  ],
+  "d": "Doğru cevap: Healthier"
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nWhich drink is meant?",
+  "c": "Water",
+  "w": [
+   "Cola",
+   "Coffee",
+   "Juice"
+  ],
+  "d": "Doğru cevap: Water"
+ },
+ {
+  "q": "For a week Nur writes down how much water she drinks. She finds it is very little, so she ties a ribbon on her bottle to remind herself.\n\nWhat helped her notice?",
+  "c": "Keeping a record",
+  "w": [
+   "Asking a fish",
+   "Sleeping longer",
+   "Buying a new shoe"
+  ],
+  "d": "Doğru cevap: Keeping a record"
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWhat is wrong with the oven?",
+  "c": "It bakes unevenly.",
+  "w": [
+   "It has no door.",
+   "It is too new.",
+   "It sings."
+  ],
+  "d": "Doğru cevap: It bakes unevenly."
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWho solves it?",
+  "c": "Dad",
+  "w": [
+   "Grandpa",
+   "A repair robot",
+   "The baby"
+  ],
+  "d": "Doğru cevap: Dad"
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWhat does he do?",
+  "c": "Turns the tray",
+  "w": [
+   "Buys a shop",
+   "Adds water",
+   "Opens a window all day"
+  ],
+  "d": "Doğru cevap: Turns the tray"
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWhen does he turn it?",
+  "c": "Halfway through",
+  "w": [
+   "Before buying flour",
+   "The next day",
+   "After eating"
+  ],
+  "d": "Doğru cevap: Halfway through"
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWhat are they baking?",
+  "c": "Biscuits",
+  "w": [
+   "Bread rolls of fish",
+   "A stew",
+   "Ice cubes"
+  ],
+  "d": "Doğru cevap: Biscuits"
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWhat colour do they become?",
+  "c": "Golden",
+  "w": [
+   "Black",
+   "Green",
+   "White as snow"
+  ],
+  "d": "Doğru cevap: Golden"
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWhere do they become golden?",
+  "c": "On both sides of the tray",
+  "w": [
+   "Only on the left",
+   "Only on top of the oven",
+   "Nowhere"
+  ],
+  "d": "Doğru cevap: On both sides of the tray"
+ },
+ {
+  "q": "The family’s old oven bakes unevenly. Dad turns the tray halfway through, and the biscuits on both sides come out golden.\n\nWhat is the oven like?",
+  "c": "Old",
+  "w": [
+   "Brand new",
+   "Tiny as a cup",
+   "Made of wood"
+  ],
+  "d": "Doğru cevap: Old"
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nWhat does the girl sell?",
+  "c": "Lemonade",
+  "w": [
+   "Hot soup",
+   "Newspapers",
+   "Flowers"
+  ],
+  "d": "Doğru cevap: Lemonade"
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nWhere?",
+  "c": "By her gate",
+  "w": [
+   "In a shop",
+   "At school",
+   "On a bus"
+  ],
+  "d": "Doğru cevap: By her gate"
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nWhy does nobody come?",
+  "c": "It is raining.",
+  "w": [
+   "It is midnight.",
+   "The road is closed for a race.",
+   "She is hiding."
+  ],
+  "d": "Doğru cevap: It is raining."
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nWho gets a drink?",
+  "c": "The postman",
+  "w": [
+   "A police horse",
+   "Her teacher",
+   "Nobody at all"
+  ],
+  "d": "Doğru cevap: The postman"
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nHow is the postman?",
+  "c": "Wet",
+  "w": [
+   "Sunburnt",
+   "Asleep",
+   "Dressed as a clown"
+  ],
+  "d": "Doğru cevap: Wet"
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nWhat does he find funny?",
+  "c": "Lemonade on a rainy day",
+  "w": [
+   "The colour of her gate",
+   "His own bag",
+   "A barking dog"
+  ],
+  "d": "Doğru cevap: Lemonade on a rainy day"
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nDoes he like the drink?",
+  "c": "Yes",
+  "w": [
+   "No",
+   "He does not taste it.",
+   "He pours it away."
+  ],
+  "d": "Doğru cevap: Yes"
+ },
+ {
+  "q": "A girl sells lemonade by her gate. It rains and nobody comes, so she serves it to the wet postman, who says it is the best joke and the best drink of the day.\n\nWhich weather suits her shop better?",
+  "c": "Hot and sunny",
+  "w": [
+   "Stormy",
+   "Snowy",
+   "Foggy and cold"
+  ],
+  "d": "Doğru cevap: Hot and sunny"
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nHow many plants are there?",
+  "c": "One",
+  "w": [
+   "Four",
+   "Ten",
+   "None"
+  ],
+  "d": "Doğru cevap: One"
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nWhere is it?",
+  "c": "On the balcony",
+  "w": [
+   "In a forest",
+   "Under a bed",
+   "In a shop"
+  ],
+  "d": "Doğru cevap: On the balcony"
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nHow many tomatoes grow?",
+  "c": "A single one",
+  "w": [
+   "Four",
+   "Dozens",
+   "None"
+  ],
+  "d": "Doğru cevap: A single one"
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nHow many pieces do they cut?",
+  "c": "Four",
+  "w": [
+   "Two",
+   "Eight",
+   "One"
+  ],
+  "d": "Doğru cevap: Four"
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nHow do they eat it?",
+  "c": "As a special event",
+  "w": [
+   "Secretly at night",
+   "Without noticing",
+   "In soup for a hundred"
+  ],
+  "d": "Doğru cevap: As a special event"
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nHow many people probably share it?",
+  "c": "Four",
+  "w": [
+   "One",
+   "Twenty",
+   "None"
+  ],
+  "d": "Doğru cevap: Four"
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nWhy is it so special?",
+  "c": "They grew it themselves.",
+  "w": [
+   "It is made of gold.",
+   "A shop gave it free.",
+   "It is blue."
+  ],
+  "d": "Doğru cevap: They grew it themselves."
+ },
+ {
+  "q": "Kaan’s family grows one tomato plant on the balcony. It gives a single tomato, so they cut it into four and eat it with great ceremony.\n\nHow do they feel?",
+  "c": "Proud",
+  "w": [
+   "Angry",
+   "Ashamed",
+   "Scared"
+  ],
+  "d": "Doğru cevap: Proud"
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nWhere does Aylin help?",
+  "c": "At a bakery",
+  "w": [
+   "At a vet’s",
+   "At a cinema",
+   "At a garage"
+  ],
+  "d": "Doğru cevap: At a bakery"
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nWhose is it?",
+  "c": "Her aunt’s",
+  "w": [
+   "Her teacher’s",
+   "Her own",
+   "A stranger’s"
+  ],
+  "d": "Doğru cevap: Her aunt’s"
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nOn which day?",
+  "c": "Saturday",
+  "w": [
+   "Monday",
+   "Every day of the year",
+   "Friday night"
+  ],
+  "d": "Doğru cevap: Saturday"
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nWhat is her problem?",
+  "c": "She is too short.",
+  "w": [
+   "She cannot count.",
+   "She dislikes bread.",
+   "She is late."
+  ],
+  "d": "Doğru cevap: She is too short."
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nWhat can’t she reach?",
+  "c": "The till",
+  "w": [
+   "The floor",
+   "The door handle of her home",
+   "Her shoes"
+  ],
+  "d": "Doğru cevap: The till"
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nWhat does she stand on?",
+  "c": "A flour box",
+  "w": [
+   "A dog",
+   "A tall ladder outside",
+   "A chair made of glass"
+  ],
+  "d": "Doğru cevap: A flour box"
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nWhat does she count?",
+  "c": "Change",
+  "w": [
+   "Stars",
+   "Loaves in a picture",
+   "Days"
+  ],
+  "d": "Doğru cevap: Change"
+ },
+ {
+  "q": "Aylin helps at her aunt’s bakery on Saturday. She is too short to reach the till, so she stands on a flour box and counts the change carefully.\n\nHow does she count?",
+  "c": "Carefully",
+  "w": [
+   "Carelessly",
+   "With her eyes shut",
+   "Very loudly and wrong"
+  ],
+  "d": "Doğru cevap: Carefully"
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nHow does Mert chew?",
+  "c": "Loudly",
+  "w": [
+   "Silently",
+   "Very rarely",
+   "Only at night"
+  ],
+  "d": "Doğru cevap: Loudly"
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nWho copies him?",
+  "c": "The parrot",
+  "w": [
+   "His sister",
+   "A neighbour",
+   "The radio"
+  ],
+  "d": "Doğru cevap: The parrot"
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nWhen does the sound come?",
+  "c": "At every meal",
+  "w": [
+   "Once a year",
+   "During sleep",
+   "At school"
+  ],
+  "d": "Doğru cevap: At every meal"
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nWhere does it come from?",
+  "c": "The cage",
+  "w": [
+   "The oven",
+   "The fridge",
+   "The garden gate"
+  ],
+  "d": "Doğru cevap: The cage"
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nWhat sound is it?",
+  "c": "Crunch, crunch",
+  "w": [
+   "Ding, dong",
+   "Splash, splash",
+   "Tick, tock"
+  ],
+  "d": "Doğru cevap: Crunch, crunch"
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nHow does the family react?",
+  "c": "They try not to laugh.",
+  "w": [
+   "They cry.",
+   "They move house.",
+   "They sell the table."
+  ],
+  "d": "Doğru cevap: They try not to laugh."
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nWhat could Mert do?",
+  "c": "Chew more quietly",
+  "w": [
+   "Eat in the cage",
+   "Teach the parrot to cook",
+   "Stop eating for ever"
+  ],
+  "d": "Doğru cevap: Chew more quietly"
+ },
+ {
+  "q": "Mert chews so loudly that the parrot copies him. Now at every meal the family hears “crunch, crunch” from the cage and tries not to laugh.\n\nWhy is it funny?",
+  "c": "A bird imitates him.",
+  "w": [
+   "The bird cooks dinner.",
+   "Mert barks.",
+   "The cage sings opera."
+  ],
+  "d": "Doğru cevap: A bird imitates him."
+ }
+]
