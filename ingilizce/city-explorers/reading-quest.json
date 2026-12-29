@@ -1,0 +1,2522 @@
+[
+ {
+  "q": "Ada’s family has just moved. She draws a map so she will not get lost: a bakery with a red door, a bench, then her building. On the third day the baker paints the door blue.\n\nWhy does Ada draw a map?",
+  "c": "So she will not get lost",
+  "w": [
+   "To win an art prize",
+   "To sell it to tourists",
+   "To teach the baker"
+  ],
+  "d": "Doğru cevap: So she will not get lost"
+ },
+ {
+  "q": "Ada’s family has just moved. She draws a map so she will not get lost: a bakery with a red door, a bench, then her building. On the third day the baker paints the door blue.\n\nWhat colour is the bakery door at first?",
+  "c": "Red",
+  "w": [
+   "Blue",
+   "Green",
+   "White"
+  ],
+  "d": "Doğru cevap: Red"
+ },
+ {
+  "q": "Ada’s family has just moved. She draws a map so she will not get lost: a bakery with a red door, a bench, then her building. On the third day the baker paints the door blue.\n\nWhat happens on the third day?",
+  "c": "The door is painted.",
+  "w": [
+   "The bench breaks.",
+   "The family moves again.",
+   "The bakery closes."
+  ],
+  "d": "Doğru cevap: The door is painted."
+ },
+ {
+  "q": "Ada’s family has just moved. She draws a map so she will not get lost: a bakery with a red door, a bench, then her building. On the third day the baker paints the door blue.\n\nWhat comes after the bakery on her map?",
+  "c": "A bench",
+  "w": [
+   "A bridge",
+   "A school",
+   "A bank"
+  ],
+  "d": "Doğru cevap: A bench"
+ },
+ {
+  "q": "Ada’s family has just moved. She draws a map so she will not get lost: a bakery with a red door, a bench, then her building. On the third day the baker paints the door blue.\n\nWhat might Ada need to do now?",
+  "c": "Change her map",
+  "w": [
+   "Buy a red door",
+   "Stop eating bread",
+   "Move house"
+  ],
+  "d": "Doğru cevap: Change her map"
+ },
+ {
+  "q": "Ada’s family has just moved. She draws a map so she will not get lost: a bakery with a red door, a bench, then her building. On the third day the baker paints the door blue.\n\nWhat is new for Ada?",
+  "c": "Her neighbourhood",
+  "w": [
+   "Her name",
+   "Her brother",
+   "Her school bag"
+  ],
+  "d": "Doğru cevap: Her neighbourhood"
+ },
+ {
+  "q": "The lift in Kemal’s building is broken. Old Mrs Nur lives on the fourth floor. Kemal carries her shopping up, and she tells him how the street looked sixty years ago.\n\nWhat is broken?",
+  "c": "The lift",
+  "w": [
+   "The stairs",
+   "A window",
+   "The doorbell"
+  ],
+  "d": "Doğru cevap: The lift"
+ },
+ {
+  "q": "The lift in Kemal’s building is broken. Old Mrs Nur lives on the fourth floor. Kemal carries her shopping up, and she tells him how the street looked sixty years ago.\n\nWhere does Mrs Nur live?",
+  "c": "On the fourth floor",
+  "w": [
+   "In the basement",
+   "Next door to the school",
+   "In a caravan"
+  ],
+  "d": "Doğru cevap: On the fourth floor"
+ },
+ {
+  "q": "The lift in Kemal’s building is broken. Old Mrs Nur lives on the fourth floor. Kemal carries her shopping up, and she tells him how the street looked sixty years ago.\n\nHow does Kemal help?",
+  "c": "He carries her shopping.",
+  "w": [
+   "He repairs the lift.",
+   "He cooks for her.",
+   "He paints her room."
+  ],
+  "d": "Doğru cevap: He carries her shopping."
+ },
+ {
+  "q": "The lift in Kemal’s building is broken. Old Mrs Nur lives on the fourth floor. Kemal carries her shopping up, and she tells him how the street looked sixty years ago.\n\nWhat does she tell him about?",
+  "c": "The street long ago",
+  "w": [
+   "Her favourite film",
+   "How to fix lifts",
+   "The price of bread today"
+  ],
+  "d": "Doğru cevap: The street long ago"
+ },
+ {
+  "q": "The lift in Kemal’s building is broken. Old Mrs Nur lives on the fourth floor. Kemal carries her shopping up, and she tells him how the street looked sixty years ago.\n\nHow long ago is it?",
+  "c": "Sixty years",
+  "w": [
+   "Six days",
+   "Four months",
+   "One week"
+  ],
+  "d": "Doğru cevap: Sixty years"
+ },
+ {
+  "q": "The lift in Kemal’s building is broken. Old Mrs Nur lives on the fourth floor. Kemal carries her shopping up, and she tells him how the street looked sixty years ago.\n\nWhat do they both gain?",
+  "c": "Help and stories",
+  "w": [
+   "Money and toys",
+   "A new lift",
+   "Nothing at all"
+  ],
+  "d": "Doğru cevap: Help and stories"
+ },
+ {
+  "q": "The village has one bus a day. It leaves at seven and comes back at five. Once Efe slept too long, so his grandfather took him to town on an old tractor.\n\nHow often does the bus go?",
+  "c": "Once a day",
+  "w": [
+   "Every hour",
+   "Twice a week",
+   "Never"
+  ],
+  "d": "Doğru cevap: Once a day"
+ },
+ {
+  "q": "The village has one bus a day. It leaves at seven and comes back at five. Once Efe slept too long, so his grandfather took him to town on an old tractor.\n\nWhen does it leave?",
+  "c": "At seven",
+  "w": [
+   "At five",
+   "At noon",
+   "At midnight"
+  ],
+  "d": "Doğru cevap: At seven"
+ },
+ {
+  "q": "The village has one bus a day. It leaves at seven and comes back at five. Once Efe slept too long, so his grandfather took him to town on an old tractor.\n\nWhat did Efe do once?",
+  "c": "He slept too long.",
+  "w": [
+   "He lost his ticket.",
+   "He drove the bus.",
+   "He painted a tractor."
+  ],
+  "d": "Doğru cevap: He slept too long."
+ },
+ {
+  "q": "The village has one bus a day. It leaves at seven and comes back at five. Once Efe slept too long, so his grandfather took him to town on an old tractor.\n\nHow did he get to town?",
+  "c": "On a tractor",
+  "w": [
+   "By ferry",
+   "On a horse",
+   "By underground"
+  ],
+  "d": "Doğru cevap: On a tractor"
+ },
+ {
+  "q": "The village has one bus a day. It leaves at seven and comes back at five. Once Efe slept too long, so his grandfather took him to town on an old tractor.\n\nWho took him?",
+  "c": "His grandfather",
+  "w": [
+   "His teacher",
+   "The bus driver",
+   "A neighbour’s dog"
+  ],
+  "d": "Doğru cevap: His grandfather"
+ },
+ {
+  "q": "The village has one bus a day. It leaves at seven and comes back at five. Once Efe slept too long, so his grandfather took him to town on an old tractor.\n\nWhat can we guess about the village?",
+  "c": "It has little public transport.",
+  "w": [
+   "It is a huge city.",
+   "It has an airport.",
+   "Nobody lives there."
+  ],
+  "d": "Doğru cevap: It has little public transport."
+ },
+ {
+  "q": "A stray cat lives near the bakery. The baker gives it a box, the florist gives it water, and the children have voted to call it Crumbs.\n\nWhere does the cat live?",
+  "c": "Near the bakery",
+  "w": [
+   "Inside the bank",
+   "On the bridge",
+   "At the airport"
+  ],
+  "d": "Doğru cevap: Near the bakery"
+ },
+ {
+  "q": "A stray cat lives near the bakery. The baker gives it a box, the florist gives it water, and the children have voted to call it Crumbs.\n\nWho gives it a box?",
+  "c": "The baker",
+  "w": [
+   "The florist",
+   "A child",
+   "The postman"
+  ],
+  "d": "Doğru cevap: The baker"
+ },
+ {
+  "q": "A stray cat lives near the bakery. The baker gives it a box, the florist gives it water, and the children have voted to call it Crumbs.\n\nWho gives it water?",
+  "c": "The florist",
+  "w": [
+   "The baker",
+   "The driver",
+   "The mayor"
+  ],
+  "d": "Doğru cevap: The florist"
+ },
+ {
+  "q": "A stray cat lives near the bakery. The baker gives it a box, the florist gives it water, and the children have voted to call it Crumbs.\n\nHow did it get its name?",
+  "c": "The children voted.",
+  "w": [
+   "The cat chose it.",
+   "It was on a poster.",
+   "The baker’s aunt sent it."
+  ],
+  "d": "Doğru cevap: The children voted."
+ },
+ {
+  "q": "A stray cat lives near the bakery. The baker gives it a box, the florist gives it water, and the children have voted to call it Crumbs.\n\nWhat is its name?",
+  "c": "Crumbs",
+  "w": [
+   "Bubbles",
+   "Pepper",
+   "Shadow"
+  ],
+  "d": "Doğru cevap: Crumbs"
+ },
+ {
+  "q": "A stray cat lives near the bakery. The baker gives it a box, the florist gives it water, and the children have voted to call it Crumbs.\n\nHow does the street treat the cat?",
+  "c": "Kindly, together",
+  "w": [
+   "Angrily",
+   "They ignore it completely.",
+   "They chase it away."
+  ],
+  "d": "Doğru cevap: Kindly, together"
+ },
+ {
+  "q": "On Saturdays, Sara’s street is closed to cars from ten until two. Children ride scooters in the middle of the road, and neighbours bring chairs outside.\n\nOn which day is the street closed?",
+  "c": "Saturday",
+  "w": [
+   "Monday",
+   "Sunday",
+   "Friday"
+  ],
+  "d": "Doğru cevap: Saturday"
+ },
+ {
+  "q": "On Saturdays, Sara’s street is closed to cars from ten until two. Children ride scooters in the middle of the road, and neighbours bring chairs outside.\n\nTo what is it closed?",
+  "c": "Cars",
+  "w": [
+   "Children",
+   "Chairs",
+   "Neighbours"
+  ],
+  "d": "Doğru cevap: Cars"
+ },
+ {
+  "q": "On Saturdays, Sara’s street is closed to cars from ten until two. Children ride scooters in the middle of the road, and neighbours bring chairs outside.\n\nUntil when?",
+  "c": "Two o’clock",
+  "w": [
+   "Ten o’clock",
+   "Midnight",
+   "Five in the morning"
+  ],
+  "d": "Doğru cevap: Two o’clock"
+ },
+ {
+  "q": "On Saturdays, Sara’s street is closed to cars from ten until two. Children ride scooters in the middle of the road, and neighbours bring chairs outside.\n\nWhat do children ride?",
+  "c": "Scooters",
+  "w": [
+   "Camels",
+   "Trains",
+   "Boats"
+  ],
+  "d": "Doğru cevap: Scooters"
+ },
+ {
+  "q": "On Saturdays, Sara’s street is closed to cars from ten until two. Children ride scooters in the middle of the road, and neighbours bring chairs outside.\n\nWhat do neighbours bring?",
+  "c": "Chairs",
+  "w": [
+   "Televisions",
+   "Beds",
+   "Ovens"
+  ],
+  "d": "Doğru cevap: Chairs"
+ },
+ {
+  "q": "On Saturdays, Sara’s street is closed to cars from ten until two. Children ride scooters in the middle of the road, and neighbours bring chairs outside.\n\nWhy is the closed road useful?",
+  "c": "People can play and meet safely.",
+  "w": [
+   "Cars can go faster.",
+   "Shops can sell petrol.",
+   "Buses can park there."
+  ],
+  "d": "Doğru cevap: People can play and meet safely."
+ },
+ {
+  "q": "A blue letter comes to number 18, but it belongs to number 81. Ege walks to the other end of the street to deliver it, and finds an old man waiting by the gate for exactly that letter.\n\nWhat colour is the letter?",
+  "c": "Blue",
+  "w": [
+   "Red",
+   "Yellow",
+   "White"
+  ],
+  "d": "Doğru cevap: Blue"
+ },
+ {
+  "q": "A blue letter comes to number 18, but it belongs to number 81. Ege walks to the other end of the street to deliver it, and finds an old man waiting by the gate for exactly that letter.\n\nWhere does it arrive by mistake?",
+  "c": "At number 18",
+  "w": [
+   "At number 81",
+   "At the post office",
+   "At the school"
+  ],
+  "d": "Doğru cevap: At number 18"
+ },
+ {
+  "q": "A blue letter comes to number 18, but it belongs to number 81. Ege walks to the other end of the street to deliver it, and finds an old man waiting by the gate for exactly that letter.\n\nWho delivers it correctly?",
+  "c": "Ege",
+  "w": [
+   "The old man",
+   "A police officer",
+   "The mayor"
+  ],
+  "d": "Doğru cevap: Ege"
+ },
+ {
+  "q": "A blue letter comes to number 18, but it belongs to number 81. Ege walks to the other end of the street to deliver it, and finds an old man waiting by the gate for exactly that letter.\n\nWhere does the right house stand?",
+  "c": "At the other end of the street",
+  "w": [
+   "In another country",
+   "Across the sea",
+   "Inside the same flat"
+  ],
+  "d": "Doğru cevap: At the other end of the street"
+ },
+ {
+  "q": "A blue letter comes to number 18, but it belongs to number 81. Ege walks to the other end of the street to deliver it, and finds an old man waiting by the gate for exactly that letter.\n\nWhat was the old man doing?",
+  "c": "Waiting by the gate",
+  "w": [
+   "Painting his roof",
+   "Sleeping in bed",
+   "Feeding pigeons at the zoo"
+  ],
+  "d": "Doğru cevap: Waiting by the gate"
+ },
+ {
+  "q": "A blue letter comes to number 18, but it belongs to number 81. Ege walks to the other end of the street to deliver it, and finds an old man waiting by the gate for exactly that letter.\n\nWhy was the mistake easy?",
+  "c": "The numbers use the same digits.",
+  "w": [
+   "Both houses are blue.",
+   "The street has no gates.",
+   "The letter has no number."
+  ],
+  "d": "Doğru cevap: The numbers use the same digits."
+ },
+ {
+  "q": "The council wants to cut down an old tree to widen the road. The children draw pictures of the birds in it. In the end the road goes round the tree.\n\nWhat does the council want to do first?",
+  "c": "Cut down a tree",
+  "w": [
+   "Build a school",
+   "Close the park",
+   "Paint the road"
+  ],
+  "d": "Doğru cevap: Cut down a tree"
+ },
+ {
+  "q": "The council wants to cut down an old tree to widen the road. The children draw pictures of the birds in it. In the end the road goes round the tree.\n\nWhy?",
+  "c": "To widen the road",
+  "w": [
+   "To get fruit",
+   "To build a boat",
+   "To light a fire"
+  ],
+  "d": "Doğru cevap: To widen the road"
+ },
+ {
+  "q": "The council wants to cut down an old tree to widen the road. The children draw pictures of the birds in it. In the end the road goes round the tree.\n\nWhat do the children draw?",
+  "c": "The birds in the tree",
+  "w": [
+   "The mayor",
+   "Fast cars",
+   "A new bridge"
+  ],
+  "d": "Doğru cevap: The birds in the tree"
+ },
+ {
+  "q": "The council wants to cut down an old tree to widen the road. The children draw pictures of the birds in it. In the end the road goes round the tree.\n\nWhat happens in the end?",
+  "c": "The road goes round the tree.",
+  "w": [
+   "The tree is moved to a museum.",
+   "The road is never built anywhere.",
+   "The birds leave the city."
+  ],
+  "d": "Doğru cevap: The road goes round the tree."
+ },
+ {
+  "q": "The council wants to cut down an old tree to widen the road. The children draw pictures of the birds in it. In the end the road goes round the tree.\n\nWhat made a difference?",
+  "c": "The children’s pictures",
+  "w": [
+   "A heavy storm",
+   "A tall fence",
+   "A football match"
+  ],
+  "d": "Doğru cevap: The children’s pictures"
+ },
+ {
+  "q": "The council wants to cut down an old tree to widen the road. The children draw pictures of the birds in it. In the end the road goes round the tree.\n\nHow can the children feel?",
+  "c": "Proud",
+  "w": [
+   "Ashamed",
+   "Lonely",
+   "Bored"
+  ],
+  "d": "Doğru cevap: Proud"
+ },
+ {
+  "q": "Deniz can see a lighthouse from her attic window. Every night she counts three flashes before she sleeps. When there is fog, she listens for its horn instead.\n\nWhat can Deniz see?",
+  "c": "A lighthouse",
+  "w": [
+   "A stadium",
+   "A factory",
+   "A castle"
+  ],
+  "d": "Doğru cevap: A lighthouse"
+ },
+ {
+  "q": "Deniz can see a lighthouse from her attic window. Every night she counts three flashes before she sleeps. When there is fog, she listens for its horn instead.\n\nFrom where?",
+  "c": "Her attic window",
+  "w": [
+   "The basement",
+   "The bus stop",
+   "A boat"
+  ],
+  "d": "Doğru cevap: Her attic window"
+ },
+ {
+  "q": "Deniz can see a lighthouse from her attic window. Every night she counts three flashes before she sleeps. When there is fog, she listens for its horn instead.\n\nHow many flashes does she count?",
+  "c": "Three",
+  "w": [
+   "One",
+   "Ten",
+   "Seven"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "Deniz can see a lighthouse from her attic window. Every night she counts three flashes before she sleeps. When there is fog, she listens for its horn instead.\n\nWhen does she count them?",
+  "c": "Before she sleeps",
+  "w": [
+   "At breakfast",
+   "During lessons",
+   "At noon"
+  ],
+  "d": "Doğru cevap: Before she sleeps"
+ },
+ {
+  "q": "Deniz can see a lighthouse from her attic window. Every night she counts three flashes before she sleeps. When there is fog, she listens for its horn instead.\n\nWhat does she do in fog?",
+  "c": "Listens for the horn",
+  "w": [
+   "Opens the door",
+   "Switches on the oven",
+   "Calls the baker"
+  ],
+  "d": "Doğru cevap: Listens for the horn"
+ },
+ {
+  "q": "Deniz can see a lighthouse from her attic window. Every night she counts three flashes before she sleeps. When there is fog, she listens for its horn instead.\n\nWhere does Deniz probably live?",
+  "c": "Near the sea",
+  "w": [
+   "In a desert",
+   "On a high plain far inland",
+   "Under a bridge in a forest"
+  ],
+  "d": "Doğru cevap: Near the sea"
+ },
+ {
+  "q": "Mr Hasan’s shoe shop is tiny. When a new shopping centre opens, people stop coming for a while. Then they return, because he can mend their favourite old shoes.\n\nWhat kind of shop does Mr Hasan have?",
+  "c": "A shoe shop",
+  "w": [
+   "A bookshop",
+   "A flower shop",
+   "A bakery"
+  ],
+  "d": "Doğru cevap: A shoe shop"
+ },
+ {
+  "q": "Mr Hasan’s shoe shop is tiny. When a new shopping centre opens, people stop coming for a while. Then they return, because he can mend their favourite old shoes.\n\nHow big is it?",
+  "c": "Tiny",
+  "w": [
+   "Enormous",
+   "Two floors high and wide",
+   "As big as a centre"
+  ],
+  "d": "Doğru cevap: Tiny"
+ },
+ {
+  "q": "Mr Hasan’s shoe shop is tiny. When a new shopping centre opens, people stop coming for a while. Then they return, because he can mend their favourite old shoes.\n\nWhat opens nearby?",
+  "c": "A shopping centre",
+  "w": [
+   "A hospital",
+   "A zoo",
+   "A harbour"
+  ],
+  "d": "Doğru cevap: A shopping centre"
+ },
+ {
+  "q": "Mr Hasan’s shoe shop is tiny. When a new shopping centre opens, people stop coming for a while. Then they return, because he can mend their favourite old shoes.\n\nWhat happens for a while?",
+  "c": "People stop coming.",
+  "w": [
+   "The shop burns.",
+   "He moves away.",
+   "Prices double each hour."
+  ],
+  "d": "Doğru cevap: People stop coming."
+ },
+ {
+  "q": "Mr Hasan’s shoe shop is tiny. When a new shopping centre opens, people stop coming for a while. Then they return, because he can mend their favourite old shoes.\n\nWhy do they return?",
+  "c": "He can mend old shoes.",
+  "w": [
+   "He gives free cars.",
+   "The centre sells nothing at all.",
+   "He has a parrot that sings."
+  ],
+  "d": "Doğru cevap: He can mend old shoes."
+ },
+ {
+  "q": "Mr Hasan’s shoe shop is tiny. When a new shopping centre opens, people stop coming for a while. Then they return, because he can mend their favourite old shoes.\n\nWhat is his special skill?",
+  "c": "Repairing",
+  "w": [
+   "Baking",
+   "Driving",
+   "Singing"
+  ],
+  "d": "Doğru cevap: Repairing"
+ },
+ {
+  "q": "Lina’s bedroom is so small that her bed folds into the wall. In the daytime the room becomes her painting studio.\n\nWhat is Lina’s bedroom like?",
+  "c": "Very small",
+  "w": [
+   "Very big",
+   "Under water",
+   "Without any walls"
+  ],
+  "d": "Doğru cevap: Very small"
+ },
+ {
+  "q": "Lina’s bedroom is so small that her bed folds into the wall. In the daytime the room becomes her painting studio.\n\nWhere does the bed go?",
+  "c": "Into the wall",
+  "w": [
+   "Onto the balcony",
+   "Into the garden",
+   "Under the stairs outside"
+  ],
+  "d": "Doğru cevap: Into the wall"
+ },
+ {
+  "q": "Lina’s bedroom is so small that her bed folds into the wall. In the daytime the room becomes her painting studio.\n\nWhen is it folded away?",
+  "c": "In the daytime",
+  "w": [
+   "At midnight",
+   "Only on holidays",
+   "While she sleeps"
+  ],
+  "d": "Doğru cevap: In the daytime"
+ },
+ {
+  "q": "Lina’s bedroom is so small that her bed folds into the wall. In the daytime the room becomes her painting studio.\n\nWhat does the room become?",
+  "c": "A painting studio",
+  "w": [
+   "A kitchen",
+   "A shop",
+   "A garage"
+  ],
+  "d": "Doğru cevap: A painting studio"
+ },
+ {
+  "q": "Lina’s bedroom is so small that her bed folds into the wall. In the daytime the room becomes her painting studio.\n\nWhat is Lina’s hobby?",
+  "c": "Painting",
+  "w": [
+   "Fishing",
+   "Cycling",
+   "Cooking"
+  ],
+  "d": "Doğru cevap: Painting"
+ },
+ {
+  "q": "Lina’s bedroom is so small that her bed folds into the wall. In the daytime the room becomes her painting studio.\n\nWhat is clever about the room?",
+  "c": "It has two uses.",
+  "w": [
+   "It moves to another house.",
+   "It cleans itself.",
+   "It grows at night."
+  ],
+  "d": "Doğru cevap: It has two uses."
+ },
+ {
+  "q": "A visitor asks Kaan the way to the museum. Kaan is not sure, so he does not guess. He walks with her to the map at the corner and they read it together.\n\nWho asks for help?",
+  "c": "A visitor",
+  "w": [
+   "Kaan’s father",
+   "A driver",
+   "His teacher"
+  ],
+  "d": "Doğru cevap: A visitor"
+ },
+ {
+  "q": "A visitor asks Kaan the way to the museum. Kaan is not sure, so he does not guess. He walks with her to the map at the corner and they read it together.\n\nWhere does she want to go?",
+  "c": "To the museum",
+  "w": [
+   "To the airport",
+   "To a bakery",
+   "To the hospital"
+  ],
+  "d": "Doğru cevap: To the museum"
+ },
+ {
+  "q": "A visitor asks Kaan the way to the museum. Kaan is not sure, so he does not guess. He walks with her to the map at the corner and they read it together.\n\nIs Kaan sure of the way?",
+  "c": "No",
+  "w": [
+   "Yes, completely",
+   "He lives inside it.",
+   "The story says he built it."
+  ],
+  "d": "Doğru cevap: No"
+ },
+ {
+  "q": "A visitor asks Kaan the way to the museum. Kaan is not sure, so he does not guess. He walks with her to the map at the corner and they read it together.\n\nWhat does he not do?",
+  "c": "Guess",
+  "w": [
+   "Walk",
+   "Read",
+   "Speak"
+  ],
+  "d": "Doğru cevap: Guess"
+ },
+ {
+  "q": "A visitor asks Kaan the way to the museum. Kaan is not sure, so he does not guess. He walks with her to the map at the corner and they read it together.\n\nWhere is the map?",
+  "c": "At the corner",
+  "w": [
+   "In his pocket",
+   "In the museum shop",
+   "On the bus roof"
+  ],
+  "d": "Doğru cevap: At the corner"
+ },
+ {
+  "q": "A visitor asks Kaan the way to the museum. Kaan is not sure, so he does not guess. He walks with her to the map at the corner and they read it together.\n\nWhat is good about his action?",
+  "c": "He avoids giving wrong directions.",
+  "w": [
+   "He gets paid for it.",
+   "He keeps the map.",
+   "He makes her wait all night."
+  ],
+  "d": "Doğru cevap: He avoids giving wrong directions."
+ },
+ {
+  "q": "The rooftops in grandma’s town are flat. In summer families dry peppers and tomatoes there, and the streets below smell of sunshine.\n\nWhat are the rooftops like?",
+  "c": "Flat",
+  "w": [
+   "Very pointed",
+   "Made of glass",
+   "Covered in snow all year"
+  ],
+  "d": "Doğru cevap: Flat"
+ },
+ {
+  "q": "The rooftops in grandma’s town are flat. In summer families dry peppers and tomatoes there, and the streets below smell of sunshine.\n\nWhen do families use them for drying?",
+  "c": "In summer",
+  "w": [
+   "In winter",
+   "At midnight in spring",
+   "Never"
+  ],
+  "d": "Doğru cevap: In summer"
+ },
+ {
+  "q": "The rooftops in grandma’s town are flat. In summer families dry peppers and tomatoes there, and the streets below smell of sunshine.\n\nWhat do they dry?",
+  "c": "Peppers and tomatoes",
+  "w": [
+   "Carpets of wool only",
+   "Fish and crabs",
+   "Old newspapers"
+  ],
+  "d": "Doğru cevap: Peppers and tomatoes"
+ },
+ {
+  "q": "The rooftops in grandma’s town are flat. In summer families dry peppers and tomatoes there, and the streets below smell of sunshine.\n\nWhose town is it?",
+  "c": "Grandma’s",
+  "w": [
+   "The teacher’s",
+   "A film star’s",
+   "The visitor’s boss’s"
+  ],
+  "d": "Doğru cevap: Grandma’s"
+ },
+ {
+  "q": "The rooftops in grandma’s town are flat. In summer families dry peppers and tomatoes there, and the streets below smell of sunshine.\n\nWhat do the streets smell of?",
+  "c": "Sunshine",
+  "w": [
+   "Petrol",
+   "Paint",
+   "Soap"
+  ],
+  "d": "Doğru cevap: Sunshine"
+ },
+ {
+  "q": "The rooftops in grandma’s town are flat. In summer families dry peppers and tomatoes there, and the streets below smell of sunshine.\n\nWhy are flat roofs useful there?",
+  "c": "There is space to dry food.",
+  "w": [
+   "Cars can park on them.",
+   "Ships can land there.",
+   "They keep fish alive."
+  ],
+  "d": "Doğru cevap: There is space to dry food."
+ },
+ {
+  "q": "Ali and his mother take the first tram at six. The driver knows them and waits ten seconds when they are running.\n\nWhich tram do they take?",
+  "c": "The first one",
+  "w": [
+   "The last one",
+   "The night one",
+   "A blue tourist one only"
+  ],
+  "d": "Doğru cevap: The first one"
+ },
+ {
+  "q": "Ali and his mother take the first tram at six. The driver knows them and waits ten seconds when they are running.\n\nAt what time?",
+  "c": "At six",
+  "w": [
+   "At nine",
+   "At noon",
+   "At midnight"
+  ],
+  "d": "Doğru cevap: At six"
+ },
+ {
+  "q": "Ali and his mother take the first tram at six. The driver knows them and waits ten seconds when they are running.\n\nWho knows them?",
+  "c": "The driver",
+  "w": [
+   "The mayor",
+   "A baker",
+   "A pilot"
+  ],
+  "d": "Doğru cevap: The driver"
+ },
+ {
+  "q": "Ali and his mother take the first tram at six. The driver knows them and waits ten seconds when they are running.\n\nHow long does he wait?",
+  "c": "Ten seconds",
+  "w": [
+   "Ten minutes",
+   "An hour",
+   "He never waits."
+  ],
+  "d": "Doğru cevap: Ten seconds"
+ },
+ {
+  "q": "Ali and his mother take the first tram at six. The driver knows them and waits ten seconds when they are running.\n\nWhen does he wait?",
+  "c": "When they are running",
+  "w": [
+   "When they are asleep",
+   "When it is Sunday only",
+   "When the tram is broken"
+  ],
+  "d": "Doğru cevap: When they are running"
+ },
+ {
+  "q": "Ali and his mother take the first tram at six. The driver knows them and waits ten seconds when they are running.\n\nWhat is the driver like?",
+  "c": "Kind",
+  "w": [
+   "Rude",
+   "Careless",
+   "Forgetful of everyone"
+  ],
+  "d": "Doğru cevap: Kind"
+ },
+ {
+  "q": "The library bus visits Hill Street every other Wednesday. Bora returns two books and takes three. The driver says the bus will soon be too heavy.\n\nWhat visits the street?",
+  "c": "A library bus",
+  "w": [
+   "An ice-cream van",
+   "A fire truck",
+   "A circus train"
+  ],
+  "d": "Doğru cevap: A library bus"
+ },
+ {
+  "q": "The library bus visits Hill Street every other Wednesday. Bora returns two books and takes three. The driver says the bus will soon be too heavy.\n\nHow often?",
+  "c": "Every other Wednesday",
+  "w": [
+   "Every day",
+   "Once a year",
+   "Each Sunday"
+  ],
+  "d": "Doğru cevap: Every other Wednesday"
+ },
+ {
+  "q": "The library bus visits Hill Street every other Wednesday. Bora returns two books and takes three. The driver says the bus will soon be too heavy.\n\nHow many books does Bora return?",
+  "c": "Two",
+  "w": [
+   "Three",
+   "Five",
+   "None"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "The library bus visits Hill Street every other Wednesday. Bora returns two books and takes three. The driver says the bus will soon be too heavy.\n\nHow many does he take?",
+  "c": "Three",
+  "w": [
+   "Two",
+   "Ten",
+   "One"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "The library bus visits Hill Street every other Wednesday. Bora returns two books and takes three. The driver says the bus will soon be too heavy.\n\nWho makes a joke?",
+  "c": "The driver",
+  "w": [
+   "Bora’s teacher",
+   "A neighbour",
+   "The mayor"
+  ],
+  "d": "Doğru cevap: The driver"
+ },
+ {
+  "q": "The library bus visits Hill Street every other Wednesday. Bora returns two books and takes three. The driver says the bus will soon be too heavy.\n\nWhat is the joke about?",
+  "c": "The weight of the books",
+  "w": [
+   "The colour of the street",
+   "A flat tyre yesterday",
+   "The price of petrol"
+  ],
+  "d": "Doğru cevap: The weight of the books"
+ },
+ {
+  "q": "Nil’s grandparents have no doorbell. Friends knock three times and call out, so Grandma knows it is not a salesman.\n\nWhat is missing?",
+  "c": "A doorbell",
+  "w": [
+   "A door",
+   "A window",
+   "A roof"
+  ],
+  "d": "Doğru cevap: A doorbell"
+ },
+ {
+  "q": "Nil’s grandparents have no doorbell. Friends knock three times and call out, so Grandma knows it is not a salesman.\n\nHow do friends knock?",
+  "c": "Three times",
+  "w": [
+   "Once",
+   "Ten times",
+   "With a hammer"
+  ],
+  "d": "Doğru cevap: Three times"
+ },
+ {
+  "q": "Nil’s grandparents have no doorbell. Friends knock three times and call out, so Grandma knows it is not a salesman.\n\nWhat else do they do?",
+  "c": "Call out",
+  "w": [
+   "Sing a long song",
+   "Wave a flag",
+   "Ring a bell"
+  ],
+  "d": "Doğru cevap: Call out"
+ },
+ {
+  "q": "Nil’s grandparents have no doorbell. Friends knock three times and call out, so Grandma knows it is not a salesman.\n\nWho recognises the signal?",
+  "c": "Grandma",
+  "w": [
+   "A salesman",
+   "The postman’s dog",
+   "Nil’s teacher"
+  ],
+  "d": "Doğru cevap: Grandma"
+ },
+ {
+  "q": "Nil’s grandparents have no doorbell. Friends knock three times and call out, so Grandma knows it is not a salesman.\n\nWhat is the purpose?",
+  "c": "To show they are friends",
+  "w": [
+   "To break the door",
+   "To wake the street",
+   "To sell things"
+  ],
+  "d": "Doğru cevap: To show they are friends"
+ },
+ {
+  "q": "Nil’s grandparents have no doorbell. Friends knock three times and call out, so Grandma knows it is not a salesman.\n\nWhose house is it?",
+  "c": "Nil’s grandparents’",
+  "w": [
+   "Nil’s uncle’s",
+   "A shopkeeper’s",
+   "The school’s"
+  ],
+  "d": "Doğru cevap: Nil’s grandparents’"
+ },
+ {
+  "q": "The fountain in Market Square has been dry for a year. After many letters from shop owners, water runs again and pigeons return first.\n\nWhat was dry?",
+  "c": "The fountain",
+  "w": [
+   "The river",
+   "The well at school",
+   "The bath"
+  ],
+  "d": "Doğru cevap: The fountain"
+ },
+ {
+  "q": "The fountain in Market Square has been dry for a year. After many letters from shop owners, water runs again and pigeons return first.\n\nFor how long?",
+  "c": "A year",
+  "w": [
+   "A day",
+   "A week",
+   "Ten years"
+  ],
+  "d": "Doğru cevap: A year"
+ },
+ {
+  "q": "The fountain in Market Square has been dry for a year. After many letters from shop owners, water runs again and pigeons return first.\n\nWho wrote letters?",
+  "c": "Shop owners",
+  "w": [
+   "Pigeons",
+   "Tourists from the moon",
+   "Bus drivers only"
+  ],
+  "d": "Doğru cevap: Shop owners"
+ },
+ {
+  "q": "The fountain in Market Square has been dry for a year. After many letters from shop owners, water runs again and pigeons return first.\n\nWhat happens at last?",
+  "c": "Water runs again.",
+  "w": [
+   "The square closes.",
+   "The shops move away.",
+   "The fountain is sold."
+  ],
+  "d": "Doğru cevap: Water runs again."
+ },
+ {
+  "q": "The fountain in Market Square has been dry for a year. After many letters from shop owners, water runs again and pigeons return first.\n\nWho comes back first?",
+  "c": "Pigeons",
+  "w": [
+   "The mayor",
+   "Fishermen",
+   "A band"
+  ],
+  "d": "Doğru cevap: Pigeons"
+ },
+ {
+  "q": "The fountain in Market Square has been dry for a year. After many letters from shop owners, water runs again and pigeons return first.\n\nWhat does this show?",
+  "c": "Asking together can help.",
+  "w": [
+   "Letters are useless.",
+   "Pigeons write well.",
+   "Water is dangerous."
+  ],
+  "d": "Doğru cevap: Asking together can help."
+ },
+ {
+  "q": "Yusuf wants to be an architect. He builds a town from cereal boxes and gives every house a window on the sunny side.\n\nWhat does Yusuf want to be?",
+  "c": "An architect",
+  "w": [
+   "A chef",
+   "A pilot",
+   "A dentist"
+  ],
+  "d": "Doğru cevap: An architect"
+ },
+ {
+  "q": "Yusuf wants to be an architect. He builds a town from cereal boxes and gives every house a window on the sunny side.\n\nWhat does he use?",
+  "c": "Cereal boxes",
+  "w": [
+   "Real bricks",
+   "Snow",
+   "Glass bottles"
+  ],
+  "d": "Doğru cevap: Cereal boxes"
+ },
+ {
+  "q": "Yusuf wants to be an architect. He builds a town from cereal boxes and gives every house a window on the sunny side.\n\nWhat does he build?",
+  "c": "A town",
+  "w": [
+   "A boat",
+   "A robot",
+   "A bridge to the sea"
+  ],
+  "d": "Doğru cevap: A town"
+ },
+ {
+  "q": "Yusuf wants to be an architect. He builds a town from cereal boxes and gives every house a window on the sunny side.\n\nWhere does each house have a window?",
+  "c": "On the sunny side",
+  "w": [
+   "In the floor",
+   "On the roof only",
+   "Facing a wall"
+  ],
+  "d": "Doğru cevap: On the sunny side"
+ },
+ {
+  "q": "Yusuf wants to be an architect. He builds a town from cereal boxes and gives every house a window on the sunny side.\n\nWhy might he choose that side?",
+  "c": "To get more light",
+  "w": [
+   "To hide from people",
+   "To save boxes",
+   "To keep rain inside"
+  ],
+  "d": "Doğru cevap: To get more light"
+ },
+ {
+  "q": "Yusuf wants to be an architect. He builds a town from cereal boxes and gives every house a window on the sunny side.\n\nWhat is his town made for?",
+  "c": "Play and practice",
+  "w": [
+   "Selling to a bank",
+   "Living in himself",
+   "Cooking breakfast"
+  ],
+  "d": "Doğru cevap: Play and practice"
+ },
+ {
+  "q": "On foggy mornings the ferry blows its horn twice. Pelin, who lives by the water, uses it as her alarm clock.\n\nWhen does the ferry blow its horn twice?",
+  "c": "On foggy mornings",
+  "w": [
+   "On sunny afternoons",
+   "At midnight in June",
+   "Only on birthdays"
+  ],
+  "d": "Doğru cevap: On foggy mornings"
+ },
+ {
+  "q": "On foggy mornings the ferry blows its horn twice. Pelin, who lives by the water, uses it as her alarm clock.\n\nWhere does Pelin live?",
+  "c": "By the water",
+  "w": [
+   "On a mountain",
+   "In the city centre tower",
+   "Under a shop"
+  ],
+  "d": "Doğru cevap: By the water"
+ },
+ {
+  "q": "On foggy mornings the ferry blows its horn twice. Pelin, who lives by the water, uses it as her alarm clock.\n\nWhat does she use the horn for?",
+  "c": "As an alarm clock",
+  "w": [
+   "As a music lesson",
+   "As a doorbell",
+   "As a phone"
+  ],
+  "d": "Doğru cevap: As an alarm clock"
+ },
+ {
+  "q": "On foggy mornings the ferry blows its horn twice. Pelin, who lives by the water, uses it as her alarm clock.\n\nHow many times does it blow?",
+  "c": "Twice",
+  "w": [
+   "Once",
+   "Four times",
+   "Seven times"
+  ],
+  "d": "Doğru cevap: Twice"
+ },
+ {
+  "q": "On foggy mornings the ferry blows its horn twice. Pelin, who lives by the water, uses it as her alarm clock.\n\nWhat makes the sound?",
+  "c": "The ferry",
+  "w": [
+   "A lorry",
+   "A factory",
+   "A train"
+  ],
+  "d": "Doğru cevap: The ferry"
+ },
+ {
+  "q": "On foggy mornings the ferry blows its horn twice. Pelin, who lives by the water, uses it as her alarm clock.\n\nWhy might boats use horns in fog?",
+  "c": "Because it is hard to see",
+  "w": [
+   "To wake Pelin only",
+   "To call fish",
+   "To make fog disappear"
+  ],
+  "d": "Doğru cevap: Because it is hard to see"
+ },
+ {
+  "q": "Arda’s family shares a courtyard with four other homes. Each Friday one family cooks a big pot of soup for everyone.\n\nWhat do the homes share?",
+  "c": "A courtyard",
+  "w": [
+   "A kitchen sink",
+   "A car",
+   "A bathroom"
+  ],
+  "d": "Doğru cevap: A courtyard"
+ },
+ {
+  "q": "Arda’s family shares a courtyard with four other homes. Each Friday one family cooks a big pot of soup for everyone.\n\nHow many other homes are there?",
+  "c": "Four",
+  "w": [
+   "Two",
+   "Ten",
+   "Forty"
+  ],
+  "d": "Doğru cevap: Four"
+ },
+ {
+  "q": "Arda’s family shares a courtyard with four other homes. Each Friday one family cooks a big pot of soup for everyone.\n\nWhen is the soup cooked?",
+  "c": "Each Friday",
+  "w": [
+   "Every morning",
+   "Once a month",
+   "On New Year only"
+  ],
+  "d": "Doğru cevap: Each Friday"
+ },
+ {
+  "q": "Arda’s family shares a courtyard with four other homes. Each Friday one family cooks a big pot of soup for everyone.\n\nWho cooks?",
+  "c": "One family",
+  "w": [
+   "A restaurant",
+   "The mayor",
+   "A school cook"
+  ],
+  "d": "Doğru cevap: One family"
+ },
+ {
+  "q": "Arda’s family shares a courtyard with four other homes. Each Friday one family cooks a big pot of soup for everyone.\n\nWho eats it?",
+  "c": "Everyone there",
+  "w": [
+   "Only Arda",
+   "Nobody",
+   "Visitors from abroad"
+  ],
+  "d": "Doğru cevap: Everyone there"
+ },
+ {
+  "q": "Arda’s family shares a courtyard with four other homes. Each Friday one family cooks a big pot of soup for everyone.\n\nWhat kind of neighbours are they?",
+  "c": "Friendly",
+  "w": [
+   "Distant",
+   "Quarrelsome",
+   "Unknown to each other"
+  ],
+  "d": "Doğru cevap: Friendly"
+ },
+ {
+  "q": "A new cycle lane opens on Ela’s road. Now she rides to school, and her mother walks beside her only for the first week.\n\nWhat opens on the road?",
+  "c": "A cycle lane",
+  "w": [
+   "A tunnel",
+   "A shop",
+   "A car park"
+  ],
+  "d": "Doğru cevap: A cycle lane"
+ },
+ {
+  "q": "A new cycle lane opens on Ela’s road. Now she rides to school, and her mother walks beside her only for the first week.\n\nHow does Ela go to school now?",
+  "c": "By bicycle",
+  "w": [
+   "By taxi",
+   "By ferry",
+   "On a horse"
+  ],
+  "d": "Doğru cevap: By bicycle"
+ },
+ {
+  "q": "A new cycle lane opens on Ela’s road. Now she rides to school, and her mother walks beside her only for the first week.\n\nWho walks beside her?",
+  "c": "Her mother",
+  "w": [
+   "Her uncle",
+   "A police officer",
+   "Her dog"
+  ],
+  "d": "Doğru cevap: Her mother"
+ },
+ {
+  "q": "A new cycle lane opens on Ela’s road. Now she rides to school, and her mother walks beside her only for the first week.\n\nFor how long?",
+  "c": "The first week",
+  "w": [
+   "The whole year",
+   "One minute",
+   "Until she is grown up"
+  ],
+  "d": "Doğru cevap: The first week"
+ },
+ {
+  "q": "A new cycle lane opens on Ela’s road. Now she rides to school, and her mother walks beside her only for the first week.\n\nWhy might her mother stop?",
+  "c": "Ela can manage alone.",
+  "w": [
+   "The lane closes.",
+   "Ela moves school abroad.",
+   "The bicycle vanishes."
+  ],
+  "d": "Doğru cevap: Ela can manage alone."
+ },
+ {
+  "q": "A new cycle lane opens on Ela’s road. Now she rides to school, and her mother walks beside her only for the first week.\n\nWhat has the lane changed?",
+  "c": "The way Ela travels",
+  "w": [
+   "Her mother’s job",
+   "The school’s name",
+   "The weather"
+  ],
+  "d": "Doğru cevap: The way Ela travels"
+ },
+ {
+  "q": "Kuzey marks every dog on his street on a map. There are seven dogs and only one cat, who sits on the highest wall.\n\nWhat does Kuzey mark?",
+  "c": "Dogs",
+  "w": [
+   "Shops",
+   "Holes",
+   "Bins"
+  ],
+  "d": "Doğru cevap: Dogs"
+ },
+ {
+  "q": "Kuzey marks every dog on his street on a map. There are seven dogs and only one cat, who sits on the highest wall.\n\nWhere does he mark them?",
+  "c": "On a map",
+  "w": [
+   "On a tree",
+   "On his hand",
+   "On the pavement"
+  ],
+  "d": "Doğru cevap: On a map"
+ },
+ {
+  "q": "Kuzey marks every dog on his street on a map. There are seven dogs and only one cat, who sits on the highest wall.\n\nHow many dogs are there?",
+  "c": "Seven",
+  "w": [
+   "One",
+   "Three",
+   "Twenty"
+  ],
+  "d": "Doğru cevap: Seven"
+ },
+ {
+  "q": "Kuzey marks every dog on his street on a map. There are seven dogs and only one cat, who sits on the highest wall.\n\nHow many cats?",
+  "c": "One",
+  "w": [
+   "Seven",
+   "None",
+   "Five"
+  ],
+  "d": "Doğru cevap: One"
+ },
+ {
+  "q": "Kuzey marks every dog on his street on a map. There are seven dogs and only one cat, who sits on the highest wall.\n\nWhere does the cat sit?",
+  "c": "On the highest wall",
+  "w": [
+   "Under a car",
+   "In a shop window",
+   "On a dog"
+  ],
+  "d": "Doğru cevap: On the highest wall"
+ },
+ {
+  "q": "Kuzey marks every dog on his street on a map. There are seven dogs and only one cat, who sits on the highest wall.\n\nWhy might the cat sit there?",
+  "c": "To stay away from the dogs",
+  "w": [
+   "To catch fish",
+   "To read the map",
+   "To open the gate"
+  ],
+  "d": "Doğru cevap: To stay away from the dogs"
+ },
+ {
+  "q": "Mrs Aydın opens her kitchen window at seven. The smell of toast tells her neighbour that it is time to get up.\n\nWho opens the window?",
+  "c": "Mrs Aydın",
+  "w": [
+   "Her neighbour",
+   "A baker",
+   "Her son"
+  ],
+  "d": "Doğru cevap: Mrs Aydın"
+ },
+ {
+  "q": "Mrs Aydın opens her kitchen window at seven. The smell of toast tells her neighbour that it is time to get up.\n\nAt what time?",
+  "c": "At seven",
+  "w": [
+   "At ten",
+   "At noon",
+   "At four"
+  ],
+  "d": "Doğru cevap: At seven"
+ },
+ {
+  "q": "Mrs Aydın opens her kitchen window at seven. The smell of toast tells her neighbour that it is time to get up.\n\nWhich window is it?",
+  "c": "The kitchen window",
+  "w": [
+   "The bathroom window",
+   "A car window",
+   "A shop window"
+  ],
+  "d": "Doğru cevap: The kitchen window"
+ },
+ {
+  "q": "Mrs Aydın opens her kitchen window at seven. The smell of toast tells her neighbour that it is time to get up.\n\nWhat smell comes out?",
+  "c": "Toast",
+  "w": [
+   "Fish",
+   "Paint",
+   "Smoke from a factory"
+  ],
+  "d": "Doğru cevap: Toast"
+ },
+ {
+  "q": "Mrs Aydın opens her kitchen window at seven. The smell of toast tells her neighbour that it is time to get up.\n\nWhat does it tell the neighbour?",
+  "c": "It is time to get up.",
+  "w": [
+   "The house is on fire.",
+   "Dinner is ready.",
+   "The shop is closed."
+  ],
+  "d": "Doğru cevap: It is time to get up."
+ },
+ {
+  "q": "Mrs Aydın opens her kitchen window at seven. The smell of toast tells her neighbour that it is time to get up.\n\nHow often does the neighbour need a clock?",
+  "c": "Perhaps less, thanks to the smell",
+  "w": [
+   "Every second",
+   "Only at night",
+   "Never owns a house"
+  ],
+  "d": "Doğru cevap: Perhaps less, thanks to the smell"
+ },
+ {
+  "q": "The town library has a chair shaped like a hand. Children queue for it, so the librarian gives each child ten minutes.\n\nWhat shape is the chair?",
+  "c": "A hand",
+  "w": [
+   "A shoe",
+   "A star",
+   "A fish"
+  ],
+  "d": "Doğru cevap: A hand"
+ },
+ {
+  "q": "The town library has a chair shaped like a hand. Children queue for it, so the librarian gives each child ten minutes.\n\nWhere is it?",
+  "c": "In the town library",
+  "w": [
+   "At the station",
+   "In a bakery",
+   "On the beach"
+  ],
+  "d": "Doğru cevap: In the town library"
+ },
+ {
+  "q": "The town library has a chair shaped like a hand. Children queue for it, so the librarian gives each child ten minutes.\n\nWhat do children do?",
+  "c": "Queue for it",
+  "w": [
+   "Break it",
+   "Paint it",
+   "Carry it home"
+  ],
+  "d": "Doğru cevap: Queue for it"
+ },
+ {
+  "q": "The town library has a chair shaped like a hand. Children queue for it, so the librarian gives each child ten minutes.\n\nWho makes a rule?",
+  "c": "The librarian",
+  "w": [
+   "The mayor",
+   "A parent",
+   "The driver"
+  ],
+  "d": "Doğru cevap: The librarian"
+ },
+ {
+  "q": "The town library has a chair shaped like a hand. Children queue for it, so the librarian gives each child ten minutes.\n\nHow long is each turn?",
+  "c": "Ten minutes",
+  "w": [
+   "One hour",
+   "Ten seconds",
+   "All day"
+  ],
+  "d": "Doğru cevap: Ten minutes"
+ },
+ {
+  "q": "The town library has a chair shaped like a hand. Children queue for it, so the librarian gives each child ten minutes.\n\nWhy is the rule fair?",
+  "c": "Everyone gets a turn.",
+  "w": [
+   "Only adults can sit.",
+   "The chair grows.",
+   "Nobody may read."
+  ],
+  "d": "Doğru cevap: Everyone gets a turn."
+ },
+ {
+  "q": "Sinem’s house is at the top of a steep hill. Going to school takes five minutes, but coming home takes fifteen.\n\nWhere is Sinem’s house?",
+  "c": "At the top of a hill",
+  "w": [
+   "Under a bridge",
+   "Beside the harbour",
+   "In a basement"
+  ],
+  "d": "Doğru cevap: At the top of a hill"
+ },
+ {
+  "q": "Sinem’s house is at the top of a steep hill. Going to school takes five minutes, but coming home takes fifteen.\n\nWhat is the hill like?",
+  "c": "Steep",
+  "w": [
+   "Flat",
+   "Made of sand",
+   "Very tiny"
+  ],
+  "d": "Doğru cevap: Steep"
+ },
+ {
+  "q": "Sinem’s house is at the top of a steep hill. Going to school takes five minutes, but coming home takes fifteen.\n\nHow long is the way to school?",
+  "c": "Five minutes",
+  "w": [
+   "Fifteen minutes",
+   "An hour",
+   "Two seconds"
+  ],
+  "d": "Doğru cevap: Five minutes"
+ },
+ {
+  "q": "Sinem’s house is at the top of a steep hill. Going to school takes five minutes, but coming home takes fifteen.\n\nHow long is the way home?",
+  "c": "Fifteen minutes",
+  "w": [
+   "Five minutes",
+   "Fifty minutes",
+   "Three hours"
+  ],
+  "d": "Doğru cevap: Fifteen minutes"
+ },
+ {
+  "q": "Sinem’s house is at the top of a steep hill. Going to school takes five minutes, but coming home takes fifteen.\n\nWhy is coming home slower?",
+  "c": "She has to climb.",
+  "w": [
+   "The school moves.",
+   "She goes by plane.",
+   "The road is longer every night."
+  ],
+  "d": "Doğru cevap: She has to climb."
+ },
+ {
+  "q": "Sinem’s house is at the top of a steep hill. Going to school takes five minutes, but coming home takes fifteen.\n\nWhich way is downhill?",
+  "c": "To school",
+  "w": [
+   "To home",
+   "Both",
+   "Neither"
+  ],
+  "d": "Doğru cevap: To school"
+ },
+ {
+  "q": "A clock in the square is three minutes slow. People know it, and they say “square time” when a friend is late.\n\nWhere is the clock?",
+  "c": "In the square",
+  "w": [
+   "In a classroom",
+   "On a ship",
+   "In a tunnel"
+  ],
+  "d": "Doğru cevap: In the square"
+ },
+ {
+  "q": "A clock in the square is three minutes slow. People know it, and they say “square time” when a friend is late.\n\nWhat is wrong with it?",
+  "c": "It is slow.",
+  "w": [
+   "It is fast.",
+   "It has no hands.",
+   "It rings all day."
+  ],
+  "d": "Doğru cevap: It is slow."
+ },
+ {
+  "q": "A clock in the square is three minutes slow. People know it, and they say “square time” when a friend is late.\n\nHow many minutes?",
+  "c": "Three",
+  "w": [
+   "Thirty",
+   "One",
+   "Ten"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "A clock in the square is three minutes slow. People know it, and they say “square time” when a friend is late.\n\nWho knows about it?",
+  "c": "The people",
+  "w": [
+   "Only the mayor",
+   "Nobody",
+   "A visitor from abroad only"
+  ],
+  "d": "Doğru cevap: The people"
+ },
+ {
+  "q": "A clock in the square is three minutes slow. People know it, and they say “square time” when a friend is late.\n\nWhen do they say “square time”?",
+  "c": "When a friend is late",
+  "w": [
+   "When it rains",
+   "At birthdays",
+   "When shops open"
+  ],
+  "d": "Doğru cevap: When a friend is late"
+ },
+ {
+  "q": "A clock in the square is three minutes slow. People know it, and they say “square time” when a friend is late.\n\nHow do people feel about the clock?",
+  "c": "They joke about it.",
+  "w": [
+   "They are afraid of it.",
+   "They want to sell it.",
+   "They never see it."
+  ],
+  "d": "Doğru cevap: They joke about it."
+ },
+ {
+  "q": "Tuna’s father drives a street-cleaning lorry. He starts at four, so the roads are clean before Tuna wakes.\n\nWhat does Tuna’s father drive?",
+  "c": "A street-cleaning lorry",
+  "w": [
+   "A school bus",
+   "A taxi",
+   "A train"
+  ],
+  "d": "Doğru cevap: A street-cleaning lorry"
+ },
+ {
+  "q": "Tuna’s father drives a street-cleaning lorry. He starts at four, so the roads are clean before Tuna wakes.\n\nWhen does he start?",
+  "c": "At four",
+  "w": [
+   "At nine",
+   "At noon",
+   "At eight at night"
+  ],
+  "d": "Doğru cevap: At four"
+ },
+ {
+  "q": "Tuna’s father drives a street-cleaning lorry. He starts at four, so the roads are clean before Tuna wakes.\n\nWhat is clean when Tuna wakes?",
+  "c": "The roads",
+  "w": [
+   "The school bags",
+   "The windows of planes",
+   "The sea"
+  ],
+  "d": "Doğru cevap: The roads"
+ },
+ {
+  "q": "Tuna’s father drives a street-cleaning lorry. He starts at four, so the roads are clean before Tuna wakes.\n\nDoes Tuna see him work?",
+  "c": "Probably not, he is asleep.",
+  "w": [
+   "Yes, every time.",
+   "He drives with him daily.",
+   "Tuna does the job himself."
+  ],
+  "d": "Doğru cevap: Probably not, he is asleep."
+ },
+ {
+  "q": "Tuna’s father drives a street-cleaning lorry. He starts at four, so the roads are clean before Tuna wakes.\n\nWhat kind of job is it?",
+  "c": "A useful one for the town",
+  "w": [
+   "A game",
+   "A holiday",
+   "A school subject"
+  ],
+  "d": "Doğru cevap: A useful one for the town"
+ },
+ {
+  "q": "Tuna’s father drives a street-cleaning lorry. He starts at four, so the roads are clean before Tuna wakes.\n\nWho benefits?",
+  "c": "Everyone in the streets",
+  "w": [
+   "Only one shop",
+   "Nobody",
+   "Just the lorry"
+  ],
+  "d": "Doğru cevap: Everyone in the streets"
+ },
+ {
+  "q": "Ece and Mina live in buildings that face each other. A red towel on the balcony means “come and play”.\n\nHow are the buildings placed?",
+  "c": "They face each other.",
+  "w": [
+   "They are in two countries.",
+   "One is under the other.",
+   "They are on an island and a hill far away."
+  ],
+  "d": "Doğru cevap: They face each other."
+ },
+ {
+  "q": "Ece and Mina live in buildings that face each other. A red towel on the balcony means “come and play”.\n\nWhat does a red towel mean?",
+  "c": "Come and play",
+  "w": [
+   "Stay away for ever",
+   "Dinner is burnt",
+   "It is raining"
+  ],
+  "d": "Doğru cevap: Come and play"
+ },
+ {
+  "q": "Ece and Mina live in buildings that face each other. A red towel on the balcony means “come and play”.\n\nWhere is it hung?",
+  "c": "On the balcony",
+  "w": [
+   "On the roof of a car",
+   "In the bath",
+   "On a tree in the park"
+  ],
+  "d": "Doğru cevap: On the balcony"
+ },
+ {
+  "q": "Ece and Mina live in buildings that face each other. A red towel on the balcony means “come and play”.\n\nWho are the friends?",
+  "c": "Ece and Mina",
+  "w": [
+   "Ece and her aunt",
+   "Mina and a teacher",
+   "Two shop owners"
+  ],
+  "d": "Doğru cevap: Ece and Mina"
+ },
+ {
+  "q": "Ece and Mina live in buildings that face each other. A red towel on the balcony means “come and play”.\n\nWhat do they not need?",
+  "c": "A phone call",
+  "w": [
+   "A balcony",
+   "A towel",
+   "Each other"
+  ],
+  "d": "Doğru cevap: A phone call"
+ },
+ {
+  "q": "Ece and Mina live in buildings that face each other. A red towel on the balcony means “come and play”.\n\nWhat kind of idea is it?",
+  "c": "A clever signal",
+  "w": [
+   "A dangerous trick",
+   "A school rule",
+   "A shop advert"
+  ],
+  "d": "Doğru cevap: A clever signal"
+ },
+ {
+  "q": "The old cinema has only forty seats. When it rains, the roof drips on seat number nine, so nobody buys that ticket.\n\nHow many seats are there?",
+  "c": "Forty",
+  "w": [
+   "Nine",
+   "Four hundred",
+   "Fourteen"
+  ],
+  "d": "Doğru cevap: Forty"
+ },
+ {
+  "q": "The old cinema has only forty seats. When it rains, the roof drips on seat number nine, so nobody buys that ticket.\n\nWhen is there a problem?",
+  "c": "When it rains",
+  "w": [
+   "When it is sunny",
+   "At noon",
+   "On Mondays"
+  ],
+  "d": "Doğru cevap: When it rains"
+ },
+ {
+  "q": "The old cinema has only forty seats. When it rains, the roof drips on seat number nine, so nobody buys that ticket.\n\nWhat drips?",
+  "c": "The roof",
+  "w": [
+   "A bottle",
+   "An ice cream",
+   "The screen"
+  ],
+  "d": "Doğru cevap: The roof"
+ },
+ {
+  "q": "The old cinema has only forty seats. When it rains, the roof drips on seat number nine, so nobody buys that ticket.\n\nWhich seat gets wet?",
+  "c": "Number nine",
+  "w": [
+   "Number one",
+   "Number forty",
+   "Every seat"
+  ],
+  "d": "Doğru cevap: Number nine"
+ },
+ {
+  "q": "The old cinema has only forty seats. When it rains, the roof drips on seat number nine, so nobody buys that ticket.\n\nWhat do people do about that seat?",
+  "c": "They don’t buy it.",
+  "w": [
+   "They fight for it.",
+   "They take it home.",
+   "They paint it."
+  ],
+  "d": "Doğru cevap: They don’t buy it."
+ },
+ {
+  "q": "The old cinema has only forty seats. When it rains, the roof drips on seat number nine, so nobody buys that ticket.\n\nWhat does the cinema probably need?",
+  "c": "A roof repair",
+  "w": [
+   "More rain",
+   "Fewer films about seats",
+   "A second screen under water"
+  ],
+  "d": "Doğru cevap: A roof repair"
+ },
+ {
+  "q": "Berk’s family parks far from home because their street is full. The walk back is long, but they pass the best plum tree in town.\n\nWhy do they park far away?",
+  "c": "Their street is full.",
+  "w": [
+   "The car is too clean.",
+   "They have no home.",
+   "Parking is free only at sea."
+  ],
+  "d": "Doğru cevap: Their street is full."
+ },
+ {
+  "q": "Berk’s family parks far from home because their street is full. The walk back is long, but they pass the best plum tree in town.\n\nWhat is the walk like?",
+  "c": "Long",
+  "w": [
+   "Very short",
+   "Underground",
+   "Impossible"
+  ],
+  "d": "Doğru cevap: Long"
+ },
+ {
+  "q": "Berk’s family parks far from home because their street is full. The walk back is long, but they pass the best plum tree in town.\n\nWhat do they pass?",
+  "c": "A plum tree",
+  "w": [
+   "A lighthouse",
+   "A zoo",
+   "An airport"
+  ],
+  "d": "Doğru cevap: A plum tree"
+ },
+ {
+  "q": "Berk’s family parks far from home because their street is full. The walk back is long, but they pass the best plum tree in town.\n\nWhat is special about it?",
+  "c": "It is the best in town.",
+  "w": [
+   "It is made of stone.",
+   "It gives apples only in winter.",
+   "It talks."
+  ],
+  "d": "Doğru cevap: It is the best in town."
+ },
+ {
+  "q": "Berk’s family parks far from home because their street is full. The walk back is long, but they pass the best plum tree in town.\n\nWho parks the car far?",
+  "c": "Berk’s family",
+  "w": [
+   "The mayor",
+   "The neighbours’ dog",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: Berk’s family"
+ },
+ {
+  "q": "Berk’s family parks far from home because their street is full. The walk back is long, but they pass the best plum tree in town.\n\nWhat is the good side of the walk?",
+  "c": "They enjoy the tree.",
+  "w": [
+   "They lose the car.",
+   "They arrive before leaving.",
+   "They skip home."
+  ],
+  "d": "Doğru cevap: They enjoy the tree."
+ },
+ {
+  "q": "A new girl asks where the school is. Instead of pointing, Poyraz says, “I am going there too,” and they walk together.\n\nWho asks a question?",
+  "c": "A new girl",
+  "w": [
+   "A teacher",
+   "Poyraz’s mother",
+   "A police officer"
+  ],
+  "d": "Doğru cevap: A new girl"
+ },
+ {
+  "q": "A new girl asks where the school is. Instead of pointing, Poyraz says, “I am going there too,” and they walk together.\n\nWhat is she looking for?",
+  "c": "The school",
+  "w": [
+   "The bank",
+   "The harbour",
+   "A toy shop"
+  ],
+  "d": "Doğru cevap: The school"
+ },
+ {
+  "q": "A new girl asks where the school is. Instead of pointing, Poyraz says, “I am going there too,” and they walk together.\n\nWhat does Poyraz not do?",
+  "c": "Just point",
+  "w": [
+   "Walk",
+   "Speak",
+   "Go to school"
+  ],
+  "d": "Doğru cevap: Just point"
+ },
+ {
+  "q": "A new girl asks where the school is. Instead of pointing, Poyraz says, “I am going there too,” and they walk together.\n\nWhere is Poyraz going?",
+  "c": "To the same school",
+  "w": [
+   "To the airport",
+   "To bed",
+   "To a farm"
+  ],
+  "d": "Doğru cevap: To the same school"
+ },
+ {
+  "q": "A new girl asks where the school is. Instead of pointing, Poyraz says, “I am going there too,” and they walk together.\n\nHow do they go?",
+  "c": "Walking together",
+  "w": [
+   "By helicopter",
+   "In two different directions",
+   "On a boat"
+  ],
+  "d": "Doğru cevap: Walking together"
+ },
+ {
+  "q": "A new girl asks where the school is. Instead of pointing, Poyraz says, “I am going there too,” and they walk together.\n\nWhat may happen next?",
+  "c": "They may become friends.",
+  "w": [
+   "The school may vanish.",
+   "She may be lost for years.",
+   "He may stop attending."
+  ],
+  "d": "Doğru cevap: They may become friends."
+ },
+ {
+  "q": "Grandpa remembers when his street had horses. Today it has electric buses. He says the noise has changed, but the bread shop smells the same.\n\nWhat did the street have long ago?",
+  "c": "Horses",
+  "w": [
+   "Electric buses",
+   "Trams on water",
+   "Robots"
+  ],
+  "d": "Doğru cevap: Horses"
+ },
+ {
+  "q": "Grandpa remembers when his street had horses. Today it has electric buses. He says the noise has changed, but the bread shop smells the same.\n\nWhat does it have today?",
+  "c": "Electric buses",
+  "w": [
+   "Only horses",
+   "Camels",
+   "Nothing on wheels"
+  ],
+  "d": "Doğru cevap: Electric buses"
+ },
+ {
+  "q": "Grandpa remembers when his street had horses. Today it has electric buses. He says the noise has changed, but the bread shop smells the same.\n\nWhat does Grandpa say has changed?",
+  "c": "The noise",
+  "w": [
+   "The smell of bread",
+   "His name",
+   "The sea"
+  ],
+  "d": "Doğru cevap: The noise"
+ },
+ {
+  "q": "Grandpa remembers when his street had horses. Today it has electric buses. He says the noise has changed, but the bread shop smells the same.\n\nWhat is still the same?",
+  "c": "The smell of the bread shop",
+  "w": [
+   "The traffic",
+   "The vehicles",
+   "The street lamps of gas"
+  ],
+  "d": "Doğru cevap: The smell of the bread shop"
+ },
+ {
+  "q": "Grandpa remembers when his street had horses. Today it has electric buses. He says the noise has changed, but the bread shop smells the same.\n\nWho remembers?",
+  "c": "Grandpa",
+  "w": [
+   "The baker’s baby",
+   "A new visitor",
+   "The bus"
+  ],
+  "d": "Doğru cevap: Grandpa"
+ },
+ {
+  "q": "Grandpa remembers when his street had horses. Today it has electric buses. He says the noise has changed, but the bread shop smells the same.\n\nWhat is this story about?",
+  "c": "How a place changes over time",
+  "w": [
+   "How to feed a horse",
+   "Making electricity",
+   "Buying a bus ticket"
+  ],
+  "d": "Doğru cevap: How a place changes over time"
+ },
+ {
+  "q": "Lale loses one mitten in the park. Next day she sees it on a railing, where a stranger has placed it for her.\n\nWhat does Lale lose?",
+  "c": "A mitten",
+  "w": [
+   "A boot",
+   "A key",
+   "A book"
+  ],
+  "d": "Doğru cevap: A mitten"
+ },
+ {
+  "q": "Lale loses one mitten in the park. Next day she sees it on a railing, where a stranger has placed it for her.\n\nWhere?",
+  "c": "In the park",
+  "w": [
+   "On a ship",
+   "At school",
+   "In a shop"
+  ],
+  "d": "Doğru cevap: In the park"
+ },
+ {
+  "q": "Lale loses one mitten in the park. Next day she sees it on a railing, where a stranger has placed it for her.\n\nWhen does she see it again?",
+  "c": "The next day",
+  "w": [
+   "A year later",
+   "The same second",
+   "Never"
+  ],
+  "d": "Doğru cevap: The next day"
+ },
+ {
+  "q": "Lale loses one mitten in the park. Next day she sees it on a railing, where a stranger has placed it for her.\n\nWhere is it?",
+  "c": "On a railing",
+  "w": [
+   "In a bin",
+   "In a museum",
+   "On a dog"
+  ],
+  "d": "Doğru cevap: On a railing"
+ },
+ {
+  "q": "Lale loses one mitten in the park. Next day she sees it on a railing, where a stranger has placed it for her.\n\nWho put it there?",
+  "c": "A stranger",
+  "w": [
+   "Lale’s teacher",
+   "Lale herself",
+   "The mayor"
+  ],
+  "d": "Doğru cevap: A stranger"
+ },
+ {
+  "q": "Lale loses one mitten in the park. Next day she sees it on a railing, where a stranger has placed it for her.\n\nWhat was the stranger like?",
+  "c": "Helpful",
+  "w": [
+   "Greedy",
+   "Angry",
+   "Careless"
+  ],
+  "d": "Doğru cevap: Helpful"
+ },
+ {
+  "q": "The school crossing lady, Mrs Gül, knows every child’s name. When she is ill, the children make her a card with a zebra crossing on it.\n\nWhat is Mrs Gül’s job?",
+  "c": "Helping children cross",
+  "w": [
+   "Selling fruit",
+   "Driving a tram",
+   "Cutting hair"
+  ],
+  "d": "Doğru cevap: Helping children cross"
+ },
+ {
+  "q": "The school crossing lady, Mrs Gül, knows every child’s name. When she is ill, the children make her a card with a zebra crossing on it.\n\nWhat does she know?",
+  "c": "Every child’s name",
+  "w": [
+   "Every bus time abroad",
+   "All the fish",
+   "Nothing about them"
+  ],
+  "d": "Doğru cevap: Every child’s name"
+ },
+ {
+  "q": "The school crossing lady, Mrs Gül, knows every child’s name. When she is ill, the children make her a card with a zebra crossing on it.\n\nWhen do they make a card?",
+  "c": "When she is ill",
+  "w": [
+   "When she wins money",
+   "Every morning",
+   "When school closes for summer"
+  ],
+  "d": "Doğru cevap: When she is ill"
+ },
+ {
+  "q": "The school crossing lady, Mrs Gül, knows every child’s name. When she is ill, the children make her a card with a zebra crossing on it.\n\nWhat is drawn on it?",
+  "c": "A zebra crossing",
+  "w": [
+   "A real lion",
+   "A castle",
+   "A rocket"
+  ],
+  "d": "Doğru cevap: A zebra crossing"
+ },
+ {
+  "q": "The school crossing lady, Mrs Gül, knows every child’s name. When she is ill, the children make her a card with a zebra crossing on it.\n\nWho makes the card?",
+  "c": "The children",
+  "w": [
+   "The doctor",
+   "The drivers",
+   "Her employer"
+  ],
+  "d": "Doğru cevap: The children"
+ },
+ {
+  "q": "The school crossing lady, Mrs Gül, knows every child’s name. When she is ill, the children make her a card with a zebra crossing on it.\n\nHow do they feel about her?",
+  "c": "Fond of her",
+  "w": [
+   "Afraid of her",
+   "Bored by her",
+   "Angry with her"
+  ],
+  "d": "Doğru cevap: Fond of her"
+ },
+ {
+  "q": "A power cut stops the traffic lights. A shop owner comes out and helps old people cross until the police arrive.\n\nWhat stops working?",
+  "c": "The traffic lights",
+  "w": [
+   "The shop door",
+   "The river",
+   "The school bell"
+  ],
+  "d": "Doğru cevap: The traffic lights"
+ },
+ {
+  "q": "A power cut stops the traffic lights. A shop owner comes out and helps old people cross until the police arrive.\n\nWhy?",
+  "c": "A power cut",
+  "w": [
+   "A flood of milk",
+   "A holiday",
+   "A broken shoe"
+  ],
+  "d": "Doğru cevap: A power cut"
+ },
+ {
+  "q": "A power cut stops the traffic lights. A shop owner comes out and helps old people cross until the police arrive.\n\nWho helps?",
+  "c": "A shop owner",
+  "w": [
+   "A pilot",
+   "A tourist guide",
+   "A baby"
+  ],
+  "d": "Doğru cevap: A shop owner"
+ },
+ {
+  "q": "A power cut stops the traffic lights. A shop owner comes out and helps old people cross until the police arrive.\n\nWhom does the owner help?",
+  "c": "Old people",
+  "w": [
+   "Drivers of trains",
+   "Cats only",
+   "The police"
+  ],
+  "d": "Doğru cevap: Old people"
+ },
+ {
+  "q": "A power cut stops the traffic lights. A shop owner comes out and helps old people cross until the police arrive.\n\nUntil when?",
+  "c": "Until the police arrive",
+  "w": [
+   "Until next week",
+   "Until midnight every day",
+   "Until the shop sells out"
+  ],
+  "d": "Doğru cevap: Until the police arrive"
+ },
+ {
+  "q": "A power cut stops the traffic lights. A shop owner comes out and helps old people cross until the police arrive.\n\nWhat is the owner showing?",
+  "c": "Concern for others",
+  "w": [
+   "Love of traffic jams",
+   "Fear of police",
+   "A wish to close roads"
+  ],
+  "d": "Doğru cevap: Concern for others"
+ },
+ {
+  "q": "Elif sends a postcard of her own town to a pen friend. On the back she draws an arrow to her window on the fifth floor.\n\nWhat does Elif send?",
+  "c": "A postcard",
+  "w": [
+   "A parcel of bread",
+   "A map of the moon",
+   "A video"
+  ],
+  "d": "Doğru cevap: A postcard"
+ },
+ {
+  "q": "Elif sends a postcard of her own town to a pen friend. On the back she draws an arrow to her window on the fifth floor.\n\nWhat is on it?",
+  "c": "Her own town",
+  "w": [
+   "A foreign beach",
+   "A famous singer",
+   "A farm animal"
+  ],
+  "d": "Doğru cevap: Her own town"
+ },
+ {
+  "q": "Elif sends a postcard of her own town to a pen friend. On the back she draws an arrow to her window on the fifth floor.\n\nWho receives it?",
+  "c": "A pen friend",
+  "w": [
+   "A neighbour",
+   "Her mother",
+   "A librarian"
+  ],
+  "d": "Doğru cevap: A pen friend"
+ },
+ {
+  "q": "Elif sends a postcard of her own town to a pen friend. On the back she draws an arrow to her window on the fifth floor.\n\nWhat does she draw?",
+  "c": "An arrow",
+  "w": [
+   "A dragon",
+   "A tree",
+   "A clock"
+  ],
+  "d": "Doğru cevap: An arrow"
+ },
+ {
+  "q": "Elif sends a postcard of her own town to a pen friend. On the back she draws an arrow to her window on the fifth floor.\n\nWhat does the arrow point to?",
+  "c": "Her window",
+  "w": [
+   "Her school bus",
+   "A bakery",
+   "The sky only"
+  ],
+  "d": "Doğru cevap: Her window"
+ },
+ {
+  "q": "Elif sends a postcard of her own town to a pen friend. On the back she draws an arrow to her window on the fifth floor.\n\nOn which floor does she live?",
+  "c": "The fifth",
+  "w": [
+   "The first",
+   "The tenth",
+   "The ground floor"
+  ],
+  "d": "Doğru cevap: The fifth"
+ },
+ {
+  "q": "The bridge is closed for repairs, so Cem’s bus takes the river road. It is longer, but he sees herons for the first time.\n\nWhat is closed?",
+  "c": "The bridge",
+  "w": [
+   "The school",
+   "The river road",
+   "The harbour office"
+  ],
+  "d": "Doğru cevap: The bridge"
+ },
+ {
+  "q": "The bridge is closed for repairs, so Cem’s bus takes the river road. It is longer, but he sees herons for the first time.\n\nWhy?",
+  "c": "For repairs",
+  "w": [
+   "For a party",
+   "Because of snow in summer",
+   "For a film"
+  ],
+  "d": "Doğru cevap: For repairs"
+ },
+ {
+  "q": "The bridge is closed for repairs, so Cem’s bus takes the river road. It is longer, but he sees herons for the first time.\n\nWhich way does the bus go?",
+  "c": "The river road",
+  "w": [
+   "Through a tunnel to another country",
+   "Over the roofs",
+   "Back home"
+  ],
+  "d": "Doğru cevap: The river road"
+ },
+ {
+  "q": "The bridge is closed for repairs, so Cem’s bus takes the river road. It is longer, but he sees herons for the first time.\n\nIs the new way shorter?",
+  "c": "No, longer",
+  "w": [
+   "Yes, much shorter",
+   "Exactly the same",
+   "There is no new way."
+  ],
+  "d": "Doğru cevap: No, longer"
+ },
+ {
+  "q": "The bridge is closed for repairs, so Cem’s bus takes the river road. It is longer, but he sees herons for the first time.\n\nWhat does Cem see?",
+  "c": "Herons",
+  "w": [
+   "Whales",
+   "Camels",
+   "Penguins"
+  ],
+  "d": "Doğru cevap: Herons"
+ },
+ {
+  "q": "The bridge is closed for repairs, so Cem’s bus takes the river road. It is longer, but he sees herons for the first time.\n\nHad he seen them before?",
+  "c": "No",
+  "w": [
+   "Yes, daily",
+   "Yes, at home in a cage",
+   "The story says twice"
+  ],
+  "d": "Doğru cevap: No"
+ },
+ {
+  "q": "Grandma Ayşe will not move to a flat. Her garden has a fig tree that her own mother planted.\n\nWhat will Grandma Ayşe not do?",
+  "c": "Move to a flat",
+  "w": [
+   "Eat figs",
+   "Water plants",
+   "Talk about her mother"
+  ],
+  "d": "Doğru cevap: Move to a flat"
+ },
+ {
+  "q": "Grandma Ayşe will not move to a flat. Her garden has a fig tree that her own mother planted.\n\nWhat grows in her garden?",
+  "c": "A fig tree",
+  "w": [
+   "A banana palm",
+   "A cactus",
+   "A pine forest"
+  ],
+  "d": "Doğru cevap: A fig tree"
+ },
+ {
+  "q": "Grandma Ayşe will not move to a flat. Her garden has a fig tree that her own mother planted.\n\nWho planted it?",
+  "c": "Her mother",
+  "w": [
+   "Her grandson",
+   "A gardener last week",
+   "The council"
+  ],
+  "d": "Doğru cevap: Her mother"
+ },
+ {
+  "q": "Grandma Ayşe will not move to a flat. Her garden has a fig tree that her own mother planted.\n\nWhy is the tree special?",
+  "c": "It reminds her of her mother.",
+  "w": [
+   "It gives gold.",
+   "It can speak.",
+   "It is very new."
+  ],
+  "d": "Doğru cevap: It reminds her of her mother."
+ },
+ {
+  "q": "Grandma Ayşe will not move to a flat. Her garden has a fig tree that her own mother planted.\n\nWhat does she probably feel for her home?",
+  "c": "Love",
+  "w": [
+   "Boredom",
+   "Fear",
+   "Shame"
+  ],
+  "d": "Doğru cevap: Love"
+ },
+ {
+  "q": "Grandma Ayşe will not move to a flat. Her garden has a fig tree that her own mother planted.\n\nWhich fruit would she pick there?",
+  "c": "Figs",
+  "w": [
+   "Lemons",
+   "Cherries",
+   "Bananas"
+  ],
+  "d": "Doğru cevap: Figs"
+ },
+ {
+  "q": "Mert counts twelve steps down to the bakery in the basement. He can find it with his eyes shut, just by the warmth.\n\nWhere is the bakery?",
+  "c": "In the basement",
+  "w": [
+   "On the roof",
+   "On a boat",
+   "In a tower"
+  ],
+  "d": "Doğru cevap: In the basement"
+ },
+ {
+  "q": "Mert counts twelve steps down to the bakery in the basement. He can find it with his eyes shut, just by the warmth.\n\nHow many steps lead down?",
+  "c": "Twelve",
+  "w": [
+   "Two",
+   "Twenty",
+   "One hundred"
+  ],
+  "d": "Doğru cevap: Twelve"
+ },
+ {
+  "q": "Mert counts twelve steps down to the bakery in the basement. He can find it with his eyes shut, just by the warmth.\n\nHow can Mert find it with shut eyes?",
+  "c": "By the warmth",
+  "w": [
+   "By the taste of the steps",
+   "By a loud drum",
+   "By reading signs"
+  ],
+  "d": "Doğru cevap: By the warmth"
+ },
+ {
+  "q": "Mert counts twelve steps down to the bakery in the basement. He can find it with his eyes shut, just by the warmth.\n\nWhat is made there?",
+  "c": "Bread and similar food",
+  "w": [
+   "Shoes",
+   "Furniture",
+   "Glasses"
+  ],
+  "d": "Doğru cevap: Bread and similar food"
+ },
+ {
+  "q": "Mert counts twelve steps down to the bakery in the basement. He can find it with his eyes shut, just by the warmth.\n\nWhich direction are the steps?",
+  "c": "Down",
+  "w": [
+   "Up",
+   "Sideways only",
+   "Across a river"
+  ],
+  "d": "Doğru cevap: Down"
+ },
+ {
+  "q": "Mert counts twelve steps down to the bakery in the basement. He can find it with his eyes shut, just by the warmth.\n\nDoes Mert know the place well?",
+  "c": "Yes",
+  "w": [
+   "No, it is his first visit.",
+   "He has only seen a picture.",
+   "He avoids it."
+  ],
+  "d": "Doğru cevap: Yes"
+ },
+ {
+  "q": "The new skate park is noisy, so the young people and the neighbours meet. They agree that it will close at eight.\n\nWhat is noisy?",
+  "c": "The skate park",
+  "w": [
+   "The library",
+   "The clinic",
+   "The garden pond"
+  ],
+  "d": "Doğru cevap: The skate park"
+ },
+ {
+  "q": "The new skate park is noisy, so the young people and the neighbours meet. They agree that it will close at eight.\n\nWho meets?",
+  "c": "Young people and neighbours",
+  "w": [
+   "Only the police",
+   "Two shop dogs",
+   "Teachers from abroad"
+  ],
+  "d": "Doğru cevap: Young people and neighbours"
+ },
+ {
+  "q": "The new skate park is noisy, so the young people and the neighbours meet. They agree that it will close at eight.\n\nWhat do they agree?",
+  "c": "It closes at eight.",
+  "w": [
+   "It is destroyed.",
+   "It opens all night.",
+   "It moves into a flat."
+  ],
+  "d": "Doğru cevap: It closes at eight."
+ },
+ {
+  "q": "The new skate park is noisy, so the young people and the neighbours meet. They agree that it will close at eight.\n\nWhy do they meet?",
+  "c": "To solve a problem",
+  "w": [
+   "To sell skates",
+   "To have a race",
+   "To paint a wall"
+  ],
+  "d": "Doğru cevap: To solve a problem"
+ },
+ {
+  "q": "The new skate park is noisy, so the young people and the neighbours meet. They agree that it will close at eight.\n\nWho is happy with the result, probably?",
+  "c": "Both sides",
+  "w": [
+   "Nobody at all",
+   "Only the skates",
+   "Only one child"
+  ],
+  "d": "Doğru cevap: Both sides"
+ },
+ {
+  "q": "The new skate park is noisy, so the young people and the neighbours meet. They agree that it will close at eight.\n\nAt what time does skating stop?",
+  "c": "At eight",
+  "w": [
+   "At five",
+   "At midnight",
+   "At noon"
+  ],
+  "d": "Doğru cevap: At eight"
+ },
+ {
+  "q": "Zehra draws the same street in spring and in autumn. The shops are the same, but the trees and coats have changed.\n\nWhat does Zehra draw?",
+  "c": "A street",
+  "w": [
+   "A face",
+   "A ship",
+   "A kitchen"
+  ],
+  "d": "Doğru cevap: A street"
+ },
+ {
+  "q": "Zehra draws the same street in spring and in autumn. The shops are the same, but the trees and coats have changed.\n\nIn which two seasons?",
+  "c": "Spring and autumn",
+  "w": [
+   "Summer and winter",
+   "Only winter",
+   "Only summer"
+  ],
+  "d": "Doğru cevap: Spring and autumn"
+ },
+ {
+  "q": "Zehra draws the same street in spring and in autumn. The shops are the same, but the trees and coats have changed.\n\nWhat stays the same?",
+  "c": "The shops",
+  "w": [
+   "The leaves",
+   "The coats",
+   "The weather"
+  ],
+  "d": "Doğru cevap: The shops"
+ },
+ {
+  "q": "Zehra draws the same street in spring and in autumn. The shops are the same, but the trees and coats have changed.\n\nWhat changes?",
+  "c": "The trees and coats",
+  "w": [
+   "The shop buildings",
+   "The road’s name",
+   "The number of her eyes"
+  ],
+  "d": "Doğru cevap: The trees and coats"
+ },
+ {
+  "q": "Zehra draws the same street in spring and in autumn. The shops are the same, but the trees and coats have changed.\n\nWho is the artist?",
+  "c": "Zehra",
+  "w": [
+   "A shop owner",
+   "Her teacher’s friend",
+   "A tourist bus"
+  ],
+  "d": "Doğru cevap: Zehra"
+ },
+ {
+  "q": "Zehra draws the same street in spring and in autumn. The shops are the same, but the trees and coats have changed.\n\nWhat can the two pictures show?",
+  "c": "How seasons change a place",
+  "w": [
+   "How to build shops",
+   "The price of coats",
+   "A traffic rule"
+  ],
+  "d": "Doğru cevap: How seasons change a place"
+ },
+ {
+  "q": "Alp asks for “two loaves and a smile” at the bakery. The baker laughs and gives him both.\n\nWhere is Alp?",
+  "c": "At the bakery",
+  "w": [
+   "At the bank",
+   "At the clinic",
+   "At the airport"
+  ],
+  "d": "Doğru cevap: At the bakery"
+ },
+ {
+  "q": "Alp asks for “two loaves and a smile” at the bakery. The baker laughs and gives him both.\n\nHow many loaves does he ask for?",
+  "c": "Two",
+  "w": [
+   "Ten",
+   "One",
+   "Five"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "Alp asks for “two loaves and a smile” at the bakery. The baker laughs and gives him both.\n\nWhat else does he ask for?",
+  "c": "A smile",
+  "w": [
+   "A bicycle",
+   "A map",
+   "A ticket"
+  ],
+  "d": "Doğru cevap: A smile"
+ },
+ {
+  "q": "Alp asks for “two loaves and a smile” at the bakery. The baker laughs and gives him both.\n\nHow does the baker react?",
+  "c": "He laughs.",
+  "w": [
+   "He shouts.",
+   "He closes the shop.",
+   "He calls the police."
+  ],
+  "d": "Doğru cevap: He laughs."
+ },
+ {
+  "q": "Alp asks for “two loaves and a smile” at the bakery. The baker laughs and gives him both.\n\nDoes Alp get what he wants?",
+  "c": "Yes, both",
+  "w": [
+   "Only bread from another town",
+   "Nothing",
+   "Only a ticket"
+  ],
+  "d": "Doğru cevap: Yes, both"
+ },
+ {
+  "q": "Alp asks for “two loaves and a smile” at the bakery. The baker laughs and gives him both.\n\nWhat is Alp’s request like?",
+  "c": "Playful",
+  "w": [
+   "Rude",
+   "Frightening",
+   "Sad"
+  ],
+  "d": "Doğru cevap: Playful"
+ },
+ {
+  "q": "Rüya waters the flowers on her balcony and a few drops fall on Mr Can’s hat below. She says sorry, and he asks her to water it again tomorrow because it is so hot.\n\nWhat does Rüya water?",
+  "c": "Flowers",
+  "w": [
+   "A carpet",
+   "A bicycle",
+   "A statue"
+  ],
+  "d": "Doğru cevap: Flowers"
+ },
+ {
+  "q": "Rüya waters the flowers on her balcony and a few drops fall on Mr Can’s hat below. She says sorry, and he asks her to water it again tomorrow because it is so hot.\n\nWhere are the flowers?",
+  "c": "On her balcony",
+  "w": [
+   "In the basement",
+   "At the station",
+   "In a car"
+  ],
+  "d": "Doğru cevap: On her balcony"
+ },
+ {
+  "q": "Rüya waters the flowers on her balcony and a few drops fall on Mr Can’s hat below. She says sorry, and he asks her to water it again tomorrow because it is so hot.\n\nWhere do the drops fall?",
+  "c": "On Mr Can’s hat",
+  "w": [
+   "On a letter box",
+   "Into the oven",
+   "On the bus roof"
+  ],
+  "d": "Doğru cevap: On Mr Can’s hat"
+ },
+ {
+  "q": "Rüya waters the flowers on her balcony and a few drops fall on Mr Can’s hat below. She says sorry, and he asks her to water it again tomorrow because it is so hot.\n\nWhat does Rüya do then?",
+  "c": "Says sorry",
+  "w": [
+   "Hides all week",
+   "Throws the pot",
+   "Laughs and leaves"
+  ],
+  "d": "Doğru cevap: Says sorry"
+ },
+ {
+  "q": "Rüya waters the flowers on her balcony and a few drops fall on Mr Can’s hat below. She says sorry, and he asks her to water it again tomorrow because it is so hot.\n\nWhat is the weather like?",
+  "c": "Hot",
+  "w": [
+   "Snowy",
+   "Freezing",
+   "Foggy"
+  ],
+  "d": "Doğru cevap: Hot"
+ },
+ {
+  "q": "Rüya waters the flowers on her balcony and a few drops fall on Mr Can’s hat below. She says sorry, and he asks her to water it again tomorrow because it is so hot.\n\nHow does Mr Can feel about the drops?",
+  "c": "He does not mind.",
+  "w": [
+   "He is furious.",
+   "He is frightened.",
+   "He wants to move away."
+  ],
+  "d": "Doğru cevap: He does not mind."
+ }
+]

@@ -1,1 +1,2774 @@
-
+[
+ {
+  "q": "Boşluğu doldur: You can buy bread at the ___.",
+  "c": "baker’s",
+  "w": [
+   "chemist’s",
+   "bank",
+   "library"
+  ],
+  "d": "You can buy bread at the baker’s.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: You go to the ___ to buy medicine.",
+  "c": "chemist’s",
+  "w": [
+   "baker’s",
+   "cinema",
+   "stadium"
+  ],
+  "d": "You go to the chemist’s to buy medicine.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We borrow books from the ___.",
+  "c": "library",
+  "w": [
+   "bakery",
+   "petrol station",
+   "zoo"
+  ],
+  "d": "We borrow books from the library.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Planes land at the ___.",
+  "c": "airport",
+  "w": [
+   "harbour",
+   "bus stop",
+   "garage"
+  ],
+  "d": "Planes land at the airport.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Ships stay at the ___.",
+  "c": "harbour",
+  "w": [
+   "airport",
+   "station",
+   "car park"
+  ],
+  "d": "Ships stay at the harbour.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: You send a parcel at the ___.",
+  "c": "post office",
+  "w": [
+   "fire station",
+   "theatre",
+   "barber’s"
+  ],
+  "d": "You send a parcel at the post office.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Firefighters wait at the ___.",
+  "c": "fire station",
+  "w": [
+   "post office",
+   "museum",
+   "florist’s"
+  ],
+  "d": "Firefighters wait at the fire station.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We watch films at the ___.",
+  "c": "cinema",
+  "w": [
+   "clinic",
+   "market",
+   "bank"
+  ],
+  "d": "We watch films at the cinema.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: A very tall building is a ___.",
+  "c": "skyscraper",
+  "w": [
+   "cottage",
+   "caravan",
+   "tent"
+  ],
+  "d": "A very tall building is a skyscraper.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Smoke goes out of the ___.",
+  "c": "chimney",
+  "w": [
+   "balcony",
+   "gate",
+   "sink"
+  ],
+  "d": "Smoke goes out of the chimney.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We go up to our flat in the ___.",
+  "c": "lift",
+  "w": [
+   "sink",
+   "fence",
+   "drawer"
+  ],
+  "d": "We go up to our flat in the lift.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We wait to cross at the ___.",
+  "c": "zebra crossing",
+  "w": [
+   "letter box",
+   "fountain",
+   "attic"
+  ],
+  "d": "We wait to cross at the zebra crossing.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a fountain in the square.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is a fountain in the square.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ two banks on this street.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are two banks on this street.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there a museum near here?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Am",
+   "Do"
+  ],
+  "d": "Is there a museum near here?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there any cafes in your village?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Do",
+   "Am"
+  ],
+  "d": "Are there any cafes in your village?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a swimming pool in our town. We go to the river.",
+  "c": "isn’t",
+  "w": [
+   "aren’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "There isn’t a swimming pool in our town. We go to the river.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ any skyscrapers here.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "doesn’t"
+  ],
+  "d": "There aren’t any skyscrapers here.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: This is ___ house. (my uncle)",
+  "c": "my uncle’s",
+  "w": [
+   "my uncle",
+   "my uncles",
+   "uncle of my"
+  ],
+  "d": "This is my uncle’s house. (my uncle)",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ kennel is in the garden. (dog)",
+  "c": "dog’s",
+  "w": [
+   "dog",
+   "dogs",
+   "dog is"
+  ],
+  "d": "The dog’s kennel is in the garden. (dog)",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ flat is on the top floor. (Ayşe)",
+  "c": "Ayşe’s",
+  "w": [
+   "Ayşe",
+   "Ayşes",
+   "Of Ayşe"
+  ],
+  "d": "Ayşe’s flat is on the top floor. (Ayşe)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ playground is very big. (children)",
+  "c": "children’s",
+  "w": [
+   "childrens’",
+   "childrens",
+   "children"
+  ],
+  "d": "The children’s playground is very big. (children)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My ___ garden is full of roses. (grandparents)",
+  "c": "grandparents’",
+  "w": [
+   "grandparent",
+   "grandparents",
+   "grandparents’s"
+  ],
+  "d": "My grandparents’ garden is full of roses. (grandparents)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: A city is ___ than a village.",
+  "c": "bigger",
+  "w": [
+   "big",
+   "biggest",
+   "more big"
+  ],
+  "d": "A city is bigger than a village.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: A village is ___ than a city.",
+  "c": "quieter",
+  "w": [
+   "quiet",
+   "quietest",
+   "more quietest"
+  ],
+  "d": "A village is quieter than a city.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: This tower is ___ than the mosque next to it.",
+  "c": "taller",
+  "w": [
+   "tall",
+   "tallest",
+   "more tall"
+  ],
+  "d": "This tower is taller than the mosque next to it.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The new bridge is ___ than the old one.",
+  "c": "wider",
+  "w": [
+   "wide",
+   "widest",
+   "more widest"
+  ],
+  "d": "The new bridge is wider than the old one.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Our street is ___ than yours; only one car can pass.",
+  "c": "narrower",
+  "w": [
+   "narrow",
+   "narrowest",
+   "more narrow"
+  ],
+  "d": "Our street is narrower than yours; only one car can pass.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The museum is ___ interesting than the bank.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "The museum is more interesting than the bank.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Taking the underground is ___ expensive than a taxi.",
+  "c": "less",
+  "w": [
+   "little",
+   "few",
+   "fewer"
+  ],
+  "d": "Taking the underground is less expensive than a taxi.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Today the market is ___ than usual.",
+  "c": "busier",
+  "w": [
+   "busy",
+   "busiest",
+   "more busy"
+  ],
+  "d": "Today the market is busier than usual.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: His house is ___ from school than mine.",
+  "c": "farther",
+  "w": [
+   "far",
+   "farthest",
+   "more far"
+  ],
+  "d": "His house is farther from school than mine.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The park is ___ than the car park for playing.",
+  "c": "better",
+  "w": [
+   "good",
+   "best",
+   "more good"
+  ],
+  "d": "The park is better than the car park for playing.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Traffic is ___ in the morning than at noon.",
+  "c": "worse",
+  "w": [
+   "bad",
+   "worst",
+   "more bad"
+  ],
+  "d": "Traffic is worse in the morning than at noon.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Which is ___, the castle or the town hall?",
+  "c": "older",
+  "w": [
+   "old",
+   "oldest",
+   "more old"
+  ],
+  "d": "Which is older, the castle or the town hall?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My room is as big ___ yours.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "that"
+  ],
+  "d": "My room is as big as yours.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The cinema is next ___ the cafe.",
+  "c": "to",
+  "w": [
+   "of",
+   "from",
+   "at"
+  ],
+  "d": "The cinema is next to the cafe.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The bank is ___ the bakery and the chemist’s.",
+  "c": "between",
+  "w": [
+   "among of",
+   "under",
+   "into"
+  ],
+  "d": "The bank is between the bakery and the chemist’s.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The bus stop is in front ___ the school.",
+  "c": "of",
+  "w": [
+   "to",
+   "from",
+   "at"
+  ],
+  "d": "The bus stop is in front of the school.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The car park is behind ___ supermarket.",
+  "c": "the",
+  "w": [
+   "an",
+   "a lot",
+   "many"
+  ],
+  "d": "The car park is behind the supermarket.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The statue is ___ the middle of the square.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "The statue is in the middle of the square.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Our flat is ___ the third floor.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "Our flat is on the third floor.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: She lives ___ 24 Lale Street.",
+  "c": "at",
+  "w": [
+   "in",
+   "on",
+   "of"
+  ],
+  "d": "She lives at 24 Lale Street.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: They live ___ a small town.",
+  "c": "in",
+  "w": [
+   "at",
+   "on",
+   "of"
+  ],
+  "d": "They live in a small town.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Walk ___ the bridge to the other side of the river.",
+  "c": "across",
+  "w": [
+   "into",
+   "under of",
+   "onto"
+  ],
+  "d": "Walk across the bridge to the other side of the river.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Go ___ this street until you see the fountain.",
+  "c": "along",
+  "w": [
+   "between",
+   "above",
+   "into"
+  ],
+  "d": "Go along this street until you see the fountain.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Turn left ___ the traffic lights.",
+  "c": "at",
+  "w": [
+   "in",
+   "into",
+   "of"
+  ],
+  "d": "Turn left at the traffic lights.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The train goes ___ the tunnel.",
+  "c": "through",
+  "w": [
+   "between",
+   "behind",
+   "above"
+  ],
+  "d": "The train goes through the tunnel.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The lamp is ___ the dining table, hanging from the ceiling.",
+  "c": "above",
+  "w": [
+   "under",
+   "into",
+   "across"
+  ],
+  "d": "The lamp is above the dining table, hanging from the ceiling.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The shoes are ___ the bed.",
+  "c": "under",
+  "w": [
+   "into",
+   "through",
+   "across"
+  ],
+  "d": "The shoes are under the bed.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is the post office? Opposite the park.",
+  "c": "Where",
+  "w": [
+   "When",
+   "Who",
+   "Why"
+  ],
+  "d": "Where is the post office? Opposite the park.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ can I get to the stadium?",
+  "c": "How",
+  "w": [
+   "What",
+   "Who",
+   "Which"
+  ],
+  "d": "How can I get to the stadium?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ far is the airport?",
+  "c": "How",
+  "w": [
+   "What",
+   "Where",
+   "Which"
+  ],
+  "d": "How far is the airport?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ bus goes to the zoo? Number twelve.",
+  "c": "Which",
+  "w": [
+   "Where",
+   "Who",
+   "How"
+  ],
+  "d": "Which bus goes to the zoo? Number twelve.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is there to do in your town?",
+  "c": "What",
+  "w": [
+   "Who",
+   "Where",
+   "When"
+  ],
+  "d": "What is there to do in your town?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Excuse me, ___ you tell me the way to the museum?",
+  "c": "can",
+  "w": [
+   "are",
+   "do not",
+   "is"
+  ],
+  "d": "Excuse me, can you tell me the way to the museum?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You can ___ the metro from here.",
+  "c": "take",
+  "w": [
+   "makes",
+   "doing",
+   "took"
+  ],
+  "d": "You can take the metro from here.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ straight on for two hundred metres.",
+  "c": "Go",
+  "w": [
+   "Goes",
+   "Going",
+   "Went"
+  ],
+  "d": "Go straight on for two hundred metres.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t ___ the road when the light is red.",
+  "c": "cross",
+  "w": [
+   "crosses",
+   "crossing",
+   "to cross"
+  ],
+  "d": "Don’t cross the road when the light is red.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We should ___ litter in the bins.",
+  "c": "put",
+  "w": [
+   "puts",
+   "putting",
+   "to put"
+  ],
+  "d": "We should put litter in the bins.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You mustn’t ___ on the grass here.",
+  "c": "park",
+  "w": [
+   "parks",
+   "parking",
+   "to park"
+  ],
+  "d": "You mustn’t park on the grass here.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ old castle on the hill.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "There is an old castle on the hill.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ university in this city.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "There is a university in this city.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We stayed in ___ hotel by the sea.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "We stayed in a hotel by the sea.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ exciting funfair.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "It is an exciting funfair.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ rooms are there in your house?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "far"
+  ],
+  "d": "How many rooms are there in your house?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ furniture is there in the study?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "far"
+  ],
+  "d": "How much furniture is there in the study?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There isn’t ___ traffic today.",
+  "c": "much",
+  "w": [
+   "many",
+   "a",
+   "few"
+  ],
+  "d": "There isn’t much traffic today.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There are only a ___ shops in our village.",
+  "c": "few",
+  "w": [
+   "little",
+   "much",
+   "any"
+  ],
+  "d": "There are only a few shops in our village.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Is there ___ cash machine near here?",
+  "c": "a",
+  "w": [
+   "any",
+   "some",
+   "much"
+  ],
+  "d": "Is there a cash machine near here?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There are ___ lovely cottages by the lake.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "much"
+  ],
+  "d": "There are some lovely cottages by the lake.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the second street on your left.",
+  "c": "Take",
+  "w": [
+   "Takes",
+   "Taking",
+   "To taking"
+  ],
+  "d": "Take the second street on your left.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ umbrella shop near the station.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "There is an umbrella shop near the station.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We live ___ the third house on the right.",
+  "c": "in",
+  "w": [
+   "at",
+   "of",
+   "into"
+  ],
+  "d": "We live in the third house on the right.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The kiosk is ___ the corner.",
+  "c": "on",
+  "w": [
+   "of",
+   "into",
+   "from"
+  ],
+  "d": "The kiosk is on the corner.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Our village is far ___ the city.",
+  "c": "from",
+  "w": [
+   "to",
+   "of",
+   "at"
+  ],
+  "d": "Our village is far from the city.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The school is close ___ the park.",
+  "c": "to",
+  "w": [
+   "from",
+   "of",
+   "at"
+  ],
+  "d": "The school is close to the park.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: You can’t park ___ front of the fire station.",
+  "c": "in",
+  "w": [
+   "at",
+   "by",
+   "on"
+  ],
+  "d": "You can’t park in front of the fire station.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The ferry goes ___ the two sides of the river.",
+  "c": "between",
+  "w": [
+   "among of",
+   "into",
+   "under of"
+  ],
+  "d": "The ferry goes between the two sides of the river.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The children are walking ___ the steps to the attic.",
+  "c": "up",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "The children are walking up the steps to the attic.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Be careful when you go ___ these slippery stairs.",
+  "c": "down",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "Be careful when you go down these slippery stairs.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: How many floors ___ your building have?",
+  "c": "does",
+  "w": [
+   "is",
+   "are",
+   "do"
+  ],
+  "d": "How many floors does your building have?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your grandparents live in a cottage?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "d": "Do your grandparents live in a cottage?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The builders ___ a new bridge this year.",
+  "c": "are building",
+  "w": [
+   "builds",
+   "build",
+   "is building"
+  ],
+  "d": "The builders are building a new bridge this year.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The market ___ at six every Friday.",
+  "c": "opens",
+  "w": [
+   "is opening now",
+   "open",
+   "opening"
+  ],
+  "d": "The market opens at six every Friday.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: This is the ___ building in our town.",
+  "c": "oldest",
+  "w": [
+   "older",
+   "old",
+   "most old"
+  ],
+  "d": "This is the oldest building in our town.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Ours is the ___ flat in the block.",
+  "c": "smallest",
+  "w": [
+   "smaller",
+   "small",
+   "most small"
+  ],
+  "d": "Ours is the smallest flat in the block.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The city library is the ___ peaceful place I know.",
+  "c": "most",
+  "w": [
+   "more",
+   "much",
+   "very"
+  ],
+  "d": "The city library is the most peaceful place I know.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Which shop has the ___ bread?",
+  "c": "best",
+  "w": [
+   "better",
+   "good",
+   "most good"
+  ],
+  "d": "Which shop has the best bread?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The villa is ___ expensive than our flat.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "The villa is more expensive than our flat.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: My street is not as long ___ this avenue.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "that"
+  ],
+  "d": "My street is not as long as this avenue.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ roofs are covered with snow. (houses)",
+  "c": "houses’",
+  "w": [
+   "house’s",
+   "houses",
+   "houses’s"
+  ],
+  "d": "The houses’ roofs are covered with snow. (houses)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I often water ___ plants. (our neighbour)",
+  "c": "our neighbour’s",
+  "w": [
+   "our neighbour",
+   "our neighbours",
+   "of our neighbour"
+  ],
+  "d": "I often water our neighbour’s plants. (our neighbour)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My aunt ___ in a flat above a toy shop.",
+  "c": "lives",
+  "w": [
+   "live",
+   "living",
+   "to live"
+  ],
+  "d": "My aunt lives in a flat above a toy shop.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The trams ___ every ten minutes.",
+  "c": "run",
+  "w": [
+   "runs",
+   "running",
+   "to run"
+  ],
+  "d": "The trams run every ten minutes.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: This road ___ to the harbour.",
+  "c": "leads",
+  "w": [
+   "lead",
+   "leading",
+   "to lead"
+  ],
+  "d": "This road leads to the harbour.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Right now a crane ___ a heavy beam.",
+  "c": "is lifting",
+  "w": [
+   "lifts",
+   "lift",
+   "lifted"
+  ],
+  "d": "Right now a crane is lifting a heavy beam.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The tourists ___ photos of the statue at the moment.",
+  "c": "are taking",
+  "w": [
+   "takes",
+   "take",
+   "is taking"
+  ],
+  "d": "The tourists are taking photos of the statue at the moment.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Dad usually ___ the car behind the building.",
+  "c": "parks",
+  "w": [
+   "is parking",
+   "park",
+   "parking"
+  ],
+  "d": "Dad usually parks the car behind the building.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Listen! The church bells ___.",
+  "c": "are ringing",
+  "w": [
+   "rings",
+   "ring",
+   "is ringing"
+  ],
+  "d": "Listen! The church bells are ringing.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ for the number five bus now.",
+  "c": "am waiting",
+  "w": [
+   "wait",
+   "waits",
+   "is waiting"
+  ],
+  "d": "I am waiting for the number five bus now.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The bakery ___ lovely in the mornings.",
+  "c": "smells",
+  "w": [
+   "is smell",
+   "smell",
+   "smelling"
+  ],
+  "d": "The bakery smells lovely in the mornings.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ our balcony green this week.",
+  "c": "are painting",
+  "w": [
+   "paints",
+   "paint",
+   "painted"
+  ],
+  "d": "We are painting our balcony green this week.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the museum open at weekends?",
+  "c": "Is",
+  "w": [
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "d": "Is the museum open at weekends?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ this train stop at the airport?",
+  "c": "Does",
+  "w": [
+   "Is",
+   "Do",
+   "Are"
+  ],
+  "d": "Does this train stop at the airport?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your neighbours keep bees?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "d": "Do your neighbours keep bees?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the workers mending the road today?",
+  "c": "Are",
+  "w": [
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "d": "Are the workers mending the road today?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ you usually do your shopping?",
+  "c": "do",
+  "w": [
+   "are",
+   "does",
+   "is"
+  ],
+  "d": "Where do you usually do your shopping?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ that man selling over there?",
+  "c": "is",
+  "w": [
+   "does",
+   "do",
+   "are"
+  ],
+  "d": "What is that man selling over there?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: How long ___ it take to reach the centre?",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "How long does it take to reach the centre?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ so many people standing in the square?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "Why are so many people standing in the square?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The lift ___ not work after midnight.",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "The lift does not work after midnight.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ not need a car in this town.",
+  "c": "do",
+  "w": [
+   "are",
+   "does",
+   "is"
+  ],
+  "d": "We do not need a car in this town.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Our house has a red roof, ___?",
+  "c": "doesn’t it",
+  "w": [
+   "isn’t it",
+   "don’t it",
+   "hasn’t he"
+  ],
+  "d": "Our house has a red roof, doesn’t it?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The park isn’t far, ___?",
+  "c": "is it",
+  "w": [
+   "isn’t it",
+   "does it",
+   "are they"
+  ],
+  "d": "The park isn’t far, is it?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: You know the way, ___?",
+  "c": "don’t you",
+  "w": [
+   "aren’t you",
+   "doesn’t he",
+   "do not it you"
+  ],
+  "d": "You know the way, don’t you?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: There are two bridges, ___?",
+  "c": "aren’t there",
+  "w": [
+   "aren’t they",
+   "isn’t there",
+   "don’t there"
+  ],
+  "d": "There are two bridges, aren’t there?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We can walk there, ___?",
+  "c": "can’t we",
+  "w": [
+   "don’t we",
+   "aren’t we",
+   "can’t us"
+  ],
+  "d": "We can walk there, can’t we?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She lives next door, ___?",
+  "c": "doesn’t she",
+  "w": [
+   "isn’t she",
+   "don’t she",
+   "does not her"
+  ],
+  "d": "She lives next door, doesn’t she?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The shops were not my idea; they are noisy, ___?",
+  "c": "aren’t they",
+  "w": [
+   "isn’t it",
+   "don’t they",
+   "are not them"
+  ],
+  "d": "The shops were not my idea; they are noisy, aren’t they?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: This is the way to the zoo, ___?",
+  "c": "isn’t it",
+  "w": [
+   "doesn’t it",
+   "aren’t they",
+   "is not this it"
+  ],
+  "d": "This is the way to the zoo, isn’t it?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ many bedrooms has the cottage got?",
+  "c": "How",
+  "w": [
+   "What",
+   "Who",
+   "Which"
+  ],
+  "d": "How many bedrooms has the cottage got?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is that statue of? A famous poet.",
+  "c": "Who",
+  "w": [
+   "Where",
+   "When",
+   "How"
+  ],
+  "d": "Who is that statue of? A famous poet.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ side of the street is the bank on?",
+  "c": "Which",
+  "w": [
+   "Who",
+   "When",
+   "Whose"
+  ],
+  "d": "Which side of the street is the bank on?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ car is blocking our gate?",
+  "c": "Whose",
+  "w": [
+   "Who’s",
+   "Who",
+   "Where"
+  ],
+  "d": "Whose car is blocking our gate?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ does the post office close? At five.",
+  "c": "When",
+  "w": [
+   "Who",
+   "Which",
+   "How many"
+  ],
+  "d": "When does the post office close? At five.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is the town hall like? Old and grand.",
+  "c": "What",
+  "w": [
+   "Who",
+   "When",
+   "Where"
+  ],
+  "d": "What is the town hall like? Old and grand.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ tall is the television tower?",
+  "c": "How",
+  "w": [
+   "What",
+   "Which",
+   "Who"
+  ],
+  "d": "How tall is the television tower?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ can I buy a city map?",
+  "c": "Where",
+  "w": [
+   "Who",
+   "Whose",
+   "Which one"
+  ],
+  "d": "Where can I buy a city map?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The garage is ___ than the shed.",
+  "c": "larger",
+  "w": [
+   "large",
+   "largest",
+   "more large"
+  ],
+  "d": "The garage is larger than the shed.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: This alley is the ___ one in the old town.",
+  "c": "darkest",
+  "w": [
+   "darker",
+   "dark",
+   "most dark"
+  ],
+  "d": "This alley is the darkest one in the old town.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The new flats are ___ comfortable than the old ones.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "The new flats are more comfortable than the old ones.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Winter is the ___ time to visit the harbour.",
+  "c": "worst",
+  "w": [
+   "worse",
+   "bad",
+   "most bad"
+  ],
+  "d": "Winter is the worst time to visit the harbour.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The north side is ___ crowded than the south.",
+  "c": "less",
+  "w": [
+   "little",
+   "fewer",
+   "least than"
+  ],
+  "d": "The north side is less crowded than the south.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Our lift is ___ than the stairs, but it is boring.",
+  "c": "faster",
+  "w": [
+   "fast",
+   "fastest",
+   "more fast"
+  ],
+  "d": "Our lift is faster than the stairs, but it is boring.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Of all the shops, the florist’s is the ___.",
+  "c": "prettiest",
+  "w": [
+   "prettier",
+   "pretty",
+   "more pretty"
+  ],
+  "d": "Of all the shops, the florist’s is the prettiest.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The hill road is ___ dangerous in icy weather.",
+  "c": "very",
+  "w": [
+   "much of",
+   "more than",
+   "the most of"
+  ],
+  "d": "The hill road is very dangerous in icy weather.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The library is as quiet ___ a forest.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "so that"
+  ],
+  "d": "The library is as quiet as a forest.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: This square is ___ bigger than ours.",
+  "c": "much",
+  "w": [
+   "many",
+   "very",
+   "more of"
+  ],
+  "d": "This square is much bigger than ours.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The second bridge is not so long ___ the first.",
+  "c": "as",
+  "w": [
+   "than",
+   "that",
+   "like of"
+  ],
+  "d": "The second bridge is not so long as the first.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ tower is over two hundred years old. (we can see it far away)",
+  "c": "That",
+  "w": [
+   "These",
+   "Those",
+   "This ones"
+  ],
+  "d": "That tower is over two hundred years old. (we can see it far away)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ houses across the river look tiny.",
+  "c": "Those",
+  "w": [
+   "This",
+   "That",
+   "It"
+  ],
+  "d": "Those houses across the river look tiny.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is my key; I am holding it.",
+  "c": "This",
+  "w": [
+   "Those",
+   "These",
+   "They"
+  ],
+  "d": "This is my key; I am holding it.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ are our bins here by the gate.",
+  "c": "These",
+  "w": [
+   "This",
+   "That",
+   "It"
+  ],
+  "d": "These are our bins here by the gate.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ entrance is on Park Street. (museum)",
+  "c": "museum’s",
+  "w": [
+   "museum",
+   "museums",
+   "of museum"
+  ],
+  "d": "The museum’s entrance is on Park Street. (museum)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ uniforms are dark blue. (police officers)",
+  "c": "police officers’",
+  "w": [
+   "police officer’s",
+   "police officers",
+   "police officer"
+  ],
+  "d": "The police officers’ uniforms are dark blue. (police officers)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ flat has a view of the sea. (my parents)",
+  "c": "My parents’",
+  "w": [
+   "My parent",
+   "My parents",
+   "Of my parents"
+  ],
+  "d": "My parents’ flat has a view of the sea. (my parents)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The house of my friend is my ___ house.",
+  "c": "friend’s",
+  "w": [
+   "friend",
+   "friends",
+   "friend is"
+  ],
+  "d": "The house of my friend is my friend’s house.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The shop sells ___ clothes. (women)",
+  "c": "women’s",
+  "w": [
+   "womens’",
+   "womens",
+   "womans"
+  ],
+  "d": "The shop sells women’s clothes. (women)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We love ___ new flat.",
+  "c": "our",
+  "w": [
+   "we",
+   "us",
+   "ours"
+  ],
+  "d": "We love our new flat.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The cottage with the blue door is ___. (they)",
+  "c": "theirs",
+  "w": [
+   "their",
+   "they",
+   "them"
+  ],
+  "d": "The cottage with the blue door is theirs. (they)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Please tell ___ the way to the station.",
+  "c": "me",
+  "w": [
+   "I",
+   "my",
+   "mine"
+  ],
+  "d": "Please tell me the way to the station.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The city is famous for ___ bridges.",
+  "c": "its",
+  "w": [
+   "it",
+   "it’s",
+   "their’s"
+  ],
+  "d": "The city is famous for its bridges.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Mr Ali sells fruit. I buy apples from ___.",
+  "c": "him",
+  "w": [
+   "he",
+   "his",
+   "himself’s"
+  ],
+  "d": "Mr Ali sells fruit. I buy apples from him.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: My flat is small, but ___ is huge.",
+  "c": "yours",
+  "w": [
+   "your",
+   "you",
+   "you’re"
+  ],
+  "d": "My flat is small, but yours is huge.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a lot of traffic near the school.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is a lot of traffic near the school.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ lots of benches along the river.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are lots of benches along the river.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there a playground behind the flats?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Am",
+   "Do"
+  ],
+  "d": "Is there a playground behind the flats?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there any empty seats on the tram?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Do",
+   "Am"
+  ],
+  "d": "Are there any empty seats on the tram?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a lift, so we use the stairs.",
+  "c": "isn’t",
+  "w": [
+   "aren’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "There isn’t a lift, so we use the stairs.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ many trees in the centre.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "doesn’t"
+  ],
+  "d": "There aren’t many trees in the centre.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ people live in your building?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many people live in your building?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ space is there in the attic?",
+  "c": "much",
+  "w": [
+   "many",
+   "far",
+   "often"
+  ],
+  "d": "How much space is there in the attic?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Is there ___ milk in the fridge?",
+  "c": "any",
+  "w": [
+   "a",
+   "many",
+   "an"
+  ],
+  "d": "Is there any milk in the fridge?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ furniture in the empty flat.",
+  "c": "no",
+  "w": [
+   "not",
+   "any no",
+   "none of"
+  ],
+  "d": "There is no furniture in the empty flat.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I need ___ information about the trains.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "I need some information about the trains.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The village has only one shop, so there is ___ choice.",
+  "c": "little",
+  "w": [
+   "few",
+   "many",
+   "a lots"
+  ],
+  "d": "The village has only one shop, so there is little choice.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: ___ buses come here, perhaps two a day.",
+  "c": "Few",
+  "w": [
+   "Little",
+   "Much",
+   "Any of"
+  ],
+  "d": "Few buses come here, perhaps two a day.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Every house on this street ___ a garden.",
+  "c": "has",
+  "w": [
+   "have",
+   "having",
+   "are having"
+  ],
+  "d": "Every house on this street has a garden.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: All the windows ___ towards the park.",
+  "c": "face",
+  "w": [
+   "faces",
+   "facing",
+   "is facing"
+  ],
+  "d": "All the windows face towards the park.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Neither shop ___ on Sundays.",
+  "c": "opens",
+  "w": [
+   "open are",
+   "opening",
+   "to open"
+  ],
+  "d": "Neither shop opens on Sundays.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Nobody ___ in the old factory now.",
+  "c": "works",
+  "w": [
+   "work",
+   "working",
+   "to work"
+  ],
+  "d": "Nobody works in the old factory now.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Our family ___ dinner on the terrace in July. (we)",
+  "c": "eats",
+  "w": [
+   "eat are",
+   "eating",
+   "to eating"
+  ],
+  "d": "Our family eats dinner on the terrace in July. (we)",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: You should ___ the map before you leave.",
+  "c": "check",
+  "w": [
+   "checks",
+   "checking",
+   "to check"
+  ],
+  "d": "You should check the map before you leave.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: We must ___ quiet inside the gallery.",
+  "c": "be",
+  "w": [
+   "are",
+   "being",
+   "to be"
+  ],
+  "d": "We must be quiet inside the gallery.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Cyclists mustn’t ___ on the pavement.",
+  "c": "ride",
+  "w": [
+   "rides",
+   "riding",
+   "to ride"
+  ],
+  "d": "Cyclists mustn’t ride on the pavement.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Can you ___ me to the nearest bus stop?",
+  "c": "take",
+  "w": [
+   "takes",
+   "taking",
+   "to take"
+  ],
+  "d": "Can you take me to the nearest bus stop?",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I would like ___ a room with a view.",
+  "c": "to book",
+  "w": [
+   "book",
+   "booking of",
+   "books"
+  ],
+  "d": "I would like to book a room with a view.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: We enjoy ___ around the old streets.",
+  "c": "wandering",
+  "w": [
+   "wander",
+   "wanders",
+   "wandered"
+  ],
+  "d": "We enjoy wandering around the old streets.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle wants ___ to a bigger house.",
+  "c": "to move",
+  "w": [
+   "move",
+   "moving",
+   "moves"
+  ],
+  "d": "My uncle wants to move to a bigger house.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Thank you for ___ us your garden.",
+  "c": "showing",
+  "w": [
+   "show",
+   "to show",
+   "shown"
+  ],
+  "d": "Thank you for showing us your garden.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Let’s ___ the ferry instead of the bus.",
+  "c": "take",
+  "w": [
+   "takes",
+   "taking",
+   "to take"
+  ],
+  "d": "Let’s take the ferry instead of the bus.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t ___ your bike in front of the gate.",
+  "c": "leave",
+  "w": [
+   "leaves",
+   "leaving",
+   "to leave"
+  ],
+  "d": "Don’t leave your bike in front of the gate.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Please ___ the door; the hall is cold.",
+  "c": "close",
+  "w": [
+   "closes",
+   "closing",
+   "to close"
+  ],
+  "d": "Please close the door; the hall is cold.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: He is good at ___ directions.",
+  "c": "giving",
+  "w": [
+   "give",
+   "gives",
+   "gave"
+  ],
+  "d": "He is good at giving directions.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: We went to the chemist’s ___ some plasters.",
+  "c": "to buy",
+  "w": [
+   "for buy",
+   "buy",
+   "buying to"
+  ],
+  "d": "We went to the chemist’s to buy some plasters.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: It’s too far ___, so we take the train.",
+  "c": "to walk",
+  "w": [
+   "walk",
+   "walking",
+   "for walk"
+  ],
+  "d": "It’s too far to walk, so we take the train.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The balcony is big enough ___ six people.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "The balcony is big enough for six people.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: I like the town ___ it has a lovely beach.",
+  "c": "because",
+  "w": [
+   "so",
+   "but",
+   "or"
+  ],
+  "d": "I like the town because it has a lovely beach.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The road was closed, ___ we took another way.",
+  "c": "so",
+  "w": [
+   "because",
+   "but",
+   "or"
+  ],
+  "d": "The road was closed, so we took another way.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: It is a small flat, ___ it is very bright.",
+  "c": "but",
+  "w": [
+   "because",
+   "so that",
+   "nor"
+  ],
+  "d": "It is a small flat, but it is very bright.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: You can turn left here ___ go straight on.",
+  "c": "or",
+  "w": [
+   "than",
+   "because of",
+   "so that"
+  ],
+  "d": "You can turn left here or go straight on.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The shop is shut ___ it is a holiday.",
+  "c": "because",
+  "w": [
+   "but",
+   "so",
+   "or"
+  ],
+  "d": "The shop is shut because it is a holiday.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: Wait here ___ the green light comes on.",
+  "c": "until",
+  "w": [
+   "during",
+   "while of",
+   "despite"
+  ],
+  "d": "Wait here until the green light comes on.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: I wave to the baker ___ I pass his window.",
+  "c": "when",
+  "w": [
+   "during",
+   "than",
+   "despite"
+  ],
+  "d": "I wave to the baker when I pass his window.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: We can’t cross ___ the cars stop.",
+  "c": "before",
+  "w": [
+   "during",
+   "despite",
+   "than"
+  ],
+  "d": "We can’t cross before the cars stop.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The man ___ lives downstairs is a chef.",
+  "c": "who",
+  "w": [
+   "which",
+   "where",
+   "whose"
+  ],
+  "d": "The man who lives downstairs is a chef.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The bus ___ goes to the zoo is green.",
+  "c": "which",
+  "w": [
+   "who",
+   "where",
+   "whose"
+  ],
+  "d": "The bus which goes to the zoo is green.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: That is the park ___ I learned to skate.",
+  "c": "where",
+  "w": [
+   "who",
+   "which one is",
+   "whose"
+  ],
+  "d": "That is the park where I learned to skate.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: I have a neighbour ___ dog can open doors.",
+  "c": "whose",
+  "w": [
+   "who",
+   "which",
+   "that’s"
+  ],
+  "d": "I have a neighbour whose dog can open doors.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The drivers go ___ in this narrow lane.",
+  "c": "slowly",
+  "w": [
+   "slow",
+   "slowness",
+   "more slow"
+  ],
+  "d": "The drivers go slowly in this narrow lane.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: Cross the busy street ___.",
+  "c": "carefully",
+  "w": [
+   "careful",
+   "care",
+   "carefuller"
+  ],
+  "d": "Cross the busy street carefully.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The children play ___ in the yard.",
+  "c": "happily",
+  "w": [
+   "happy",
+   "happiness",
+   "more happy"
+  ],
+  "d": "The children play happily in the yard.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The old gate shuts very ___.",
+  "c": "noisily",
+  "w": [
+   "noisy",
+   "noise",
+   "noisier than"
+  ],
+  "d": "The old gate shuts very noisily.",
+  "g": "m5"
+ },
+ {
+  "q": "Boşluğu doldur: The ferry ___ now; you have just missed it.",
+  "c": "is sailing away",
+  "w": [
+   "sails away",
+   "sail away",
+   "sailed away to"
+  ],
+  "d": "The ferry is sailing away now; you have just missed it.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Our town ___ a festival every June.",
+  "c": "holds",
+  "w": [
+   "is holding now",
+   "hold",
+   "holding"
+  ],
+  "d": "Our town holds a festival every June.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Grandpa ___ to the café every morning.",
+  "c": "strolls",
+  "w": [
+   "is stroll",
+   "stroll",
+   "strolling"
+  ],
+  "d": "Grandpa strolls to the café every morning.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ the police stopping the traffic?",
+  "c": "are",
+  "w": [
+   "do",
+   "does",
+   "is"
+  ],
+  "d": "Why are the police stopping the traffic?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The kiosk ___ open until late on Saturdays.",
+  "c": "stays",
+  "w": [
+   "is stay",
+   "stay",
+   "staying"
+  ],
+  "d": "The kiosk stays open until late on Saturdays.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ ice-cream van outside.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "There is an ice-cream van outside.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: They are building ___ underground station here.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "They are building an underground station here.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We passed ___ European-style café.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "We passed a European-style café.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: It takes ___ hour to cross the city.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "It takes an hour to cross the city.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Is this the way ___ the castle?",
+  "c": "to",
+  "w": [
+   "at",
+   "of",
+   "in"
+  ],
+  "d": "Is this the way to the castle?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The poster is ___ the window.",
+  "c": "in",
+  "w": [
+   "at",
+   "of",
+   "to"
+  ],
+  "d": "The poster is in the window.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Meet me ___ the bus stop.",
+  "c": "at",
+  "w": [
+   "of",
+   "into",
+   "from"
+  ],
+  "d": "Meet me at the bus stop.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We walked ___ the park and came out by the lake.",
+  "c": "through",
+  "w": [
+   "above",
+   "between",
+   "at"
+  ],
+  "d": "We walked through the park and came out by the lake.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The bakery is just ___ the corner.",
+  "c": "round",
+  "w": [
+   "between",
+   "into",
+   "among"
+  ],
+  "d": "The bakery is just round the corner.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Smoke is coming ___ the chimney.",
+  "c": "out of",
+  "w": [
+   "onto",
+   "into",
+   "at"
+  ],
+  "d": "Smoke is coming out of the chimney.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The postman pushes letters ___ the box.",
+  "c": "into",
+  "w": [
+   "at",
+   "of",
+   "from"
+  ],
+  "d": "The postman pushes letters into the box.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The bench is ___ the two lime trees.",
+  "c": "between",
+  "w": [
+   "among of",
+   "into",
+   "under of"
+  ],
+  "d": "The bench is between the two lime trees.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the river there are old warehouses.",
+  "c": "Along",
+  "w": [
+   "Between",
+   "Into",
+   "Onto"
+  ],
+  "d": "Along the river there are old warehouses.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Is there a bank? Yes, there ___.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "does"
+  ],
+  "d": "Is there a bank? Yes, there is.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Are there any shops? No, there ___.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "Are there any shops? No, there aren’t.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Do you live downtown? Yes, I ___.",
+  "c": "do",
+  "w": [
+   "am",
+   "is",
+   "does"
+  ],
+  "d": "Do you live downtown? Yes, I do.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Is your flat new? No, it ___.",
+  "c": "isn’t",
+  "w": [
+   "aren’t",
+   "doesn’t",
+   "don’t"
+  ],
+  "d": "Is your flat new? No, it isn’t.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Does the bus stop here? No, it ___.",
+  "c": "doesn’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "aren’t"
+  ],
+  "d": "Does the bus stop here? No, it doesn’t.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The stadium holds more people ___ the theatre.",
+  "c": "than",
+  "w": [
+   "as",
+   "that",
+   "then of"
+  ],
+  "d": "The stadium holds more people than the theatre.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: This is the busiest street ___ the whole town.",
+  "c": "in",
+  "w": [
+   "than",
+   "as",
+   "to"
+  ],
+  "d": "This is the busiest street in the whole town.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Her flat is the same size ___ ours.",
+  "c": "as",
+  "w": [
+   "than",
+   "like to",
+   "of"
+  ],
+  "d": "Her flat is the same size as ours.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: My village is very different ___ your city.",
+  "c": "from",
+  "w": [
+   "as",
+   "at",
+   "of"
+  ],
+  "d": "My village is very different from your city.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The higher you climb, the ___ the view.",
+  "c": "better",
+  "w": [
+   "good",
+   "best",
+   "more good"
+  ],
+  "d": "The higher you climb, the better the view.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ café sells hot chocolate. (nearest)",
+  "c": "nearest",
+  "w": [
+   "near most",
+   "nearer",
+   "more near"
+  ],
+  "d": "The nearest café sells hot chocolate. (nearest)",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We need to buy a ___ of bread.",
+  "c": "loaf",
+  "w": [
+   "bottle",
+   "jar",
+   "tube"
+  ],
+  "d": "We need to buy a loaf of bread.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She bought a ___ of jam at the market.",
+  "c": "jar",
+  "w": [
+   "loaf",
+   "slice",
+   "tube"
+  ],
+  "d": "She bought a jar of jam at the market.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Please get a ___ of water from the kiosk.",
+  "c": "bottle",
+  "w": [
+   "loaf",
+   "slice",
+   "bar"
+  ],
+  "d": "Please get a bottle of water from the kiosk.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I’d like a ___ of soap from the chemist’s.",
+  "c": "bar",
+  "w": [
+   "loaf",
+   "jug",
+   "bunch"
+  ],
+  "d": "I’d like a bar of soap from the chemist’s.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The florist sells a ___ of daisies.",
+  "c": "bunch",
+  "w": [
+   "loaf",
+   "tube",
+   "bar"
+  ],
+  "d": "The florist sells a bunch of daisies.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Give me two ___ of cheese, please.",
+  "c": "slices",
+  "w": [
+   "loafs",
+   "bunch",
+   "jar"
+  ],
+  "d": "Give me two slices of cheese, please.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We carry the rubbish ___ to the bins.",
+  "c": "bags",
+  "w": [
+   "jars",
+   "loaves",
+   "slices"
+  ],
+  "d": "We carry the rubbish bags to the bins.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The mayor works at the town ___.",
+  "c": "hall",
+  "w": [
+   "room",
+   "yard",
+   "gate"
+  ],
+  "d": "The mayor works at the town hall.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: You buy tickets at the ticket ___.",
+  "c": "office",
+  "w": [
+   "factory",
+   "cottage",
+   "attic"
+  ],
+  "d": "You buy tickets at the ticket office.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The bus ___ is very polite.",
+  "c": "driver",
+  "w": [
+   "drives",
+   "driving",
+   "drive"
+  ],
+  "d": "The bus driver is very polite.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: A person who sells meat is a ___.",
+  "c": "butcher",
+  "w": [
+   "baker",
+   "florist",
+   "barber"
+  ],
+  "d": "A person who sells meat is a butcher.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: A person who makes bread is a ___.",
+  "c": "baker",
+  "w": [
+   "butcher",
+   "optician",
+   "vet"
+  ],
+  "d": "A person who makes bread is a baker.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A person who cuts men’s hair is a ___.",
+  "c": "barber",
+  "w": [
+   "vet",
+   "plumber",
+   "butcher"
+  ],
+  "d": "A person who cuts men’s hair is a barber.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A person who helps sick animals is a ___.",
+  "c": "vet",
+  "w": [
+   "barber",
+   "baker",
+   "optician"
+  ],
+  "d": "A person who helps sick animals is a vet.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A person who checks your eyes is an ___.",
+  "c": "optician",
+  "w": [
+   "architect",
+   "electrician",
+   "actor"
+  ],
+  "d": "A person who checks your eyes is an optician.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A person who designs buildings is an ___.",
+  "c": "architect",
+  "w": [
+   "optician",
+   "artist model",
+   "usher"
+  ],
+  "d": "A person who designs buildings is an architect.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A person who repairs water pipes is a ___.",
+  "c": "plumber",
+  "w": [
+   "florist",
+   "butcher",
+   "tailor"
+  ],
+  "d": "A person who repairs water pipes is a plumber.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A person who brings letters is a ___.",
+  "c": "postman",
+  "w": [
+   "waiter",
+   "barber",
+   "farmer"
+  ],
+  "d": "A person who brings letters is a postman.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A person who serves food in a café is a ___.",
+  "c": "waiter",
+  "w": [
+   "sailor",
+   "pilot",
+   "miner"
+  ],
+  "d": "A person who serves food in a café is a waiter.",
+  "g": "m2"
+ }
+]

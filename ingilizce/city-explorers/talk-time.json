@@ -1,0 +1,2647 @@
+[
+ {
+  "q": "Uygun cevabı seç:\n“Excuse me, where is the nearest bakery?”",
+  "c": "Just round the corner, beside the florist’s.",
+  "w": [
+   "Nearly two kilometres from end to end.",
+   "The chairs are comfy and the cocoa is great.",
+   "We chat on the stairs most days."
+  ],
+  "d": "Uygun karşılık: Just round the corner, beside the florist’s."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do I get to the train station?”",
+  "c": "Take the second road on the right.",
+  "w": [
+   "It’s the new hospital tower.",
+   "Twice a month, to see my aunt.",
+   "An old-fashioned ice-cream parlour."
+  ],
+  "d": "Uygun karşılık: Take the second road on the right."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there a chemist’s near here?”",
+  "c": "Yes, you’ll see it across the square.",
+  "w": [
+   "Go up the escalator to level two.",
+   "My cousin, he drives the red truck.",
+   "Sorry, it has my photo on it."
+  ],
+  "d": "Uygun karşılık: Yes, you’ll see it across the square."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How far is the airport?”",
+  "c": "About forty minutes by coach.",
+  "w": [
+   "Yes, squeeze in at the back.",
+   "The number seven, from this stop.",
+   "The smoke and the car horns."
+  ],
+  "d": "Uygun karşılık: About forty minutes by coach."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which bus goes to the old town?”",
+  "c": "The number seven, from this stop.",
+  "w": [
+   "Try the one with the lanterns by the river.",
+   "A stone castle and a fine clock tower.",
+   "Yes, it takes me eight minutes."
+  ],
+  "d": "Uygun karşılık: The number seven, from this stop."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can I buy stamps?”",
+  "c": "The post office sells them.",
+  "w": [
+   "On the grass near the duck pond.",
+   "I love the big windows in the lounge.",
+   "The bell tower is being restored."
+  ],
+  "d": "Uygun karşılık: The post office sells them."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your neighbourhood like?”",
+  "c": "Green and peaceful, with friendly people.",
+  "w": [
+   "Maybe, I like fresh air and hens.",
+   "Against the wall, facing the window.",
+   "Jars of beans, rice and dried mint."
+  ],
+  "d": "Uygun karşılık: Green and peaceful, with friendly people."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you live in a flat or a house?”",
+  "c": "A flat on the fifth floor.",
+  "w": [
+   "Just round the corner, beside the florist’s.",
+   "We close the shutters at midday.",
+   "Outside the supermarket doors."
+  ],
+  "d": "Uygun karşılık: A flat on the fifth floor."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is your street noisy?”",
+  "c": "Only when the market opens on Friday.",
+  "w": [
+   "At the top of the watchtower.",
+   "No, it closes then for cleaning.",
+   "By the window, where the light is best."
+  ],
+  "d": "Uygun karşılık: Only when the market opens on Friday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can tourists see in your city?”",
+  "c": "A stone castle and a fine clock tower.",
+  "w": [
+   "Yours, it has twice as many people.",
+   "Against the wall, facing the window.",
+   "About forty minutes by coach."
+  ],
+  "d": "Uygun karşılık: A stone castle and a fine clock tower."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do children play in your area?”",
+  "c": "In the little park behind our block.",
+  "w": [
+   "Certainly, what is it called?",
+   "The round library, it looks like a drum.",
+   "Sadly not, we climb every step."
+  ],
+  "d": "Uygun karşılık: In the little park behind our block."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you go to the city centre?”",
+  "c": "Usually by tram, it’s quick.",
+  "w": [
+   "In the basement under the stairs.",
+   "Thirty-six, the one with green shutters.",
+   "Round the side, under the stone arch."
+  ],
+  "d": "Uygun karşılık: Usually by tram, it’s quick."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the museum open on Mondays?”",
+  "c": "No, it closes then for cleaning.",
+  "w": [
+   "My cousin, he drives the red truck.",
+   "We close the shutters at midday.",
+   "Yes, squeeze in at the back."
+  ],
+  "d": "Uygun karşılık: No, it closes then for cleaning."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How much is a ticket to the aquarium?”",
+  "c": "Sixty liras for children.",
+  "w": [
+   "The bell tower is being restored.",
+   "A carpet weaver’s little workshop.",
+   "I love the big windows in the lounge."
+  ],
+  "d": "Uygun karşılık: Sixty liras for children."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I park my car here?”",
+  "c": "Not here, but there is space behind the bank.",
+  "w": [
+   "Packed, you can hardly find a spot.",
+   "I love the big windows in the lounge.",
+   "Just over the hill, ten minutes by bike."
+  ],
+  "d": "Uygun karşılık: Not here, but there is space behind the bank."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where shall we meet?”",
+  "c": "By the fountain in front of the library.",
+  "w": [
+   "Musicians play and people dance.",
+   "There are sockets in the waiting room.",
+   "On a clear day, even the mountains."
+  ],
+  "d": "Uygun karşılık: By the fountain in front of the library."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is opposite your house?”",
+  "c": "A tiny shop that sells pickles.",
+  "w": [
+   "By the window, where the light is best.",
+   "The chairs are comfy and the cocoa is great.",
+   "Not on this road, lorries pass all night."
+  ],
+  "d": "Uygun karşılık: A tiny shop that sells pickles."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is your next-door neighbour?”",
+  "c": "A retired teacher with two cats.",
+  "w": [
+   "I followed the smell of old paper.",
+   "Everyone should use the bins.",
+   "Let’s walk, the hotel is close."
+  ],
+  "d": "Uygun karşılık: A retired teacher with two cats."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many rooms has your home got?”",
+  "c": "Three bedrooms and a sunny kitchen.",
+  "w": [
+   "Workers from the town council.",
+   "Yes, it takes me eight minutes.",
+   "A small one full of herb pots."
+  ],
+  "d": "Uygun karşılık: Three bedrooms and a sunny kitchen."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you keep your bikes?”",
+  "c": "In the basement under the stairs.",
+  "w": [
+   "A tiny shop that sells pickles.",
+   "The chairs are comfy and the cocoa is great.",
+   "A flat on the fifth floor."
+  ],
+  "d": "Uygun karşılık: In the basement under the stairs."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there a lift in your building?”",
+  "c": "Sadly not, we climb every step.",
+  "w": [
+   "With the caretaker on the ground floor.",
+   "They want tickets for tonight’s play.",
+   "Nearly two kilometres from end to end."
+  ],
+  "d": "Uygun karşılık: Sadly not, we climb every step."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is in your garden?”",
+  "c": "A plum tree and a wooden bench.",
+  "w": [
+   "Take the second road on the right.",
+   "Head north past the petrol pumps.",
+   "There’s a glass bank beside the kiosk."
+  ],
+  "d": "Uygun karşılık: A plum tree and a wooden bench."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you rather live in a village?”",
+  "c": "Maybe, I like fresh air and hens.",
+  "w": [
+   "In the little park behind our block.",
+   "At the far end of the industrial road.",
+   "Dark blue with a brass knocker."
+  ],
+  "d": "Uygun karşılık: Maybe, I like fresh air and hens."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which is bigger, your town or mine?”",
+  "c": "Yours, it has twice as many people.",
+  "w": [
+   "Just round the corner, beside the florist’s.",
+   "Certainly, what is it called?",
+   "The chairs are comfy and the cocoa is great."
+  ],
+  "d": "Uygun karşılık: Yours, it has twice as many people."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do you like this cafe?”",
+  "c": "The chairs are comfy and the cocoa is great.",
+  "w": [
+   "Sixty liras for children.",
+   "There are steps, or you can ride the cable car.",
+   "Against the wall, facing the window."
+  ],
+  "d": "Uygun karşılık: The chairs are comfy and the cocoa is great."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When does the market start?”",
+  "c": "Very early, before the shops open.",
+  "w": [
+   "I followed the smell of old paper.",
+   "Only when the market opens on Friday.",
+   "Yes, it takes me eight minutes."
+  ],
+  "d": "Uygun karşılık: Very early, before the shops open."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where did you get those flowers?”",
+  "c": "From a stall near the harbour.",
+  "w": [
+   "It’s the new hospital tower.",
+   "By the fountain in front of the library.",
+   "A painter and her noisy goose."
+  ],
+  "d": "Uygun karşılık: From a stall near the harbour."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you show me on the map?”",
+  "c": "Of course, we are right here.",
+  "w": [
+   "Not really, students pay half.",
+   "By the window, where the light is best.",
+   "Against the wall, facing the window."
+  ],
+  "d": "Uygun karşılık: Of course, we are right here."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is it safe to cross now?”",
+  "c": "Wait until the green man appears.",
+  "w": [
+   "The number seven, from this stop.",
+   "Yes, so we can swim all year.",
+   "The bronze horse? It’s impressive."
+  ],
+  "d": "Uygun karşılık: Wait until the green man appears."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is that tall building?”",
+  "c": "It’s the new hospital tower.",
+  "w": [
+   "Workers are repairing a water pipe.",
+   "Certainly, what is it called?",
+   "On a little island in the park lake."
+  ],
+  "d": "Uygun karşılık: It’s the new hospital tower."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you have a balcony?”",
+  "c": "A small one full of herb pots.",
+  "w": [
+   "They want tickets for tonight’s play.",
+   "The chairs are comfy and the cocoa is great.",
+   "A retired teacher with two cats."
+  ],
+  "d": "Uygun karşılık: A small one full of herb pots."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How is the traffic today?”",
+  "c": "Terrible on the main bridge.",
+  "w": [
+   "A stone castle and a fine clock tower.",
+   "Musicians play and people dance.",
+   "The bronze horse? It’s impressive."
+  ],
+  "d": "Uygun karşılık: Terrible on the main bridge."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What time does the library close?”",
+  "c": "At eight on weekdays.",
+  "w": [
+   "Sixty liras for children.",
+   "I wave and ask about his parrot.",
+   "Once, the view made me dizzy."
+  ],
+  "d": "Uygun karşılık: At eight on weekdays."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the lost property office?”",
+  "c": "Inside the station, next to the ticket desk.",
+  "w": [
+   "Wonderful, the giraffes came very close.",
+   "Jars of beans, rice and dried mint.",
+   "Packed, you can hardly find a spot."
+  ],
+  "d": "Uygun karşılık: Inside the station, next to the ticket desk."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shall we walk or take a taxi?”",
+  "c": "Let’s walk, the hotel is close.",
+  "w": [
+   "Stairs, they are good exercise.",
+   "Workers from the town council.",
+   "About forty minutes by coach."
+  ],
+  "d": "Uygun karşılık: Let’s walk, the hotel is close."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you buy at the greengrocer’s?”",
+  "c": "Cucumbers, peaches and spinach.",
+  "w": [
+   "A carpenter from two doors down.",
+   "Sorry, it has my photo on it.",
+   "A ferry leaves every half hour."
+  ],
+  "d": "Uygun karşılık: Cucumbers, peaches and spinach."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there anything to do at night?”",
+  "c": "The open-air cinema shows old films.",
+  "w": [
+   "The wide boulevards and leafy squares.",
+   "Wait until the green man appears.",
+   "Only at the tables outside."
+  ],
+  "d": "Uygun karşılık: The open-air cinema shows old films."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the road closed?”",
+  "c": "Workers are repairing a water pipe.",
+  "w": [
+   "A ferry leaves every half hour.",
+   "Twice a month, to see my aunt.",
+   "Just before sunset."
+  ],
+  "d": "Uygun karşılık: Workers are repairing a water pipe."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who works at the fire station?”",
+  "c": "My cousin, he drives the red truck.",
+  "w": [
+   "We close the shutters at midday.",
+   "Sadly not, we climb every step.",
+   "Yes, so we can swim all year."
+  ],
+  "d": "Uygun karşılık: My cousin, he drives the red truck."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can my dog run freely?”",
+  "c": "In the field beyond the last houses.",
+  "w": [
+   "She stands by the gate at three.",
+   "Faintly, especially on still nights.",
+   "I wave and ask about his parrot."
+  ],
+  "d": "Uygun karşılık: In the field beyond the last houses."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How was your visit to the zoo?”",
+  "c": "Wonderful, the giraffes came very close.",
+  "w": [
+   "Art students from the university.",
+   "The smoke and the car horns.",
+   "A stationer’s with colourful notebooks."
+  ],
+  "d": "Uygun karşılık: Wonderful, the giraffes came very close."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What colour is your front door?”",
+  "c": "Dark blue with a brass knocker.",
+  "w": [
+   "An old-fashioned ice-cream parlour.",
+   "A plane tree that is five hundred years old.",
+   "A stone castle and a fine clock tower."
+  ],
+  "d": "Uygun karşılık: Dark blue with a brass knocker."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which floor is the toy department on?”",
+  "c": "Go up the escalator to level two.",
+  "w": [
+   "The local pastry with walnuts and syrup.",
+   "Sixty liras for children.",
+   "They switch it off in winter."
+  ],
+  "d": "Uygun karşılık: Go up the escalator to level two."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are there any historic places here?”",
+  "c": "Yes, an ancient theatre on the hill.",
+  "w": [
+   "Of course, we are right here.",
+   "At the far end of the industrial road.",
+   "A carpenter from two doors down."
+  ],
+  "d": "Uygun karşılık: Yes, an ancient theatre on the hill."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you like your new flat?”",
+  "c": "I love the big windows in the lounge.",
+  "w": [
+   "Maybe, I like fresh air and hens.",
+   "By the fountain in front of the library.",
+   "Warm sesame rings, straight from the oven."
+  ],
+  "d": "Uygun karşılık: I love the big windows in the lounge."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is your sofa?”",
+  "c": "Against the wall, facing the window.",
+  "w": [
+   "About forty minutes by coach.",
+   "A guard with a huge ring of keys.",
+   "Musicians play and people dance."
+  ],
+  "d": "Uygun karşılık: Against the wall, facing the window."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you see from your window?”",
+  "c": "Red roofs and, far away, the sea.",
+  "w": [
+   "A small one full of herb pots.",
+   "A painter and her noisy goose.",
+   "From a stall near the harbour."
+  ],
+  "d": "Uygun karşılık: Red roofs and, far away, the sea."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you recommend a restaurant?”",
+  "c": "Try the one with the lanterns by the river.",
+  "w": [
+   "Workers are repairing a water pipe.",
+   "Just before sunset.",
+   "A carpet weaver’s little workshop."
+  ],
+  "d": "Uygun karşılık: Try the one with the lanterns by the river."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do people get to the island?”",
+  "c": "A ferry leaves every half hour.",
+  "w": [
+   "A wooden cabin with a huge fireplace.",
+   "A stationer’s with colourful notebooks.",
+   "I would add more cycle lanes."
+  ],
+  "d": "Uygun karşılık: A ferry leaves every half hour."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the sports centre expensive?”",
+  "c": "Not really, students pay half.",
+  "w": [
+   "Go up the escalator to level two.",
+   "The smoke and the car horns.",
+   "A stone castle and a fine clock tower."
+  ],
+  "d": "Uygun karşılık: Not really, students pay half."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where should I throw this bottle?”",
+  "c": "There’s a glass bank beside the kiosk.",
+  "w": [
+   "Let’s walk, the hotel is close.",
+   "Only as a very tiny dot.",
+   "Inside the station, next to the ticket desk."
+  ],
+  "d": "Uygun karşılık: There’s a glass bank beside the kiosk."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What happens in the square on Sundays?”",
+  "c": "Musicians play and people dance.",
+  "w": [
+   "Very early, before the shops open.",
+   "Not here, but there is space behind the bank.",
+   "Maybe, I like fresh air and hens."
+  ],
+  "d": "Uygun karşılık: Musicians play and people dance."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are those people queuing?”",
+  "c": "They want tickets for tonight’s play.",
+  "w": [
+   "Yes, it takes me eight minutes.",
+   "There are steps, or you can ride the cable car.",
+   "Three bedrooms and a sunny kitchen."
+  ],
+  "d": "Uygun karşılık: They want tickets for tonight’s play."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is your school within walking distance?”",
+  "c": "Yes, it takes me eight minutes.",
+  "w": [
+   "I love the big windows in the lounge.",
+   "The bell tower is being restored.",
+   "A plum tree and a wooden bench."
+  ],
+  "d": "Uygun karşılık: Yes, it takes me eight minutes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who cleans the park?”",
+  "c": "Workers from the town council.",
+  "w": [
+   "Everyone should use the bins.",
+   "My cousin, he drives the red truck.",
+   "No, it closes then for cleaning."
+  ],
+  "d": "Uygun karşılık: Workers from the town council."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What would you change in your town?”",
+  "c": "I would add more cycle lanes.",
+  "w": [
+   "Sorry, it has my photo on it.",
+   "Yes, old-fashioned lamps glow everywhere.",
+   "Jars of beans, rice and dried mint."
+  ],
+  "d": "Uygun karşılık: I would add more cycle lanes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the entrance to the gallery?”",
+  "c": "Round the side, under the stone arch.",
+  "w": [
+   "Maybe, I like fresh air and hens.",
+   "A plum tree and a wooden bench.",
+   "There’s a glass bank beside the kiosk."
+  ],
+  "d": "Uygun karşılık: Round the side, under the stone arch."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could you help me find my hotel?”",
+  "c": "Certainly, what is it called?",
+  "w": [
+   "Sixty liras for children.",
+   "A tiny shop that sells pickles.",
+   "A plum tree and a wooden bench."
+  ],
+  "d": "Uygun karşılık: Certainly, what is it called?"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the oldest thing in your village?”",
+  "c": "A plane tree that is five hundred years old.",
+  "w": [
+   "The smoke and the car horns.",
+   "Only as a very tiny dot.",
+   "A stone castle and a fine clock tower."
+  ],
+  "d": "Uygun karşılık: A plane tree that is five hundred years old."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do buses run late at night?”",
+  "c": "The last one leaves at half past eleven.",
+  "w": [
+   "There are steps, or you can ride the cable car.",
+   "The open-air cinema shows old films.",
+   "On the grass near the duck pond."
+  ],
+  "d": "Uygun karşılık: The last one leaves at half past eleven."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you get up to the castle?”",
+  "c": "There are steps, or you can ride the cable car.",
+  "w": [
+   "A small one full of herb pots.",
+   "Round the side, under the stone arch.",
+   "On the grass near the duck pond."
+  ],
+  "d": "Uygun karşılık: There are steps, or you can ride the cable car."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we have a picnic?”",
+  "c": "On the grass near the duck pond.",
+  "w": [
+   "Jars of beans, rice and dried mint.",
+   "An old-fashioned ice-cream parlour.",
+   "Once, the view made me dizzy."
+  ],
+  "d": "Uygun karşılık: On the grass near the duck pond."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What shop is next to the barber’s?”",
+  "c": "A stationer’s with colourful notebooks.",
+  "w": [
+   "With the caretaker on the ground floor.",
+   "A ferry leaves every half hour.",
+   "With a long match and great care."
+  ],
+  "d": "Uygun karşılık: A stationer’s with colourful notebooks."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the beach crowded in August?”",
+  "c": "Packed, you can hardly find a spot.",
+  "w": [
+   "An old-fashioned ice-cream parlour.",
+   "I followed the smell of old paper.",
+   "At the covered market hall."
+  ],
+  "d": "Uygun karşılık: Packed, you can hardly find a spot."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did you see the new statue?”",
+  "c": "The bronze horse? It’s impressive.",
+  "w": [
+   "Not on this road, lorries pass all night.",
+   "Only when the market opens on Friday.",
+   "She stands by the gate at three."
+  ],
+  "d": "Uygun karşılık: The bronze horse? It’s impressive."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the nearest cash machine?”",
+  "c": "Outside the supermarket doors.",
+  "w": [
+   "A flat on the fifth floor.",
+   "The round library, it looks like a drum.",
+   "A retired teacher with two cats."
+  ],
+  "d": "Uygun karşılık: Outside the supermarket doors."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long is this avenue?”",
+  "c": "Nearly two kilometres from end to end.",
+  "w": [
+   "On a little island in the park lake.",
+   "Dr Aksu has a clinic on Mint Lane.",
+   "Every house has a different painted gate."
+  ],
+  "d": "Uygun karşılık: Nearly two kilometres from end to end."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you dislike about city life?”",
+  "c": "The smoke and the car horns.",
+  "w": [
+   "Yes, an ancient theatre on the hill.",
+   "She stands by the gate at three.",
+   "An old-fashioned ice-cream parlour."
+  ],
+  "d": "Uygun karşılık: The smoke and the car horns."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I borrow your town guide?”",
+  "c": "Take it, the best pages are marked.",
+  "w": [
+   "Packed, you can hardly find a spot.",
+   "From a stall near the harbour.",
+   "Outside the supermarket doors."
+  ],
+  "d": "Uygun karşılık: Take it, the best pages are marked."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do farmers sell their cheese?”",
+  "c": "At the covered market hall.",
+  "w": [
+   "A retired teacher with two cats.",
+   "Once, the view made me dizzy.",
+   "Jars of beans, rice and dried mint."
+  ],
+  "d": "Uygun karşılık: At the covered market hall."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why did your family move here?”",
+  "c": "Dad found a job at the shipyard.",
+  "w": [
+   "We chat on the stairs most days.",
+   "Warm sesame rings, straight from the oven.",
+   "The post office sells them."
+  ],
+  "d": "Uygun karşılık: Dad found a job at the shipyard."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which way is the football ground?”",
+  "c": "Head north past the petrol pumps.",
+  "w": [
+   "Green and peaceful, with friendly people.",
+   "Packed, you can hardly find a spot.",
+   "I love the big windows in the lounge."
+  ],
+  "d": "Uygun karşılık: Head north past the petrol pumps."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there a vet in this district?”",
+  "c": "Dr Aksu has a clinic on Mint Lane.",
+  "w": [
+   "Certainly, what is it called?",
+   "It goes past the cherry orchard.",
+   "A carpet weaver’s little workshop."
+  ],
+  "d": "Uygun karşılık: Dr Aksu has a clinic on Mint Lane."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s under the bridge?”",
+  "c": "A narrow river with lazy turtles.",
+  "w": [
+   "Dark blue with a brass knocker.",
+   "With a long match and great care.",
+   "The round library, it looks like a drum."
+  ],
+  "d": "Uygun karşılık: A narrow river with lazy turtles."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you know your neighbours?”",
+  "c": "We chat on the stairs most days.",
+  "w": [
+   "Just before sunset.",
+   "Every house has a different painted gate.",
+   "Head north past the petrol pumps."
+  ],
+  "d": "Uygun karşılık: We chat on the stairs most days."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where does the postman leave parcels?”",
+  "c": "With the caretaker on the ground floor.",
+  "w": [
+   "The open-air cinema shows old films.",
+   "I wave and ask about his parrot.",
+   "It goes past the cherry orchard."
+  ],
+  "d": "Uygun karşılık: With the caretaker on the ground floor."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your dream house like?”",
+  "c": "A wooden cabin with a huge fireplace.",
+  "w": [
+   "On the grass near the duck pond.",
+   "At the top of the watchtower.",
+   "Workers are repairing a water pipe."
+  ],
+  "d": "Uygun karşılık: A wooden cabin with a huge fireplace."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are the streets lit at night?”",
+  "c": "Yes, old-fashioned lamps glow everywhere.",
+  "w": [
+   "Three bedrooms and a sunny kitchen.",
+   "A wooden cabin with a huge fireplace.",
+   "We close the shutters at midday."
+  ],
+  "d": "Uygun karşılık: Yes, old-fashioned lamps glow everywhere."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can you smell near the bakery?”",
+  "c": "Warm sesame rings, straight from the oven.",
+  "w": [
+   "Workers are repairing a water pipe.",
+   "The staircase is past the reception.",
+   "Dr Aksu has a clinic on Mint Lane."
+  ],
+  "d": "Uygun karşılık: Warm sesame rings, straight from the oven."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you need directions?”",
+  "c": "Yes please, I’m completely lost.",
+  "w": [
+   "By the window, where the light is best.",
+   "Once, the view made me dizzy.",
+   "Three bedrooms and a sunny kitchen."
+  ],
+  "d": "Uygun karşılık: Yes please, I’m completely lost."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When was the clock tower built?”",
+  "c": "More than a century ago.",
+  "w": [
+   "Stairs, they are good exercise.",
+   "I love the big windows in the lounge.",
+   "In the field beyond the last houses."
+  ],
+  "d": "Uygun karşılık: More than a century ago."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can we keep the city clean?”",
+  "c": "Everyone should use the bins.",
+  "w": [
+   "Yours, it has twice as many people.",
+   "Once, the view made me dizzy.",
+   "A narrow river with lazy turtles."
+  ],
+  "d": "Uygun karşılık: Everyone should use the bins."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which do you prefer, lifts or stairs?”",
+  "c": "Stairs, they are good exercise.",
+  "w": [
+   "A carpenter from two doors down.",
+   "The bell tower is being restored.",
+   "Yours, it has twice as many people."
+  ],
+  "d": "Uygun karşılık: Stairs, they are good exercise."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is Grandma’s armchair?”",
+  "c": "By the window, where the light is best.",
+  "w": [
+   "Cucumbers, peaches and spinach.",
+   "More than a century ago.",
+   "A plane tree that is five hundred years old."
+  ],
+  "d": "Uygun karşılık: By the window, where the light is best."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is in your kitchen cupboard?”",
+  "c": "Jars of beans, rice and dried mint.",
+  "w": [
+   "The wide boulevards and leafy squares.",
+   "Not here, but there is space behind the bank.",
+   "In the basement under the stairs."
+  ],
+  "d": "Uygun karşılık: Jars of beans, rice and dried mint."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who lives in the yellow cottage?”",
+  "c": "A painter and her noisy goose.",
+  "w": [
+   "Outside the supermarket doors.",
+   "We close the shutters at midday.",
+   "The wide boulevards and leafy squares."
+  ],
+  "d": "Uygun karşılık: A painter and her noisy goose."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is it far to the next village?”",
+  "c": "Just over the hill, ten minutes by bike.",
+  "w": [
+   "Maybe, I like fresh air and hens.",
+   "At the covered market hall.",
+   "Only at the tables outside."
+  ],
+  "d": "Uygun karşılık: Just over the hill, ten minutes by bike."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are they building over there?”",
+  "c": "A library with a glass roof.",
+  "w": [
+   "Cucumbers, peaches and spinach.",
+   "Gulls, engines and fishermen shouting.",
+   "With a long match and great care."
+  ],
+  "d": "Uygun karşılık: A library with a glass roof."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do I reach the second floor?”",
+  "c": "The staircase is past the reception.",
+  "w": [
+   "Certainly, what is it called?",
+   "Sixty liras for children.",
+   "We chat on the stairs most days."
+  ],
+  "d": "Uygun karşılık: The staircase is past the reception."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have you ever visited a lighthouse?”",
+  "c": "Once, the view made me dizzy.",
+  "w": [
+   "Just over the hill, ten minutes by bike.",
+   "With the caretaker on the ground floor.",
+   "Red roofs and, far away, the sea."
+  ],
+  "d": "Uygun karşılık: Once, the view made me dizzy."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do tourists take photos?”",
+  "c": "At the top of the watchtower.",
+  "w": [
+   "Sixty liras for children.",
+   "Warm sesame rings, straight from the oven.",
+   "A ferry leaves every half hour."
+  ],
+  "d": "Uygun karşılık: At the top of the watchtower."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What makes your street special?”",
+  "c": "Every house has a different painted gate.",
+  "w": [
+   "The smoke and the car horns.",
+   "The bronze horse? It’s impressive.",
+   "Workers are repairing a water pipe."
+  ],
+  "d": "Uygun karşılık: Every house has a different painted gate."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could we stop for an ice cream?”",
+  "c": "There’s a van just outside the park.",
+  "w": [
+   "It’s the new hospital tower.",
+   "Wait until the green man appears.",
+   "Not really, students pay half."
+  ],
+  "d": "Uygun karşılık: There’s a van just outside the park."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the fountain dry?”",
+  "c": "They switch it off in winter.",
+  "w": [
+   "Yes, so we can swim all year.",
+   "At the top of the watchtower.",
+   "The last one leaves at half past eleven."
+  ],
+  "d": "Uygun karşılık: They switch it off in winter."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How did you find the bookshop?”",
+  "c": "I followed the smell of old paper.",
+  "w": [
+   "A tiny shop that sells pickles.",
+   "Workers are repairing a water pipe.",
+   "A painter and her noisy goose."
+  ],
+  "d": "Uygun karşılık: I followed the smell of old paper."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there room for one more in the car?”",
+  "c": "Yes, squeeze in at the back.",
+  "w": [
+   "More than a century ago.",
+   "At the far end of the industrial road.",
+   "It’s a public holiday."
+  ],
+  "d": "Uygun karşılık: Yes, squeeze in at the back."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who opens the museum gates?”",
+  "c": "A guard with a huge ring of keys.",
+  "w": [
+   "Sorry, it has my photo on it.",
+   "Usually by tram, it’s quick.",
+   "The last one leaves at half past eleven."
+  ],
+  "d": "Uygun karşılık: A guard with a huge ring of keys."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can you hear at the harbour?”",
+  "c": "Gulls, engines and fishermen shouting.",
+  "w": [
+   "A plane tree that is five hundred years old.",
+   "We moved in three weeks ago.",
+   "In the basement under the stairs."
+  ],
+  "d": "Uygun karşılık: Gulls, engines and fishermen shouting."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are dogs allowed in the cafe?”",
+  "c": "Only at the tables outside.",
+  "w": [
+   "By the window, where the light is best.",
+   "Thirty-six, the one with green shutters.",
+   "Take it, the best pages are marked."
+  ],
+  "d": "Uygun karşılık: Only at the tables outside."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the school crossing patrol?”",
+  "c": "She stands by the gate at three.",
+  "w": [
+   "Green and peaceful, with friendly people.",
+   "Wait until the green man appears.",
+   "Only as a very tiny dot."
+  ],
+  "d": "Uygun karşılık: She stands by the gate at three."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you like in the capital?”",
+  "c": "The wide boulevards and leafy squares.",
+  "w": [
+   "Usually by tram, it’s quick.",
+   "Head north past the petrol pumps.",
+   "Take it, the best pages are marked."
+  ],
+  "d": "Uygun karşılık: The wide boulevards and leafy squares."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you light the old stove?”",
+  "c": "With a long match and great care.",
+  "w": [
+   "The smoke and the car horns.",
+   "About forty minutes by coach.",
+   "At the covered market hall."
+  ],
+  "d": "Uygun karşılık: With a long match and great care."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which house number are you looking for?”",
+  "c": "Thirty-six, the one with green shutters.",
+  "w": [
+   "My cousin, he drives the red truck.",
+   "In the basement under the stairs.",
+   "A stationer’s with colourful notebooks."
+  ],
+  "d": "Uygun karşılık: Thirty-six, the one with green shutters."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you sleep with the window open?”",
+  "c": "Not on this road, lorries pass all night.",
+  "w": [
+   "Wonderful, the giraffes came very close.",
+   "Very early, before the shops open.",
+   "The post office sells them."
+  ],
+  "d": "Uygun karşılık: Not on this road, lorries pass all night."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the town so quiet today?”",
+  "c": "It’s a public holiday.",
+  "w": [
+   "Try the one with the lanterns by the river.",
+   "Yes please, I’m completely lost.",
+   "Thirty-six, the one with green shutters."
+  ],
+  "d": "Uygun karşılık: It’s a public holiday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can I charge my phone?”",
+  "c": "There are sockets in the waiting room.",
+  "w": [
+   "More than a century ago.",
+   "I wave and ask about his parrot.",
+   "Go up the escalator to level two."
+  ],
+  "d": "Uygun karşılık: There are sockets in the waiting room."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your favourite building?”",
+  "c": "The round library, it looks like a drum.",
+  "w": [
+   "A small one full of herb pots.",
+   "Stairs, they are good exercise.",
+   "Outside the supermarket doors."
+  ],
+  "d": "Uygun karşılık: The round library, it looks like a drum."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How often do you visit the city?”",
+  "c": "Twice a month, to see my aunt.",
+  "w": [
+   "Thirty-six, the one with green shutters.",
+   "Yes, an ancient theatre on the hill.",
+   "With a long match and great care."
+  ],
+  "d": "Uygun karşılık: Twice a month, to see my aunt."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the pool indoors?”",
+  "c": "Yes, so we can swim all year.",
+  "w": [
+   "Workers from the town council.",
+   "Just round the corner, beside the florist’s.",
+   "On a little island in the park lake."
+  ],
+  "d": "Uygun karşılık: Yes, so we can swim all year."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you pass on your way home?”",
+  "c": "A carpet weaver’s little workshop.",
+  "w": [
+   "Outside the supermarket doors.",
+   "Wonderful, the giraffes came very close.",
+   "Maybe, I like fresh air and hens."
+  ],
+  "d": "Uygun karşılık: A carpet weaver’s little workshop."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“May I use your lift pass?”",
+  "c": "Sorry, it has my photo on it.",
+  "w": [
+   "My cousin, he drives the red truck.",
+   "Twice a month, to see my aunt.",
+   "The open-air cinema shows old films."
+  ],
+  "d": "Uygun karşılık: Sorry, it has my photo on it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the recycling centre?”",
+  "c": "At the far end of the industrial road.",
+  "w": [
+   "Yes, old-fashioned lamps glow everywhere.",
+   "Yes, an ancient theatre on the hill.",
+   "A plane tree that is five hundred years old."
+  ],
+  "d": "Uygun karşılık: At the far end of the industrial road."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who painted that huge wall picture?”",
+  "c": "Art students from the university.",
+  "w": [
+   "By the window, where the light is best.",
+   "Jars of beans, rice and dried mint.",
+   "Yes, old-fashioned lamps glow everywhere."
+  ],
+  "d": "Uygun karşılık: Art students from the university."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can we see the whole city from here?”",
+  "c": "On a clear day, even the mountains.",
+  "w": [
+   "Outside the supermarket doors.",
+   "Just over the hill, ten minutes by bike.",
+   "From a stall near the harbour."
+  ],
+  "d": "Uygun karşılık: On a clear day, even the mountains."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should visitors try?”",
+  "c": "The local pastry with walnuts and syrup.",
+  "w": [
+   "Wonderful, the giraffes came very close.",
+   "Just before sunset.",
+   "Sadly not, we climb every step."
+  ],
+  "d": "Uygun karşılık: The local pastry with walnuts and syrup."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is your village on the map?”",
+  "c": "Only as a very tiny dot.",
+  "w": [
+   "A flat on the fifth floor.",
+   "Everyone should use the bins.",
+   "The number seven, from this stop."
+  ],
+  "d": "Uygun karşılık: Only as a very tiny dot."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you cool your flat in summer?”",
+  "c": "We close the shutters at midday.",
+  "w": [
+   "Try the one with the lanterns by the river.",
+   "Dark blue with a brass knocker.",
+   "It’s the new hospital tower."
+  ],
+  "d": "Uygun karşılık: We close the shutters at midday."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do you take the longer route?”",
+  "c": "It goes past the cherry orchard.",
+  "w": [
+   "Three bedrooms and a sunny kitchen.",
+   "Not here, but there is space behind the bank.",
+   "Try the one with the lanterns by the river."
+  ],
+  "d": "Uygun karşılık: It goes past the cherry orchard."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What time does the last ferry sail?”",
+  "c": "Just before sunset.",
+  "w": [
+   "The bell tower is being restored.",
+   "More than a century ago.",
+   "A wooden cabin with a huge fireplace."
+  ],
+  "d": "Uygun karşılık: Just before sunset."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do the swans sleep?”",
+  "c": "On a little island in the park lake.",
+  "w": [
+   "There’s a glass bank beside the kiosk.",
+   "A guard with a huge ring of keys.",
+   "There are sockets in the waiting room."
+  ],
+  "d": "Uygun karşılık: On a little island in the park lake."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you new in this district?”",
+  "c": "We moved in three weeks ago.",
+  "w": [
+   "I love the big windows in the lounge.",
+   "A small one full of herb pots.",
+   "Everyone should use the bins."
+  ],
+  "d": "Uygun karşılık: We moved in three weeks ago."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is on the corner of your road?”",
+  "c": "An old-fashioned ice-cream parlour.",
+  "w": [
+   "Of course, we are right here.",
+   "A narrow river with lazy turtles.",
+   "Jars of beans, rice and dried mint."
+  ],
+  "d": "Uygun karşılık: An old-fashioned ice-cream parlour."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you greet the shopkeeper?”",
+  "c": "I wave and ask about his parrot.",
+  "w": [
+   "It’s a public holiday.",
+   "Packed, you can hardly find a spot.",
+   "In the little park behind our block."
+  ],
+  "d": "Uygun karşılık: I wave and ask about his parrot."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who fixed your front gate?”",
+  "c": "A carpenter from two doors down.",
+  "w": [
+   "Maybe, I like fresh air and hens.",
+   "Usually by tram, it’s quick.",
+   "On the grass near the duck pond."
+  ],
+  "d": "Uygun karşılık: A carpenter from two doors down."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When do the fountain lights change?”",
+  "c": "Every few minutes after dark.",
+  "w": [
+   "Red roofs and, far away, the sea.",
+   "Maybe, I like fresh air and hens.",
+   "Faintly, especially on still nights."
+  ],
+  "d": "Uygun karşılık: Every few minutes after dark."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you hear trains from your bed?”",
+  "c": "Faintly, especially on still nights.",
+  "w": [
+   "Terrible on the main bridge.",
+   "Musicians play and people dance.",
+   "We close the shutters at midday."
+  ],
+  "d": "Uygun karşılık: Faintly, especially on still nights."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is there scaffolding on the church?”",
+  "c": "The bell tower is being restored.",
+  "w": [
+   "No, it closes then for cleaning.",
+   "My cousin, he drives the red truck.",
+   "About forty minutes by coach."
+  ],
+  "d": "Uygun karşılık: The bell tower is being restored."
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Just round the corner, beside the florist’s.”",
+  "c": "Excuse me, where is the nearest bakery?",
+  "w": [
+   "Is the museum open on Mondays?",
+   "Why is there scaffolding on the church?",
+   "Shall we walk or take a taxi?"
+  ],
+  "d": "“Excuse me, where is the nearest bakery?” → “Just round the corner, beside the florist’s.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Take the second road on the right.”",
+  "c": "How do I get to the train station?",
+  "w": [
+   "What is that tall building?",
+   "Shall we walk or take a taxi?",
+   "What can you hear at the harbour?"
+  ],
+  "d": "“How do I get to the train station?” → “Take the second road on the right.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, you’ll see it across the square.”",
+  "c": "Is there a chemist’s near here?",
+  "w": [
+   "Where do children play in your area?",
+   "Where shall we meet?",
+   "When do the fountain lights change?"
+  ],
+  "d": "“Is there a chemist’s near here?” → “Yes, you’ll see it across the square.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“About forty minutes by coach.”",
+  "c": "How far is the airport?",
+  "w": [
+   "Who painted that huge wall picture?",
+   "What would you change in your town?",
+   "Where can I buy stamps?"
+  ],
+  "d": "“How far is the airport?” → “About forty minutes by coach.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The number seven, from this stop.”",
+  "c": "Which bus goes to the old town?",
+  "w": [
+   "Where is the recycling centre?",
+   "Can you show me on the map?",
+   "When do the fountain lights change?"
+  ],
+  "d": "“Which bus goes to the old town?” → “The number seven, from this stop.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The post office sells them.”",
+  "c": "Where can I buy stamps?",
+  "w": [
+   "Is there room for one more in the car?",
+   "What colour is your front door?",
+   "Who painted that huge wall picture?"
+  ],
+  "d": "“Where can I buy stamps?” → “The post office sells them.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Green and peaceful, with friendly people.”",
+  "c": "What is your neighbourhood like?",
+  "w": [
+   "Are the streets lit at night?",
+   "How do you know your neighbours?",
+   "Where shall we meet?"
+  ],
+  "d": "“What is your neighbourhood like?” → “Green and peaceful, with friendly people.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A flat on the fifth floor.”",
+  "c": "Do you live in a flat or a house?",
+  "w": [
+   "Where do the swans sleep?",
+   "Where is Grandma’s armchair?",
+   "Who painted that huge wall picture?"
+  ],
+  "d": "“Do you live in a flat or a house?” → “A flat on the fifth floor.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only when the market opens on Friday.”",
+  "c": "Is your street noisy?",
+  "w": [
+   "When was the clock tower built?",
+   "Would you rather live in a village?",
+   "How far is the airport?"
+  ],
+  "d": "“Is your street noisy?” → “Only when the market opens on Friday.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A stone castle and a fine clock tower.”",
+  "c": "What can tourists see in your city?",
+  "w": [
+   "How far is the airport?",
+   "Why is the town so quiet today?",
+   "Do you have a balcony?"
+  ],
+  "d": "“What can tourists see in your city?” → “A stone castle and a fine clock tower.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the little park behind our block.”",
+  "c": "Where do children play in your area?",
+  "w": [
+   "Is there anything to do at night?",
+   "What is in your garden?",
+   "Are you new in this district?"
+  ],
+  "d": "“Where do children play in your area?” → “In the little park behind our block.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Usually by tram, it’s quick.”",
+  "c": "How do you go to the city centre?",
+  "w": [
+   "Are dogs allowed in the cafe?",
+   "Which is bigger, your town or mine?",
+   "What is your favourite building?"
+  ],
+  "d": "“How do you go to the city centre?” → “Usually by tram, it’s quick.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No, it closes then for cleaning.”",
+  "c": "Is the museum open on Mondays?",
+  "w": [
+   "What are they building over there?",
+   "Which way is the football ground?",
+   "Who fixed your front gate?"
+  ],
+  "d": "“Is the museum open on Mondays?” → “No, it closes then for cleaning.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Sixty liras for children.”",
+  "c": "How much is a ticket to the aquarium?",
+  "w": [
+   "What can you smell near the bakery?",
+   "What is your neighbourhood like?",
+   "Where is your sofa?"
+  ],
+  "d": "“How much is a ticket to the aquarium?” → “Sixty liras for children.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not here, but there is space behind the bank.”",
+  "c": "Can I park my car here?",
+  "w": [
+   "Excuse me, where is the nearest bakery?",
+   "What is in your garden?",
+   "Who is your next-door neighbour?"
+  ],
+  "d": "“Can I park my car here?” → “Not here, but there is space behind the bank.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“By the fountain in front of the library.”",
+  "c": "Where shall we meet?",
+  "w": [
+   "How was your visit to the zoo?",
+   "Is the sports centre expensive?",
+   "Are dogs allowed in the cafe?"
+  ],
+  "d": "“Where shall we meet?” → “By the fountain in front of the library.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A tiny shop that sells pickles.”",
+  "c": "What is opposite your house?",
+  "w": [
+   "Is your street noisy?",
+   "Are you new in this district?",
+   "Who works at the fire station?"
+  ],
+  "d": "“What is opposite your house?” → “A tiny shop that sells pickles.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A retired teacher with two cats.”",
+  "c": "Who is your next-door neighbour?",
+  "w": [
+   "What is your favourite building?",
+   "Can you show me on the map?",
+   "Excuse me, where is the nearest bakery?"
+  ],
+  "d": "“Who is your next-door neighbour?” → “A retired teacher with two cats.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Three bedrooms and a sunny kitchen.”",
+  "c": "How many rooms has your home got?",
+  "w": [
+   "Who fixed your front gate?",
+   "Is there a chemist’s near here?",
+   "What can you smell near the bakery?"
+  ],
+  "d": "“How many rooms has your home got?” → “Three bedrooms and a sunny kitchen.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the basement under the stairs.”",
+  "c": "Where do you keep your bikes?",
+  "w": [
+   "What did you like in the capital?",
+   "How is the traffic today?",
+   "Is there room for one more in the car?"
+  ],
+  "d": "“Where do you keep your bikes?” → “In the basement under the stairs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Sadly not, we climb every step.”",
+  "c": "Is there a lift in your building?",
+  "w": [
+   "What is your dream house like?",
+   "Who opens the museum gates?",
+   "Which is bigger, your town or mine?"
+  ],
+  "d": "“Is there a lift in your building?” → “Sadly not, we climb every step.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A plum tree and a wooden bench.”",
+  "c": "What is in your garden?",
+  "w": [
+   "How do I get to the train station?",
+   "Can I park my car here?",
+   "How much is a ticket to the aquarium?"
+  ],
+  "d": "“What is in your garden?” → “A plum tree and a wooden bench.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Maybe, I like fresh air and hens.”",
+  "c": "Would you rather live in a village?",
+  "w": [
+   "Excuse me, where is the nearest bakery?",
+   "What time does the library close?",
+   "How far is the airport?"
+  ],
+  "d": "“Would you rather live in a village?” → “Maybe, I like fresh air and hens.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yours, it has twice as many people.”",
+  "c": "Which is bigger, your town or mine?",
+  "w": [
+   "How can we keep the city clean?",
+   "What is that tall building?",
+   "Can you hear trains from your bed?"
+  ],
+  "d": "“Which is bigger, your town or mine?” → “Yours, it has twice as many people.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The chairs are comfy and the cocoa is great.”",
+  "c": "Why do you like this cafe?",
+  "w": [
+   "How do people get to the island?",
+   "How did you find the bookshop?",
+   "Who opens the museum gates?"
+  ],
+  "d": "“Why do you like this cafe?” → “The chairs are comfy and the cocoa is great.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Very early, before the shops open.”",
+  "c": "When does the market start?",
+  "w": [
+   "Who is your next-door neighbour?",
+   "Are there any historic places here?",
+   "How can we keep the city clean?"
+  ],
+  "d": "“When does the market start?” → “Very early, before the shops open.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“From a stall near the harbour.”",
+  "c": "Where did you get those flowers?",
+  "w": [
+   "When was the clock tower built?",
+   "Who fixed your front gate?",
+   "Which floor is the toy department on?"
+  ],
+  "d": "“Where did you get those flowers?” → “From a stall near the harbour.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Of course, we are right here.”",
+  "c": "Can you show me on the map?",
+  "w": [
+   "Where does the postman leave parcels?",
+   "Why is the fountain dry?",
+   "Why is the road closed?"
+  ],
+  "d": "“Can you show me on the map?” → “Of course, we are right here.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Wait until the green man appears.”",
+  "c": "Is it safe to cross now?",
+  "w": [
+   "How can we keep the city clean?",
+   "Where do the swans sleep?",
+   "Where is the lost property office?"
+  ],
+  "d": "“Is it safe to cross now?” → “Wait until the green man appears.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s the new hospital tower.”",
+  "c": "What is that tall building?",
+  "w": [
+   "Is your village on the map?",
+   "Where do children play in your area?",
+   "How is the traffic today?"
+  ],
+  "d": "“What is that tall building?” → “It’s the new hospital tower.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A small one full of herb pots.”",
+  "c": "Do you have a balcony?",
+  "w": [
+   "Who painted that huge wall picture?",
+   "Is your village on the map?",
+   "Could you help me find my hotel?"
+  ],
+  "d": "“Do you have a balcony?” → “A small one full of herb pots.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Terrible on the main bridge.”",
+  "c": "How is the traffic today?",
+  "w": [
+   "Which way is the football ground?",
+   "What do you pass on your way home?",
+   "Shall we walk or take a taxi?"
+  ],
+  "d": "“How is the traffic today?” → “Terrible on the main bridge.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At eight on weekdays.”",
+  "c": "What time does the library close?",
+  "w": [
+   "Who works at the fire station?",
+   "How was your visit to the zoo?",
+   "Can I park my car here?"
+  ],
+  "d": "“What time does the library close?” → “At eight on weekdays.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Inside the station, next to the ticket desk.”",
+  "c": "Where is the lost property office?",
+  "w": [
+   "Why do you like this cafe?",
+   "Who is your next-door neighbour?",
+   "Which is bigger, your town or mine?"
+  ],
+  "d": "“Where is the lost property office?” → “Inside the station, next to the ticket desk.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Let’s walk, the hotel is close.”",
+  "c": "Shall we walk or take a taxi?",
+  "w": [
+   "Is it far to the next village?",
+   "How do I reach the second floor?",
+   "What would you change in your town?"
+  ],
+  "d": "“Shall we walk or take a taxi?” → “Let’s walk, the hotel is close.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cucumbers, peaches and spinach.”",
+  "c": "What do you buy at the greengrocer’s?",
+  "w": [
+   "How was your visit to the zoo?",
+   "Where can my dog run freely?",
+   "Who opens the museum gates?"
+  ],
+  "d": "“What do you buy at the greengrocer’s?” → “Cucumbers, peaches and spinach.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The open-air cinema shows old films.”",
+  "c": "Is there anything to do at night?",
+  "w": [
+   "Who cleans the park?",
+   "What’s under the bridge?",
+   "Where does the postman leave parcels?"
+  ],
+  "d": "“Is there anything to do at night?” → “The open-air cinema shows old films.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Workers are repairing a water pipe.”",
+  "c": "Why is the road closed?",
+  "w": [
+   "Is your street noisy?",
+   "Are you new in this district?",
+   "What happens in the square on Sundays?"
+  ],
+  "d": "“Why is the road closed?” → “Workers are repairing a water pipe.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My cousin, he drives the red truck.”",
+  "c": "Who works at the fire station?",
+  "w": [
+   "Why is the fountain dry?",
+   "Do you like your new flat?",
+   "What is opposite your house?"
+  ],
+  "d": "“Who works at the fire station?” → “My cousin, he drives the red truck.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the field beyond the last houses.”",
+  "c": "Where can my dog run freely?",
+  "w": [
+   "Is it far to the next village?",
+   "Do you like your new flat?",
+   "How often do you visit the city?"
+  ],
+  "d": "“Where can my dog run freely?” → “In the field beyond the last houses.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Wonderful, the giraffes came very close.”",
+  "c": "How was your visit to the zoo?",
+  "w": [
+   "Is your school within walking distance?",
+   "Is it safe to cross now?",
+   "Who opens the museum gates?"
+  ],
+  "d": "“How was your visit to the zoo?” → “Wonderful, the giraffes came very close.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Dark blue with a brass knocker.”",
+  "c": "What colour is your front door?",
+  "w": [
+   "Where is the entrance to the gallery?",
+   "Why is there scaffolding on the church?",
+   "Do buses run late at night?"
+  ],
+  "d": "“What colour is your front door?” → “Dark blue with a brass knocker.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Go up the escalator to level two.”",
+  "c": "Which floor is the toy department on?",
+  "w": [
+   "Where is the recycling centre?",
+   "What is your favourite building?",
+   "How far is the airport?"
+  ],
+  "d": "“Which floor is the toy department on?” → “Go up the escalator to level two.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, an ancient theatre on the hill.”",
+  "c": "Are there any historic places here?",
+  "w": [
+   "How do people get to the island?",
+   "What can tourists see in your city?",
+   "What did you like in the capital?"
+  ],
+  "d": "“Are there any historic places here?” → “Yes, an ancient theatre on the hill.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I love the big windows in the lounge.”",
+  "c": "Do you like your new flat?",
+  "w": [
+   "How do you know your neighbours?",
+   "How was your visit to the zoo?",
+   "Is it safe to cross now?"
+  ],
+  "d": "“Do you like your new flat?” → “I love the big windows in the lounge.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Against the wall, facing the window.”",
+  "c": "Where is your sofa?",
+  "w": [
+   "Are there any historic places here?",
+   "Could you help me find my hotel?",
+   "Why is the road closed?"
+  ],
+  "d": "“Where is your sofa?” → “Against the wall, facing the window.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Red roofs and, far away, the sea.”",
+  "c": "What do you see from your window?",
+  "w": [
+   "Who lives in the yellow cottage?",
+   "Can you recommend a restaurant?",
+   "Is it far to the next village?"
+  ],
+  "d": "“What do you see from your window?” → “Red roofs and, far away, the sea.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Try the one with the lanterns by the river.”",
+  "c": "Can you recommend a restaurant?",
+  "w": [
+   "May I use your lift pass?",
+   "Is your village on the map?",
+   "Where is the lost property office?"
+  ],
+  "d": "“Can you recommend a restaurant?” → “Try the one with the lanterns by the river.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A ferry leaves every half hour.”",
+  "c": "How do people get to the island?",
+  "w": [
+   "Shall we walk or take a taxi?",
+   "Is there a lift in your building?",
+   "What are they building over there?"
+  ],
+  "d": "“How do people get to the island?” → “A ferry leaves every half hour.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not really, students pay half.”",
+  "c": "Is the sports centre expensive?",
+  "w": [
+   "Why did your family move here?",
+   "How long is this avenue?",
+   "When was the clock tower built?"
+  ],
+  "d": "“Is the sports centre expensive?” → “Not really, students pay half.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“There’s a glass bank beside the kiosk.”",
+  "c": "Where should I throw this bottle?",
+  "w": [
+   "How do you cool your flat in summer?",
+   "Do you like your new flat?",
+   "Is your village on the map?"
+  ],
+  "d": "“Where should I throw this bottle?” → “There’s a glass bank beside the kiosk.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Musicians play and people dance.”",
+  "c": "What happens in the square on Sundays?",
+  "w": [
+   "Who works at the fire station?",
+   "Can we see the whole city from here?",
+   "Who is your next-door neighbour?"
+  ],
+  "d": "“What happens in the square on Sundays?” → “Musicians play and people dance.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They want tickets for tonight’s play.”",
+  "c": "Why are those people queuing?",
+  "w": [
+   "Who cleans the park?",
+   "Where do children play in your area?",
+   "Where can I buy stamps?"
+  ],
+  "d": "“Why are those people queuing?” → “They want tickets for tonight’s play.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, it takes me eight minutes.”",
+  "c": "Is your school within walking distance?",
+  "w": [
+   "What is in your kitchen cupboard?",
+   "Who works at the fire station?",
+   "May I use your lift pass?"
+  ],
+  "d": "“Is your school within walking distance?” → “Yes, it takes me eight minutes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Workers from the town council.”",
+  "c": "Who cleans the park?",
+  "w": [
+   "Which floor is the toy department on?",
+   "What do you see from your window?",
+   "Is the museum open on Mondays?"
+  ],
+  "d": "“Who cleans the park?” → “Workers from the town council.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I would add more cycle lanes.”",
+  "c": "What would you change in your town?",
+  "w": [
+   "Are dogs allowed in the cafe?",
+   "Is the museum open on Mondays?",
+   "Where can we have a picnic?"
+  ],
+  "d": "“What would you change in your town?” → “I would add more cycle lanes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Round the side, under the stone arch.”",
+  "c": "Where is the entrance to the gallery?",
+  "w": [
+   "Why did your family move here?",
+   "Is there a vet in this district?",
+   "How do you greet the shopkeeper?"
+  ],
+  "d": "“Where is the entrance to the gallery?” → “Round the side, under the stone arch.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Certainly, what is it called?”",
+  "c": "Could you help me find my hotel?",
+  "w": [
+   "How can we keep the city clean?",
+   "Where is the entrance to the gallery?",
+   "Shall we walk or take a taxi?"
+  ],
+  "d": "“Could you help me find my hotel?” → “Certainly, what is it called?”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A plane tree that is five hundred years old.”",
+  "c": "What is the oldest thing in your village?",
+  "w": [
+   "Did you see the new statue?",
+   "Where is the school crossing patrol?",
+   "How is the traffic today?"
+  ],
+  "d": "“What is the oldest thing in your village?” → “A plane tree that is five hundred years old.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The last one leaves at half past eleven.”",
+  "c": "Do buses run late at night?",
+  "w": [
+   "Why is the town so quiet today?",
+   "How did you find the bookshop?",
+   "What is that tall building?"
+  ],
+  "d": "“Do buses run late at night?” → “The last one leaves at half past eleven.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“There are steps, or you can ride the cable car.”",
+  "c": "How do you get up to the castle?",
+  "w": [
+   "Is the museum open on Mondays?",
+   "Is there a lift in your building?",
+   "What is your dream house like?"
+  ],
+  "d": "“How do you get up to the castle?” → “There are steps, or you can ride the cable car.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On the grass near the duck pond.”",
+  "c": "Where can we have a picnic?",
+  "w": [
+   "What is that tall building?",
+   "What do you dislike about city life?",
+   "How do I reach the second floor?"
+  ],
+  "d": "“Where can we have a picnic?” → “On the grass near the duck pond.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A stationer’s with colourful notebooks.”",
+  "c": "What shop is next to the barber’s?",
+  "w": [
+   "Is there a vet in this district?",
+   "Are dogs allowed in the cafe?",
+   "When was the clock tower built?"
+  ],
+  "d": "“What shop is next to the barber’s?” → “A stationer’s with colourful notebooks.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Packed, you can hardly find a spot.”",
+  "c": "Is the beach crowded in August?",
+  "w": [
+   "Where is the entrance to the gallery?",
+   "What is in your kitchen cupboard?",
+   "Why did your family move here?"
+  ],
+  "d": "“Is the beach crowded in August?” → “Packed, you can hardly find a spot.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The bronze horse? It’s impressive.”",
+  "c": "Did you see the new statue?",
+  "w": [
+   "Where is the lost property office?",
+   "What time does the library close?",
+   "Why is there scaffolding on the church?"
+  ],
+  "d": "“Did you see the new statue?” → “The bronze horse? It’s impressive.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Outside the supermarket doors.”",
+  "c": "Where is the nearest cash machine?",
+  "w": [
+   "How long is this avenue?",
+   "Can we see the whole city from here?",
+   "Are dogs allowed in the cafe?"
+  ],
+  "d": "“Where is the nearest cash machine?” → “Outside the supermarket doors.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Nearly two kilometres from end to end.”",
+  "c": "How long is this avenue?",
+  "w": [
+   "Can I park my car here?",
+   "What time does the last ferry sail?",
+   "Is there a lift in your building?"
+  ],
+  "d": "“How long is this avenue?” → “Nearly two kilometres from end to end.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The smoke and the car horns.”",
+  "c": "What do you dislike about city life?",
+  "w": [
+   "Can you show me on the map?",
+   "Why do you take the longer route?",
+   "Is there a vet in this district?"
+  ],
+  "d": "“What do you dislike about city life?” → “The smoke and the car horns.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Take it, the best pages are marked.”",
+  "c": "Can I borrow your town guide?",
+  "w": [
+   "Which do you prefer, lifts or stairs?",
+   "Where should I throw this bottle?",
+   "Could you help me find my hotel?"
+  ],
+  "d": "“Can I borrow your town guide?” → “Take it, the best pages are marked.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At the covered market hall.”",
+  "c": "Where do farmers sell their cheese?",
+  "w": [
+   "Have you ever visited a lighthouse?",
+   "Is it safe to cross now?",
+   "Is it far to the next village?"
+  ],
+  "d": "“Where do farmers sell their cheese?” → “At the covered market hall.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Dad found a job at the shipyard.”",
+  "c": "Why did your family move here?",
+  "w": [
+   "Who is your next-door neighbour?",
+   "How do I get to the train station?",
+   "Which bus goes to the old town?"
+  ],
+  "d": "“Why did your family move here?” → “Dad found a job at the shipyard.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Head north past the petrol pumps.”",
+  "c": "Which way is the football ground?",
+  "w": [
+   "What is the oldest thing in your village?",
+   "Where can I charge my phone?",
+   "How do I get to the train station?"
+  ],
+  "d": "“Which way is the football ground?” → “Head north past the petrol pumps.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Dr Aksu has a clinic on Mint Lane.”",
+  "c": "Is there a vet in this district?",
+  "w": [
+   "What can you smell near the bakery?",
+   "Which bus goes to the old town?",
+   "What is opposite your house?"
+  ],
+  "d": "“Is there a vet in this district?” → “Dr Aksu has a clinic on Mint Lane.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A narrow river with lazy turtles.”",
+  "c": "What’s under the bridge?",
+  "w": [
+   "Can you show me on the map?",
+   "Where do children play in your area?",
+   "Where do the swans sleep?"
+  ],
+  "d": "“What’s under the bridge?” → “A narrow river with lazy turtles.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We chat on the stairs most days.”",
+  "c": "How do you know your neighbours?",
+  "w": [
+   "Is your street noisy?",
+   "What time does the library close?",
+   "Could we stop for an ice cream?"
+  ],
+  "d": "“How do you know your neighbours?” → “We chat on the stairs most days.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“With the caretaker on the ground floor.”",
+  "c": "Where does the postman leave parcels?",
+  "w": [
+   "Which is bigger, your town or mine?",
+   "Which way is the football ground?",
+   "What is opposite your house?"
+  ],
+  "d": "“Where does the postman leave parcels?” → “With the caretaker on the ground floor.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A wooden cabin with a huge fireplace.”",
+  "c": "What is your dream house like?",
+  "w": [
+   "Excuse me, where is the nearest bakery?",
+   "Is the sports centre expensive?",
+   "Is there anything to do at night?"
+  ],
+  "d": "“What is your dream house like?” → “A wooden cabin with a huge fireplace.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, old-fashioned lamps glow everywhere.”",
+  "c": "Are the streets lit at night?",
+  "w": [
+   "Why is the town so quiet today?",
+   "How often do you visit the city?",
+   "Do you have a balcony?"
+  ],
+  "d": "“Are the streets lit at night?” → “Yes, old-fashioned lamps glow everywhere.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Warm sesame rings, straight from the oven.”",
+  "c": "What can you smell near the bakery?",
+  "w": [
+   "When was the clock tower built?",
+   "Where is your sofa?",
+   "Where does the postman leave parcels?"
+  ],
+  "d": "“What can you smell near the bakery?” → “Warm sesame rings, straight from the oven.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes please, I’m completely lost.”",
+  "c": "Do you need directions?",
+  "w": [
+   "Where should I throw this bottle?",
+   "What is in your kitchen cupboard?",
+   "What time does the last ferry sail?"
+  ],
+  "d": "“Do you need directions?” → “Yes please, I’m completely lost.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“More than a century ago.”",
+  "c": "When was the clock tower built?",
+  "w": [
+   "Who is your next-door neighbour?",
+   "Who painted that huge wall picture?",
+   "Which house number are you looking for?"
+  ],
+  "d": "“When was the clock tower built?” → “More than a century ago.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Everyone should use the bins.”",
+  "c": "How can we keep the city clean?",
+  "w": [
+   "Where is the entrance to the gallery?",
+   "Is the sports centre expensive?",
+   "Are the streets lit at night?"
+  ],
+  "d": "“How can we keep the city clean?” → “Everyone should use the bins.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Stairs, they are good exercise.”",
+  "c": "Which do you prefer, lifts or stairs?",
+  "w": [
+   "Is there a vet in this district?",
+   "How far is the airport?",
+   "Do you have a balcony?"
+  ],
+  "d": "“Which do you prefer, lifts or stairs?” → “Stairs, they are good exercise.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“By the window, where the light is best.”",
+  "c": "Where is Grandma’s armchair?",
+  "w": [
+   "Why did your family move here?",
+   "What colour is your front door?",
+   "What are they building over there?"
+  ],
+  "d": "“Where is Grandma’s armchair?” → “By the window, where the light is best.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Jars of beans, rice and dried mint.”",
+  "c": "What is in your kitchen cupboard?",
+  "w": [
+   "Would you rather live in a village?",
+   "Is your village on the map?",
+   "Is the beach crowded in August?"
+  ],
+  "d": "“What is in your kitchen cupboard?” → “Jars of beans, rice and dried mint.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A painter and her noisy goose.”",
+  "c": "Who lives in the yellow cottage?",
+  "w": [
+   "How did you find the bookshop?",
+   "What is the oldest thing in your village?",
+   "Do you have a balcony?"
+  ],
+  "d": "“Who lives in the yellow cottage?” → “A painter and her noisy goose.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Just over the hill, ten minutes by bike.”",
+  "c": "Is it far to the next village?",
+  "w": [
+   "What is opposite your house?",
+   "How do you greet the shopkeeper?",
+   "Can you hear trains from your bed?"
+  ],
+  "d": "“Is it far to the next village?” → “Just over the hill, ten minutes by bike.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A library with a glass roof.”",
+  "c": "What are they building over there?",
+  "w": [
+   "Could you help me find my hotel?",
+   "How often do you visit the city?",
+   "How do you cool your flat in summer?"
+  ],
+  "d": "“What are they building over there?” → “A library with a glass roof.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The staircase is past the reception.”",
+  "c": "How do I reach the second floor?",
+  "w": [
+   "Where is the school crossing patrol?",
+   "What is that tall building?",
+   "Is there a lift in your building?"
+  ],
+  "d": "“How do I reach the second floor?” → “The staircase is past the reception.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Once, the view made me dizzy.”",
+  "c": "Have you ever visited a lighthouse?",
+  "w": [
+   "Where can I buy stamps?",
+   "Is there room for one more in the car?",
+   "How can we keep the city clean?"
+  ],
+  "d": "“Have you ever visited a lighthouse?” → “Once, the view made me dizzy.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At the top of the watchtower.”",
+  "c": "Where do tourists take photos?",
+  "w": [
+   "How was your visit to the zoo?",
+   "How many rooms has your home got?",
+   "Is there a chemist’s near here?"
+  ],
+  "d": "“Where do tourists take photos?” → “At the top of the watchtower.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Every house has a different painted gate.”",
+  "c": "What makes your street special?",
+  "w": [
+   "How do you get up to the castle?",
+   "When do the fountain lights change?",
+   "Where do farmers sell their cheese?"
+  ],
+  "d": "“What makes your street special?” → “Every house has a different painted gate.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“There’s a van just outside the park.”",
+  "c": "Could we stop for an ice cream?",
+  "w": [
+   "Who is your next-door neighbour?",
+   "Excuse me, where is the nearest bakery?",
+   "Is it far to the next village?"
+  ],
+  "d": "“Could we stop for an ice cream?” → “There’s a van just outside the park.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They switch it off in winter.”",
+  "c": "Why is the fountain dry?",
+  "w": [
+   "What is the oldest thing in your village?",
+   "Where is your sofa?",
+   "Who lives in the yellow cottage?"
+  ],
+  "d": "“Why is the fountain dry?” → “They switch it off in winter.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I followed the smell of old paper.”",
+  "c": "How did you find the bookshop?",
+  "w": [
+   "What is on the corner of your road?",
+   "Have you ever visited a lighthouse?",
+   "Why is the town so quiet today?"
+  ],
+  "d": "“How did you find the bookshop?” → “I followed the smell of old paper.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, squeeze in at the back.”",
+  "c": "Is there room for one more in the car?",
+  "w": [
+   "How do you light the old stove?",
+   "Why is the town so quiet today?",
+   "Where is Grandma’s armchair?"
+  ],
+  "d": "“Is there room for one more in the car?” → “Yes, squeeze in at the back.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A guard with a huge ring of keys.”",
+  "c": "Who opens the museum gates?",
+  "w": [
+   "Do you like your new flat?",
+   "Are there any historic places here?",
+   "Can you hear trains from your bed?"
+  ],
+  "d": "“Who opens the museum gates?” → “A guard with a huge ring of keys.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Gulls, engines and fishermen shouting.”",
+  "c": "What can you hear at the harbour?",
+  "w": [
+   "When was the clock tower built?",
+   "How do you greet the shopkeeper?",
+   "Are there any historic places here?"
+  ],
+  "d": "“What can you hear at the harbour?” → “Gulls, engines and fishermen shouting.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only at the tables outside.”",
+  "c": "Are dogs allowed in the cafe?",
+  "w": [
+   "Do you live in a flat or a house?",
+   "What is your neighbourhood like?",
+   "Is there a chemist’s near here?"
+  ],
+  "d": "“Are dogs allowed in the cafe?” → “Only at the tables outside.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“She stands by the gate at three.”",
+  "c": "Where is the school crossing patrol?",
+  "w": [
+   "How do you go to the city centre?",
+   "Is the beach crowded in August?",
+   "What is in your kitchen cupboard?"
+  ],
+  "d": "“Where is the school crossing patrol?” → “She stands by the gate at three.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The wide boulevards and leafy squares.”",
+  "c": "What did you like in the capital?",
+  "w": [
+   "Why is the road closed?",
+   "How often do you visit the city?",
+   "Do you live in a flat or a house?"
+  ],
+  "d": "“What did you like in the capital?” → “The wide boulevards and leafy squares.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“With a long match and great care.”",
+  "c": "How do you light the old stove?",
+  "w": [
+   "What is on the corner of your road?",
+   "Why are those people queuing?",
+   "Can we see the whole city from here?"
+  ],
+  "d": "“How do you light the old stove?” → “With a long match and great care.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Thirty-six, the one with green shutters.”",
+  "c": "Which house number are you looking for?",
+  "w": [
+   "Who cleans the park?",
+   "Do buses run late at night?",
+   "Where can we have a picnic?"
+  ],
+  "d": "“Which house number are you looking for?” → “Thirty-six, the one with green shutters.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not on this road, lorries pass all night.”",
+  "c": "Do you sleep with the window open?",
+  "w": [
+   "How do you go to the city centre?",
+   "What would you change in your town?",
+   "Is your village on the map?"
+  ],
+  "d": "“Do you sleep with the window open?” → “Not on this road, lorries pass all night.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It’s a public holiday.”",
+  "c": "Why is the town so quiet today?",
+  "w": [
+   "Where is the recycling centre?",
+   "Do you have a balcony?",
+   "Who painted that huge wall picture?"
+  ],
+  "d": "“Why is the town so quiet today?” → “It’s a public holiday.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“There are sockets in the waiting room.”",
+  "c": "Where can I charge my phone?",
+  "w": [
+   "Which is bigger, your town or mine?",
+   "How was your visit to the zoo?",
+   "What do you buy at the greengrocer’s?"
+  ],
+  "d": "“Where can I charge my phone?” → “There are sockets in the waiting room.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The round library, it looks like a drum.”",
+  "c": "What is your favourite building?",
+  "w": [
+   "How often do you visit the city?",
+   "Where did you get those flowers?",
+   "Which house number are you looking for?"
+  ],
+  "d": "“What is your favourite building?” → “The round library, it looks like a drum.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Twice a month, to see my aunt.”",
+  "c": "How often do you visit the city?",
+  "w": [
+   "Where do farmers sell their cheese?",
+   "Who works at the fire station?",
+   "Where can my dog run freely?"
+  ],
+  "d": "“How often do you visit the city?” → “Twice a month, to see my aunt.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, so we can swim all year.”",
+  "c": "Is the pool indoors?",
+  "w": [
+   "What would you change in your town?",
+   "Can you recommend a restaurant?",
+   "Can you show me on the map?"
+  ],
+  "d": "“Is the pool indoors?” → “Yes, so we can swim all year.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A carpet weaver’s little workshop.”",
+  "c": "What do you pass on your way home?",
+  "w": [
+   "Is the beach crowded in August?",
+   "How do I reach the second floor?",
+   "Is the museum open on Mondays?"
+  ],
+  "d": "“What do you pass on your way home?” → “A carpet weaver’s little workshop.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Sorry, it has my photo on it.”",
+  "c": "May I use your lift pass?",
+  "w": [
+   "How can we keep the city clean?",
+   "What is in your garden?",
+   "Is the beach crowded in August?"
+  ],
+  "d": "“May I use your lift pass?” → “Sorry, it has my photo on it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At the far end of the industrial road.”",
+  "c": "Where is the recycling centre?",
+  "w": [
+   "What do you pass on your way home?",
+   "What is your favourite building?",
+   "Do you need directions?"
+  ],
+  "d": "“Where is the recycling centre?” → “At the far end of the industrial road.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Art students from the university.”",
+  "c": "Who painted that huge wall picture?",
+  "w": [
+   "Is the pool indoors?",
+   "Is your school within walking distance?",
+   "When was the clock tower built?"
+  ],
+  "d": "“Who painted that huge wall picture?” → “Art students from the university.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On a clear day, even the mountains.”",
+  "c": "Can we see the whole city from here?",
+  "w": [
+   "Where does the postman leave parcels?",
+   "Where is the school crossing patrol?",
+   "How do you light the old stove?"
+  ],
+  "d": "“Can we see the whole city from here?” → “On a clear day, even the mountains.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The local pastry with walnuts and syrup.”",
+  "c": "What should visitors try?",
+  "w": [
+   "Which is bigger, your town or mine?",
+   "Are you new in this district?",
+   "Where do tourists take photos?"
+  ],
+  "d": "“What should visitors try?” → “The local pastry with walnuts and syrup.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only as a very tiny dot.”",
+  "c": "Is your village on the map?",
+  "w": [
+   "Who lives in the yellow cottage?",
+   "Where is the lost property office?",
+   "What colour is your front door?"
+  ],
+  "d": "“Is your village on the map?” → “Only as a very tiny dot.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We close the shutters at midday.”",
+  "c": "How do you cool your flat in summer?",
+  "w": [
+   "What is your dream house like?",
+   "What can you hear at the harbour?",
+   "Do buses run late at night?"
+  ],
+  "d": "“How do you cool your flat in summer?” → “We close the shutters at midday.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It goes past the cherry orchard.”",
+  "c": "Why do you take the longer route?",
+  "w": [
+   "Which is bigger, your town or mine?",
+   "Where is the entrance to the gallery?",
+   "What is in your kitchen cupboard?"
+  ],
+  "d": "“Why do you take the longer route?” → “It goes past the cherry orchard.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Just before sunset.”",
+  "c": "What time does the last ferry sail?",
+  "w": [
+   "Is the sports centre expensive?",
+   "How do you go to the city centre?",
+   "How do I get to the train station?"
+  ],
+  "d": "“What time does the last ferry sail?” → “Just before sunset.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On a little island in the park lake.”",
+  "c": "Where do the swans sleep?",
+  "w": [
+   "How is the traffic today?",
+   "What should visitors try?",
+   "Can you recommend a restaurant?"
+  ],
+  "d": "“Where do the swans sleep?” → “On a little island in the park lake.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We moved in three weeks ago.”",
+  "c": "Are you new in this district?",
+  "w": [
+   "Is your school within walking distance?",
+   "Why did your family move here?",
+   "Where shall we meet?"
+  ],
+  "d": "“Are you new in this district?” → “We moved in three weeks ago.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“An old-fashioned ice-cream parlour.”",
+  "c": "What is on the corner of your road?",
+  "w": [
+   "Is the pool indoors?",
+   "Where shall we meet?",
+   "Is the beach crowded in August?"
+  ],
+  "d": "“What is on the corner of your road?” → “An old-fashioned ice-cream parlour.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I wave and ask about his parrot.”",
+  "c": "How do you greet the shopkeeper?",
+  "w": [
+   "Is the pool indoors?",
+   "What is that tall building?",
+   "Where is your sofa?"
+  ],
+  "d": "“How do you greet the shopkeeper?” → “I wave and ask about his parrot.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A carpenter from two doors down.”",
+  "c": "Who fixed your front gate?",
+  "w": [
+   "Are the streets lit at night?",
+   "Why did your family move here?",
+   "Do you need directions?"
+  ],
+  "d": "“Who fixed your front gate?” → “A carpenter from two doors down.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Every few minutes after dark.”",
+  "c": "When do the fountain lights change?",
+  "w": [
+   "Is your street noisy?",
+   "Which house number are you looking for?",
+   "What colour is your front door?"
+  ],
+  "d": "“When do the fountain lights change?” → “Every few minutes after dark.”",
+  "g": "rev"
+ }
+]

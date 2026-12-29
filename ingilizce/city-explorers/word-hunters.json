@@ -1,0 +1,2818 @@
+[
+ {
+  "q": "“city” ne demektir?",
+  "c": "şehir",
+  "w": [
+   "belediye binası",
+   "tuvalet",
+   "kule"
+  ],
+  "d": "city = şehir",
+  "g": "tr"
+ },
+ {
+  "q": "“şehir” İngilizcede nasıl söylenir?",
+  "c": "city",
+  "w": [
+   "theatre",
+   "detached house",
+   "optician’s"
+  ],
+  "d": "şehir = city",
+  "g": "en"
+ },
+ {
+  "q": "“town” ne demektir?",
+  "c": "kasaba",
+  "w": [
+   "oyun parkı",
+   "fabrika",
+   "küvet"
+  ],
+  "d": "town = kasaba",
+  "g": "tr"
+ },
+ {
+  "q": "“kasaba” İngilizcede nasıl söylenir?",
+  "c": "town",
+  "w": [
+   "neighbourhood",
+   "petrol station",
+   "car park"
+  ],
+  "d": "kasaba = town",
+  "g": "en"
+ },
+ {
+  "q": "“village” ne demektir?",
+  "c": "köy",
+  "w": [
+   "kale",
+   "garaj",
+   "perde"
+  ],
+  "d": "village = köy",
+  "g": "tr"
+ },
+ {
+  "q": "“köy” İngilizcede nasıl söylenir?",
+  "c": "village",
+  "w": [
+   "toilet",
+   "chimney",
+   "city"
+  ],
+  "d": "köy = village",
+  "g": "en"
+ },
+ {
+  "q": "“neighbourhood” ne demektir?",
+  "c": "mahalle",
+  "w": [
+   "dar",
+   "kütüphane",
+   "klinik"
+  ],
+  "d": "neighbourhood = mahalle",
+  "g": "tr"
+ },
+ {
+  "q": "“mahalle” İngilizcede nasıl söylenir?",
+  "c": "neighbourhood",
+  "w": [
+   "wardrobe",
+   "stadium",
+   "supermarket"
+  ],
+  "d": "mahalle = neighbourhood",
+  "g": "en"
+ },
+ {
+  "q": "“street” ne demektir?",
+  "c": "sokak",
+  "w": [
+   "üniversite",
+   "bahçe",
+   "havalimanı"
+  ],
+  "d": "street = sokak",
+  "g": "tr"
+ },
+ {
+  "q": "“sokak” İngilizcede nasıl söylenir?",
+  "c": "street",
+  "w": [
+   "chimney",
+   "corner",
+   "shoe shop"
+  ],
+  "d": "sokak = street",
+  "g": "en"
+ },
+ {
+  "q": "“avenue” ne demektir?",
+  "c": "cadde",
+  "w": [
+   "kuaför",
+   "halı",
+   "anaokulu"
+  ],
+  "d": "avenue = cadde",
+  "g": "tr"
+ },
+ {
+  "q": "“cadde” İngilizcede nasıl söylenir?",
+  "c": "avenue",
+  "w": [
+   "modern",
+   "caravan",
+   "detached house"
+  ],
+  "d": "cadde = avenue",
+  "g": "en"
+ },
+ {
+  "q": "“square” ne demektir?",
+  "c": "meydan",
+  "w": [
+   "sağa dön",
+   "manav",
+   "kalabalık"
+  ],
+  "d": "square = meydan",
+  "g": "tr"
+ },
+ {
+  "q": "“meydan” İngilizcede nasıl söylenir?",
+  "c": "square",
+  "w": [
+   "oven",
+   "letter box",
+   "art gallery"
+  ],
+  "d": "meydan = square",
+  "g": "en"
+ },
+ {
+  "q": "“road” ne demektir?",
+  "c": "yol",
+  "w": [
+   "manav",
+   "oyun parkı",
+   "antik"
+  ],
+  "d": "road = yol",
+  "g": "tr"
+ },
+ {
+  "q": "“yol” İngilizcede nasıl söylenir?",
+  "c": "road",
+  "w": [
+   "narrow",
+   "cooker",
+   "market"
+  ],
+  "d": "yol = road",
+  "g": "en"
+ },
+ {
+  "q": "“pavement” ne demektir?",
+  "c": "kaldırım",
+  "w": [
+   "antre",
+   "duş",
+   "kale"
+  ],
+  "d": "pavement = kaldırım",
+  "g": "tr"
+ },
+ {
+  "q": "“kaldırım” İngilizcede nasıl söylenir?",
+  "c": "pavement",
+  "w": [
+   "bank",
+   "gate",
+   "castle"
+  ],
+  "d": "kaldırım = pavement",
+  "g": "en"
+ },
+ {
+  "q": "“crossroads” ne demektir?",
+  "c": "kavşak",
+  "w": [
+   "köy",
+   "müstakil ev",
+   "yakın"
+  ],
+  "d": "crossroads = kavşak",
+  "g": "tr"
+ },
+ {
+  "q": "“kavşak” İngilizcede nasıl söylenir?",
+  "c": "crossroads",
+  "w": [
+   "turn left",
+   "letter box",
+   "bookcase"
+  ],
+  "d": "kavşak = crossroads",
+  "g": "en"
+ },
+ {
+  "q": "“corner” ne demektir?",
+  "c": "köşe",
+  "w": [
+   "arasında",
+   "tuvalet",
+   "otel"
+  ],
+  "d": "corner = köşe",
+  "g": "tr"
+ },
+ {
+  "q": "“köşe” İngilizcede nasıl söylenir?",
+  "c": "corner",
+  "w": [
+   "cinema",
+   "school",
+   "chest of drawers"
+  ],
+  "d": "köşe = corner",
+  "g": "en"
+ },
+ {
+  "q": "“bridge” ne demektir?",
+  "c": "köprü",
+  "w": [
+   "gürültülü",
+   "hastane",
+   "karavan"
+  ],
+  "d": "bridge = köprü",
+  "g": "tr"
+ },
+ {
+  "q": "“köprü” İngilizcede nasıl söylenir?",
+  "c": "bridge",
+  "w": [
+   "cinema",
+   "wardrobe",
+   "oven"
+  ],
+  "d": "köprü = bridge",
+  "g": "en"
+ },
+ {
+  "q": "“tunnel” ne demektir?",
+  "c": "tünel",
+  "w": [
+   "trafik lambaları",
+   "benzin istasyonu",
+   "yol"
+  ],
+  "d": "tunnel = tünel",
+  "g": "tr"
+ },
+ {
+  "q": "“tünel” İngilizcede nasıl söylenir?",
+  "c": "tunnel",
+  "w": [
+   "go straight on",
+   "cafe",
+   "dining room"
+  ],
+  "d": "tünel = tunnel",
+  "g": "en"
+ },
+ {
+  "q": "“traffic lights” ne demektir?",
+  "c": "trafik lambaları",
+  "w": [
+   "üniversite",
+   "gürültülü",
+   "itfaiye"
+  ],
+  "d": "traffic lights = trafik lambaları",
+  "g": "tr"
+ },
+ {
+  "q": "“trafik lambaları” İngilizcede nasıl söylenir?",
+  "c": "traffic lights",
+  "w": [
+   "noisy",
+   "sink",
+   "greengrocer’s"
+  ],
+  "d": "trafik lambaları = traffic lights",
+  "g": "en"
+ },
+ {
+  "q": "“zebra crossing” ne demektir?",
+  "c": "yaya geçidi",
+  "w": [
+   "uzak",
+   "sessiz",
+   "süpermarket"
+  ],
+  "d": "zebra crossing = yaya geçidi",
+  "g": "tr"
+ },
+ {
+  "q": "“yaya geçidi” İngilizcede nasıl söylenir?",
+  "c": "zebra crossing",
+  "w": [
+   "statue",
+   "tunnel",
+   "supermarket"
+  ],
+  "d": "yaya geçidi = zebra crossing",
+  "g": "en"
+ },
+ {
+  "q": "“bus stop” ne demektir?",
+  "c": "otobüs durağı",
+  "w": [
+   "eczane",
+   "yaya geçidi",
+   "manav"
+  ],
+  "d": "bus stop = otobüs durağı",
+  "g": "tr"
+ },
+ {
+  "q": "“otobüs durağı” İngilizcede nasıl söylenir?",
+  "c": "bus stop",
+  "w": [
+   "lift",
+   "wardrobe",
+   "kindergarten"
+  ],
+  "d": "otobüs durağı = bus stop",
+  "g": "en"
+ },
+ {
+  "q": "“train station” ne demektir?",
+  "c": "tren istasyonu",
+  "w": [
+   "park",
+   "yastık",
+   "karşıya geç"
+  ],
+  "d": "train station = tren istasyonu",
+  "g": "tr"
+ },
+ {
+  "q": "“tren istasyonu” İngilizcede nasıl söylenir?",
+  "c": "train station",
+  "w": [
+   "street",
+   "village",
+   "zoo"
+  ],
+  "d": "tren istasyonu = train station",
+  "g": "en"
+ },
+ {
+  "q": "“airport” ne demektir?",
+  "c": "havalimanı",
+  "w": [
+   "gözlükçü",
+   "kasap",
+   "liman"
+  ],
+  "d": "airport = havalimanı",
+  "g": "tr"
+ },
+ {
+  "q": "“havalimanı” İngilizcede nasıl söylenir?",
+  "c": "airport",
+  "w": [
+   "bus stop",
+   "pillow",
+   "near"
+  ],
+  "d": "havalimanı = airport",
+  "g": "en"
+ },
+ {
+  "q": "“harbour” ne demektir?",
+  "c": "liman",
+  "w": [
+   "park",
+   "oyun parkı",
+   "alışveriş merkezi"
+  ],
+  "d": "harbour = liman",
+  "g": "tr"
+ },
+ {
+  "q": "“liman” İngilizcede nasıl söylenir?",
+  "c": "harbour",
+  "w": [
+   "street",
+   "caravan",
+   "cinema"
+  ],
+  "d": "liman = harbour",
+  "g": "en"
+ },
+ {
+  "q": "“underground” ne demektir?",
+  "c": "metro",
+  "w": [
+   "gürültülü",
+   "karşısında",
+   "kasaba"
+  ],
+  "d": "underground = metro",
+  "g": "tr"
+ },
+ {
+  "q": "“metro” İngilizcede nasıl söylenir?",
+  "c": "underground",
+  "w": [
+   "fence",
+   "market",
+   "swimming pool"
+  ],
+  "d": "metro = underground",
+  "g": "en"
+ },
+ {
+  "q": "“car park” ne demektir?",
+  "c": "otopark",
+  "w": [
+   "dar",
+   "kule",
+   "restoran"
+  ],
+  "d": "car park = otopark",
+  "g": "tr"
+ },
+ {
+  "q": "“otopark” İngilizcede nasıl söylenir?",
+  "c": "car park",
+  "w": [
+   "university",
+   "tunnel",
+   "restaurant"
+  ],
+  "d": "otopark = car park",
+  "g": "en"
+ },
+ {
+  "q": "“petrol station” ne demektir?",
+  "c": "benzin istasyonu",
+  "w": [
+   "arasında",
+   "posta kutusu",
+   "yanında"
+  ],
+  "d": "petrol station = benzin istasyonu",
+  "g": "tr"
+ },
+ {
+  "q": "“benzin istasyonu” İngilizcede nasıl söylenir?",
+  "c": "petrol station",
+  "w": [
+   "street",
+   "cafe",
+   "sink"
+  ],
+  "d": "benzin istasyonu = petrol station",
+  "g": "en"
+ },
+ {
+  "q": "“bakery” ne demektir?",
+  "c": "fırın",
+  "w": [
+   "kitapçı",
+   "tünel",
+   "mahalle"
+  ],
+  "d": "bakery = fırın",
+  "g": "tr"
+ },
+ {
+  "q": "“fırın” İngilizcede nasıl söylenir?",
+  "c": "bakery",
+  "w": [
+   "florist’s",
+   "coffee table",
+   "dining room"
+  ],
+  "d": "fırın = bakery",
+  "g": "en"
+ },
+ {
+  "q": "“butcher’s” ne demektir?",
+  "c": "kasap",
+  "w": [
+   "ocak",
+   "halı",
+   "şifonyer"
+  ],
+  "d": "butcher’s = kasap",
+  "g": "tr"
+ },
+ {
+  "q": "“kasap” İngilizcede nasıl söylenir?",
+  "c": "butcher’s",
+  "w": [
+   "fountain",
+   "fence",
+   "chemist’s"
+  ],
+  "d": "kasap = butcher’s",
+  "g": "en"
+ },
+ {
+  "q": "“greengrocer’s” ne demektir?",
+  "c": "manav",
+  "w": [
+   "stadyum",
+   "kalabalık",
+   "klinik"
+  ],
+  "d": "greengrocer’s = manav",
+  "g": "tr"
+ },
+ {
+  "q": "“manav” İngilizcede nasıl söylenir?",
+  "c": "greengrocer’s",
+  "w": [
+   "ancient",
+   "skyscraper",
+   "cottage"
+  ],
+  "d": "manav = greengrocer’s",
+  "g": "en"
+ },
+ {
+  "q": "“chemist’s” ne demektir?",
+  "c": "eczane",
+  "w": [
+   "derin dondurucu",
+   "köy",
+   "fıskiye"
+  ],
+  "d": "chemist’s = eczane",
+  "g": "tr"
+ },
+ {
+  "q": "“eczane” İngilizcede nasıl söylenir?",
+  "c": "chemist’s",
+  "w": [
+   "pillow",
+   "hairdresser’s",
+   "near"
+  ],
+  "d": "eczane = chemist’s",
+  "g": "en"
+ },
+ {
+  "q": "“bookshop” ne demektir?",
+  "c": "kitapçı",
+  "w": [
+   "oyun parkı",
+   "belediye binası",
+   "duş"
+  ],
+  "d": "bookshop = kitapçı",
+  "g": "tr"
+ },
+ {
+  "q": "“kitapçı” İngilizcede nasıl söylenir?",
+  "c": "bookshop",
+  "w": [
+   "art gallery",
+   "turn left",
+   "greengrocer’s"
+  ],
+  "d": "kitapçı = bookshop",
+  "g": "en"
+ },
+ {
+  "q": "“toy shop” ne demektir?",
+  "c": "oyuncakçı",
+  "w": [
+   "hastane",
+   "sessiz",
+   "sola dön"
+  ],
+  "d": "toy shop = oyuncakçı",
+  "g": "tr"
+ },
+ {
+  "q": "“oyuncakçı” İngilizcede nasıl söylenir?",
+  "c": "toy shop",
+  "w": [
+   "wide",
+   "sink",
+   "far"
+  ],
+  "d": "oyuncakçı = toy shop",
+  "g": "en"
+ },
+ {
+  "q": "“shoe shop” ne demektir?",
+  "c": "ayakkabıcı",
+  "w": [
+   "akvaryum",
+   "arasında",
+   "postane"
+  ],
+  "d": "shoe shop = ayakkabıcı",
+  "g": "tr"
+ },
+ {
+  "q": "“ayakkabıcı” İngilizcede nasıl söylenir?",
+  "c": "shoe shop",
+  "w": [
+   "hotel",
+   "garden",
+   "cooker"
+  ],
+  "d": "ayakkabıcı = shoe shop",
+  "g": "en"
+ },
+ {
+  "q": "“supermarket” ne demektir?",
+  "c": "süpermarket",
+  "w": [
+   "veteriner kliniği",
+   "perde",
+   "çadır"
+  ],
+  "d": "supermarket = süpermarket",
+  "g": "tr"
+ },
+ {
+  "q": "“süpermarket” İngilizcede nasıl söylenir?",
+  "c": "supermarket",
+  "w": [
+   "harbour",
+   "modern",
+   "cross the road"
+  ],
+  "d": "süpermarket = supermarket",
+  "g": "en"
+ },
+ {
+  "q": "“market” ne demektir?",
+  "c": "pazar",
+  "w": [
+   "karavan",
+   "kapı zili",
+   "cadde"
+  ],
+  "d": "market = pazar",
+  "g": "tr"
+ },
+ {
+  "q": "“pazar” İngilizcede nasıl söylenir?",
+  "c": "market",
+  "w": [
+   "barber’s",
+   "avenue",
+   "petrol station"
+  ],
+  "d": "pazar = market",
+  "g": "en"
+ },
+ {
+  "q": "“shopping centre” ne demektir?",
+  "c": "alışveriş merkezi",
+  "w": [
+   "posta kutusu",
+   "kavşak",
+   "banka"
+  ],
+  "d": "shopping centre = alışveriş merkezi",
+  "g": "tr"
+ },
+ {
+  "q": "“alışveriş merkezi” İngilizcede nasıl söylenir?",
+  "c": "shopping centre",
+  "w": [
+   "shower",
+   "behind",
+   "post office"
+  ],
+  "d": "alışveriş merkezi = shopping centre",
+  "g": "en"
+ },
+ {
+  "q": "“bank” ne demektir?",
+  "c": "banka",
+  "w": [
+   "yol",
+   "bahçe",
+   "ocak"
+  ],
+  "d": "bank = banka",
+  "g": "tr"
+ },
+ {
+  "q": "“banka” İngilizcede nasıl söylenir?",
+  "c": "bank",
+  "w": [
+   "kindergarten",
+   "hairdresser’s",
+   "toy shop"
+  ],
+  "d": "banka = bank",
+  "g": "en"
+ },
+ {
+  "q": "“post office” ne demektir?",
+  "c": "postane",
+  "w": [
+   "otopark",
+   "bahçe",
+   "kale"
+  ],
+  "d": "post office = postane",
+  "g": "tr"
+ },
+ {
+  "q": "“postane” İngilizcede nasıl söylenir?",
+  "c": "post office",
+  "w": [
+   "petrol station",
+   "bookcase",
+   "crossroads"
+  ],
+  "d": "postane = post office",
+  "g": "en"
+ },
+ {
+  "q": "“police station” ne demektir?",
+  "c": "karakol",
+  "w": [
+   "pazar",
+   "gökdelen",
+   "akvaryum"
+  ],
+  "d": "police station = karakol",
+  "g": "tr"
+ },
+ {
+  "q": "“karakol” İngilizcede nasıl söylenir?",
+  "c": "police station",
+  "w": [
+   "university",
+   "sports centre",
+   "fence"
+  ],
+  "d": "karakol = police station",
+  "g": "en"
+ },
+ {
+  "q": "“fire station” ne demektir?",
+  "c": "itfaiye",
+  "w": [
+   "derin dondurucu",
+   "geniş",
+   "oyuncakçı"
+  ],
+  "d": "fire station = itfaiye",
+  "g": "tr"
+ },
+ {
+  "q": "“itfaiye” İngilizcede nasıl söylenir?",
+  "c": "fire station",
+  "w": [
+   "freezer",
+   "supermarket",
+   "art gallery"
+  ],
+  "d": "itfaiye = fire station",
+  "g": "en"
+ },
+ {
+  "q": "“hospital” ne demektir?",
+  "c": "hastane",
+  "w": [
+   "kitaplık",
+   "sinema",
+   "halı"
+  ],
+  "d": "hospital = hastane",
+  "g": "tr"
+ },
+ {
+  "q": "“hastane” İngilizcede nasıl söylenir?",
+  "c": "hospital",
+  "w": [
+   "hairdresser’s",
+   "traffic lights",
+   "university"
+  ],
+  "d": "hastane = hospital",
+  "g": "en"
+ },
+ {
+  "q": "“clinic” ne demektir?",
+  "c": "klinik",
+  "w": [
+   "oyun parkı",
+   "halı",
+   "yastık"
+  ],
+  "d": "clinic = klinik",
+  "g": "tr"
+ },
+ {
+  "q": "“klinik” İngilizcede nasıl söylenir?",
+  "c": "clinic",
+  "w": [
+   "university",
+   "farm",
+   "bridge"
+  ],
+  "d": "klinik = clinic",
+  "g": "en"
+ },
+ {
+  "q": "“school” ne demektir?",
+  "c": "okul",
+  "w": [
+   "otel",
+   "otobüs durağı",
+   "kaldırım"
+  ],
+  "d": "school = okul",
+  "g": "tr"
+ },
+ {
+  "q": "“okul” İngilizcede nasıl söylenir?",
+  "c": "school",
+  "w": [
+   "hall",
+   "underground",
+   "swimming pool"
+  ],
+  "d": "okul = school",
+  "g": "en"
+ },
+ {
+  "q": "“kindergarten” ne demektir?",
+  "c": "anaokulu",
+  "w": [
+   "yanında",
+   "oyuncakçı",
+   "affedersiniz"
+  ],
+  "d": "kindergarten = anaokulu",
+  "g": "tr"
+ },
+ {
+  "q": "“anaokulu” İngilizcede nasıl söylenir?",
+  "c": "kindergarten",
+  "w": [
+   "bank",
+   "barber’s",
+   "cottage"
+  ],
+  "d": "anaokulu = kindergarten",
+  "g": "en"
+ },
+ {
+  "q": "“university” ne demektir?",
+  "c": "üniversite",
+  "w": [
+   "yemek odası",
+   "kule",
+   "tren istasyonu"
+  ],
+  "d": "university = üniversite",
+  "g": "tr"
+ },
+ {
+  "q": "“üniversite” İngilizcede nasıl söylenir?",
+  "c": "university",
+  "w": [
+   "chimney",
+   "behind",
+   "chemist’s"
+  ],
+  "d": "üniversite = university",
+  "g": "en"
+ },
+ {
+  "q": "“library” ne demektir?",
+  "c": "kütüphane",
+  "w": [
+   "balkon",
+   "sokak",
+   "kitaplık"
+  ],
+  "d": "library = kütüphane",
+  "g": "tr"
+ },
+ {
+  "q": "“kütüphane” İngilizcede nasıl söylenir?",
+  "c": "library",
+  "w": [
+   "lift",
+   "crowded",
+   "restaurant"
+  ],
+  "d": "kütüphane = library",
+  "g": "en"
+ },
+ {
+  "q": "“museum” ne demektir?",
+  "c": "müze",
+  "w": [
+   "pazar",
+   "cami",
+   "bahçe kapısı"
+  ],
+  "d": "museum = müze",
+  "g": "tr"
+ },
+ {
+  "q": "“müze” İngilizcede nasıl söylenir?",
+  "c": "museum",
+  "w": [
+   "behind",
+   "fountain",
+   "traffic lights"
+  ],
+  "d": "müze = museum",
+  "g": "en"
+ },
+ {
+  "q": "“art gallery” ne demektir?",
+  "c": "sanat galerisi",
+  "w": [
+   "okul",
+   "garaj",
+   "fırın"
+  ],
+  "d": "art gallery = sanat galerisi",
+  "g": "tr"
+ },
+ {
+  "q": "“sanat galerisi” İngilizcede nasıl söylenir?",
+  "c": "art gallery",
+  "w": [
+   "farm",
+   "letter box",
+   "avenue"
+  ],
+  "d": "sanat galerisi = art gallery",
+  "g": "en"
+ },
+ {
+  "q": "“theatre” ne demektir?",
+  "c": "tiyatro",
+  "w": [
+   "manav",
+   "pazar",
+   "benzin istasyonu"
+  ],
+  "d": "theatre = tiyatro",
+  "g": "tr"
+ },
+ {
+  "q": "“tiyatro” İngilizcede nasıl söylenir?",
+  "c": "theatre",
+  "w": [
+   "noisy",
+   "park",
+   "mosque"
+  ],
+  "d": "tiyatro = theatre",
+  "g": "en"
+ },
+ {
+  "q": "“cinema” ne demektir?",
+  "c": "sinema",
+  "w": [
+   "kafe",
+   "geniş",
+   "cami"
+  ],
+  "d": "cinema = sinema",
+  "g": "tr"
+ },
+ {
+  "q": "“sinema” İngilizcede nasıl söylenir?",
+  "c": "cinema",
+  "w": [
+   "freezer",
+   "shoe shop",
+   "underground"
+  ],
+  "d": "sinema = cinema",
+  "g": "en"
+ },
+ {
+  "q": "“stadium” ne demektir?",
+  "c": "stadyum",
+  "w": [
+   "düz git",
+   "antik",
+   "tünel"
+  ],
+  "d": "stadium = stadyum",
+  "g": "tr"
+ },
+ {
+  "q": "“stadyum” İngilizcede nasıl söylenir?",
+  "c": "stadium",
+  "w": [
+   "coffee table",
+   "freezer",
+   "tower"
+  ],
+  "d": "stadyum = stadium",
+  "g": "en"
+ },
+ {
+  "q": "“sports centre” ne demektir?",
+  "c": "spor merkezi",
+  "w": [
+   "halı",
+   "kule",
+   "banka"
+  ],
+  "d": "sports centre = spor merkezi",
+  "g": "tr"
+ },
+ {
+  "q": "“spor merkezi” İngilizcede nasıl söylenir?",
+  "c": "sports centre",
+  "w": [
+   "school",
+   "kindergarten",
+   "toilet"
+  ],
+  "d": "spor merkezi = sports centre",
+  "g": "en"
+ },
+ {
+  "q": "“swimming pool” ne demektir?",
+  "c": "yüzme havuzu",
+  "w": [
+   "daire",
+   "sehpa",
+   "sinema"
+  ],
+  "d": "swimming pool = yüzme havuzu",
+  "g": "tr"
+ },
+ {
+  "q": "“yüzme havuzu” İngilizcede nasıl söylenir?",
+  "c": "swimming pool",
+  "w": [
+   "shopping centre",
+   "stadium",
+   "modern"
+  ],
+  "d": "yüzme havuzu = swimming pool",
+  "g": "en"
+ },
+ {
+  "q": "“park” ne demektir?",
+  "c": "park",
+  "w": [
+   "çalışma odası",
+   "çatı katı",
+   "postane"
+  ],
+  "d": "park = park",
+  "g": "tr"
+ },
+ {
+  "q": "“park” İngilizcede nasıl söylenir?",
+  "c": "park",
+  "w": [
+   "bakery",
+   "shoe shop",
+   "turn left"
+  ],
+  "d": "park = park",
+  "g": "en"
+ },
+ {
+  "q": "“playground” ne demektir?",
+  "c": "oyun parkı",
+  "w": [
+   "kaldırım",
+   "stadyum",
+   "şehir"
+  ],
+  "d": "playground = oyun parkı",
+  "g": "tr"
+ },
+ {
+  "q": "“oyun parkı” İngilizcede nasıl söylenir?",
+  "c": "playground",
+  "w": [
+   "harbour",
+   "library",
+   "turn left"
+  ],
+  "d": "oyun parkı = playground",
+  "g": "en"
+ },
+ {
+  "q": "“zoo” ne demektir?",
+  "c": "hayvanat bahçesi",
+  "w": [
+   "antik",
+   "halı",
+   "süpermarket"
+  ],
+  "d": "zoo = hayvanat bahçesi",
+  "g": "tr"
+ },
+ {
+  "q": "“hayvanat bahçesi” İngilizcede nasıl söylenir?",
+  "c": "zoo",
+  "w": [
+   "statue",
+   "roof",
+   "flat"
+  ],
+  "d": "hayvanat bahçesi = zoo",
+  "g": "en"
+ },
+ {
+  "q": "“aquarium” ne demektir?",
+  "c": "akvaryum",
+  "w": [
+   "pazar",
+   "belediye binası",
+   "heykel"
+  ],
+  "d": "aquarium = akvaryum",
+  "g": "tr"
+ },
+ {
+  "q": "“akvaryum” İngilizcede nasıl söylenir?",
+  "c": "aquarium",
+  "w": [
+   "town hall",
+   "turn right",
+   "corner"
+  ],
+  "d": "akvaryum = aquarium",
+  "g": "en"
+ },
+ {
+  "q": "“funfair” ne demektir?",
+  "c": "lunapark",
+  "w": [
+   "balkon",
+   "çatı katı",
+   "itfaiye"
+  ],
+  "d": "funfair = lunapark",
+  "g": "tr"
+ },
+ {
+  "q": "“lunapark” İngilizcede nasıl söylenir?",
+  "c": "funfair",
+  "w": [
+   "cinema",
+   "toilet",
+   "petrol station"
+  ],
+  "d": "lunapark = funfair",
+  "g": "en"
+ },
+ {
+  "q": "“restaurant” ne demektir?",
+  "c": "restoran",
+  "w": [
+   "şehir",
+   "stadyum",
+   "sanat galerisi"
+  ],
+  "d": "restaurant = restoran",
+  "g": "tr"
+ },
+ {
+  "q": "“restoran” İngilizcede nasıl söylenir?",
+  "c": "restaurant",
+  "w": [
+   "zoo",
+   "post office",
+   "square"
+  ],
+  "d": "restoran = restaurant",
+  "g": "en"
+ },
+ {
+  "q": "“cafe” ne demektir?",
+  "c": "kafe",
+  "w": [
+   "veteriner kliniği",
+   "hastane",
+   "kütüphane"
+  ],
+  "d": "cafe = kafe",
+  "g": "tr"
+ },
+ {
+  "q": "“kafe” İngilizcede nasıl söylenir?",
+  "c": "cafe",
+  "w": [
+   "kindergarten",
+   "office block",
+   "harbour"
+  ],
+  "d": "kafe = cafe",
+  "g": "en"
+ },
+ {
+  "q": "“hotel” ne demektir?",
+  "c": "otel",
+  "w": [
+   "geniş",
+   "restoran",
+   "yemek odası"
+  ],
+  "d": "hotel = otel",
+  "g": "tr"
+ },
+ {
+  "q": "“otel” İngilizcede nasıl söylenir?",
+  "c": "hotel",
+  "w": [
+   "square",
+   "pavement",
+   "farm"
+  ],
+  "d": "otel = hotel",
+  "g": "en"
+ },
+ {
+  "q": "“mosque” ne demektir?",
+  "c": "cami",
+  "w": [
+   "sehpa",
+   "sanat galerisi",
+   "fırın (ev aleti)"
+  ],
+  "d": "mosque = cami",
+  "g": "tr"
+ },
+ {
+  "q": "“cami” İngilizcede nasıl söylenir?",
+  "c": "mosque",
+  "w": [
+   "clinic",
+   "crossroads",
+   "hall"
+  ],
+  "d": "cami = mosque",
+  "g": "en"
+ },
+ {
+  "q": "“castle” ne demektir?",
+  "c": "kale",
+  "w": [
+   "köşe",
+   "çatı katı",
+   "berber"
+  ],
+  "d": "castle = kale",
+  "g": "tr"
+ },
+ {
+  "q": "“kale” İngilizcede nasıl söylenir?",
+  "c": "castle",
+  "w": [
+   "bus stop",
+   "theatre",
+   "tunnel"
+  ],
+  "d": "kale = castle",
+  "g": "en"
+ },
+ {
+  "q": "“tower” ne demektir?",
+  "c": "kule",
+  "w": [
+   "antre",
+   "tren istasyonu",
+   "stadyum"
+  ],
+  "d": "tower = kule",
+  "g": "tr"
+ },
+ {
+  "q": "“kule” İngilizcede nasıl söylenir?",
+  "c": "tower",
+  "w": [
+   "town hall",
+   "car park",
+   "basement"
+  ],
+  "d": "kule = tower",
+  "g": "en"
+ },
+ {
+  "q": "“statue” ne demektir?",
+  "c": "heykel",
+  "w": [
+   "itfaiye",
+   "antre",
+   "karakol"
+  ],
+  "d": "statue = heykel",
+  "g": "tr"
+ },
+ {
+  "q": "“heykel” İngilizcede nasıl söylenir?",
+  "c": "statue",
+  "w": [
+   "hairdresser’s",
+   "market",
+   "zoo"
+  ],
+  "d": "heykel = statue",
+  "g": "en"
+ },
+ {
+  "q": "“fountain” ne demektir?",
+  "c": "fıskiye",
+  "w": [
+   "sokak",
+   "tuvalet",
+   "sanat galerisi"
+  ],
+  "d": "fountain = fıskiye",
+  "g": "tr"
+ },
+ {
+  "q": "“fıskiye” İngilizcede nasıl söylenir?",
+  "c": "fountain",
+  "w": [
+   "swimming pool",
+   "noisy",
+   "square"
+  ],
+  "d": "fıskiye = fountain",
+  "g": "en"
+ },
+ {
+  "q": "“factory” ne demektir?",
+  "c": "fabrika",
+  "w": [
+   "şehir",
+   "sessiz",
+   "mahalle"
+  ],
+  "d": "factory = fabrika",
+  "g": "tr"
+ },
+ {
+  "q": "“fabrika” İngilizcede nasıl söylenir?",
+  "c": "factory",
+  "w": [
+   "underground",
+   "road",
+   "vet’s"
+  ],
+  "d": "fabrika = factory",
+  "g": "en"
+ },
+ {
+  "q": "“farm” ne demektir?",
+  "c": "çiftlik",
+  "w": [
+   "gözlükçü",
+   "kütüphane",
+   "otel"
+  ],
+  "d": "farm = çiftlik",
+  "g": "tr"
+ },
+ {
+  "q": "“çiftlik” İngilizcede nasıl söylenir?",
+  "c": "farm",
+  "w": [
+   "letter box",
+   "skyscraper",
+   "bookcase"
+  ],
+  "d": "çiftlik = farm",
+  "g": "en"
+ },
+ {
+  "q": "“office block” ne demektir?",
+  "c": "iş hanı",
+  "w": [
+   "sağa dön",
+   "antre",
+   "posta kutusu"
+  ],
+  "d": "office block = iş hanı",
+  "g": "tr"
+ },
+ {
+  "q": "“iş hanı” İngilizcede nasıl söylenir?",
+  "c": "office block",
+  "w": [
+   "fountain",
+   "village",
+   "quiet"
+  ],
+  "d": "iş hanı = office block",
+  "g": "en"
+ },
+ {
+  "q": "“town hall” ne demektir?",
+  "c": "belediye binası",
+  "w": [
+   "itfaiye",
+   "affedersiniz",
+   "karavan"
+  ],
+  "d": "town hall = belediye binası",
+  "g": "tr"
+ },
+ {
+  "q": "“belediye binası” İngilizcede nasıl söylenir?",
+  "c": "town hall",
+  "w": [
+   "train station",
+   "playground",
+   "cinema"
+  ],
+  "d": "belediye binası = town hall",
+  "g": "en"
+ },
+ {
+  "q": "“hairdresser’s” ne demektir?",
+  "c": "kuaför",
+  "w": [
+   "gürültülü",
+   "baca",
+   "antre"
+  ],
+  "d": "hairdresser’s = kuaför",
+  "g": "tr"
+ },
+ {
+  "q": "“kuaför” İngilizcede nasıl söylenir?",
+  "c": "hairdresser’s",
+  "w": [
+   "cafe",
+   "zoo",
+   "castle"
+  ],
+  "d": "kuaför = hairdresser’s",
+  "g": "en"
+ },
+ {
+  "q": "“barber’s” ne demektir?",
+  "c": "berber",
+  "w": [
+   "posta kutusu",
+   "kasap",
+   "itfaiye"
+  ],
+  "d": "barber’s = berber",
+  "g": "tr"
+ },
+ {
+  "q": "“berber” İngilizcede nasıl söylenir?",
+  "c": "barber’s",
+  "w": [
+   "bathtub",
+   "crowded",
+   "fence"
+  ],
+  "d": "berber = barber’s",
+  "g": "en"
+ },
+ {
+  "q": "“florist’s” ne demektir?",
+  "c": "çiçekçi",
+  "w": [
+   "köşe",
+   "üniversite",
+   "trafik lambaları"
+  ],
+  "d": "florist’s = çiçekçi",
+  "g": "tr"
+ },
+ {
+  "q": "“çiçekçi” İngilizcede nasıl söylenir?",
+  "c": "florist’s",
+  "w": [
+   "carpet",
+   "fridge",
+   "sink"
+  ],
+  "d": "çiçekçi = florist’s",
+  "g": "en"
+ },
+ {
+  "q": "“optician’s” ne demektir?",
+  "c": "gözlükçü",
+  "w": [
+   "restoran",
+   "kalabalık",
+   "fırın (ev aleti)"
+  ],
+  "d": "optician’s = gözlükçü",
+  "g": "tr"
+ },
+ {
+  "q": "“gözlükçü” İngilizcede nasıl söylenir?",
+  "c": "optician’s",
+  "w": [
+   "fridge",
+   "near",
+   "washing machine"
+  ],
+  "d": "gözlükçü = optician’s",
+  "g": "en"
+ },
+ {
+  "q": "“vet’s” ne demektir?",
+  "c": "veteriner kliniği",
+  "w": [
+   "halı",
+   "baca",
+   "bodrum"
+  ],
+  "d": "vet’s = veteriner kliniği",
+  "g": "tr"
+ },
+ {
+  "q": "“veteriner kliniği” İngilizcede nasıl söylenir?",
+  "c": "vet’s",
+  "w": [
+   "behind",
+   "fire station",
+   "shopping centre"
+  ],
+  "d": "veteriner kliniği = vet’s",
+  "g": "en"
+ },
+ {
+  "q": "“flat” ne demektir?",
+  "c": "daire",
+  "w": [
+   "belediye binası",
+   "affedersiniz",
+   "pazar"
+  ],
+  "d": "flat = daire",
+  "g": "tr"
+ },
+ {
+  "q": "“daire” İngilizcede nasıl söylenir?",
+  "c": "flat",
+  "w": [
+   "fence",
+   "shower",
+   "street"
+  ],
+  "d": "daire = flat",
+  "g": "en"
+ },
+ {
+  "q": "“detached house” ne demektir?",
+  "c": "müstakil ev",
+  "w": [
+   "affedersiniz",
+   "eczane",
+   "sokak"
+  ],
+  "d": "detached house = müstakil ev",
+  "g": "tr"
+ },
+ {
+  "q": "“müstakil ev” İngilizcede nasıl söylenir?",
+  "c": "detached house",
+  "w": [
+   "art gallery",
+   "florist’s",
+   "school"
+  ],
+  "d": "müstakil ev = detached house",
+  "g": "en"
+ },
+ {
+  "q": "“cottage” ne demektir?",
+  "c": "kır evi",
+  "w": [
+   "küvet",
+   "sanat galerisi",
+   "sağa dön"
+  ],
+  "d": "cottage = kır evi",
+  "g": "tr"
+ },
+ {
+  "q": "“kır evi” İngilizcede nasıl söylenir?",
+  "c": "cottage",
+  "w": [
+   "avenue",
+   "playground",
+   "zebra crossing"
+  ],
+  "d": "kır evi = cottage",
+  "g": "en"
+ },
+ {
+  "q": "“skyscraper” ne demektir?",
+  "c": "gökdelen",
+  "w": [
+   "cami",
+   "metro",
+   "anaokulu"
+  ],
+  "d": "skyscraper = gökdelen",
+  "g": "tr"
+ },
+ {
+  "q": "“gökdelen” İngilizcede nasıl söylenir?",
+  "c": "skyscraper",
+  "w": [
+   "study",
+   "road",
+   "castle"
+  ],
+  "d": "gökdelen = skyscraper",
+  "g": "en"
+ },
+ {
+  "q": "“caravan” ne demektir?",
+  "c": "karavan",
+  "w": [
+   "oyuncakçı",
+   "yakın",
+   "düz git"
+  ],
+  "d": "caravan = karavan",
+  "g": "tr"
+ },
+ {
+  "q": "“karavan” İngilizcede nasıl söylenir?",
+  "c": "caravan",
+  "w": [
+   "toy shop",
+   "oven",
+   "go straight on"
+  ],
+  "d": "karavan = caravan",
+  "g": "en"
+ },
+ {
+  "q": "“tent” ne demektir?",
+  "c": "çadır",
+  "w": [
+   "affedersiniz",
+   "kitaplık",
+   "baca"
+  ],
+  "d": "tent = çadır",
+  "g": "tr"
+ },
+ {
+  "q": "“çadır” İngilizcede nasıl söylenir?",
+  "c": "tent",
+  "w": [
+   "go straight on",
+   "street",
+   "town"
+  ],
+  "d": "çadır = tent",
+  "g": "en"
+ },
+ {
+  "q": "“roof” ne demektir?",
+  "c": "çatı",
+  "w": [
+   "restoran",
+   "otel",
+   "antik"
+  ],
+  "d": "roof = çatı",
+  "g": "tr"
+ },
+ {
+  "q": "“çatı” İngilizcede nasıl söylenir?",
+  "c": "roof",
+  "w": [
+   "coffee table",
+   "optician’s",
+   "doorbell"
+  ],
+  "d": "çatı = roof",
+  "g": "en"
+ },
+ {
+  "q": "“chimney” ne demektir?",
+  "c": "baca",
+  "w": [
+   "küvet",
+   "halı",
+   "kasaba"
+  ],
+  "d": "chimney = baca",
+  "g": "tr"
+ },
+ {
+  "q": "“baca” İngilizcede nasıl söylenir?",
+  "c": "chimney",
+  "w": [
+   "museum",
+   "coffee table",
+   "restaurant"
+  ],
+  "d": "baca = chimney",
+  "g": "en"
+ },
+ {
+  "q": "“stairs” ne demektir?",
+  "c": "merdiven",
+  "w": [
+   "sanat galerisi",
+   "cami",
+   "veteriner kliniği"
+  ],
+  "d": "stairs = merdiven",
+  "g": "tr"
+ },
+ {
+  "q": "“merdiven” İngilizcede nasıl söylenir?",
+  "c": "stairs",
+  "w": [
+   "police station",
+   "bus stop",
+   "chest of drawers"
+  ],
+  "d": "merdiven = stairs",
+  "g": "en"
+ },
+ {
+  "q": "“lift” ne demektir?",
+  "c": "asansör",
+  "w": [
+   "çamaşır makinesi",
+   "buzdolabı",
+   "lunapark"
+  ],
+  "d": "lift = asansör",
+  "g": "tr"
+ },
+ {
+  "q": "“asansör” İngilizcede nasıl söylenir?",
+  "c": "lift",
+  "w": [
+   "bathtub",
+   "toilet",
+   "aquarium"
+  ],
+  "d": "asansör = lift",
+  "g": "en"
+ },
+ {
+  "q": "“balcony” ne demektir?",
+  "c": "balkon",
+  "w": [
+   "eczane",
+   "köprü",
+   "tren istasyonu"
+  ],
+  "d": "balcony = balkon",
+  "g": "tr"
+ },
+ {
+  "q": "“balkon” İngilizcede nasıl söylenir?",
+  "c": "balcony",
+  "w": [
+   "optician’s",
+   "chimney",
+   "toilet"
+  ],
+  "d": "balkon = balcony",
+  "g": "en"
+ },
+ {
+  "q": "“attic” ne demektir?",
+  "c": "çatı katı",
+  "w": [
+   "klinik",
+   "üniversite",
+   "ocak"
+  ],
+  "d": "attic = çatı katı",
+  "g": "tr"
+ },
+ {
+  "q": "“çatı katı” İngilizcede nasıl söylenir?",
+  "c": "attic",
+  "w": [
+   "pavement",
+   "car park",
+   "museum"
+  ],
+  "d": "çatı katı = attic",
+  "g": "en"
+ },
+ {
+  "q": "“basement” ne demektir?",
+  "c": "bodrum",
+  "w": [
+   "cadde",
+   "postane",
+   "fabrika"
+  ],
+  "d": "basement = bodrum",
+  "g": "tr"
+ },
+ {
+  "q": "“bodrum” İngilizcede nasıl söylenir?",
+  "c": "basement",
+  "w": [
+   "city",
+   "garage",
+   "hall"
+  ],
+  "d": "bodrum = basement",
+  "g": "en"
+ },
+ {
+  "q": "“hall” ne demektir?",
+  "c": "antre",
+  "w": [
+   "bodrum",
+   "köy",
+   "spor merkezi"
+  ],
+  "d": "hall = antre",
+  "g": "tr"
+ },
+ {
+  "q": "“antre” İngilizcede nasıl söylenir?",
+  "c": "hall",
+  "w": [
+   "washing machine",
+   "cooker",
+   "between"
+  ],
+  "d": "antre = hall",
+  "g": "en"
+ },
+ {
+  "q": "“dining room” ne demektir?",
+  "c": "yemek odası",
+  "w": [
+   "lavabo",
+   "çamaşır makinesi",
+   "posta kutusu"
+  ],
+  "d": "dining room = yemek odası",
+  "g": "tr"
+ },
+ {
+  "q": "“yemek odası” İngilizcede nasıl söylenir?",
+  "c": "dining room",
+  "w": [
+   "curtain",
+   "castle",
+   "gate"
+  ],
+  "d": "yemek odası = dining room",
+  "g": "en"
+ },
+ {
+  "q": "“study” ne demektir?",
+  "c": "çalışma odası",
+  "w": [
+   "hayvanat bahçesi",
+   "çamaşır makinesi",
+   "manav"
+  ],
+  "d": "study = çalışma odası",
+  "g": "tr"
+ },
+ {
+  "q": "“çalışma odası” İngilizcede nasıl söylenir?",
+  "c": "study",
+  "w": [
+   "vet’s",
+   "florist’s",
+   "caravan"
+  ],
+  "d": "çalışma odası = study",
+  "g": "en"
+ },
+ {
+  "q": "“garage” ne demektir?",
+  "c": "garaj",
+  "w": [
+   "cami",
+   "mahalle",
+   "sinema"
+  ],
+  "d": "garage = garaj",
+  "g": "tr"
+ },
+ {
+  "q": "“garaj” İngilizcede nasıl söylenir?",
+  "c": "garage",
+  "w": [
+   "tower",
+   "police station",
+   "cross the road"
+  ],
+  "d": "garaj = garage",
+  "g": "en"
+ },
+ {
+  "q": "“garden” ne demektir?",
+  "c": "bahçe",
+  "w": [
+   "metro",
+   "meydan",
+   "manav"
+  ],
+  "d": "garden = bahçe",
+  "g": "tr"
+ },
+ {
+  "q": "“bahçe” İngilizcede nasıl söylenir?",
+  "c": "garden",
+  "w": [
+   "park",
+   "go straight on",
+   "narrow"
+  ],
+  "d": "bahçe = garden",
+  "g": "en"
+ },
+ {
+  "q": "“fence” ne demektir?",
+  "c": "çit",
+  "w": [
+   "yaya geçidi",
+   "kuaför",
+   "fırın"
+  ],
+  "d": "fence = çit",
+  "g": "tr"
+ },
+ {
+  "q": "“çit” İngilizcede nasıl söylenir?",
+  "c": "fence",
+  "w": [
+   "narrow",
+   "market",
+   "flat"
+  ],
+  "d": "çit = fence",
+  "g": "en"
+ },
+ {
+  "q": "“gate” ne demektir?",
+  "c": "bahçe kapısı",
+  "w": [
+   "kasaba",
+   "sinema",
+   "çiftlik"
+  ],
+  "d": "gate = bahçe kapısı",
+  "g": "tr"
+ },
+ {
+  "q": "“bahçe kapısı” İngilizcede nasıl söylenir?",
+  "c": "gate",
+  "w": [
+   "next to",
+   "chemist’s",
+   "sports centre"
+  ],
+  "d": "bahçe kapısı = gate",
+  "g": "en"
+ },
+ {
+  "q": "“doorbell” ne demektir?",
+  "c": "kapı zili",
+  "w": [
+   "köy",
+   "kalabalık",
+   "belediye binası"
+  ],
+  "d": "doorbell = kapı zili",
+  "g": "tr"
+ },
+ {
+  "q": "“kapı zili” İngilizcede nasıl söylenir?",
+  "c": "doorbell",
+  "w": [
+   "fence",
+   "bakery",
+   "cross the road"
+  ],
+  "d": "kapı zili = doorbell",
+  "g": "en"
+ },
+ {
+  "q": "“letter box” ne demektir?",
+  "c": "posta kutusu",
+  "w": [
+   "derin dondurucu",
+   "karavan",
+   "eczane"
+  ],
+  "d": "letter box = posta kutusu",
+  "g": "tr"
+ },
+ {
+  "q": "“posta kutusu” İngilizcede nasıl söylenir?",
+  "c": "letter box",
+  "w": [
+   "coffee table",
+   "sports centre",
+   "road"
+  ],
+  "d": "posta kutusu = letter box",
+  "g": "en"
+ },
+ {
+  "q": "“wardrobe” ne demektir?",
+  "c": "gardırop",
+  "w": [
+   "metro",
+   "garaj",
+   "çatı"
+  ],
+  "d": "wardrobe = gardırop",
+  "g": "tr"
+ },
+ {
+  "q": "“gardırop” İngilizcede nasıl söylenir?",
+  "c": "wardrobe",
+  "w": [
+   "village",
+   "dining room",
+   "market"
+  ],
+  "d": "gardırop = wardrobe",
+  "g": "en"
+ },
+ {
+  "q": "“bookcase” ne demektir?",
+  "c": "kitaplık",
+  "w": [
+   "geniş",
+   "halı",
+   "müstakil ev"
+  ],
+  "d": "bookcase = kitaplık",
+  "g": "tr"
+ },
+ {
+  "q": "“kitaplık” İngilizcede nasıl söylenir?",
+  "c": "bookcase",
+  "w": [
+   "post office",
+   "stairs",
+   "fire station"
+  ],
+  "d": "kitaplık = bookcase",
+  "g": "en"
+ },
+ {
+  "q": "“chest of drawers” ne demektir?",
+  "c": "şifonyer",
+  "w": [
+   "itfaiye",
+   "çatı katı",
+   "gökdelen"
+  ],
+  "d": "chest of drawers = şifonyer",
+  "g": "tr"
+ },
+ {
+  "q": "“şifonyer” İngilizcede nasıl söylenir?",
+  "c": "chest of drawers",
+  "w": [
+   "cross the road",
+   "castle",
+   "tunnel"
+  ],
+  "d": "şifonyer = chest of drawers",
+  "g": "en"
+ },
+ {
+  "q": "“coffee table” ne demektir?",
+  "c": "sehpa",
+  "w": [
+   "yastık",
+   "metro",
+   "kavşak"
+  ],
+  "d": "coffee table = sehpa",
+  "g": "tr"
+ },
+ {
+  "q": "“sehpa” İngilizcede nasıl söylenir?",
+  "c": "coffee table",
+  "w": [
+   "chimney",
+   "village",
+   "wardrobe"
+  ],
+  "d": "sehpa = coffee table",
+  "g": "en"
+ },
+ {
+  "q": "“carpet” ne demektir?",
+  "c": "halı",
+  "w": [
+   "düz git",
+   "manav",
+   "çamaşır makinesi"
+  ],
+  "d": "carpet = halı",
+  "g": "tr"
+ },
+ {
+  "q": "“halı” İngilizcede nasıl söylenir?",
+  "c": "carpet",
+  "w": [
+   "balcony",
+   "zoo",
+   "town"
+  ],
+  "d": "halı = carpet",
+  "g": "en"
+ },
+ {
+  "q": "“curtain” ne demektir?",
+  "c": "perde",
+  "w": [
+   "fıskiye",
+   "otopark",
+   "sessiz"
+  ],
+  "d": "curtain = perde",
+  "g": "tr"
+ },
+ {
+  "q": "“perde” İngilizcede nasıl söylenir?",
+  "c": "curtain",
+  "w": [
+   "underground",
+   "zebra crossing",
+   "sports centre"
+  ],
+  "d": "perde = curtain",
+  "g": "en"
+ },
+ {
+  "q": "“cooker” ne demektir?",
+  "c": "ocak",
+  "w": [
+   "uzak",
+   "baca",
+   "manav"
+  ],
+  "d": "cooker = ocak",
+  "g": "tr"
+ },
+ {
+  "q": "“ocak” İngilizcede nasıl söylenir?",
+  "c": "cooker",
+  "w": [
+   "next to",
+   "pavement",
+   "optician’s"
+  ],
+  "d": "ocak = cooker",
+  "g": "en"
+ },
+ {
+  "q": "“oven” ne demektir?",
+  "c": "fırın (ev aleti)",
+  "w": [
+   "oyuncakçı",
+   "fıskiye",
+   "yaya geçidi"
+  ],
+  "d": "oven = fırın (ev aleti)",
+  "g": "tr"
+ },
+ {
+  "q": "“fırın (ev aleti)” İngilizcede nasıl söylenir?",
+  "c": "oven",
+  "w": [
+   "office block",
+   "greengrocer’s",
+   "underground"
+  ],
+  "d": "fırın (ev aleti) = oven",
+  "g": "en"
+ },
+ {
+  "q": "“fridge” ne demektir?",
+  "c": "buzdolabı",
+  "w": [
+   "posta kutusu",
+   "antre",
+   "itfaiye"
+  ],
+  "d": "fridge = buzdolabı",
+  "g": "tr"
+ },
+ {
+  "q": "“buzdolabı” İngilizcede nasıl söylenir?",
+  "c": "fridge",
+  "w": [
+   "gate",
+   "garage",
+   "attic"
+  ],
+  "d": "buzdolabı = fridge",
+  "g": "en"
+ },
+ {
+  "q": "“freezer” ne demektir?",
+  "c": "derin dondurucu",
+  "w": [
+   "metro",
+   "oyun parkı",
+   "kafe"
+  ],
+  "d": "freezer = derin dondurucu",
+  "g": "tr"
+ },
+ {
+  "q": "“derin dondurucu” İngilizcede nasıl söylenir?",
+  "c": "freezer",
+  "w": [
+   "curtain",
+   "coffee table",
+   "pavement"
+  ],
+  "d": "derin dondurucu = freezer",
+  "g": "en"
+ },
+ {
+  "q": "“dishwasher” ne demektir?",
+  "c": "bulaşık makinesi",
+  "w": [
+   "kütüphane",
+   "tünel",
+   "anaokulu"
+  ],
+  "d": "dishwasher = bulaşık makinesi",
+  "g": "tr"
+ },
+ {
+  "q": "“bulaşık makinesi” İngilizcede nasıl söylenir?",
+  "c": "dishwasher",
+  "w": [
+   "castle",
+   "village",
+   "restaurant"
+  ],
+  "d": "bulaşık makinesi = dishwasher",
+  "g": "en"
+ },
+ {
+  "q": "“washing machine” ne demektir?",
+  "c": "çamaşır makinesi",
+  "w": [
+   "yol",
+   "kütüphane",
+   "kır evi"
+  ],
+  "d": "washing machine = çamaşır makinesi",
+  "g": "tr"
+ },
+ {
+  "q": "“çamaşır makinesi” İngilizcede nasıl söylenir?",
+  "c": "washing machine",
+  "w": [
+   "go straight on",
+   "between",
+   "coffee table"
+  ],
+  "d": "çamaşır makinesi = washing machine",
+  "g": "en"
+ },
+ {
+  "q": "“sink” ne demektir?",
+  "c": "lavabo",
+  "w": [
+   "klinik",
+   "kale",
+   "gürültülü"
+  ],
+  "d": "sink = lavabo",
+  "g": "tr"
+ },
+ {
+  "q": "“lavabo” İngilizcede nasıl söylenir?",
+  "c": "sink",
+  "w": [
+   "lift",
+   "pillow",
+   "fire station"
+  ],
+  "d": "lavabo = sink",
+  "g": "en"
+ },
+ {
+  "q": "“shower” ne demektir?",
+  "c": "duş",
+  "w": [
+   "postane",
+   "kapı zili",
+   "lunapark"
+  ],
+  "d": "shower = duş",
+  "g": "tr"
+ },
+ {
+  "q": "“duş” İngilizcede nasıl söylenir?",
+  "c": "shower",
+  "w": [
+   "coffee table",
+   "market",
+   "police station"
+  ],
+  "d": "duş = shower",
+  "g": "en"
+ },
+ {
+  "q": "“bathtub” ne demektir?",
+  "c": "küvet",
+  "w": [
+   "tren istasyonu",
+   "çatı",
+   "pazar"
+  ],
+  "d": "bathtub = küvet",
+  "g": "tr"
+ },
+ {
+  "q": "“küvet” İngilizcede nasıl söylenir?",
+  "c": "bathtub",
+  "w": [
+   "optician’s",
+   "museum",
+   "balcony"
+  ],
+  "d": "küvet = bathtub",
+  "g": "en"
+ },
+ {
+  "q": "“toilet” ne demektir?",
+  "c": "tuvalet",
+  "w": [
+   "hastane",
+   "kasaba",
+   "spor merkezi"
+  ],
+  "d": "toilet = tuvalet",
+  "g": "tr"
+ },
+ {
+  "q": "“tuvalet” İngilizcede nasıl söylenir?",
+  "c": "toilet",
+  "w": [
+   "zoo",
+   "tower",
+   "street"
+  ],
+  "d": "tuvalet = toilet",
+  "g": "en"
+ },
+ {
+  "q": "“pillow” ne demektir?",
+  "c": "yastık",
+  "w": [
+   "lunapark",
+   "kır evi",
+   "buzdolabı"
+  ],
+  "d": "pillow = yastık",
+  "g": "tr"
+ },
+ {
+  "q": "“yastık” İngilizcede nasıl söylenir?",
+  "c": "pillow",
+  "w": [
+   "swimming pool",
+   "university",
+   "cottage"
+  ],
+  "d": "yastık = pillow",
+  "g": "en"
+ },
+ {
+  "q": "“crowded” ne demektir?",
+  "c": "kalabalık",
+  "w": [
+   "modern",
+   "kasaba",
+   "geniş"
+  ],
+  "d": "crowded = kalabalık",
+  "g": "tr"
+ },
+ {
+  "q": "“kalabalık” İngilizcede nasıl söylenir?",
+  "c": "crowded",
+  "w": [
+   "post office",
+   "quiet",
+   "park"
+  ],
+  "d": "kalabalık = crowded",
+  "g": "en"
+ },
+ {
+  "q": "“quiet” ne demektir?",
+  "c": "sessiz",
+  "w": [
+   "postane",
+   "gökdelen",
+   "kütüphane"
+  ],
+  "d": "quiet = sessiz",
+  "g": "tr"
+ },
+ {
+  "q": "“sessiz” İngilizcede nasıl söylenir?",
+  "c": "quiet",
+  "w": [
+   "cottage",
+   "doorbell",
+   "post office"
+  ],
+  "d": "sessiz = quiet",
+  "g": "en"
+ },
+ {
+  "q": "“noisy” ne demektir?",
+  "c": "gürültülü",
+  "w": [
+   "kapı zili",
+   "yakın",
+   "postane"
+  ],
+  "d": "noisy = gürültülü",
+  "g": "tr"
+ },
+ {
+  "q": "“gürültülü” İngilizcede nasıl söylenir?",
+  "c": "noisy",
+  "w": [
+   "neighbourhood",
+   "roof",
+   "fence"
+  ],
+  "d": "gürültülü = noisy",
+  "g": "en"
+ },
+ {
+  "q": "“modern” ne demektir?",
+  "c": "modern",
+  "w": [
+   "metro",
+   "fırın (ev aleti)",
+   "düz git"
+  ],
+  "d": "modern = modern",
+  "g": "tr"
+ },
+ {
+  "q": "“modern” İngilizcede nasıl söylenir?",
+  "c": "modern",
+  "w": [
+   "wide",
+   "doorbell",
+   "square"
+  ],
+  "d": "modern = modern",
+  "g": "en"
+ },
+ {
+  "q": "“ancient” ne demektir?",
+  "c": "antik",
+  "w": [
+   "karavan",
+   "belediye binası",
+   "çit"
+  ],
+  "d": "ancient = antik",
+  "g": "tr"
+ },
+ {
+  "q": "“antik” İngilizcede nasıl söylenir?",
+  "c": "ancient",
+  "w": [
+   "kindergarten",
+   "doorbell",
+   "crossroads"
+  ],
+  "d": "antik = ancient",
+  "g": "en"
+ },
+ {
+  "q": "“wide” ne demektir?",
+  "c": "geniş",
+  "w": [
+   "dar",
+   "gözlükçü",
+   "oyun parkı"
+  ],
+  "d": "wide = geniş",
+  "g": "tr"
+ },
+ {
+  "q": "“geniş” İngilizcede nasıl söylenir?",
+  "c": "wide",
+  "w": [
+   "opposite",
+   "cafe",
+   "office block"
+  ],
+  "d": "geniş = wide",
+  "g": "en"
+ },
+ {
+  "q": "“narrow” ne demektir?",
+  "c": "dar",
+  "w": [
+   "kafe",
+   "uzak",
+   "kule"
+  ],
+  "d": "narrow = dar",
+  "g": "tr"
+ },
+ {
+  "q": "“dar” İngilizcede nasıl söylenir?",
+  "c": "narrow",
+  "w": [
+   "road",
+   "aquarium",
+   "washing machine"
+  ],
+  "d": "dar = narrow",
+  "g": "en"
+ },
+ {
+  "q": "“near” ne demektir?",
+  "c": "yakın",
+  "w": [
+   "baca",
+   "spor merkezi",
+   "çatı"
+  ],
+  "d": "near = yakın",
+  "g": "tr"
+ },
+ {
+  "q": "“yakın” İngilizcede nasıl söylenir?",
+  "c": "near",
+  "w": [
+   "school",
+   "excuse me",
+   "avenue"
+  ],
+  "d": "yakın = near",
+  "g": "en"
+ },
+ {
+  "q": "“far” ne demektir?",
+  "c": "uzak",
+  "w": [
+   "restoran",
+   "affedersiniz",
+   "ocak"
+  ],
+  "d": "far = uzak",
+  "g": "tr"
+ },
+ {
+  "q": "“uzak” İngilizcede nasıl söylenir?",
+  "c": "far",
+  "w": [
+   "fridge",
+   "crowded",
+   "office block"
+  ],
+  "d": "uzak = far",
+  "g": "en"
+ },
+ {
+  "q": "“opposite” ne demektir?",
+  "c": "karşısında",
+  "w": [
+   "tren istasyonu",
+   "kafe",
+   "arasında"
+  ],
+  "d": "opposite = karşısında",
+  "g": "tr"
+ },
+ {
+  "q": "“karşısında” İngilizcede nasıl söylenir?",
+  "c": "opposite",
+  "w": [
+   "modern",
+   "turn left",
+   "chimney"
+  ],
+  "d": "karşısında = opposite",
+  "g": "en"
+ },
+ {
+  "q": "“between” ne demektir?",
+  "c": "arasında",
+  "w": [
+   "sola dön",
+   "daire",
+   "yol"
+  ],
+  "d": "between = arasında",
+  "g": "tr"
+ },
+ {
+  "q": "“arasında” İngilizcede nasıl söylenir?",
+  "c": "between",
+  "w": [
+   "turn left",
+   "post office",
+   "cinema"
+  ],
+  "d": "arasında = between",
+  "g": "en"
+ },
+ {
+  "q": "“behind” ne demektir?",
+  "c": "arkasında",
+  "w": [
+   "sanat galerisi",
+   "kasap",
+   "okul"
+  ],
+  "d": "behind = arkasında",
+  "g": "tr"
+ },
+ {
+  "q": "“arkasında” İngilizcede nasıl söylenir?",
+  "c": "behind",
+  "w": [
+   "tunnel",
+   "cottage",
+   "factory"
+  ],
+  "d": "arkasında = behind",
+  "g": "en"
+ },
+ {
+  "q": "“next to” ne demektir?",
+  "c": "yanında",
+  "w": [
+   "alışveriş merkezi",
+   "karşıya geç",
+   "mahalle"
+  ],
+  "d": "next to = yanında",
+  "g": "tr"
+ },
+ {
+  "q": "“yanında” İngilizcede nasıl söylenir?",
+  "c": "next to",
+  "w": [
+   "hairdresser’s",
+   "cooker",
+   "turn right"
+  ],
+  "d": "yanında = next to",
+  "g": "en"
+ },
+ {
+  "q": "“turn left” ne demektir?",
+  "c": "sola dön",
+  "w": [
+   "metro",
+   "sokak",
+   "duş"
+  ],
+  "d": "turn left = sola dön",
+  "g": "tr"
+ },
+ {
+  "q": "“sola dön” İngilizcede nasıl söylenir?",
+  "c": "turn left",
+  "w": [
+   "modern",
+   "tower",
+   "shoe shop"
+  ],
+  "d": "sola dön = turn left",
+  "g": "en"
+ },
+ {
+  "q": "“turn right” ne demektir?",
+  "c": "sağa dön",
+  "w": [
+   "karavan",
+   "meydan",
+   "uzak"
+  ],
+  "d": "turn right = sağa dön",
+  "g": "tr"
+ },
+ {
+  "q": "“sağa dön” İngilizcede nasıl söylenir?",
+  "c": "turn right",
+  "w": [
+   "freezer",
+   "toilet",
+   "toy shop"
+  ],
+  "d": "sağa dön = turn right",
+  "g": "en"
+ },
+ {
+  "q": "“go straight on” ne demektir?",
+  "c": "düz git",
+  "w": [
+   "havalimanı",
+   "daire",
+   "trafik lambaları"
+  ],
+  "d": "go straight on = düz git",
+  "g": "tr"
+ },
+ {
+  "q": "“düz git” İngilizcede nasıl söylenir?",
+  "c": "go straight on",
+  "w": [
+   "fridge",
+   "flat",
+   "chemist’s"
+  ],
+  "d": "düz git = go straight on",
+  "g": "en"
+ },
+ {
+  "q": "“cross the road” ne demektir?",
+  "c": "karşıya geç",
+  "w": [
+   "merdiven",
+   "lavabo",
+   "tuvalet"
+  ],
+  "d": "cross the road = karşıya geç",
+  "g": "tr"
+ },
+ {
+  "q": "“karşıya geç” İngilizcede nasıl söylenir?",
+  "c": "cross the road",
+  "w": [
+   "zoo",
+   "cinema",
+   "mosque"
+  ],
+  "d": "karşıya geç = cross the road",
+  "g": "en"
+ },
+ {
+  "q": "“excuse me” ne demektir?",
+  "c": "affedersiniz",
+  "w": [
+   "sessiz",
+   "köprü",
+   "çadır"
+  ],
+  "d": "excuse me = affedersiniz",
+  "g": "tr"
+ },
+ {
+  "q": "“affedersiniz” İngilizcede nasıl söylenir?",
+  "c": "excuse me",
+  "w": [
+   "fire station",
+   "coffee table",
+   "aquarium"
+  ],
+  "d": "affedersiniz = excuse me",
+  "g": "en"
+ }
+]
