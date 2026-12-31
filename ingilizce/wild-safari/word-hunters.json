@@ -1,0 +1,2840 @@
+[
+ {
+  "q": "“lion” ne demektir?",
+  "c": "aslan",
+  "w": [
+   "örümcek",
+   "tüy",
+   "sürünmek"
+  ],
+  "d": "lion = aslan",
+  "g": "tr"
+ },
+ {
+  "q": "“aslan” İngilizcede nasıl söylenir?",
+  "c": "lion",
+  "w": [
+   "camel",
+   "worm",
+   "forest"
+  ],
+  "d": "aslan = lion",
+  "g": "en"
+ },
+ {
+  "q": "“tiger” ne demektir?",
+  "c": "kaplan",
+  "w": [
+   "bataklık",
+   "kirletmek",
+   "solucan"
+  ],
+  "d": "tiger = kaplan",
+  "g": "tr"
+ },
+ {
+  "q": "“kaplan” İngilizcede nasıl söylenir?",
+  "c": "tiger",
+  "w": [
+   "bush",
+   "tiny",
+   "turtle"
+  ],
+  "d": "kaplan = tiger",
+  "g": "en"
+ },
+ {
+  "q": "“elephant” ne demektir?",
+  "c": "fil",
+  "w": [
+   "deniz",
+   "örümcek",
+   "inek"
+  ],
+  "d": "elephant = fil",
+  "g": "tr"
+ },
+ {
+  "q": "“fil” İngilizcede nasıl söylenir?",
+  "c": "elephant",
+  "w": [
+   "dolphin",
+   "poisonous",
+   "wing"
+  ],
+  "d": "fil = elephant",
+  "g": "en"
+ },
+ {
+  "q": "“giraffe” ne demektir?",
+  "c": "zürafa",
+  "w": [
+   "örümcek",
+   "sekmek",
+   "çimen"
+  ],
+  "d": "giraffe = zürafa",
+  "g": "tr"
+ },
+ {
+  "q": "“zürafa” İngilizcede nasıl söylenir?",
+  "c": "giraffe",
+  "w": [
+   "valley",
+   "wild",
+   "slow"
+  ],
+  "d": "zürafa = giraffe",
+  "g": "en"
+ },
+ {
+  "q": "“zebra” ne demektir?",
+  "c": "zebra",
+  "w": [
+   "salyangoz",
+   "kertenkele",
+   "zayıf"
+  ],
+  "d": "zebra = zebra",
+  "g": "tr"
+ },
+ {
+  "q": "“zebra” İngilizcede nasıl söylenir?",
+  "c": "zebra",
+  "w": [
+   "crawl",
+   "sand",
+   "worm"
+  ],
+  "d": "zebra = zebra",
+  "g": "en"
+ },
+ {
+  "q": "“monkey” ne demektir?",
+  "c": "maymun",
+  "w": [
+   "kartal",
+   "çalı",
+   "mağara"
+  ],
+  "d": "monkey = maymun",
+  "g": "tr"
+ },
+ {
+  "q": "“maymun” İngilizcede nasıl söylenir?",
+  "c": "monkey",
+  "w": [
+   "stripes",
+   "paw",
+   "desert"
+  ],
+  "d": "maymun = monkey",
+  "g": "en"
+ },
+ {
+  "q": "“bear” ne demektir?",
+  "c": "ayı",
+  "w": [
+   "yavaş",
+   "kurbağa",
+   "vahşi"
+  ],
+  "d": "bear = ayı",
+  "g": "tr"
+ },
+ {
+  "q": "“ayı” İngilizcede nasıl söylenir?",
+  "c": "bear",
+  "w": [
+   "fast",
+   "tiger",
+   "hunt"
+  ],
+  "d": "ayı = bear",
+  "g": "en"
+ },
+ {
+  "q": "“wolf” ne demektir?",
+  "c": "kurt",
+  "w": [
+   "akrep",
+   "denizanası",
+   "kovan"
+  ],
+  "d": "wolf = kurt",
+  "g": "tr"
+ },
+ {
+  "q": "“kurt” İngilizcede nasıl söylenir?",
+  "c": "wolf",
+  "w": [
+   "monkey",
+   "tail",
+   "fur"
+  ],
+  "d": "kurt = wolf",
+  "g": "en"
+ },
+ {
+  "q": "“fox” ne demektir?",
+  "c": "tilki",
+  "w": [
+   "fil",
+   "ada",
+   "at"
+  ],
+  "d": "fox = tilki",
+  "g": "tr"
+ },
+ {
+  "q": "“tilki” İngilizcede nasıl söylenir?",
+  "c": "fox",
+  "w": [
+   "rabbit",
+   "weak",
+   "bee"
+  ],
+  "d": "tilki = fox",
+  "g": "en"
+ },
+ {
+  "q": "“rabbit” ne demektir?",
+  "c": "tavşan",
+  "w": [
+   "buzul",
+   "kertenkele",
+   "fare"
+  ],
+  "d": "rabbit = tavşan",
+  "g": "tr"
+ },
+ {
+  "q": "“tavşan” İngilizcede nasıl söylenir?",
+  "c": "rabbit",
+  "w": [
+   "wild",
+   "fur",
+   "climb"
+  ],
+  "d": "tavşan = rabbit",
+  "g": "en"
+ },
+ {
+  "q": "“squirrel” ne demektir?",
+  "c": "sincap",
+  "w": [
+   "koyun",
+   "kış uykusuna yatmak",
+   "dal"
+  ],
+  "d": "squirrel = sincap",
+  "g": "tr"
+ },
+ {
+  "q": "“sincap” İngilizcede nasıl söylenir?",
+  "c": "squirrel",
+  "w": [
+   "bee",
+   "tiger",
+   "whale"
+  ],
+  "d": "sincap = squirrel",
+  "g": "en"
+ },
+ {
+  "q": "“hedgehog” ne demektir?",
+  "c": "kirpi",
+  "w": [
+   "kertenkele",
+   "tilki",
+   "kovan"
+  ],
+  "d": "hedgehog = kirpi",
+  "g": "tr"
+ },
+ {
+  "q": "“kirpi” İngilizcede nasıl söylenir?",
+  "c": "hedgehog",
+  "w": [
+   "poisonous",
+   "parrot",
+   "weather"
+  ],
+  "d": "kirpi = hedgehog",
+  "g": "en"
+ },
+ {
+  "q": "“deer” ne demektir?",
+  "c": "geyik",
+  "w": [
+   "deve kuşu",
+   "horoz",
+   "uğur böceği"
+  ],
+  "d": "deer = geyik",
+  "g": "tr"
+ },
+ {
+  "q": "“geyik” İngilizcede nasıl söylenir?",
+  "c": "deer",
+  "w": [
+   "endangered",
+   "ostrich",
+   "shark"
+  ],
+  "d": "geyik = deer",
+  "g": "en"
+ },
+ {
+  "q": "“camel” ne demektir?",
+  "c": "deve",
+  "w": [
+   "fare",
+   "dal",
+   "yuva"
+  ],
+  "d": "camel = deve",
+  "g": "tr"
+ },
+ {
+  "q": "“deve” İngilizcede nasıl söylenir?",
+  "c": "camel",
+  "w": [
+   "claw",
+   "tortoise",
+   "snake"
+  ],
+  "d": "deve = camel",
+  "g": "en"
+ },
+ {
+  "q": "“kangaroo” ne demektir?",
+  "c": "kanguru",
+  "w": [
+   "örümcek ağı",
+   "avlanmak",
+   "timsah"
+  ],
+  "d": "kangaroo = kanguru",
+  "g": "tr"
+ },
+ {
+  "q": "“kanguru” İngilizcede nasıl söylenir?",
+  "c": "kangaroo",
+  "w": [
+   "spider",
+   "glacier",
+   "grass"
+  ],
+  "d": "kanguru = kangaroo",
+  "g": "en"
+ },
+ {
+  "q": "“crocodile” ne demektir?",
+  "c": "timsah",
+  "w": [
+   "ahtapot",
+   "buzul",
+   "at"
+  ],
+  "d": "crocodile = timsah",
+  "g": "tr"
+ },
+ {
+  "q": "“timsah” İngilizcede nasıl söylenir?",
+  "c": "crocodile",
+  "w": [
+   "pond",
+   "crawl",
+   "grasshopper"
+  ],
+  "d": "timsah = crocodile",
+  "g": "en"
+ },
+ {
+  "q": "“snake” ne demektir?",
+  "c": "yılan",
+  "w": [
+   "yavaş",
+   "kartal",
+   "tohum"
+  ],
+  "d": "snake = yılan",
+  "g": "tr"
+ },
+ {
+  "q": "“yılan” İngilizcede nasıl söylenir?",
+  "c": "snake",
+  "w": [
+   "river",
+   "jellyfish",
+   "glacier"
+  ],
+  "d": "yılan = snake",
+  "g": "en"
+ },
+ {
+  "q": "“lizard” ne demektir?",
+  "c": "kertenkele",
+  "w": [
+   "horoz",
+   "zürafa",
+   "çizgiler"
+  ],
+  "d": "lizard = kertenkele",
+  "g": "tr"
+ },
+ {
+  "q": "“kertenkele” İngilizcede nasıl söylenir?",
+  "c": "lizard",
+  "w": [
+   "weather",
+   "hedgehog",
+   "nest"
+  ],
+  "d": "kertenkele = lizard",
+  "g": "en"
+ },
+ {
+  "q": "“tortoise” ne demektir?",
+  "c": "kara kaplumbağası",
+  "w": [
+   "vadi",
+   "şelale",
+   "sekmek"
+  ],
+  "d": "tortoise = kara kaplumbağası",
+  "g": "tr"
+ },
+ {
+  "q": "“kara kaplumbağası” İngilizcede nasıl söylenir?",
+  "c": "tortoise",
+  "w": [
+   "butterfly",
+   "root",
+   "tree"
+  ],
+  "d": "kara kaplumbağası = tortoise",
+  "g": "en"
+ },
+ {
+  "q": "“turtle” ne demektir?",
+  "c": "su kaplumbağası",
+  "w": [
+   "zebra",
+   "kırlangıç",
+   "bataklık"
+  ],
+  "d": "turtle = su kaplumbağası",
+  "g": "tr"
+ },
+ {
+  "q": "“su kaplumbağası” İngilizcede nasıl söylenir?",
+  "c": "turtle",
+  "w": [
+   "hive",
+   "wing",
+   "wild"
+  ],
+  "d": "su kaplumbağası = turtle",
+  "g": "en"
+ },
+ {
+  "q": "“frog” ne demektir?",
+  "c": "kurbağa",
+  "w": [
+   "benekler",
+   "deve",
+   "orman"
+  ],
+  "d": "frog = kurbağa",
+  "g": "tr"
+ },
+ {
+  "q": "“kurbağa” İngilizcede nasıl söylenir?",
+  "c": "frog",
+  "w": [
+   "snake",
+   "scorpion",
+   "bat"
+  ],
+  "d": "kurbağa = frog",
+  "g": "en"
+ },
+ {
+  "q": "“shark” ne demektir?",
+  "c": "köpek balığı",
+  "w": [
+   "papağan",
+   "yarasa",
+   "in"
+  ],
+  "d": "shark = köpek balığı",
+  "g": "tr"
+ },
+ {
+  "q": "“köpek balığı” İngilizcede nasıl söylenir?",
+  "c": "shark",
+  "w": [
+   "swan",
+   "tail",
+   "bear"
+  ],
+  "d": "köpek balığı = shark",
+  "g": "en"
+ },
+ {
+  "q": "“whale” ne demektir?",
+  "c": "balina",
+  "w": [
+   "nesli tehlikede",
+   "uğur böceği",
+   "kanat"
+  ],
+  "d": "whale = balina",
+  "g": "tr"
+ },
+ {
+  "q": "“balina” İngilizcede nasıl söylenir?",
+  "c": "whale",
+  "w": [
+   "snail",
+   "duck",
+   "weather"
+  ],
+  "d": "balina = whale",
+  "g": "en"
+ },
+ {
+  "q": "“dolphin” ne demektir?",
+  "c": "yunus",
+  "w": [
+   "tohum",
+   "kaya",
+   "kum"
+  ],
+  "d": "dolphin = yunus",
+  "g": "tr"
+ },
+ {
+  "q": "“yunus” İngilizcede nasıl söylenir?",
+  "c": "dolphin",
+  "w": [
+   "sea",
+   "valley",
+   "huge"
+  ],
+  "d": "yunus = dolphin",
+  "g": "en"
+ },
+ {
+  "q": "“octopus” ne demektir?",
+  "c": "ahtapot",
+  "w": [
+   "çekirge",
+   "doğa",
+   "kaya"
+  ],
+  "d": "octopus = ahtapot",
+  "g": "tr"
+ },
+ {
+  "q": "“ahtapot” İngilizcede nasıl söylenir?",
+  "c": "octopus",
+  "w": [
+   "squirrel",
+   "river",
+   "deer"
+  ],
+  "d": "ahtapot = octopus",
+  "g": "en"
+ },
+ {
+  "q": "“jellyfish” ne demektir?",
+  "c": "denizanası",
+  "w": [
+   "in",
+   "minicik",
+   "deve"
+  ],
+  "d": "jellyfish = denizanası",
+  "g": "tr"
+ },
+ {
+  "q": "“denizanası” İngilizcede nasıl söylenir?",
+  "c": "jellyfish",
+  "w": [
+   "cave",
+   "grasshopper",
+   "fox"
+  ],
+  "d": "denizanası = jellyfish",
+  "g": "en"
+ },
+ {
+  "q": "“crab” ne demektir?",
+  "c": "yengeç",
+  "w": [
+   "sürünmek",
+   "kanguru",
+   "zürafa"
+  ],
+  "d": "crab = yengeç",
+  "g": "tr"
+ },
+ {
+  "q": "“yengeç” İngilizcede nasıl söylenir?",
+  "c": "crab",
+  "w": [
+   "dangerous",
+   "habitat",
+   "volcano"
+  ],
+  "d": "yengeç = crab",
+  "g": "en"
+ },
+ {
+  "q": "“seal” ne demektir?",
+  "c": "fok",
+  "w": [
+   "tavus kuşu",
+   "kirletmek",
+   "timsah"
+  ],
+  "d": "seal = fok",
+  "g": "tr"
+ },
+ {
+  "q": "“fok” İngilizcede nasıl söylenir?",
+  "c": "seal",
+  "w": [
+   "rabbit",
+   "cave",
+   "swan"
+  ],
+  "d": "fok = seal",
+  "g": "en"
+ },
+ {
+  "q": "“penguin” ne demektir?",
+  "c": "penguen",
+  "w": [
+   "balina",
+   "yaşam alanı",
+   "yuva"
+  ],
+  "d": "penguin = penguen",
+  "g": "tr"
+ },
+ {
+  "q": "“penguen” İngilizcede nasıl söylenir?",
+  "c": "penguin",
+  "w": [
+   "tortoise",
+   "bat",
+   "hop"
+  ],
+  "d": "penguen = penguin",
+  "g": "en"
+ },
+ {
+  "q": "“eagle” ne demektir?",
+  "c": "kartal",
+  "w": [
+   "zararsız",
+   "fok",
+   "ada"
+  ],
+  "d": "eagle = kartal",
+  "g": "tr"
+ },
+ {
+  "q": "“kartal” İngilizcede nasıl söylenir?",
+  "c": "eagle",
+  "w": [
+   "tiger",
+   "valley",
+   "feather"
+  ],
+  "d": "kartal = eagle",
+  "g": "en"
+ },
+ {
+  "q": "“owl” ne demektir?",
+  "c": "baykuş",
+  "w": [
+   "akrep",
+   "ahtapot",
+   "dağ"
+  ],
+  "d": "owl = baykuş",
+  "g": "tr"
+ },
+ {
+  "q": "“baykuş” İngilizcede nasıl söylenir?",
+  "c": "owl",
+  "w": [
+   "spider",
+   "donkey",
+   "hen"
+  ],
+  "d": "baykuş = owl",
+  "g": "en"
+ },
+ {
+  "q": "“parrot” ne demektir?",
+  "c": "papağan",
+  "w": [
+   "örümcek",
+   "nesli tehlikede",
+   "deve kuşu"
+  ],
+  "d": "parrot = papağan",
+  "g": "tr"
+ },
+ {
+  "q": "“papağan” İngilizcede nasıl söylenir?",
+  "c": "parrot",
+  "w": [
+   "rabbit",
+   "ant",
+   "desert"
+  ],
+  "d": "papağan = parrot",
+  "g": "en"
+ },
+ {
+  "q": "“swan” ne demektir?",
+  "c": "kuğu",
+  "w": [
+   "yengeç",
+   "zürafa",
+   "ağaç"
+  ],
+  "d": "swan = kuğu",
+  "g": "tr"
+ },
+ {
+  "q": "“kuğu” İngilizcede nasıl söylenir?",
+  "c": "swan",
+  "w": [
+   "duck",
+   "protect",
+   "penguin"
+  ],
+  "d": "kuğu = swan",
+  "g": "en"
+ },
+ {
+  "q": "“duck” ne demektir?",
+  "c": "ördek",
+  "w": [
+   "penguen",
+   "sincap",
+   "nesli tehlikede"
+  ],
+  "d": "duck = ördek",
+  "g": "tr"
+ },
+ {
+  "q": "“ördek” İngilizcede nasıl söylenir?",
+  "c": "duck",
+  "w": [
+   "dolphin",
+   "volcano",
+   "wild"
+  ],
+  "d": "ördek = duck",
+  "g": "en"
+ },
+ {
+  "q": "“stork” ne demektir?",
+  "c": "leylek",
+  "w": [
+   "kırlangıç",
+   "timsah",
+   "kartal"
+  ],
+  "d": "stork = leylek",
+  "g": "tr"
+ },
+ {
+  "q": "“leylek” İngilizcede nasıl söylenir?",
+  "c": "stork",
+  "w": [
+   "swamp",
+   "crocodile",
+   "octopus"
+  ],
+  "d": "leylek = stork",
+  "g": "en"
+ },
+ {
+  "q": "“swallow” ne demektir?",
+  "c": "kırlangıç",
+  "w": [
+   "kaya",
+   "bataklık",
+   "tepe"
+  ],
+  "d": "swallow = kırlangıç",
+  "g": "tr"
+ },
+ {
+  "q": "“kırlangıç” İngilizcede nasıl söylenir?",
+  "c": "swallow",
+  "w": [
+   "sheep",
+   "trunk",
+   "paw"
+  ],
+  "d": "kırlangıç = swallow",
+  "g": "en"
+ },
+ {
+  "q": "“ostrich” ne demektir?",
+  "c": "deve kuşu",
+  "w": [
+   "fare",
+   "ağaç",
+   "tilki"
+  ],
+  "d": "ostrich = deve kuşu",
+  "g": "tr"
+ },
+ {
+  "q": "“deve kuşu” İngilizcede nasıl söylenir?",
+  "c": "ostrich",
+  "w": [
+   "valley",
+   "leaf",
+   "trunk"
+  ],
+  "d": "deve kuşu = ostrich",
+  "g": "en"
+ },
+ {
+  "q": "“peacock” ne demektir?",
+  "c": "tavus kuşu",
+  "w": [
+   "vadi",
+   "sekmek",
+   "nehir"
+  ],
+  "d": "peacock = tavus kuşu",
+  "g": "tr"
+ },
+ {
+  "q": "“tavus kuşu” İngilizcede nasıl söylenir?",
+  "c": "peacock",
+  "w": [
+   "ladybird",
+   "tame",
+   "mouse"
+  ],
+  "d": "tavus kuşu = peacock",
+  "g": "en"
+ },
+ {
+  "q": "“bat” ne demektir?",
+  "c": "yarasa",
+  "w": [
+   "koyun",
+   "göç etmek",
+   "minicik"
+  ],
+  "d": "bat = yarasa",
+  "g": "tr"
+ },
+ {
+  "q": "“yarasa” İngilizcede nasıl söylenir?",
+  "c": "bat",
+  "w": [
+   "pollute",
+   "spider",
+   "volcano"
+  ],
+  "d": "yarasa = bat",
+  "g": "en"
+ },
+ {
+  "q": "“mouse” ne demektir?",
+  "c": "fare",
+  "w": [
+   "ayı",
+   "karınca",
+   "çalı"
+  ],
+  "d": "mouse = fare",
+  "g": "tr"
+ },
+ {
+  "q": "“fare” İngilizcede nasıl söylenir?",
+  "c": "mouse",
+  "w": [
+   "rabbit",
+   "jungle",
+   "branch"
+  ],
+  "d": "fare = mouse",
+  "g": "en"
+ },
+ {
+  "q": "“horse” ne demektir?",
+  "c": "at",
+  "w": [
+   "ada",
+   "tilki",
+   "pençe"
+  ],
+  "d": "horse = at",
+  "g": "tr"
+ },
+ {
+  "q": "“at” İngilizcede nasıl söylenir?",
+  "c": "horse",
+  "w": [
+   "swan",
+   "sea",
+   "tail"
+  ],
+  "d": "at = horse",
+  "g": "en"
+ },
+ {
+  "q": "“donkey” ne demektir?",
+  "c": "eşek",
+  "w": [
+   "hava durumu",
+   "ada",
+   "kanguru"
+  ],
+  "d": "donkey = eşek",
+  "g": "tr"
+ },
+ {
+  "q": "“eşek” İngilizcede nasıl söylenir?",
+  "c": "donkey",
+  "w": [
+   "nature",
+   "sand",
+   "dolphin"
+  ],
+  "d": "eşek = donkey",
+  "g": "en"
+ },
+ {
+  "q": "“cow” ne demektir?",
+  "c": "inek",
+  "w": [
+   "horoz",
+   "maymun",
+   "gaga"
+  ],
+  "d": "cow = inek",
+  "g": "tr"
+ },
+ {
+  "q": "“inek” İngilizcede nasıl söylenir?",
+  "c": "cow",
+  "w": [
+   "protect",
+   "hedgehog",
+   "horn"
+  ],
+  "d": "inek = cow",
+  "g": "en"
+ },
+ {
+  "q": "“sheep” ne demektir?",
+  "c": "koyun",
+  "w": [
+   "kirpi",
+   "kabuk",
+   "kanguru"
+  ],
+  "d": "sheep = koyun",
+  "g": "tr"
+ },
+ {
+  "q": "“koyun” İngilizcede nasıl söylenir?",
+  "c": "sheep",
+  "w": [
+   "mountain",
+   "lion",
+   "paw"
+  ],
+  "d": "koyun = sheep",
+  "g": "en"
+ },
+ {
+  "q": "“goat” ne demektir?",
+  "c": "keçi",
+  "w": [
+   "kuğu",
+   "geri dönüştürmek",
+   "hörgüç"
+  ],
+  "d": "goat = keçi",
+  "g": "tr"
+ },
+ {
+  "q": "“keçi” İngilizcede nasıl söylenir?",
+  "c": "goat",
+  "w": [
+   "crab",
+   "wasp",
+   "fast"
+  ],
+  "d": "keçi = goat",
+  "g": "en"
+ },
+ {
+  "q": "“hen” ne demektir?",
+  "c": "tavuk",
+  "w": [
+   "minicik",
+   "şelale",
+   "kuyruk"
+  ],
+  "d": "hen = tavuk",
+  "g": "tr"
+ },
+ {
+  "q": "“tavuk” İngilizcede nasıl söylenir?",
+  "c": "hen",
+  "w": [
+   "worm",
+   "meadow",
+   "stripes"
+  ],
+  "d": "tavuk = hen",
+  "g": "en"
+ },
+ {
+  "q": "“rooster” ne demektir?",
+  "c": "horoz",
+  "w": [
+   "kırlangıç",
+   "inek",
+   "kirletmek"
+  ],
+  "d": "rooster = horoz",
+  "g": "tr"
+ },
+ {
+  "q": "“horoz” İngilizcede nasıl söylenir?",
+  "c": "rooster",
+  "w": [
+   "rock",
+   "mountain",
+   "fast"
+  ],
+  "d": "horoz = rooster",
+  "g": "en"
+ },
+ {
+  "q": "“bee” ne demektir?",
+  "c": "arı",
+  "w": [
+   "kirpi",
+   "deve",
+   "fok"
+  ],
+  "d": "bee = arı",
+  "g": "tr"
+ },
+ {
+  "q": "“arı” İngilizcede nasıl söylenir?",
+  "c": "bee",
+  "w": [
+   "elephant",
+   "recycle",
+   "swamp"
+  ],
+  "d": "arı = bee",
+  "g": "en"
+ },
+ {
+  "q": "“wasp” ne demektir?",
+  "c": "eşek arısı",
+  "w": [
+   "doğa",
+   "gaga",
+   "bataklık"
+  ],
+  "d": "wasp = eşek arısı",
+  "g": "tr"
+ },
+ {
+  "q": "“eşek arısı” İngilizcede nasıl söylenir?",
+  "c": "wasp",
+  "w": [
+   "stork",
+   "wing",
+   "dig"
+  ],
+  "d": "eşek arısı = wasp",
+  "g": "en"
+ },
+ {
+  "q": "“ant” ne demektir?",
+  "c": "karınca",
+  "w": [
+   "nehir",
+   "leylek",
+   "zehirli"
+  ],
+  "d": "ant = karınca",
+  "g": "tr"
+ },
+ {
+  "q": "“karınca” İngilizcede nasıl söylenir?",
+  "c": "ant",
+  "w": [
+   "snake",
+   "trunk",
+   "jellyfish"
+  ],
+  "d": "karınca = ant",
+  "g": "en"
+ },
+ {
+  "q": "“spider” ne demektir?",
+  "c": "örümcek",
+  "w": [
+   "korumak",
+   "ahtapot",
+   "timsah"
+  ],
+  "d": "spider = örümcek",
+  "g": "tr"
+ },
+ {
+  "q": "“örümcek” İngilizcede nasıl söylenir?",
+  "c": "spider",
+  "w": [
+   "nature",
+   "waterfall",
+   "hive"
+  ],
+  "d": "örümcek = spider",
+  "g": "en"
+ },
+ {
+  "q": "“butterfly” ne demektir?",
+  "c": "kelebek",
+  "w": [
+   "pati",
+   "inek",
+   "su kaplumbağası"
+  ],
+  "d": "butterfly = kelebek",
+  "g": "tr"
+ },
+ {
+  "q": "“kelebek” İngilizcede nasıl söylenir?",
+  "c": "butterfly",
+  "w": [
+   "mountain",
+   "harmless",
+   "fast"
+  ],
+  "d": "kelebek = butterfly",
+  "g": "en"
+ },
+ {
+  "q": "“ladybird” ne demektir?",
+  "c": "uğur böceği",
+  "w": [
+   "keçi",
+   "deve",
+   "gaga"
+  ],
+  "d": "ladybird = uğur böceği",
+  "g": "tr"
+ },
+ {
+  "q": "“uğur böceği” İngilizcede nasıl söylenir?",
+  "c": "ladybird",
+  "w": [
+   "crab",
+   "giraffe",
+   "sheep"
+  ],
+  "d": "uğur böceği = ladybird",
+  "g": "en"
+ },
+ {
+  "q": "“grasshopper” ne demektir?",
+  "c": "çekirge",
+  "w": [
+   "deniz",
+   "at",
+   "kuğu"
+  ],
+  "d": "grasshopper = çekirge",
+  "g": "tr"
+ },
+ {
+  "q": "“çekirge” İngilizcede nasıl söylenir?",
+  "c": "grasshopper",
+  "w": [
+   "swamp",
+   "lake",
+   "whale"
+  ],
+  "d": "çekirge = grasshopper",
+  "g": "en"
+ },
+ {
+  "q": "“snail” ne demektir?",
+  "c": "salyangoz",
+  "w": [
+   "karınca",
+   "kırlangıç",
+   "deve"
+  ],
+  "d": "snail = salyangoz",
+  "g": "tr"
+ },
+ {
+  "q": "“salyangoz” İngilizcede nasıl söylenir?",
+  "c": "snail",
+  "w": [
+   "wasp",
+   "climb",
+   "owl"
+  ],
+  "d": "salyangoz = snail",
+  "g": "en"
+ },
+ {
+  "q": "“worm” ne demektir?",
+  "c": "solucan",
+  "w": [
+   "tavus kuşu",
+   "korumak",
+   "kış uykusuna yatmak"
+  ],
+  "d": "worm = solucan",
+  "g": "tr"
+ },
+ {
+  "q": "“solucan” İngilizcede nasıl söylenir?",
+  "c": "worm",
+  "w": [
+   "leaf",
+   "bee",
+   "swallow"
+  ],
+  "d": "solucan = worm",
+  "g": "en"
+ },
+ {
+  "q": "“scorpion” ne demektir?",
+  "c": "akrep",
+  "w": [
+   "arı",
+   "at",
+   "kış uykusuna yatmak"
+  ],
+  "d": "scorpion = akrep",
+  "g": "tr"
+ },
+ {
+  "q": "“akrep” İngilizcede nasıl söylenir?",
+  "c": "scorpion",
+  "w": [
+   "slow",
+   "protect",
+   "crocodile"
+  ],
+  "d": "akrep = scorpion",
+  "g": "en"
+ },
+ {
+  "q": "“forest” ne demektir?",
+  "c": "orman",
+  "w": [
+   "koyun",
+   "tüy",
+   "su kaplumbağası"
+  ],
+  "d": "forest = orman",
+  "g": "tr"
+ },
+ {
+  "q": "“orman” İngilizcede nasıl söylenir?",
+  "c": "forest",
+  "w": [
+   "pond",
+   "hen",
+   "tiger"
+  ],
+  "d": "orman = forest",
+  "g": "en"
+ },
+ {
+  "q": "“jungle” ne demektir?",
+  "c": "tropik orman",
+  "w": [
+   "kaplan",
+   "çiçek",
+   "tavşan"
+  ],
+  "d": "jungle = tropik orman",
+  "g": "tr"
+ },
+ {
+  "q": "“tropik orman” İngilizcede nasıl söylenir?",
+  "c": "jungle",
+  "w": [
+   "mouse",
+   "cave",
+   "desert"
+  ],
+  "d": "tropik orman = jungle",
+  "g": "en"
+ },
+ {
+  "q": "“desert” ne demektir?",
+  "c": "çöl",
+  "w": [
+   "at",
+   "evcil",
+   "nehir"
+  ],
+  "d": "desert = çöl",
+  "g": "tr"
+ },
+ {
+  "q": "“çöl” İngilizcede nasıl söylenir?",
+  "c": "desert",
+  "w": [
+   "spider",
+   "flower",
+   "peacock"
+  ],
+  "d": "çöl = desert",
+  "g": "en"
+ },
+ {
+  "q": "“mountain” ne demektir?",
+  "c": "dağ",
+  "w": [
+   "ağaç",
+   "örümcek ağı",
+   "boynuz"
+  ],
+  "d": "mountain = dağ",
+  "g": "tr"
+ },
+ {
+  "q": "“dağ” İngilizcede nasıl söylenir?",
+  "c": "mountain",
+  "w": [
+   "seed",
+   "forest",
+   "sand"
+  ],
+  "d": "dağ = mountain",
+  "g": "en"
+ },
+ {
+  "q": "“hill” ne demektir?",
+  "c": "tepe",
+  "w": [
+   "toprak",
+   "bataklık",
+   "yavaş"
+  ],
+  "d": "hill = tepe",
+  "g": "tr"
+ },
+ {
+  "q": "“tepe” İngilizcede nasıl söylenir?",
+  "c": "hill",
+  "w": [
+   "horse",
+   "peacock",
+   "elephant"
+  ],
+  "d": "tepe = hill",
+  "g": "en"
+ },
+ {
+  "q": "“valley” ne demektir?",
+  "c": "vadi",
+  "w": [
+   "pençe",
+   "fok",
+   "devasa"
+  ],
+  "d": "valley = vadi",
+  "g": "tr"
+ },
+ {
+  "q": "“vadi” İngilizcede nasıl söylenir?",
+  "c": "valley",
+  "w": [
+   "rooster",
+   "pond",
+   "snail"
+  ],
+  "d": "vadi = valley",
+  "g": "en"
+ },
+ {
+  "q": "“river” ne demektir?",
+  "c": "nehir",
+  "w": [
+   "nesli tehlikede",
+   "göç etmek",
+   "çekirge"
+  ],
+  "d": "river = nehir",
+  "g": "tr"
+ },
+ {
+  "q": "“nehir” İngilizcede nasıl söylenir?",
+  "c": "river",
+  "w": [
+   "swan",
+   "crab",
+   "frog"
+  ],
+  "d": "nehir = river",
+  "g": "en"
+ },
+ {
+  "q": "“lake” ne demektir?",
+  "c": "göl",
+  "w": [
+   "zararsız",
+   "çizgiler",
+   "fil"
+  ],
+  "d": "lake = göl",
+  "g": "tr"
+ },
+ {
+  "q": "“göl” İngilizcede nasıl söylenir?",
+  "c": "lake",
+  "w": [
+   "sand",
+   "goat",
+   "swan"
+  ],
+  "d": "göl = lake",
+  "g": "en"
+ },
+ {
+  "q": "“pond” ne demektir?",
+  "c": "gölet",
+  "w": [
+   "vahşi",
+   "timsah",
+   "kabuk"
+  ],
+  "d": "pond = gölet",
+  "g": "tr"
+ },
+ {
+  "q": "“gölet” İngilizcede nasıl söylenir?",
+  "c": "pond",
+  "w": [
+   "frog",
+   "hen",
+   "ladybird"
+  ],
+  "d": "gölet = pond",
+  "g": "en"
+ },
+ {
+  "q": "“sea” ne demektir?",
+  "c": "deniz",
+  "w": [
+   "yaprak",
+   "aslan",
+   "keçi"
+  ],
+  "d": "sea = deniz",
+  "g": "tr"
+ },
+ {
+  "q": "“deniz” İngilizcede nasıl söylenir?",
+  "c": "sea",
+  "w": [
+   "camel",
+   "horn",
+   "wing"
+  ],
+  "d": "deniz = sea",
+  "g": "en"
+ },
+ {
+  "q": "“ocean” ne demektir?",
+  "c": "okyanus",
+  "w": [
+   "kelebek",
+   "korumak",
+   "yarasa"
+  ],
+  "d": "ocean = okyanus",
+  "g": "tr"
+ },
+ {
+  "q": "“okyanus” İngilizcede nasıl söylenir?",
+  "c": "ocean",
+  "w": [
+   "desert",
+   "fur",
+   "goat"
+  ],
+  "d": "okyanus = ocean",
+  "g": "en"
+ },
+ {
+  "q": "“island” ne demektir?",
+  "c": "ada",
+  "w": [
+   "zürafa",
+   "göç etmek",
+   "sürünmek"
+  ],
+  "d": "island = ada",
+  "g": "tr"
+ },
+ {
+  "q": "“ada” İngilizcede nasıl söylenir?",
+  "c": "island",
+  "w": [
+   "mountain",
+   "branch",
+   "tiny"
+  ],
+  "d": "ada = island",
+  "g": "en"
+ },
+ {
+  "q": "“cave” ne demektir?",
+  "c": "mağara",
+  "w": [
+   "çiçek",
+   "kertenkele",
+   "hızlı"
+  ],
+  "d": "cave = mağara",
+  "g": "tr"
+ },
+ {
+  "q": "“mağara” İngilizcede nasıl söylenir?",
+  "c": "cave",
+  "w": [
+   "tiny",
+   "shell",
+   "rabbit"
+  ],
+  "d": "mağara = cave",
+  "g": "en"
+ },
+ {
+  "q": "“waterfall” ne demektir?",
+  "c": "şelale",
+  "w": [
+   "örümcek ağı",
+   "kirletmek",
+   "sincap"
+  ],
+  "d": "waterfall = şelale",
+  "g": "tr"
+ },
+ {
+  "q": "“şelale” İngilizcede nasıl söylenir?",
+  "c": "waterfall",
+  "w": [
+   "tortoise",
+   "wing",
+   "hive"
+  ],
+  "d": "şelale = waterfall",
+  "g": "en"
+ },
+ {
+  "q": "“volcano” ne demektir?",
+  "c": "yanardağ",
+  "w": [
+   "çimen",
+   "kertenkele",
+   "kanguru"
+  ],
+  "d": "volcano = yanardağ",
+  "g": "tr"
+ },
+ {
+  "q": "“yanardağ” İngilizcede nasıl söylenir?",
+  "c": "volcano",
+  "w": [
+   "frog",
+   "crawl",
+   "claw"
+  ],
+  "d": "yanardağ = volcano",
+  "g": "en"
+ },
+ {
+  "q": "“glacier” ne demektir?",
+  "c": "buzul",
+  "w": [
+   "kaya",
+   "orman",
+   "şelale"
+  ],
+  "d": "glacier = buzul",
+  "g": "tr"
+ },
+ {
+  "q": "“buzul” İngilizcede nasıl söylenir?",
+  "c": "glacier",
+  "w": [
+   "worm",
+   "goat",
+   "butterfly"
+  ],
+  "d": "buzul = glacier",
+  "g": "en"
+ },
+ {
+  "q": "“meadow” ne demektir?",
+  "c": "çayır",
+  "w": [
+   "leylek",
+   "bataklık",
+   "ada"
+  ],
+  "d": "meadow = çayır",
+  "g": "tr"
+ },
+ {
+  "q": "“çayır” İngilizcede nasıl söylenir?",
+  "c": "meadow",
+  "w": [
+   "crab",
+   "ostrich",
+   "feather"
+  ],
+  "d": "çayır = meadow",
+  "g": "en"
+ },
+ {
+  "q": "“swamp” ne demektir?",
+  "c": "bataklık",
+  "w": [
+   "kurt",
+   "horoz",
+   "zararsız"
+  ],
+  "d": "swamp = bataklık",
+  "g": "tr"
+ },
+ {
+  "q": "“bataklık” İngilizcede nasıl söylenir?",
+  "c": "swamp",
+  "w": [
+   "root",
+   "glacier",
+   "beak"
+  ],
+  "d": "bataklık = swamp",
+  "g": "en"
+ },
+ {
+  "q": "“coast” ne demektir?",
+  "c": "kıyı",
+  "w": [
+   "yuva",
+   "tavus kuşu",
+   "zararsız"
+  ],
+  "d": "coast = kıyı",
+  "g": "tr"
+ },
+ {
+  "q": "“kıyı” İngilizcede nasıl söylenir?",
+  "c": "coast",
+  "w": [
+   "forest",
+   "huge",
+   "crocodile"
+  ],
+  "d": "kıyı = coast",
+  "g": "en"
+ },
+ {
+  "q": "“soil” ne demektir?",
+  "c": "toprak",
+  "w": [
+   "ayı",
+   "yaprak",
+   "kuyruk"
+  ],
+  "d": "soil = toprak",
+  "g": "tr"
+ },
+ {
+  "q": "“toprak” İngilizcede nasıl söylenir?",
+  "c": "soil",
+  "w": [
+   "spider",
+   "mountain",
+   "bush"
+  ],
+  "d": "toprak = soil",
+  "g": "en"
+ },
+ {
+  "q": "“rock” ne demektir?",
+  "c": "kaya",
+  "w": [
+   "koyun",
+   "su kaplumbağası",
+   "dal"
+  ],
+  "d": "rock = kaya",
+  "g": "tr"
+ },
+ {
+  "q": "“kaya” İngilizcede nasıl söylenir?",
+  "c": "rock",
+  "w": [
+   "frog",
+   "leaf",
+   "cave"
+  ],
+  "d": "kaya = rock",
+  "g": "en"
+ },
+ {
+  "q": "“sand” ne demektir?",
+  "c": "kum",
+  "w": [
+   "yarasa",
+   "kovan",
+   "zebra"
+  ],
+  "d": "sand = kum",
+  "g": "tr"
+ },
+ {
+  "q": "“kum” İngilizcede nasıl söylenir?",
+  "c": "sand",
+  "w": [
+   "scorpion",
+   "hill",
+   "fox"
+  ],
+  "d": "kum = sand",
+  "g": "en"
+ },
+ {
+  "q": "“leaf” ne demektir?",
+  "c": "yaprak",
+  "w": [
+   "kaplan",
+   "çayır",
+   "benekler"
+  ],
+  "d": "leaf = yaprak",
+  "g": "tr"
+ },
+ {
+  "q": "“yaprak” İngilizcede nasıl söylenir?",
+  "c": "leaf",
+  "w": [
+   "shark",
+   "weather",
+   "den"
+  ],
+  "d": "yaprak = leaf",
+  "g": "en"
+ },
+ {
+  "q": "“branch” ne demektir?",
+  "c": "dal",
+  "w": [
+   "denizanası",
+   "benekler",
+   "pati"
+  ],
+  "d": "branch = dal",
+  "g": "tr"
+ },
+ {
+  "q": "“dal” İngilizcede nasıl söylenir?",
+  "c": "branch",
+  "w": [
+   "trunk",
+   "tree",
+   "harmless"
+  ],
+  "d": "dal = branch",
+  "g": "en"
+ },
+ {
+  "q": "“root” ne demektir?",
+  "c": "kök",
+  "w": [
+   "kertenkele",
+   "fok",
+   "deniz"
+  ],
+  "d": "root = kök",
+  "g": "tr"
+ },
+ {
+  "q": "“kök” İngilizcede nasıl söylenir?",
+  "c": "root",
+  "w": [
+   "sand",
+   "hop",
+   "tortoise"
+  ],
+  "d": "kök = root",
+  "g": "en"
+ },
+ {
+  "q": "“seed” ne demektir?",
+  "c": "tohum",
+  "w": [
+   "hızlı",
+   "örümcek",
+   "fare"
+  ],
+  "d": "seed = tohum",
+  "g": "tr"
+ },
+ {
+  "q": "“tohum” İngilizcede nasıl söylenir?",
+  "c": "seed",
+  "w": [
+   "monkey",
+   "forest",
+   "recycle"
+  ],
+  "d": "tohum = seed",
+  "g": "en"
+ },
+ {
+  "q": "“flower” ne demektir?",
+  "c": "çiçek",
+  "w": [
+   "at",
+   "penguen",
+   "köpek balığı"
+  ],
+  "d": "flower = çiçek",
+  "g": "tr"
+ },
+ {
+  "q": "“çiçek” İngilizcede nasıl söylenir?",
+  "c": "flower",
+  "w": [
+   "donkey",
+   "glacier",
+   "wasp"
+  ],
+  "d": "çiçek = flower",
+  "g": "en"
+ },
+ {
+  "q": "“grass” ne demektir?",
+  "c": "çimen",
+  "w": [
+   "pati",
+   "avlanmak",
+   "su kaplumbağası"
+  ],
+  "d": "grass = çimen",
+  "g": "tr"
+ },
+ {
+  "q": "“çimen” İngilizcede nasıl söylenir?",
+  "c": "grass",
+  "w": [
+   "donkey",
+   "glacier",
+   "tree"
+  ],
+  "d": "çimen = grass",
+  "g": "en"
+ },
+ {
+  "q": "“bush” ne demektir?",
+  "c": "çalı",
+  "w": [
+   "at",
+   "balina",
+   "kelebek"
+  ],
+  "d": "bush = çalı",
+  "g": "tr"
+ },
+ {
+  "q": "“çalı” İngilizcede nasıl söylenir?",
+  "c": "bush",
+  "w": [
+   "volcano",
+   "squirrel",
+   "rooster"
+  ],
+  "d": "çalı = bush",
+  "g": "en"
+ },
+ {
+  "q": "“tree” ne demektir?",
+  "c": "ağaç",
+  "w": [
+   "örümcek ağı",
+   "kanguru",
+   "vahşi"
+  ],
+  "d": "tree = ağaç",
+  "g": "tr"
+ },
+ {
+  "q": "“ağaç” İngilizcede nasıl söylenir?",
+  "c": "tree",
+  "w": [
+   "fox",
+   "sheep",
+   "fast"
+  ],
+  "d": "ağaç = tree",
+  "g": "en"
+ },
+ {
+  "q": "“nest” ne demektir?",
+  "c": "yuva",
+  "w": [
+   "kirpi",
+   "uğur böceği",
+   "ördek"
+  ],
+  "d": "nest = yuva",
+  "g": "tr"
+ },
+ {
+  "q": "“yuva” İngilizcede nasıl söylenir?",
+  "c": "nest",
+  "w": [
+   "ant",
+   "protect",
+   "shark"
+  ],
+  "d": "yuva = nest",
+  "g": "en"
+ },
+ {
+  "q": "“den” ne demektir?",
+  "c": "in",
+  "w": [
+   "hortum",
+   "yarasa",
+   "yavaş"
+  ],
+  "d": "den = in",
+  "g": "tr"
+ },
+ {
+  "q": "“in” İngilizcede nasıl söylenir?",
+  "c": "den",
+  "w": [
+   "hen",
+   "paw",
+   "grass"
+  ],
+  "d": "in = den",
+  "g": "en"
+ },
+ {
+  "q": "“hive” ne demektir?",
+  "c": "kovan",
+  "w": [
+   "kurbağa",
+   "denizanası",
+   "kurt"
+  ],
+  "d": "hive = kovan",
+  "g": "tr"
+ },
+ {
+  "q": "“kovan” İngilizcede nasıl söylenir?",
+  "c": "hive",
+  "w": [
+   "tame",
+   "bat",
+   "weather"
+  ],
+  "d": "kovan = hive",
+  "g": "en"
+ },
+ {
+  "q": "“web” ne demektir?",
+  "c": "örümcek ağı",
+  "w": [
+   "at",
+   "gölet",
+   "doğa"
+  ],
+  "d": "web = örümcek ağı",
+  "g": "tr"
+ },
+ {
+  "q": "“örümcek ağı” İngilizcede nasıl söylenir?",
+  "c": "web",
+  "w": [
+   "parrot",
+   "rooster",
+   "seal"
+  ],
+  "d": "örümcek ağı = web",
+  "g": "en"
+ },
+ {
+  "q": "“shell” ne demektir?",
+  "c": "kabuk",
+  "w": [
+   "yaşam alanı",
+   "horoz",
+   "kelebek"
+  ],
+  "d": "shell = kabuk",
+  "g": "tr"
+ },
+ {
+  "q": "“kabuk” İngilizcede nasıl söylenir?",
+  "c": "shell",
+  "w": [
+   "forest",
+   "kangaroo",
+   "tiger"
+  ],
+  "d": "kabuk = shell",
+  "g": "en"
+ },
+ {
+  "q": "“feather” ne demektir?",
+  "c": "tüy",
+  "w": [
+   "ördek",
+   "yaprak",
+   "uğur böceği"
+  ],
+  "d": "feather = tüy",
+  "g": "tr"
+ },
+ {
+  "q": "“tüy” İngilizcede nasıl söylenir?",
+  "c": "feather",
+  "w": [
+   "bush",
+   "mountain",
+   "protect"
+  ],
+  "d": "tüy = feather",
+  "g": "en"
+ },
+ {
+  "q": "“fur” ne demektir?",
+  "c": "kürk",
+  "w": [
+   "köpek balığı",
+   "papağan",
+   "geyik"
+  ],
+  "d": "fur = kürk",
+  "g": "tr"
+ },
+ {
+  "q": "“kürk” İngilizcede nasıl söylenir?",
+  "c": "fur",
+  "w": [
+   "snail",
+   "river",
+   "migrate"
+  ],
+  "d": "kürk = fur",
+  "g": "en"
+ },
+ {
+  "q": "“wing” ne demektir?",
+  "c": "kanat",
+  "w": [
+   "nesli tehlikede",
+   "penguen",
+   "tüy"
+  ],
+  "d": "wing = kanat",
+  "g": "tr"
+ },
+ {
+  "q": "“kanat” İngilizcede nasıl söylenir?",
+  "c": "wing",
+  "w": [
+   "snake",
+   "valley",
+   "root"
+  ],
+  "d": "kanat = wing",
+  "g": "en"
+ },
+ {
+  "q": "“tail” ne demektir?",
+  "c": "kuyruk",
+  "w": [
+   "kıyı",
+   "tavuk",
+   "deve"
+  ],
+  "d": "tail = kuyruk",
+  "g": "tr"
+ },
+ {
+  "q": "“kuyruk” İngilizcede nasıl söylenir?",
+  "c": "tail",
+  "w": [
+   "poisonous",
+   "rooster",
+   "waterfall"
+  ],
+  "d": "kuyruk = tail",
+  "g": "en"
+ },
+ {
+  "q": "“beak” ne demektir?",
+  "c": "gaga",
+  "w": [
+   "su kaplumbağası",
+   "fil",
+   "tavşan"
+  ],
+  "d": "beak = gaga",
+  "g": "tr"
+ },
+ {
+  "q": "“gaga” İngilizcede nasıl söylenir?",
+  "c": "beak",
+  "w": [
+   "owl",
+   "lizard",
+   "tortoise"
+  ],
+  "d": "gaga = beak",
+  "g": "en"
+ },
+ {
+  "q": "“claw” ne demektir?",
+  "c": "pençe",
+  "w": [
+   "kırlangıç",
+   "çizgiler",
+   "buzul"
+  ],
+  "d": "claw = pençe",
+  "g": "tr"
+ },
+ {
+  "q": "“pençe” İngilizcede nasıl söylenir?",
+  "c": "claw",
+  "w": [
+   "camel",
+   "crocodile",
+   "swan"
+  ],
+  "d": "pençe = claw",
+  "g": "en"
+ },
+ {
+  "q": "“paw” ne demektir?",
+  "c": "pati",
+  "w": [
+   "penguen",
+   "kış uykusuna yatmak",
+   "devasa"
+  ],
+  "d": "paw = pati",
+  "g": "tr"
+ },
+ {
+  "q": "“pati” İngilizcede nasıl söylenir?",
+  "c": "paw",
+  "w": [
+   "cave",
+   "penguin",
+   "recycle"
+  ],
+  "d": "pati = paw",
+  "g": "en"
+ },
+ {
+  "q": "“horn” ne demektir?",
+  "c": "boynuz",
+  "w": [
+   "çimen",
+   "fare",
+   "yuva"
+  ],
+  "d": "horn = boynuz",
+  "g": "tr"
+ },
+ {
+  "q": "“boynuz” İngilizcede nasıl söylenir?",
+  "c": "horn",
+  "w": [
+   "tiny",
+   "mountain",
+   "seed"
+  ],
+  "d": "boynuz = horn",
+  "g": "en"
+ },
+ {
+  "q": "“trunk” ne demektir?",
+  "c": "hortum",
+  "w": [
+   "tavus kuşu",
+   "horoz",
+   "zehirli"
+  ],
+  "d": "trunk = hortum",
+  "g": "tr"
+ },
+ {
+  "q": "“hortum” İngilizcede nasıl söylenir?",
+  "c": "trunk",
+  "w": [
+   "slow",
+   "lake",
+   "rabbit"
+  ],
+  "d": "hortum = trunk",
+  "g": "en"
+ },
+ {
+  "q": "“hump” ne demektir?",
+  "c": "hörgüç",
+  "w": [
+   "tropik orman",
+   "örümcek",
+   "tavşan"
+  ],
+  "d": "hump = hörgüç",
+  "g": "tr"
+ },
+ {
+  "q": "“hörgüç” İngilizcede nasıl söylenir?",
+  "c": "hump",
+  "w": [
+   "rooster",
+   "endangered",
+   "dig"
+  ],
+  "d": "hörgüç = hump",
+  "g": "en"
+ },
+ {
+  "q": "“stripes” ne demektir?",
+  "c": "çizgiler",
+  "w": [
+   "çiçek",
+   "bataklık",
+   "penguen"
+  ],
+  "d": "stripes = çizgiler",
+  "g": "tr"
+ },
+ {
+  "q": "“çizgiler” İngilizcede nasıl söylenir?",
+  "c": "stripes",
+  "w": [
+   "weather",
+   "volcano",
+   "web"
+  ],
+  "d": "çizgiler = stripes",
+  "g": "en"
+ },
+ {
+  "q": "“spots” ne demektir?",
+  "c": "benekler",
+  "w": [
+   "şelale",
+   "göl",
+   "hızlı"
+  ],
+  "d": "spots = benekler",
+  "g": "tr"
+ },
+ {
+  "q": "“benekler” İngilizcede nasıl söylenir?",
+  "c": "spots",
+  "w": [
+   "valley",
+   "dangerous",
+   "nest"
+  ],
+  "d": "benekler = spots",
+  "g": "en"
+ },
+ {
+  "q": "“wild” ne demektir?",
+  "c": "vahşi",
+  "w": [
+   "uğur böceği",
+   "ağaç",
+   "zebra"
+  ],
+  "d": "wild = vahşi",
+  "g": "tr"
+ },
+ {
+  "q": "“vahşi” İngilizcede nasıl söylenir?",
+  "c": "wild",
+  "w": [
+   "rooster",
+   "root",
+   "desert"
+  ],
+  "d": "vahşi = wild",
+  "g": "en"
+ },
+ {
+  "q": "“tame” ne demektir?",
+  "c": "evcil",
+  "w": [
+   "yengeç",
+   "vahşi",
+   "göç etmek"
+  ],
+  "d": "tame = evcil",
+  "g": "tr"
+ },
+ {
+  "q": "“evcil” İngilizcede nasıl söylenir?",
+  "c": "tame",
+  "w": [
+   "hen",
+   "bush",
+   "lake"
+  ],
+  "d": "evcil = tame",
+  "g": "en"
+ },
+ {
+  "q": "“dangerous” ne demektir?",
+  "c": "tehlikeli",
+  "w": [
+   "dağ",
+   "tavşan",
+   "maymun"
+  ],
+  "d": "dangerous = tehlikeli",
+  "g": "tr"
+ },
+ {
+  "q": "“tehlikeli” İngilizcede nasıl söylenir?",
+  "c": "dangerous",
+  "w": [
+   "fur",
+   "worm",
+   "slow"
+  ],
+  "d": "tehlikeli = dangerous",
+  "g": "en"
+ },
+ {
+  "q": "“harmless” ne demektir?",
+  "c": "zararsız",
+  "w": [
+   "fok",
+   "göl",
+   "tavuk"
+  ],
+  "d": "harmless = zararsız",
+  "g": "tr"
+ },
+ {
+  "q": "“zararsız” İngilizcede nasıl söylenir?",
+  "c": "harmless",
+  "w": [
+   "hunt",
+   "elephant",
+   "volcano"
+  ],
+  "d": "zararsız = harmless",
+  "g": "en"
+ },
+ {
+  "q": "“fast” ne demektir?",
+  "c": "hızlı",
+  "w": [
+   "kırlangıç",
+   "hörgüç",
+   "çayır"
+  ],
+  "d": "fast = hızlı",
+  "g": "tr"
+ },
+ {
+  "q": "“hızlı” İngilizcede nasıl söylenir?",
+  "c": "fast",
+  "w": [
+   "snake",
+   "seal",
+   "meadow"
+  ],
+  "d": "hızlı = fast",
+  "g": "en"
+ },
+ {
+  "q": "“slow” ne demektir?",
+  "c": "yavaş",
+  "w": [
+   "leylek",
+   "kaplan",
+   "horoz"
+  ],
+  "d": "slow = yavaş",
+  "g": "tr"
+ },
+ {
+  "q": "“yavaş” İngilizcede nasıl söylenir?",
+  "c": "slow",
+  "w": [
+   "hibernate",
+   "frog",
+   "river"
+  ],
+  "d": "yavaş = slow",
+  "g": "en"
+ },
+ {
+  "q": "“strong” ne demektir?",
+  "c": "güçlü",
+  "w": [
+   "zebra",
+   "tüy",
+   "okyanus"
+  ],
+  "d": "strong = güçlü",
+  "g": "tr"
+ },
+ {
+  "q": "“güçlü” İngilizcede nasıl söylenir?",
+  "c": "strong",
+  "w": [
+   "ocean",
+   "migrate",
+   "lizard"
+  ],
+  "d": "güçlü = strong",
+  "g": "en"
+ },
+ {
+  "q": "“weak” ne demektir?",
+  "c": "zayıf",
+  "w": [
+   "orman",
+   "geri dönüştürmek",
+   "avlanmak"
+  ],
+  "d": "weak = zayıf",
+  "g": "tr"
+ },
+ {
+  "q": "“zayıf” İngilizcede nasıl söylenir?",
+  "c": "weak",
+  "w": [
+   "tame",
+   "bat",
+   "spider"
+  ],
+  "d": "zayıf = weak",
+  "g": "en"
+ },
+ {
+  "q": "“huge” ne demektir?",
+  "c": "devasa",
+  "w": [
+   "şelale",
+   "vahşi",
+   "yuva"
+  ],
+  "d": "huge = devasa",
+  "g": "tr"
+ },
+ {
+  "q": "“devasa” İngilizcede nasıl söylenir?",
+  "c": "huge",
+  "w": [
+   "hen",
+   "tame",
+   "pollute"
+  ],
+  "d": "devasa = huge",
+  "g": "en"
+ },
+ {
+  "q": "“tiny” ne demektir?",
+  "c": "minicik",
+  "w": [
+   "kartal",
+   "vadi",
+   "kürk"
+  ],
+  "d": "tiny = minicik",
+  "g": "tr"
+ },
+ {
+  "q": "“minicik” İngilizcede nasıl söylenir?",
+  "c": "tiny",
+  "w": [
+   "beak",
+   "crawl",
+   "octopus"
+  ],
+  "d": "minicik = tiny",
+  "g": "en"
+ },
+ {
+  "q": "“poisonous” ne demektir?",
+  "c": "zehirli",
+  "w": [
+   "ayı",
+   "şelale",
+   "güçlü"
+  ],
+  "d": "poisonous = zehirli",
+  "g": "tr"
+ },
+ {
+  "q": "“zehirli” İngilizcede nasıl söylenir?",
+  "c": "poisonous",
+  "w": [
+   "dig",
+   "root",
+   "wing"
+  ],
+  "d": "zehirli = poisonous",
+  "g": "en"
+ },
+ {
+  "q": "“endangered” ne demektir?",
+  "c": "nesli tehlikede",
+  "w": [
+   "geri dönüştürmek",
+   "tavuk",
+   "tohum"
+  ],
+  "d": "endangered = nesli tehlikede",
+  "g": "tr"
+ },
+ {
+  "q": "“nesli tehlikede” İngilizcede nasıl söylenir?",
+  "c": "endangered",
+  "w": [
+   "duck",
+   "parrot",
+   "sand"
+  ],
+  "d": "nesli tehlikede = endangered",
+  "g": "en"
+ },
+ {
+  "q": "“habitat” ne demektir?",
+  "c": "yaşam alanı",
+  "w": [
+   "yarasa",
+   "zararsız",
+   "tırmanmak"
+  ],
+  "d": "habitat = yaşam alanı",
+  "g": "tr"
+ },
+ {
+  "q": "“yaşam alanı” İngilizcede nasıl söylenir?",
+  "c": "habitat",
+  "w": [
+   "lake",
+   "sand",
+   "owl"
+  ],
+  "d": "yaşam alanı = habitat",
+  "g": "en"
+ },
+ {
+  "q": "“nature” ne demektir?",
+  "c": "doğa",
+  "w": [
+   "kirpi",
+   "tırmanmak",
+   "timsah"
+  ],
+  "d": "nature = doğa",
+  "g": "tr"
+ },
+ {
+  "q": "“doğa” İngilizcede nasıl söylenir?",
+  "c": "nature",
+  "w": [
+   "desert",
+   "tail",
+   "flower"
+  ],
+  "d": "doğa = nature",
+  "g": "en"
+ },
+ {
+  "q": "“weather” ne demektir?",
+  "c": "hava durumu",
+  "w": [
+   "orman",
+   "yaşam alanı",
+   "gölet"
+  ],
+  "d": "weather = hava durumu",
+  "g": "tr"
+ },
+ {
+  "q": "“hava durumu” İngilizcede nasıl söylenir?",
+  "c": "weather",
+  "w": [
+   "island",
+   "seed",
+   "endangered"
+  ],
+  "d": "hava durumu = weather",
+  "g": "en"
+ },
+ {
+  "q": "“hunt” ne demektir?",
+  "c": "avlanmak",
+  "w": [
+   "kuyruk",
+   "hava durumu",
+   "kanguru"
+  ],
+  "d": "hunt = avlanmak",
+  "g": "tr"
+ },
+ {
+  "q": "“avlanmak” İngilizcede nasıl söylenir?",
+  "c": "hunt",
+  "w": [
+   "fur",
+   "beak",
+   "mouse"
+  ],
+  "d": "avlanmak = hunt",
+  "g": "en"
+ },
+ {
+  "q": "“crawl” ne demektir?",
+  "c": "sürünmek",
+  "w": [
+   "hızlı",
+   "buzul",
+   "kürk"
+  ],
+  "d": "crawl = sürünmek",
+  "g": "tr"
+ },
+ {
+  "q": "“sürünmek” İngilizcede nasıl söylenir?",
+  "c": "crawl",
+  "w": [
+   "cow",
+   "trunk",
+   "migrate"
+  ],
+  "d": "sürünmek = crawl",
+  "g": "en"
+ },
+ {
+  "q": "“hop” ne demektir?",
+  "c": "sekmek",
+  "w": [
+   "kök",
+   "korumak",
+   "benekler"
+  ],
+  "d": "hop = sekmek",
+  "g": "tr"
+ },
+ {
+  "q": "“sekmek” İngilizcede nasıl söylenir?",
+  "c": "hop",
+  "w": [
+   "frog",
+   "eagle",
+   "tiger"
+  ],
+  "d": "sekmek = hop",
+  "g": "en"
+ },
+ {
+  "q": "“climb” ne demektir?",
+  "c": "tırmanmak",
+  "w": [
+   "kara kaplumbağası",
+   "ahtapot",
+   "orman"
+  ],
+  "d": "climb = tırmanmak",
+  "g": "tr"
+ },
+ {
+  "q": "“tırmanmak” İngilizcede nasıl söylenir?",
+  "c": "climb",
+  "w": [
+   "protect",
+   "scorpion",
+   "flower"
+  ],
+  "d": "tırmanmak = climb",
+  "g": "en"
+ },
+ {
+  "q": "“dig” ne demektir?",
+  "c": "kazmak",
+  "w": [
+   "örümcek",
+   "timsah",
+   "kaplan"
+  ],
+  "d": "dig = kazmak",
+  "g": "tr"
+ },
+ {
+  "q": "“kazmak” İngilizcede nasıl söylenir?",
+  "c": "dig",
+  "w": [
+   "scorpion",
+   "kangaroo",
+   "valley"
+  ],
+  "d": "kazmak = dig",
+  "g": "en"
+ },
+ {
+  "q": "“protect” ne demektir?",
+  "c": "korumak",
+  "w": [
+   "şelale",
+   "göç etmek",
+   "göl"
+  ],
+  "d": "protect = korumak",
+  "g": "tr"
+ },
+ {
+  "q": "“korumak” İngilizcede nasıl söylenir?",
+  "c": "protect",
+  "w": [
+   "pond",
+   "huge",
+   "tortoise"
+  ],
+  "d": "korumak = protect",
+  "g": "en"
+ },
+ {
+  "q": "“pollute” ne demektir?",
+  "c": "kirletmek",
+  "w": [
+   "tüy",
+   "tilki",
+   "leylek"
+  ],
+  "d": "pollute = kirletmek",
+  "g": "tr"
+ },
+ {
+  "q": "“kirletmek” İngilizcede nasıl söylenir?",
+  "c": "pollute",
+  "w": [
+   "hedgehog",
+   "migrate",
+   "peacock"
+  ],
+  "d": "kirletmek = pollute",
+  "g": "en"
+ },
+ {
+  "q": "“recycle” ne demektir?",
+  "c": "geri dönüştürmek",
+  "w": [
+   "kertenkele",
+   "evcil",
+   "tırmanmak"
+  ],
+  "d": "recycle = geri dönüştürmek",
+  "g": "tr"
+ },
+ {
+  "q": "“geri dönüştürmek” İngilizcede nasıl söylenir?",
+  "c": "recycle",
+  "w": [
+   "spots",
+   "stork",
+   "hedgehog"
+  ],
+  "d": "geri dönüştürmek = recycle",
+  "g": "en"
+ },
+ {
+  "q": "“migrate” ne demektir?",
+  "c": "göç etmek",
+  "w": [
+   "uğur böceği",
+   "koyun",
+   "kartal"
+  ],
+  "d": "migrate = göç etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“göç etmek” İngilizcede nasıl söylenir?",
+  "c": "migrate",
+  "w": [
+   "horse",
+   "sand",
+   "spider"
+  ],
+  "d": "göç etmek = migrate",
+  "g": "en"
+ },
+ {
+  "q": "“hibernate” ne demektir?",
+  "c": "kış uykusuna yatmak",
+  "w": [
+   "kıyı",
+   "zararsız",
+   "çöl"
+  ],
+  "d": "hibernate = kış uykusuna yatmak",
+  "g": "tr"
+ },
+ {
+  "q": "“kış uykusuna yatmak” İngilizcede nasıl söylenir?",
+  "c": "hibernate",
+  "w": [
+   "goat",
+   "lizard",
+   "tame"
+  ],
+  "d": "kış uykusuna yatmak = hibernate",
+  "g": "en"
+ }
+]

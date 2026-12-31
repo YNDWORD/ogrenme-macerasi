@@ -1,1 +1,2796 @@
-
+[
+ {
+  "q": "Boşluğu doldur: A fish ___ swim, but it can’t walk.",
+  "c": "can",
+  "w": [
+   "must",
+   "is",
+   "has"
+  ],
+  "d": "A fish can swim, but it can’t walk.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: An ostrich has wings, but it ___ fly.",
+  "c": "can’t",
+  "w": [
+   "can",
+   "mustn’t to",
+   "isn’t"
+  ],
+  "d": "An ostrich has wings, but it can’t fly.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ monkeys climb trees? Yes, they can.",
+  "c": "Can",
+  "w": [
+   "Are",
+   "Do can",
+   "Has"
+  ],
+  "d": "Can monkeys climb trees? Yes, they can.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Cheetahs can ___ very fast.",
+  "c": "run",
+  "w": [
+   "runs",
+   "running",
+   "to run"
+  ],
+  "d": "Cheetahs can run very fast.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ protect wild animals.",
+  "c": "must",
+  "w": [
+   "are",
+   "have",
+   "can to"
+  ],
+  "d": "We must protect wild animals.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ throw rubbish into rivers.",
+  "c": "mustn’t",
+  "w": [
+   "don’t must",
+   "aren’t",
+   "haven’t"
+  ],
+  "d": "You mustn’t throw rubbish into rivers.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do polar bears live? In the Arctic.",
+  "c": "Where",
+  "w": [
+   "When",
+   "Who",
+   "Whose"
+  ],
+  "d": "Where do polar bears live? In the Arctic.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ does a koala eat? Eucalyptus leaves.",
+  "c": "What",
+  "w": [
+   "Where",
+   "When",
+   "Who"
+  ],
+  "d": "What does a koala eat? Eucalyptus leaves.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ do squirrels collect nuts? In autumn.",
+  "c": "When",
+  "w": [
+   "Where",
+   "Who",
+   "Why"
+  ],
+  "d": "When do squirrels collect nuts? In autumn.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: A giraffe is ___ than a camel.",
+  "c": "taller",
+  "w": [
+   "tall",
+   "tallest",
+   "more tall"
+  ],
+  "d": "A giraffe is taller than a camel.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The blue whale is the ___ animal on Earth.",
+  "c": "biggest",
+  "w": [
+   "bigger",
+   "big",
+   "most big"
+  ],
+  "d": "The blue whale is the biggest animal on Earth.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: A tortoise is ___ than a rabbit.",
+  "c": "slower",
+  "w": [
+   "slow",
+   "slowest",
+   "more slow"
+  ],
+  "d": "A tortoise is slower than a rabbit.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The cheetah is the ___ runner of all.",
+  "c": "fastest",
+  "w": [
+   "faster",
+   "fast",
+   "most fast"
+  ],
+  "d": "The cheetah is the fastest runner of all.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Tigers are ___ dangerous than house cats.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "Tigers are more dangerous than house cats.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: This is the ___ beautiful bird I have seen.",
+  "c": "most",
+  "w": [
+   "more",
+   "much",
+   "very"
+  ],
+  "d": "This is the most beautiful bird I have seen.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Which is ___, a mountain or a hill?",
+  "c": "higher",
+  "w": [
+   "high",
+   "highest",
+   "more high"
+  ],
+  "d": "Which is higher, a mountain or a hill?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The Nile is one of the ___ rivers in the world.",
+  "c": "longest",
+  "w": [
+   "longer",
+   "long",
+   "more long"
+  ],
+  "d": "The Nile is one of the longest rivers in the world.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: An ant is ___ smaller than a bee.",
+  "c": "much",
+  "w": [
+   "very",
+   "many",
+   "more"
+  ],
+  "d": "An ant is much smaller than a bee.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Deserts are ___ than forests.",
+  "c": "drier",
+  "w": [
+   "dry",
+   "driest",
+   "more dry"
+  ],
+  "d": "Deserts are drier than forests.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Winter here is ___ than autumn.",
+  "c": "colder",
+  "w": [
+   "cold",
+   "coldest",
+   "more cold"
+  ],
+  "d": "Winter here is colder than autumn.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Frogs ___ in ponds.",
+  "c": "live",
+  "w": [
+   "lives",
+   "living",
+   "to live"
+  ],
+  "d": "Frogs live in ponds.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: A spider ___ a web to catch food.",
+  "c": "spins",
+  "w": [
+   "spin",
+   "spinning",
+   "to spin"
+  ],
+  "d": "A spider spins a web to catch food.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The sun ___ the lizard warm.",
+  "c": "keeps",
+  "w": [
+   "keep",
+   "keeping",
+   "to keep"
+  ],
+  "d": "The sun keeps the lizard warm.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Bats ___ upside down to sleep.",
+  "c": "hang",
+  "w": [
+   "hangs",
+   "hanging",
+   "to hang"
+  ],
+  "d": "Bats hang upside down to sleep.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Look! The eagle ___ over the valley.",
+  "c": "is flying",
+  "w": [
+   "flies",
+   "fly",
+   "flew"
+  ],
+  "d": "Look! The eagle is flying over the valley.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The cubs ___ in the grass at the moment.",
+  "c": "are playing",
+  "w": [
+   "plays",
+   "play",
+   "is playing"
+  ],
+  "d": "The cubs are playing in the grass at the moment.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Listen! An owl ___.",
+  "c": "is hooting",
+  "w": [
+   "hoots",
+   "hoot",
+   "hooted"
+  ],
+  "d": "Listen! An owl is hooting.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Snakes ___ legs.",
+  "c": "don’t have",
+  "w": [
+   "doesn’t have",
+   "haven’t got to",
+   "aren’t having"
+  ],
+  "d": "Snakes don’t have legs.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: A dolphin ___ lay eggs.",
+  "c": "doesn’t",
+  "w": [
+   "don’t",
+   "isn’t",
+   "aren’t"
+  ],
+  "d": "A dolphin doesn’t lay eggs.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ a hedgehog have spines?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "d": "Does a hedgehog have spines?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ a waterfall in this forest.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is a waterfall in this forest.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ many crabs on the beach.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are many crabs on the beach.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Are there any wolves here? No, there ___.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "Are there any wolves here? No, there aren’t.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: A zebra ___ got black and white stripes.",
+  "c": "has",
+  "w": [
+   "have",
+   "is",
+   "are"
+  ],
+  "d": "A zebra has got black and white stripes.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Elephants ___ got long trunks.",
+  "c": "have",
+  "w": [
+   "has",
+   "is",
+   "are"
+  ],
+  "d": "Elephants have got long trunks.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Has a penguin got fur? No, it ___.",
+  "c": "hasn’t",
+  "w": [
+   "haven’t",
+   "isn’t",
+   "doesn’t have got"
+  ],
+  "d": "Has a penguin got fur? No, it hasn’t.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The bird is feeding ___ chicks.",
+  "c": "its",
+  "w": [
+   "it",
+   "it’s",
+   "their’s"
+  ],
+  "d": "The bird is feeding its chicks.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Bears look after ___ cubs.",
+  "c": "their",
+  "w": [
+   "they",
+   "them",
+   "theirs"
+  ],
+  "d": "Bears look after their cubs.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: I saw a deer and took a photo of ___.",
+  "c": "it",
+  "w": [
+   "its",
+   "they",
+   "their"
+  ],
+  "d": "I saw a deer and took a photo of it.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ nest is made of sticks. (stork)",
+  "c": "stork’s",
+  "w": [
+   "stork",
+   "storks",
+   "of stork"
+  ],
+  "d": "The stork’s nest is made of sticks. (stork)",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ stay close to the guide.",
+  "c": "should",
+  "w": [
+   "are",
+   "has",
+   "can to"
+  ],
+  "d": "You should stay close to the guide.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ not touch a wild snake.",
+  "c": "should",
+  "w": [
+   "are",
+   "do",
+   "has"
+  ],
+  "d": "You should not touch a wild snake.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ quiet, or the birds will leave.",
+  "c": "Be",
+  "w": [
+   "Is",
+   "Are",
+   "Being"
+  ],
+  "d": "Be quiet, or the birds will leave.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ pick the flowers in the park.",
+  "c": "Don’t",
+  "w": [
+   "Doesn’t",
+   "Isn’t",
+   "Aren’t"
+  ],
+  "d": "Don’t pick the flowers in the park.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Camels can live ___ water for days.",
+  "c": "without",
+  "w": [
+   "with out of",
+   "no",
+   "none"
+  ],
+  "d": "Camels can live without water for days.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The monkey is sitting ___ a branch.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "The monkey is sitting on a branch.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Moles live ___ the ground.",
+  "c": "under",
+  "w": [
+   "between",
+   "into",
+   "along"
+  ],
+  "d": "Moles live under the ground.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: The fish jumped ___ of the water.",
+  "c": "out",
+  "w": [
+   "up to",
+   "in",
+   "at"
+  ],
+  "d": "The fish jumped out of the water.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Many birds fly south ___ winter.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "Many birds fly south in winter.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Wolves hunt ___ night.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "Wolves hunt at night.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Bears are good ___ catching salmon.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "with"
+  ],
+  "d": "Bears are good at catching salmon.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: A rhino is heavy, ___ it can run quickly.",
+  "c": "but",
+  "w": [
+   "so",
+   "because",
+   "or"
+  ],
+  "d": "A rhino is heavy, but it can run quickly.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: It is very hot, ___ the lions rest.",
+  "c": "so",
+  "w": [
+   "because",
+   "but",
+   "or"
+  ],
+  "d": "It is very hot, so the lions rest.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: Ducks have oily feathers ___ they can stay dry.",
+  "c": "so",
+  "w": [
+   "but",
+   "or",
+   "than"
+  ],
+  "d": "Ducks have oily feathers so they can stay dry.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We saw no whales ___ the sea was rough.",
+  "c": "because",
+  "w": [
+   "so",
+   "but",
+   "or"
+  ],
+  "d": "We saw no whales because the sea was rough.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The panda is an animal ___ eats bamboo.",
+  "c": "that",
+  "w": [
+   "who",
+   "where",
+   "whose"
+  ],
+  "d": "The panda is an animal that eats bamboo.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: A den is a place ___ a fox sleeps.",
+  "c": "where",
+  "w": [
+   "who",
+   "which one",
+   "whose"
+  ],
+  "d": "A den is a place where a fox sleeps.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: A zoologist is a person ___ studies animals.",
+  "c": "who",
+  "w": [
+   "which",
+   "where",
+   "whose"
+  ],
+  "d": "A zoologist is a person who studies animals.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ legs has an ant got?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many legs has an ant got?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ water does a camel drink?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "far"
+  ],
+  "d": "How much water does a camel drink?",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There are only a ___ tigers left in that forest.",
+  "c": "few",
+  "w": [
+   "little",
+   "much",
+   "any"
+  ],
+  "d": "There are only a few tigers left in that forest.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: There is very ___ rain in the desert.",
+  "c": "little",
+  "w": [
+   "few",
+   "many",
+   "a couple"
+  ],
+  "d": "There is very little rain in the desert.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: An octopus is ___ intelligent animal.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "An octopus is an intelligent animal.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: A dolphin is ___ mammal.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "A dolphin is a mammal.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: An owl is ___ unusual pet.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "An owl is an unusual pet.",
+  "g": "m4"
+ },
+ {
+  "q": "Boşluğu doldur: The keeper ___ the seals every afternoon.",
+  "c": "feeds",
+  "w": [
+   "is feeding",
+   "feed",
+   "feeding"
+  ],
+  "d": "The keeper feeds the seals every afternoon.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: The keeper ___ the seals now, so come and watch.",
+  "c": "is feeding",
+  "w": [
+   "feeds",
+   "feed",
+   "fed"
+  ],
+  "d": "The keeper is feeding the seals now, so come and watch.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Salmon ___ up the river in autumn.",
+  "c": "swim",
+  "w": [
+   "is swimming",
+   "swims",
+   "swimming"
+  ],
+  "d": "Salmon swim up the river in autumn.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: A woodpecker ___ on our tree at this moment.",
+  "c": "is tapping",
+  "w": [
+   "taps",
+   "tap",
+   "tapped"
+  ],
+  "d": "A woodpecker is tapping on our tree at this moment.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Owls usually ___ during the day.",
+  "c": "sleep",
+  "w": [
+   "are sleeping",
+   "sleeps",
+   "sleeping"
+  ],
+  "d": "Owls usually sleep during the day.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Shh! The fawn ___.",
+  "c": "is sleeping",
+  "w": [
+   "sleeps",
+   "sleep",
+   "slept"
+  ],
+  "d": "Shh! The fawn is sleeping.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ a birdhouse this weekend.",
+  "c": "are building",
+  "w": [
+   "builds",
+   "build",
+   "is building"
+  ],
+  "d": "We are building a birdhouse this weekend.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle ___ photos of insects as a hobby.",
+  "c": "takes",
+  "w": [
+   "is take",
+   "take",
+   "taking"
+  ],
+  "d": "My uncle takes photos of insects as a hobby.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: The leaves ___ brown; autumn is here.",
+  "c": "are turning",
+  "w": [
+   "turns",
+   "turn",
+   "turned"
+  ],
+  "d": "The leaves are turning brown; autumn is here.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ the dog barking at the bush?",
+  "c": "is",
+  "w": [
+   "does",
+   "do",
+   "are"
+  ],
+  "d": "Why is the dog barking at the bush?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ tadpoles eat?",
+  "c": "do",
+  "w": [
+   "does",
+   "is",
+   "are"
+  ],
+  "d": "What do tadpoles eat?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ the fox hide its food?",
+  "c": "does",
+  "w": [
+   "do",
+   "is",
+   "are"
+  ],
+  "d": "Where does the fox hide its food?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: When ___ the swallows leave?",
+  "c": "do",
+  "w": [
+   "does",
+   "is",
+   "are"
+  ],
+  "d": "When do the swallows leave?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the geese flying south today?",
+  "c": "Are",
+  "w": [
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "d": "Are the geese flying south today?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ a seal have ears?",
+  "c": "Does",
+  "w": [
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "d": "Does a seal have ears?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you like watching nature films?",
+  "c": "Do",
+  "w": [
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "d": "Do you like watching nature films?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ it raining on the mountain?",
+  "c": "Is",
+  "w": [
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "d": "Is it raining on the mountain?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: A snail can’t run, ___?",
+  "c": "can it",
+  "w": [
+   "can’t it",
+   "does it",
+   "is it"
+  ],
+  "d": "A snail can’t run, can it?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Ducks can swim, ___?",
+  "c": "can’t they",
+  "w": [
+   "don’t they",
+   "aren’t they",
+   "can’t them"
+  ],
+  "d": "Ducks can swim, can’t they?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: The panda is cute, ___?",
+  "c": "isn’t it",
+  "w": [
+   "doesn’t it",
+   "aren’t they",
+   "is not it he"
+  ],
+  "d": "The panda is cute, isn’t it?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: You saw that eagle, ___?",
+  "c": "didn’t you",
+  "w": [
+   "don’t you",
+   "aren’t you",
+   "weren’t it"
+  ],
+  "d": "You saw that eagle, didn’t you?",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Bears don’t eat stones, ___?",
+  "c": "do they",
+  "w": [
+   "don’t they",
+   "are they",
+   "does it"
+  ],
+  "d": "Bears don’t eat stones, do they?",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: It isn’t a wolf, ___?",
+  "c": "is it",
+  "w": [
+   "isn’t it",
+   "does it",
+   "was they"
+  ],
+  "d": "It isn’t a wolf, is it?",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby dog is a ___.",
+  "c": "puppy",
+  "w": [
+   "kitten",
+   "cub",
+   "lamb"
+  ],
+  "d": "A baby dog is a puppy.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby cat is a ___.",
+  "c": "kitten",
+  "w": [
+   "puppy",
+   "calf",
+   "chick"
+  ],
+  "d": "A baby cat is a kitten.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby lion is a ___.",
+  "c": "cub",
+  "w": [
+   "foal",
+   "lamb",
+   "duckling"
+  ],
+  "d": "A baby lion is a cub.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby cow is a ___.",
+  "c": "calf",
+  "w": [
+   "cub",
+   "kid",
+   "chick"
+  ],
+  "d": "A baby cow is a calf.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby horse is a ___.",
+  "c": "foal",
+  "w": [
+   "calf",
+   "piglet",
+   "kitten"
+  ],
+  "d": "A baby horse is a foal.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby goat is a ___.",
+  "c": "kid",
+  "w": [
+   "cub",
+   "foal",
+   "puppy"
+  ],
+  "d": "A baby goat is a kid.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby hen is a ___.",
+  "c": "chick",
+  "w": [
+   "kid",
+   "cub",
+   "lamb"
+  ],
+  "d": "A baby hen is a chick.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby duck is a ___.",
+  "c": "duckling",
+  "w": [
+   "piglet",
+   "calf",
+   "kitten"
+  ],
+  "d": "A baby duck is a duckling.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A baby pig is a ___.",
+  "c": "piglet",
+  "w": [
+   "duckling",
+   "foal",
+   "cub"
+  ],
+  "d": "A baby pig is a piglet.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Bees live in a ___.",
+  "c": "hive",
+  "w": [
+   "den",
+   "stable",
+   "kennel"
+  ],
+  "d": "Bees live in a hive.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A horse sleeps in a ___.",
+  "c": "stable",
+  "w": [
+   "hive",
+   "web",
+   "nest"
+  ],
+  "d": "A horse sleeps in a stable.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A pet dog may have a ___.",
+  "c": "kennel",
+  "w": [
+   "hive",
+   "web",
+   "stable of bees"
+  ],
+  "d": "A pet dog may have a kennel.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A bird lays eggs in a ___.",
+  "c": "nest",
+  "w": [
+   "kennel",
+   "hive",
+   "stable"
+  ],
+  "d": "A bird lays eggs in a nest.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A spider waits in its ___.",
+  "c": "web",
+  "w": [
+   "shell",
+   "hive",
+   "kennel"
+  ],
+  "d": "A spider waits in its web.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A group of wolves is a ___.",
+  "c": "pack",
+  "w": [
+   "shoal",
+   "hive",
+   "bunch"
+  ],
+  "d": "A group of wolves is a pack.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A group of cows is a ___.",
+  "c": "herd",
+  "w": [
+   "shoal",
+   "swarm",
+   "pack of cards"
+  ],
+  "d": "A group of cows is a herd.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A group of bees is a ___.",
+  "c": "swarm",
+  "w": [
+   "herd",
+   "pack",
+   "shoal"
+  ],
+  "d": "A group of bees is a swarm.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: A group of birds is a ___.",
+  "c": "flock",
+  "w": [
+   "herd",
+   "shoal",
+   "pack"
+  ],
+  "d": "A group of birds is a flock.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Lions ___ roar.",
+  "c": "can",
+  "w": [
+   "must to",
+   "is",
+   "has to can"
+  ],
+  "d": "Lions can roar.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Humans ___ breathe under water without equipment.",
+  "c": "can’t",
+  "w": [
+   "can",
+   "mustn’t to",
+   "aren’t"
+  ],
+  "d": "Humans can’t breathe under water without equipment.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: When I was five I ___ climb that tree, but now I can.",
+  "c": "couldn’t",
+  "w": [
+   "can’t to",
+   "mustn’t",
+   "don’t can"
+  ],
+  "d": "When I was five I couldn’t climb that tree, but now I can.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: My grandpa ___ whistle like a bird when he was young.",
+  "c": "could",
+  "w": [
+   "can to",
+   "must to",
+   "is able"
+  ],
+  "d": "My grandpa could whistle like a bird when he was young.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ a chicken fly? Only a little.",
+  "c": "Can",
+  "w": [
+   "Is",
+   "Has",
+   "Are"
+  ],
+  "d": "Can a chicken fly? Only a little.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ take only photographs, not flowers.",
+  "c": "should",
+  "w": [
+   "are",
+   "has",
+   "can to"
+  ],
+  "d": "We should take only photographs, not flowers.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Visitors ___ feed the bears; it is forbidden.",
+  "c": "mustn’t",
+  "w": [
+   "don’t have",
+   "needn’t to",
+   "aren’t"
+  ],
+  "d": "Visitors mustn’t feed the bears; it is forbidden.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ bring a coat; it is very warm today.",
+  "c": "don’t have to",
+  "w": [
+   "mustn’t to",
+   "haven’t to",
+   "aren’t"
+  ],
+  "d": "You don’t have to bring a coat; it is very warm today.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ to water the seedlings every day.",
+  "c": "have",
+  "w": [
+   "must",
+   "can",
+   "should"
+  ],
+  "d": "I have to water the seedlings every day.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Sam ___ to clean the rabbit’s hutch.",
+  "c": "has",
+  "w": [
+   "must",
+   "can",
+   "should"
+  ],
+  "d": "Sam has to clean the rabbit’s hutch.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I stroke your pony?",
+  "c": "May",
+  "w": [
+   "Am",
+   "Do can",
+   "Has"
+  ],
+  "d": "May I stroke your pony?",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ fox in the garden!",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "There is a fox in the garden!",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We saw ___ otter near the bridge.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "We saw an otter near the bridge.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ enormous cave.",
+  "c": "an",
+  "w": [
+   "a",
+   "some",
+   "many"
+  ],
+  "d": "It is an enormous cave.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: They found ___ unusual stone by the lake.",
+  "c": "an",
+  "w": [
+   "a",
+   "any",
+   "many"
+  ],
+  "d": "They found an unusual stone by the lake.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: A camel is ___ useful animal. (it starts with a “y” sound)",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "A camel is a useful animal. (it starts with a “y” sound)",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Are there ___ frogs in the pond?",
+  "c": "any",
+  "w": [
+   "a",
+   "much",
+   "an"
+  ],
+  "d": "Are there any frogs in the pond?",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ mud on your boots.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "There is some mud on your boots.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: There isn’t ___ grass in the desert.",
+  "c": "much",
+  "w": [
+   "many",
+   "a few",
+   "an"
+  ],
+  "d": "There isn’t much grass in the desert.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ species of birds live here?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "far"
+  ],
+  "d": "How many species of birds live here?",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ rain falls in the jungle?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "long"
+  ],
+  "d": "How much rain falls in the jungle?",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: Only a ___ snow remains on the hill.",
+  "c": "little",
+  "w": [
+   "few",
+   "many",
+   "couple"
+  ],
+  "d": "Only a little snow remains on the hill.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: A ___ ducks are resting on the bank.",
+  "c": "few",
+  "w": [
+   "little",
+   "much",
+   "any of"
+  ],
+  "d": "A few ducks are resting on the bank.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: There are ___ of ants on the picnic cloth.",
+  "c": "lots",
+  "w": [
+   "lot",
+   "much",
+   "many"
+  ],
+  "d": "There are lots of ants on the picnic cloth.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: We have ___ time to watch the sunset; let’s wait.",
+  "c": "enough",
+  "w": [
+   "too",
+   "very",
+   "such"
+  ],
+  "d": "We have enough time to watch the sunset; let’s wait.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: The water is ___ cold to swim in.",
+  "c": "too",
+  "w": [
+   "enough",
+   "many",
+   "much of"
+  ],
+  "d": "The water is too cold to swim in.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: The rope bridge is not strong ___ for a car.",
+  "c": "enough",
+  "w": [
+   "too",
+   "very",
+   "much"
+  ],
+  "d": "The rope bridge is not strong enough for a car.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: The sky is ___ blue today!",
+  "c": "so",
+  "w": [
+   "such",
+   "too much",
+   "many"
+  ],
+  "d": "The sky is so blue today!",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: It was ___ a long walk that we fell asleep.",
+  "c": "such",
+  "w": [
+   "so",
+   "very",
+   "too"
+  ],
+  "d": "It was such a long walk that we fell asleep.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: A whale is as long ___ a bus or longer.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "so that"
+  ],
+  "d": "A whale is as long as a bus or longer.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: A mouse is not as strong ___ an ox.",
+  "c": "as",
+  "w": [
+   "than",
+   "that",
+   "of"
+  ],
+  "d": "A mouse is not as strong as an ox.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: This trail is ___ than the other one.",
+  "c": "steeper",
+  "w": [
+   "steep",
+   "steepest",
+   "more steep"
+  ],
+  "d": "This trail is steeper than the other one.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: August is the ___ month here.",
+  "c": "hottest",
+  "w": [
+   "hotter",
+   "hot",
+   "more hot"
+  ],
+  "d": "August is the hottest month here.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: That was the ___ storm of the year.",
+  "c": "worst",
+  "w": [
+   "worse",
+   "bad",
+   "most bad"
+  ],
+  "d": "That was the worst storm of the year.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: My photo is ___ than yours, I admit it: mine is blurry.",
+  "c": "worse",
+  "w": [
+   "bad",
+   "worst",
+   "more bad"
+  ],
+  "d": "My photo is worse than yours, I admit it: mine is blurry.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: The ___ you climb, the colder it gets.",
+  "c": "higher",
+  "w": [
+   "high",
+   "highest",
+   "more high"
+  ],
+  "d": "The higher you climb, the colder it gets.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: Rabbits are ___ popular pets than lizards.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "Rabbits are more popular pets than lizards.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: Which animal is the ___ dangerous to people?",
+  "c": "most",
+  "w": [
+   "more",
+   "much",
+   "very"
+  ],
+  "d": "Which animal is the most dangerous to people?",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: Snakes move ___.",
+  "c": "silently",
+  "w": [
+   "silent",
+   "silence",
+   "more silent"
+  ],
+  "d": "Snakes move silently.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: The deer ran ___.",
+  "c": "quickly",
+  "w": [
+   "quick",
+   "quickness",
+   "quicker than"
+  ],
+  "d": "The deer ran quickly.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Speak ___ near the nests.",
+  "c": "softly",
+  "w": [
+   "soft",
+   "softness",
+   "more soft"
+  ],
+  "d": "Speak softly near the nests.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The sloth climbs very ___.",
+  "c": "slowly",
+  "w": [
+   "slow",
+   "slowness",
+   "more slow"
+  ],
+  "d": "The sloth climbs very slowly.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The goat jumps ___ from rock to rock.",
+  "c": "easily",
+  "w": [
+   "easy",
+   "ease",
+   "more easy"
+  ],
+  "d": "The goat jumps easily from rock to rock.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The bird sings ___.",
+  "c": "beautifully",
+  "w": [
+   "beautiful",
+   "beauty",
+   "more beautiful"
+  ],
+  "d": "The bird sings beautifully.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Penguins walk ___ the ice.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "Penguins walk on the ice.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The fish swim ___ the rocks and the weeds.",
+  "c": "among",
+  "w": [
+   "between of",
+   "onto",
+   "into"
+  ],
+  "d": "The fish swim among the rocks and the weeds.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: A rabbit popped ___ of its hole.",
+  "c": "out",
+  "w": [
+   "up to",
+   "in",
+   "at"
+  ],
+  "d": "A rabbit popped out of its hole.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The squirrel ran ___ the trunk to the top.",
+  "c": "up",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "The squirrel ran up the trunk to the top.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The otter slid ___ the bank into the river.",
+  "c": "down",
+  "w": [
+   "at",
+   "of",
+   "in front"
+  ],
+  "d": "The otter slid down the bank into the river.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: A heron is standing ___ the middle of the stream.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "A heron is standing in the middle of the stream.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The path goes ___ the forest to the other side.",
+  "c": "through",
+  "w": [
+   "between",
+   "above",
+   "at"
+  ],
+  "d": "The path goes through the forest to the other side.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The kite is circling ___ our heads.",
+  "c": "above",
+  "w": [
+   "into",
+   "between",
+   "onto"
+  ],
+  "d": "The kite is circling above our heads.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: A toad is hiding ___ that flat stone.",
+  "c": "under",
+  "w": [
+   "between",
+   "into",
+   "along"
+  ],
+  "d": "A toad is hiding under that flat stone.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: We camped ___ the lake, not far from the water.",
+  "c": "near",
+  "w": [
+   "far from",
+   "into",
+   "onto"
+  ],
+  "d": "We camped near the lake, not far from the water.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The cubs stay close ___ their mother.",
+  "c": "to",
+  "w": [
+   "from",
+   "of",
+   "at"
+  ],
+  "d": "The cubs stay close to their mother.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Some animals are afraid ___ fire.",
+  "c": "of",
+  "w": [
+   "at",
+   "from",
+   "with"
+  ],
+  "d": "Some animals are afraid of fire.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Parrots are famous ___ copying sounds.",
+  "c": "for",
+  "w": [
+   "with",
+   "at",
+   "of"
+  ],
+  "d": "Parrots are famous for copying sounds.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The park is full ___ wild flowers.",
+  "c": "of",
+  "w": [
+   "with of",
+   "from",
+   "at"
+  ],
+  "d": "The park is full of wild flowers.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: I am interested ___ sea creatures.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "I am interested in sea creatures.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: We are looking forward ___ seeing the flamingos.",
+  "c": "to",
+  "w": [
+   "for",
+   "at",
+   "of"
+  ],
+  "d": "We are looking forward to seeing the flamingos.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: The dog is looking ___ its ball everywhere.",
+  "c": "for",
+  "w": [
+   "at to",
+   "of",
+   "on"
+  ],
+  "d": "The dog is looking for its ball everywhere.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Look ___ that rainbow!",
+  "c": "at",
+  "w": [
+   "to",
+   "on",
+   "of"
+  ],
+  "d": "Look at that rainbow!",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: We listened ___ the frogs all evening.",
+  "c": "to",
+  "w": [
+   "at",
+   "for",
+   "of"
+  ],
+  "d": "We listened to the frogs all evening.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: It depends ___ the weather.",
+  "c": "on",
+  "w": [
+   "at",
+   "of",
+   "in"
+  ],
+  "d": "It depends on the weather.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Thank you ___ showing us the nest.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "Thank you for showing us the nest.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: We went to the reserve ___ rare birds.",
+  "c": "to see",
+  "w": [
+   "for see",
+   "see",
+   "seeing to"
+  ],
+  "d": "We went to the reserve to see rare birds.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: It is dangerous ___ alone in the mountains.",
+  "c": "to hike",
+  "w": [
+   "hike",
+   "hiking to",
+   "hikes"
+  ],
+  "d": "It is dangerous to hike alone in the mountains.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Sara wants ___ a vet one day.",
+  "c": "to become",
+  "w": [
+   "become",
+   "becoming",
+   "becomes"
+  ],
+  "d": "Sara wants to become a vet one day.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: I enjoy ___ shells.",
+  "c": "collecting",
+  "w": [
+   "collect",
+   "collects",
+   "collected"
+  ],
+  "d": "I enjoy collecting shells.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Stop ___ so much noise; the deer will run.",
+  "c": "making",
+  "w": [
+   "to making",
+   "make",
+   "made"
+  ],
+  "d": "Stop making so much noise; the deer will run.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t forget ___ the gate.",
+  "c": "to shut",
+  "w": [
+   "shutting to",
+   "shut",
+   "shuts"
+  ],
+  "d": "Don’t forget to shut the gate.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Let the frog ___ back to the pond.",
+  "c": "hop",
+  "w": [
+   "to hop",
+   "hopping",
+   "hops"
+  ],
+  "d": "Let the frog hop back to the pond.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: The guide made us ___ very still.",
+  "c": "stand",
+  "w": [
+   "to stand",
+   "standing",
+   "stood"
+  ],
+  "d": "The guide made us stand very still.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: I would love ___ a whale.",
+  "c": "to see",
+  "w": [
+   "see",
+   "seeing to",
+   "saw"
+  ],
+  "d": "I would love to see a whale.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: The mole ___ a new tunnel under our lawn this week.",
+  "c": "is digging",
+  "w": [
+   "digs",
+   "dig",
+   "dug"
+  ],
+  "d": "The mole is digging a new tunnel under our lawn this week.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Most lizards ___ eggs.",
+  "c": "lay",
+  "w": [
+   "are lay",
+   "lays",
+   "laying"
+  ],
+  "d": "Most lizards lay eggs.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: A firefly ___ in the dark.",
+  "c": "glows",
+  "w": [
+   "is glow",
+   "glow",
+   "glowing"
+  ],
+  "d": "A firefly glows in the dark.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The children ___ quietly behind the bush now.",
+  "c": "are hiding",
+  "w": [
+   "hides",
+   "hide",
+   "is hiding"
+  ],
+  "d": "The children are hiding quietly behind the bush now.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: My cousin ___ on a farm with fifty goats.",
+  "c": "works",
+  "w": [
+   "work",
+   "working",
+   "to work"
+  ],
+  "d": "My cousin works on a farm with fifty goats.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Whales ___ long songs to each other.",
+  "c": "sing",
+  "w": [
+   "sings",
+   "singing",
+   "to sing"
+  ],
+  "d": "Whales sing long songs to each other.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: It ___ heavily; the ducks seem delighted.",
+  "c": "is raining",
+  "w": [
+   "rains",
+   "rain",
+   "rained"
+  ],
+  "d": "It is raining heavily; the ducks seem delighted.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Our cat never ___ birds.",
+  "c": "catches",
+  "w": [
+   "is catching",
+   "catch",
+   "catching"
+  ],
+  "d": "Our cat never catches birds.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ a strange noise. What is it?",
+  "c": "can hear",
+  "w": [
+   "am hear",
+   "hears",
+   "hearing"
+  ],
+  "d": "I can hear a strange noise. What is it?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Look, the peacock ___ its tail!",
+  "c": "is opening",
+  "w": [
+   "opens",
+   "open",
+   "opened"
+  ],
+  "d": "Look, the peacock is opening its tail!",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ the otters this morning?",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "do"
+  ],
+  "d": "Where are the otters this morning?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: What colour ___ a flamingo’s legs?",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "do"
+  ],
+  "d": "What colour are a flamingo’s legs?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: How heavy ___ that tortoise?",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "does"
+  ],
+  "d": "How heavy is that tortoise?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ the rabbits when you are away?",
+  "c": "feeds",
+  "w": [
+   "feed",
+   "feeding",
+   "do feed"
+  ],
+  "d": "Who feeds the rabbits when you are away?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Which animals ___ in your village?",
+  "c": "live",
+  "w": [
+   "lives",
+   "living",
+   "is live"
+  ],
+  "d": "Which animals live in your village?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: A crab has two big ___.",
+  "c": "claws",
+  "w": [
+   "beaks",
+   "hooves",
+   "antlers"
+  ],
+  "d": "A crab has two big claws.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: An eagle has a sharp, hooked ___.",
+  "c": "beak",
+  "w": [
+   "paw",
+   "trunk",
+   "fin"
+  ],
+  "d": "An eagle has a sharp, hooked beak.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: An elephant picks up food with its ___.",
+  "c": "trunk",
+  "w": [
+   "beak",
+   "fin",
+   "shell"
+  ],
+  "d": "An elephant picks up food with its trunk.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: A fish steers with its tail and ___.",
+  "c": "fins",
+  "w": [
+   "wings",
+   "paws",
+   "horns"
+  ],
+  "d": "A fish steers with its tail and fins.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: A snail carries its ___ on its back.",
+  "c": "shell",
+  "w": [
+   "nest",
+   "hive",
+   "web"
+  ],
+  "d": "A snail carries its shell on its back.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: A male deer grows ___.",
+  "c": "antlers",
+  "w": [
+   "fins",
+   "tusks of fish",
+   "feathers"
+  ],
+  "d": "A male deer grows antlers.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A walrus has two long ___.",
+  "c": "tusks",
+  "w": [
+   "antlers",
+   "beaks",
+   "fins"
+  ],
+  "d": "A walrus has two long tusks.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A horse’s feet end in ___.",
+  "c": "hooves",
+  "w": [
+   "claws",
+   "fins",
+   "flippers"
+  ],
+  "d": "A horse’s feet end in hooves.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A seal swims with its ___.",
+  "c": "flippers",
+  "w": [
+   "hooves",
+   "wings",
+   "antlers"
+  ],
+  "d": "A seal swims with its flippers.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Birds are covered in ___.",
+  "c": "feathers",
+  "w": [
+   "scales",
+   "wool",
+   "spines"
+  ],
+  "d": "Birds are covered in feathers.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Most fish are covered in ___.",
+  "c": "scales",
+  "w": [
+   "feathers",
+   "fur",
+   "wool"
+  ],
+  "d": "Most fish are covered in scales.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A hedgehog is covered in ___.",
+  "c": "spines",
+  "w": [
+   "feathers",
+   "scales",
+   "wool"
+  ],
+  "d": "A hedgehog is covered in spines.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A cat has soft ___ on its body.",
+  "c": "fur",
+  "w": [
+   "feathers",
+   "scales",
+   "shell"
+  ],
+  "d": "A cat has soft fur on its body.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: We get wool from ___.",
+  "c": "sheep",
+  "w": [
+   "hens",
+   "bees",
+   "frogs"
+  ],
+  "d": "We get wool from sheep.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: We get honey from ___.",
+  "c": "bees",
+  "w": [
+   "goats",
+   "hens",
+   "ducks"
+  ],
+  "d": "We get honey from bees.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A female sheep is called a ___.",
+  "c": "ewe",
+  "w": [
+   "hen",
+   "sow",
+   "doe of cats"
+  ],
+  "d": "A female sheep is called a ewe.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: An animal that eats only plants is a ___.",
+  "c": "herbivore",
+  "w": [
+   "carnivore",
+   "predator",
+   "scavenger of meat"
+  ],
+  "d": "An animal that eats only plants is a herbivore.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: An animal that hunts others is a ___.",
+  "c": "predator",
+  "w": [
+   "prey",
+   "herbivore",
+   "plant"
+  ],
+  "d": "An animal that hunts others is a predator.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The mouse is the owl’s ___.",
+  "c": "prey",
+  "w": [
+   "predator",
+   "keeper",
+   "parent"
+  ],
+  "d": "The mouse is the owl’s prey.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Frogs are ___: they live in water and on land.",
+  "c": "amphibians",
+  "w": [
+   "mammals",
+   "reptiles",
+   "insects"
+  ],
+  "d": "Frogs are amphibians: they live in water and on land.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A snake is a ___.",
+  "c": "reptile",
+  "w": [
+   "mammal",
+   "bird",
+   "insect"
+  ],
+  "d": "A snake is a reptile.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A bat is a ___, although it flies.",
+  "c": "mammal",
+  "w": [
+   "bird",
+   "insect",
+   "reptile"
+  ],
+  "d": "A bat is a mammal, although it flies.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: A beetle is an ___.",
+  "c": "insect",
+  "w": [
+   "animal with fur",
+   "amphibian",
+   "arachnid"
+  ],
+  "d": "A beetle is an insect.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The biggest desert animals often rest ___ the hottest hours.",
+  "c": "during",
+  "w": [
+   "while",
+   "when of",
+   "since"
+  ],
+  "d": "The biggest desert animals often rest during the hottest hours.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: We waited ___ two hours to see a beaver.",
+  "c": "for",
+  "w": [
+   "since",
+   "from",
+   "ago"
+  ],
+  "d": "We waited for two hours to see a beaver.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The ranger has worked here ___ 2015.",
+  "c": "since",
+  "w": [
+   "for",
+   "during",
+   "from of"
+  ],
+  "d": "The ranger has worked here since 2015.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: That old tree fell three days ___.",
+  "c": "ago",
+  "w": [
+   "before of",
+   "since",
+   "later than"
+  ],
+  "d": "That old tree fell three days ago.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Wait ___ the deer has crossed.",
+  "c": "until",
+  "w": [
+   "during",
+   "despite",
+   "than"
+  ],
+  "d": "Wait until the deer has crossed.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Take water with you ___ you get thirsty.",
+  "c": "in case",
+  "w": [
+   "despite",
+   "during",
+   "than"
+  ],
+  "d": "Take water with you in case you get thirsty.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ it was cold, the children stayed to watch.",
+  "c": "Although",
+  "w": [
+   "Despite",
+   "During",
+   "Because of"
+  ],
+  "d": "Although it was cold, the children stayed to watch.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: We stayed inside ___ the storm.",
+  "c": "because of",
+  "w": [
+   "because",
+   "although",
+   "so"
+  ],
+  "d": "We stayed inside because of the storm.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: The fox came ___ the hens were asleep.",
+  "c": "while",
+  "w": [
+   "during",
+   "despite",
+   "than"
+  ],
+  "d": "The fox came while the hens were asleep.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the rain stops, we will look for snails.",
+  "c": "When",
+  "w": [
+   "During",
+   "Despite",
+   "Than"
+  ],
+  "d": "When the rain stops, we will look for snails.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: If you shout, the birds ___ away.",
+  "c": "will fly",
+  "w": [
+   "flew",
+   "flying",
+   "to fly"
+  ],
+  "d": "If you shout, the birds will fly away.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: If it is sunny, we ___ to the nature park.",
+  "c": "will go",
+  "w": [
+   "went",
+   "going",
+   "gone"
+  ],
+  "d": "If it is sunny, we will go to the nature park.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: There is a crow ___ the fence.",
+  "c": "on",
+  "w": [
+   "at of",
+   "into",
+   "from"
+  ],
+  "d": "There is a crow on the fence.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: The hamster runs round and ___ in its wheel.",
+  "c": "round",
+  "w": [
+   "over of",
+   "back of",
+   "down of"
+  ],
+  "d": "The hamster runs round and round in its wheel.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Every one of the chicks ___ healthy.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Every one of the chicks is healthy.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Neither of the cubs ___ hungry.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Neither of the cubs is hungry.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Some of the water ___ frozen.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Some of the water is frozen.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Some of the ducks ___ asleep.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "Some of the ducks are asleep.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: The police ___ searching for the lost goat.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "The police are searching for the lost goat.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: A pair of swans ___ on the lake every May.",
+  "c": "nests",
+  "w": [
+   "nest",
+   "nesting",
+   "to nest"
+  ],
+  "d": "A pair of swans nests on the lake every May.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Sheep ___ in the high meadow in summer.",
+  "c": "graze",
+  "w": [
+   "grazes",
+   "grazing",
+   "to graze"
+  ],
+  "d": "Sheep graze in the high meadow in summer.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: This mouse is tiny; I have never seen a ___ one.",
+  "c": "smaller",
+  "w": [
+   "small",
+   "smallest",
+   "more small"
+  ],
+  "d": "This mouse is tiny; I have never seen a smaller one.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Giraffes ___ long necks.",
+  "c": "have",
+  "w": [
+   "has",
+   "is",
+   "are"
+  ],
+  "d": "Giraffes have long necks.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: A kangaroo ___ on two strong legs.",
+  "c": "hops",
+  "w": [
+   "hop",
+   "hopping",
+   "to hop"
+  ],
+  "d": "A kangaroo hops on two strong legs.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ see any stars tonight because of the clouds.",
+  "c": "can’t",
+  "w": [
+   "mustn’t to",
+   "isn’t",
+   "don’t can"
+  ],
+  "d": "We can’t see any stars tonight because of the clouds.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The bear ___ in the river right now.",
+  "c": "is fishing",
+  "w": [
+   "fishes",
+   "fish",
+   "fished"
+  ],
+  "d": "The bear is fishing in the river right now.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Do hens have teeth? No, they ___.",
+  "c": "don’t",
+  "w": [
+   "doesn’t",
+   "aren’t",
+   "haven’t got to"
+  ],
+  "d": "Do hens have teeth? No, they don’t.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Is a whale a fish? No, it ___.",
+  "c": "isn’t",
+  "w": [
+   "doesn’t",
+   "don’t",
+   "hasn’t"
+  ],
+  "d": "Is a whale a fish? No, it isn’t.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: This nest is empty; the birds have flown ___.",
+  "c": "away",
+  "w": [
+   "of",
+   "from",
+   "at"
+  ],
+  "d": "This nest is empty; the birds have flown away.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The ivy grows ___ the wall to the roof.",
+  "c": "up",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "The ivy grows up the wall to the roof.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Keep your dog ___ a lead near the sheep.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "Keep your dog on a lead near the sheep.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The reserve opens ___ sunrise.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "The reserve opens at sunrise.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Turtles return ___ the same beach.",
+  "c": "to",
+  "w": [
+   "at",
+   "in",
+   "of"
+  ],
+  "d": "Turtles return to the same beach.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The guide told us a story ___ a clever crow.",
+  "c": "about",
+  "w": [
+   "of to",
+   "at",
+   "for"
+  ],
+  "d": "The guide told us a story about a clever crow.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The park closes ___ January for repairs.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "The park closes in January for repairs.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: We saw the comet ___ Friday night.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "We saw the comet on Friday night.",
+  "g": "z"
+ }
+]

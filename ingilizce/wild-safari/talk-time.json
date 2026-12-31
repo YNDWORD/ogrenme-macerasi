@@ -1,0 +1,2641 @@
+[
+ {
+  "q": "Uygun cevabı seç:\n“Where do camels live?”",
+  "c": "In hot, sandy deserts.",
+  "w": [
+   "A tadpole.",
+   "As a team, called a pack.",
+   "A fox, judging by the narrow shape."
+  ],
+  "d": "Uygun karşılık: In hot, sandy deserts."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can a parrot do?”",
+  "c": "It can copy human words.",
+  "w": [
+   "They rest half their brain at a time.",
+   "The biggest ones certainly are.",
+   "The rooster wins every morning."
+  ],
+  "d": "Uygun karşılık: It can copy human words."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which animal is the tallest?”",
+  "c": "The giraffe, by a long way.",
+  "w": [
+   "Slowly, on one slimy foot.",
+   "Oil on their feathers keeps water off.",
+   "Yes, in tunnels underneath it."
+  ],
+  "d": "Uygun karşılık: The giraffe, by a long way."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can penguins fly?”",
+  "c": "No, but they are brilliant swimmers.",
+  "w": [
+   "As a team, called a pack.",
+   "To find warmth and food.",
+   "Fetching my slippers."
+  ],
+  "d": "Uygun karşılık: No, but they are brilliant swimmers."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do pandas eat?”",
+  "c": "Mostly bamboo shoots.",
+  "w": [
+   "Heavier than twenty elephants.",
+   "Surprisingly well, using the trunk like a snorkel.",
+   "It may learn who brings the flakes."
+  ],
+  "d": "Uygun karşılık: Mostly bamboo shoots."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How fast can a cheetah run?”",
+  "c": "Faster than a car in town.",
+  "w": [
+   "They rarely see much of it.",
+   "On warm summer evenings.",
+   "The grasshopper."
+  ],
+  "d": "Uygun karşılık: Faster than a car in town."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do frogs lay their eggs?”",
+  "c": "In still water such as ponds.",
+  "w": [
+   "A herd of zebras at the river.",
+   "People destroy the places where they live.",
+   "The badger comes out after dark."
+  ],
+  "d": "Uygun karşılık: In still water such as ponds."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do bears sleep in winter?”",
+  "c": "Food is scarce and it is cold.",
+  "w": [
+   "Some pass one hundred years.",
+   "In shallow salty lakes.",
+   "Warm, with a long dry season."
+  ],
+  "d": "Uygun karşılık: Food is scarce and it is cold."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does a camel store in its hump?”",
+  "c": "Fat, not water.",
+  "w": [
+   "The biggest ones certainly are.",
+   "Very far, almost right round.",
+   "The badger comes out after dark."
+  ],
+  "d": "Uygun karşılık: Fat, not water."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who looks after animals at the zoo?”",
+  "c": "A keeper in green boots.",
+  "w": [
+   "In still water such as ponds.",
+   "It is trying to cool itself.",
+   "Lavender and other bright blossoms."
+  ],
+  "d": "Uygun karşılık: A keeper in green boots."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have you ever seen a whale?”",
+  "c": "Only in a documentary on television.",
+  "w": [
+   "The otter, because it looks so playful.",
+   "People destroy the places where they live.",
+   "Eight, all covered in tiny hairs."
+  ],
+  "d": "Uygun karşılık: Only in a documentary on television."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your favourite animal?”",
+  "c": "The otter, because it looks so playful.",
+  "w": [
+   "No, but they are brilliant swimmers.",
+   "Slowly, on one slimy foot.",
+   "They may disappear for good."
+  ],
+  "d": "Uygun karşılık: The otter, because it looks so playful."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are sharks fish or mammals?”",
+  "c": "They are fish with gills.",
+  "w": [
+   "Under dry stones in warm places.",
+   "Oil on their feathers keeps water off.",
+   "They bury them under the soil."
+  ],
+  "d": "Uygun karşılık: They are fish with gills."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many legs has a spider got?”",
+  "c": "Eight, all covered in tiny hairs.",
+  "w": [
+   "The tiger is usually heavier.",
+   "No, but they are brilliant swimmers.",
+   "By listening to echoes."
+  ],
+  "d": "Uygun karşılık: Eight, all covered in tiny hairs."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do bees make?”",
+  "c": "Golden honey in wax combs.",
+  "w": [
+   "A family of busy beavers.",
+   "Faster than a car in town.",
+   "On warm summer evenings."
+  ],
+  "d": "Uygun karşılık: Golden honey in wax combs."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do owls hunt?”",
+  "c": "Over dark fields at night.",
+  "w": [
+   "A pouch for her joey.",
+   "They rest half their brain at a time.",
+   "One stands guard and barks."
+  ],
+  "d": "Uygun karşılık: Over dark fields at night."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is a snake dangerous?”",
+  "c": "Some are, so keep your distance.",
+  "w": [
+   "The dolphin leaves us all behind.",
+   "To stay on the marked path.",
+   "The rooster wins every morning."
+  ],
+  "d": "Uygun karşılık: Some are, so keep your distance."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do fish breathe?”",
+  "c": "They take oxygen through their gills.",
+  "w": [
+   "They rarely see much of it.",
+   "They rest half their brain at a time.",
+   "People destroy the places where they live."
+  ],
+  "d": "Uygun karşılık: They take oxygen through their gills."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are elephants’ ears so big?”",
+  "c": "Flapping them helps to cool down.",
+  "w": [
+   "Cold enough to freeze your eyelashes.",
+   "Call a vet or a wildlife centre.",
+   "A keeper in green boots."
+  ],
+  "d": "Uygun karşılık: Flapping them helps to cool down."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What sound does a wolf make?”",
+  "c": "A long howl under the moon.",
+  "w": [
+   "Rarely, they prefer the evening.",
+   "To impress a partner.",
+   "People destroy the places where they live."
+  ],
+  "d": "Uygun karşılık: A long howl under the moon."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which bird cannot fly but runs fast?”",
+  "c": "The ostrich.",
+  "w": [
+   "The biggest ones certainly are.",
+   "Very far, almost right round.",
+   "Countless creatures depend on it."
+  ],
+  "d": "Uygun karşılık: The ostrich."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can a crocodile climb trees?”",
+  "c": "Small ones sometimes can.",
+  "w": [
+   "Some pass one hundred years.",
+   "The ostrich.",
+   "Food is scarce and it is cold."
+  ],
+  "d": "Uygun karşılık: Small ones sometimes can."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What lives in the coral reef?”",
+  "c": "Colourful fish, crabs and turtles.",
+  "w": [
+   "They climb cliffs with ease.",
+   "A keeper in green boots.",
+   "To impress a partner."
+  ],
+  "d": "Uygun karşılık: Colourful fish, crabs and turtles."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How does a chameleon hide?”",
+  "c": "It changes its skin colour.",
+  "w": [
+   "No, some in Australia are black.",
+   "Cactus and a few tough shrubs.",
+   "Three speckled eggs."
+  ],
+  "d": "Uygun karşılık: It changes its skin colour."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the polar bear’s home?”",
+  "c": "On the frozen Arctic ice.",
+  "w": [
+   "Flapping them helps to cool down.",
+   "Golden honey in wax combs.",
+   "Small ones sometimes can."
+  ],
+  "d": "Uygun karşılık: On the frozen Arctic ice."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What must we do in a forest?”",
+  "c": "Put out fires and take litter home.",
+  "w": [
+   "They climb cliffs with ease.",
+   "Its coat grows thicker.",
+   "No, human snacks can make them ill."
+  ],
+  "d": "Uygun karşılık: Put out fires and take litter home."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can we feed the deer?”",
+  "c": "No, human snacks can make them ill.",
+  "w": [
+   "They bury them under the soil.",
+   "Lavender and other bright blossoms.",
+   "Walk up it with sticky toes."
+  ],
+  "d": "Uygun karşılık: No, human snacks can make them ill."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do birds fly south?”",
+  "c": "To find warmth and food.",
+  "w": [
+   "Put out fires and take litter home.",
+   "High among the branches.",
+   "The silkworm, inside its cocoon."
+  ],
+  "d": "Uygun karşılık: To find warmth and food."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long can a tortoise live?”",
+  "c": "Some pass one hundred years.",
+  "w": [
+   "It can copy human words.",
+   "As a team, called a pack.",
+   "Lavender and other bright blossoms."
+  ],
+  "d": "Uygun karşılık: Some pass one hundred years."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What has a kangaroo got in front?”",
+  "c": "A pouch for her joey.",
+  "w": [
+   "It changes its skin colour.",
+   "The biggest ones certainly are.",
+   "Faster than a car in town."
+  ],
+  "d": "Uygun karşılık: A pouch for her joey."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which animal gives us wool?”",
+  "c": "The sheep on our hillside.",
+  "w": [
+   "High among the branches.",
+   "People destroy the places where they live.",
+   "On a high rocky ledge."
+  ],
+  "d": "Uygun karşılık: The sheep on our hillside."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do dolphins sleep?”",
+  "c": "They rest half their brain at a time.",
+  "w": [
+   "Cold enough to freeze your eyelashes.",
+   "Warming itself in the sun.",
+   "They may disappear for good."
+  ],
+  "d": "Uygun karşılık: They rest half their brain at a time."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is a baby frog called?”",
+  "c": "A tadpole.",
+  "w": [
+   "In holes in the wet sand.",
+   "They may disappear for good.",
+   "Perhaps to confuse biting flies."
+  ],
+  "d": "Uygun karşılık: A tadpole."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the rainforest important?”",
+  "c": "Countless creatures depend on it.",
+  "w": [
+   "Its coat grows thicker.",
+   "Oil on their feathers keeps water off.",
+   "On a few protected beaches."
+  ],
+  "d": "Uygun karşılık: Countless creatures depend on it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can we do for street cats?”",
+  "c": "Leave clean water and some food.",
+  "w": [
+   "They may disappear for good.",
+   "Flapping them helps to cool down.",
+   "One stands guard and barks."
+  ],
+  "d": "Uygun karşılık: Leave clean water and some food."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do squirrels keep nuts?”",
+  "c": "They bury them under the soil.",
+  "w": [
+   "No, human snacks can make them ill.",
+   "Oil on their feathers keeps water off.",
+   "Seals, fish and dark cold water."
+  ],
+  "d": "Uygun karşılık: They bury them under the soil."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which is bigger, a lion or a tiger?”",
+  "c": "The tiger is usually heavier.",
+  "w": [
+   "They climb cliffs with ease.",
+   "A keeper in green boots.",
+   "Just wasps, ladybirds are fine."
+  ],
+  "d": "Uygun karşılık: The tiger is usually heavier."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do bats find their way?”",
+  "c": "By listening to echoes.",
+  "w": [
+   "In holes in the wet sand.",
+   "Cactus and a few tough shrubs.",
+   "Golden honey in wax combs."
+  ],
+  "d": "Uygun karşılık: By listening to echoes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you see on the safari?”",
+  "c": "A herd of zebras at the river.",
+  "w": [
+   "They may disappear for good.",
+   "The dolphin leaves us all behind.",
+   "Heavier than twenty elephants."
+  ],
+  "d": "Uygun karşılık: A herd of zebras at the river."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you afraid of insects?”",
+  "c": "Just wasps, ladybirds are fine.",
+  "w": [
+   "To stay on the marked path.",
+   "One stands guard and barks.",
+   "Many times its own height."
+  ],
+  "d": "Uygun karşılık: Just wasps, ladybirds are fine."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can owls turn their heads far?”",
+  "c": "Very far, almost right round.",
+  "w": [
+   "They take oxygen through their gills.",
+   "Two, unlike its Arabian cousin.",
+   "Its coat grows thicker."
+  ],
+  "d": "Uygun karşılık: Very far, almost right round."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does a caterpillar become?”",
+  "c": "A butterfly or a moth.",
+  "w": [
+   "A keeper in green boots.",
+   "In still water such as ponds.",
+   "They take oxygen through their gills."
+  ],
+  "d": "Uygun karşılık: A butterfly or a moth."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do seals rest?”",
+  "c": "On rocks beside the sea.",
+  "w": [
+   "Not easily, its tail gets in the way.",
+   "They are usually very quiet.",
+   "Spring has arrived."
+  ],
+  "d": "Uygun karşılık: On rocks beside the sea."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do zebras have stripes?”",
+  "c": "Perhaps to confuse biting flies.",
+  "w": [
+   "A long howl under the moon.",
+   "High among the branches.",
+   "Walk up it with sticky toes."
+  ],
+  "d": "Uygun karşılık: Perhaps to confuse biting flies."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is it cold in the mountains?”",
+  "c": "Freezing, even in June at the top.",
+  "w": [
+   "In shallow salty lakes.",
+   "His antlers are itching.",
+   "Its coat grows thicker."
+  ],
+  "d": "Uygun karşılık: Freezing, even in June at the top."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What grows in the desert?”",
+  "c": "Cactus and a few tough shrubs.",
+  "w": [
+   "Eight, all covered in tiny hairs.",
+   "A family of busy beavers.",
+   "Some are, so keep your distance."
+  ],
+  "d": "Uygun karşılık: Cactus and a few tough shrubs."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do ants carry big crumbs?”",
+  "c": "They work together in a long line.",
+  "w": [
+   "The oak goes bare in winter.",
+   "Some are, so keep your distance.",
+   "Horses often doze that way."
+  ],
+  "d": "Uygun karşılık: They work together in a long line."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who built that dam in the stream?”",
+  "c": "A family of busy beavers.",
+  "w": [
+   "By not wasting it at home.",
+   "A tadpole.",
+   "It may learn who brings the flakes."
+  ],
+  "d": "Uygun karşılık: A family of busy beavers."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What must campers never do?”",
+  "c": "Leave a fire burning.",
+  "w": [
+   "Flapping them helps to cool down.",
+   "Small ones sometimes can.",
+   "No, it belongs to the fungi."
+  ],
+  "d": "Uygun karşılık: Leave a fire burning."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which animal sleeps standing up?”",
+  "c": "Horses often doze that way.",
+  "w": [
+   "Two, unlike its Arabian cousin.",
+   "On warm summer evenings.",
+   "The badger comes out after dark."
+  ],
+  "d": "Uygun karşılık: Horses often doze that way."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do all swans have white feathers?”",
+  "c": "No, some in Australia are black.",
+  "w": [
+   "A pouch for her joey.",
+   "Eight, all covered in tiny hairs.",
+   "By listening to echoes."
+  ],
+  "d": "Uygun karşılık: No, some in Australia are black."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can we protect sea turtles?”",
+  "c": "Keep beaches dark and clean at night.",
+  "w": [
+   "Two, unlike its Arabian cousin.",
+   "Mostly bamboo shoots.",
+   "In old hollow trees."
+  ],
+  "d": "Uygun karşılık: Keep beaches dark and clean at night."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is in a bird’s nest?”",
+  "c": "Three speckled eggs.",
+  "w": [
+   "They are usually very quiet.",
+   "Faster than a car in town.",
+   "Just wasps, ladybirds are fine."
+  ],
+  "d": "Uygun karşılık: Three speckled eggs."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can you find a scorpion?”",
+  "c": "Under dry stones in warm places.",
+  "w": [
+   "The elephant, so people say.",
+   "Yes, in tunnels underneath it.",
+   "The rooster wins every morning."
+  ],
+  "d": "Uygun karşılık: Under dry stones in warm places."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why does a dog pant?”",
+  "c": "It is trying to cool itself.",
+  "w": [
+   "It can copy human words.",
+   "Slowly, on one slimy foot.",
+   "It has three hearts."
+  ],
+  "d": "Uygun karşılık: It is trying to cool itself."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can a goldfish recognise you?”",
+  "c": "It may learn who brings the flakes.",
+  "w": [
+   "Two, unlike its Arabian cousin.",
+   "A herd of zebras at the river.",
+   "They work together in a long line."
+  ],
+  "d": "Uygun karşılık: It may learn who brings the flakes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What colour is a flamingo?”",
+  "c": "Pink, thanks to what it eats.",
+  "w": [
+   "High among the branches.",
+   "People destroy the places where they live.",
+   "Small ones sometimes can."
+  ],
+  "d": "Uygun karşılık: Pink, thanks to what it eats."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How heavy is a blue whale?”",
+  "c": "Heavier than twenty elephants.",
+  "w": [
+   "Call a vet or a wildlife centre.",
+   "It has three hearts.",
+   "A tadpole."
+  ],
+  "d": "Uygun karşılık: Heavier than twenty elephants."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do monkeys like to play?”",
+  "c": "High among the branches.",
+  "w": [
+   "The biggest ones certainly are.",
+   "Some are, so keep your distance.",
+   "As a team, called a pack."
+  ],
+  "d": "Uygun karşılık: High among the branches."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you wear on a jungle walk?”",
+  "c": "Long trousers and strong boots.",
+  "w": [
+   "Grass is hard to digest.",
+   "The dolphin leaves us all behind.",
+   "No, but they are brilliant swimmers."
+  ],
+  "d": "Uygun karşılık: Long trousers and strong boots."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are hedgehogs awake at noon?”",
+  "c": "Rarely, they prefer the evening.",
+  "w": [
+   "Heavier than twenty elephants.",
+   "On rocks beside the sea.",
+   "A herd of zebras at the river."
+  ],
+  "d": "Uygun karşılık: Rarely, they prefer the evening."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which creature spins silk?”",
+  "c": "The silkworm, inside its cocoon.",
+  "w": [
+   "To find warmth and food.",
+   "On rocks beside the sea.",
+   "They take oxygen through their gills."
+  ],
+  "d": "Uygun karşılık: The silkworm, inside its cocoon."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the river like here?”",
+  "c": "Deep, fast and very cold.",
+  "w": [
+   "Two, unlike its Arabian cousin.",
+   "They may disappear for good.",
+   "No, but they are brilliant swimmers."
+  ],
+  "d": "Uygun karşılık: Deep, fast and very cold."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could a mouse live in the snow?”",
+  "c": "Yes, in tunnels underneath it.",
+  "w": [
+   "Grass is hard to digest.",
+   "Deep, fast and very cold.",
+   "In shallow salty lakes."
+  ],
+  "d": "Uygun karşılık: Yes, in tunnels underneath it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is that stag shaking his head?”",
+  "c": "His antlers are itching.",
+  "w": [
+   "A whole choir of birds.",
+   "Over dark fields at night.",
+   "Many times its own height."
+  ],
+  "d": "Uygun karşılık: His antlers are itching."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do ducks stay dry?”",
+  "c": "Oil on their feathers keeps water off.",
+  "w": [
+   "The biggest ones certainly are.",
+   "They bury them under the soil.",
+   "They rest half their brain at a time."
+  ],
+  "d": "Uygun karşılık: Oil on their feathers keeps water off."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should I do if I find a chick?”",
+  "c": "Leave it, the parents are probably near.",
+  "w": [
+   "The dolphin leaves us all behind.",
+   "They take oxygen through their gills.",
+   "Many times its own height."
+  ],
+  "d": "Uygun karşılık: Leave it, the parents are probably near."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where are the lions now?”",
+  "c": "Dozing in the shade of an acacia.",
+  "w": [
+   "Leave a fire burning.",
+   "No, some in Australia are black.",
+   "Oil on their feathers keeps water off."
+  ],
+  "d": "Uygun karşılık: Dozing in the shade of an acacia."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is a mushroom a plant?”",
+  "c": "No, it belongs to the fungi.",
+  "w": [
+   "On rocks beside the sea.",
+   "To stay on the marked path.",
+   "His antlers are itching."
+  ],
+  "d": "Uygun karşılık: No, it belongs to the fungi."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you call a group of fish?”",
+  "c": "A shoal.",
+  "w": [
+   "They are usually very quiet.",
+   "Rarely, they prefer the evening.",
+   "Surprisingly well, using the trunk like a snorkel."
+  ],
+  "d": "Uygun karşılık: A shoal."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When do fireflies glow?”",
+  "c": "On warm summer evenings.",
+  "w": [
+   "Grass is hard to digest.",
+   "Leave it, the parents are probably near.",
+   "The biggest ones certainly are."
+  ],
+  "d": "Uygun karşılık: On warm summer evenings."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can elephants swim?”",
+  "c": "Surprisingly well, using the trunk like a snorkel.",
+  "w": [
+   "On a high rocky ledge.",
+   "Fat, not water.",
+   "A fox, judging by the narrow shape."
+  ],
+  "d": "Uygun karşılık: Surprisingly well, using the trunk like a snorkel."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What made these footprints?”",
+  "c": "A fox, judging by the narrow shape.",
+  "w": [
+   "Some are, so keep your distance.",
+   "As a team, called a pack.",
+   "Some pass one hundred years."
+  ],
+  "d": "Uygun karşılık: A fox, judging by the narrow shape."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are some animals endangered?”",
+  "c": "People destroy the places where they live.",
+  "w": [
+   "Leave clean water and some food.",
+   "In hot, sandy deserts.",
+   "Cactus and a few tough shrubs."
+  ],
+  "d": "Uygun karşılık: People destroy the places where they live."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which insect jumps very far?”",
+  "c": "The grasshopper.",
+  "w": [
+   "Rarely, they prefer the evening.",
+   "It is trying to cool itself.",
+   "Not easily, its tail gets in the way."
+  ],
+  "d": "Uygun karşılık: The grasshopper."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do goats like mountains?”",
+  "c": "They climb cliffs with ease.",
+  "w": [
+   "On a few protected beaches.",
+   "They bury them under the soil.",
+   "Pink, thanks to what it eats."
+  ],
+  "d": "Uygun karşılık: They climb cliffs with ease."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the weather in the savanna?”",
+  "c": "Warm, with a long dry season.",
+  "w": [
+   "Very far, almost right round.",
+   "On a high rocky ledge.",
+   "Spring has arrived."
+  ],
+  "d": "Uygun karşılık: Warm, with a long dry season."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How does a snail move?”",
+  "c": "Slowly, on one slimy foot.",
+  "w": [
+   "Call a vet or a wildlife centre.",
+   "Over dark fields at night.",
+   "Freezing, even in June at the top."
+  ],
+  "d": "Uygun karşılık: Slowly, on one slimy foot."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where does an eagle build its home?”",
+  "c": "On a high rocky ledge.",
+  "w": [
+   "A family of busy beavers.",
+   "Warm, with a long dry season.",
+   "Warming itself in the sun."
+  ],
+  "d": "Uygun karşılık: On a high rocky ledge."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can you hear at dawn?”",
+  "c": "A whole choir of birds.",
+  "w": [
+   "In hot, sandy deserts.",
+   "Surprisingly well, using the trunk like a snorkel.",
+   "Two, unlike its Arabian cousin."
+  ],
+  "d": "Uygun karşılık: A whole choir of birds."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is the fastest swimmer here?”",
+  "c": "The dolphin leaves us all behind.",
+  "w": [
+   "Pink, thanks to what it eats.",
+   "The badger comes out after dark.",
+   "Not easily, its tail gets in the way."
+  ],
+  "d": "Uygun karşılık: The dolphin leaves us all behind."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you keep a snake as a pet?”",
+  "c": "Never, I prefer something furry.",
+  "w": [
+   "The tiger is usually heavier.",
+   "Three speckled eggs.",
+   "The giraffe, by a long way."
+  ],
+  "d": "Uygun karşılık: Never, I prefer something furry."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do cows chew for so long?”",
+  "c": "Grass is hard to digest.",
+  "w": [
+   "On rocks beside the sea.",
+   "The biggest ones certainly are.",
+   "Freezing, even in June at the top."
+  ],
+  "d": "Uygun karşılık: Grass is hard to digest."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should we plant for butterflies?”",
+  "c": "Lavender and other bright blossoms.",
+  "w": [
+   "Not without a guide and a lamp.",
+   "To find warmth and food.",
+   "On the frozen Arctic ice."
+  ],
+  "d": "Uygun karşılık: Lavender and other bright blossoms."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How cold is the Antarctic?”",
+  "c": "Cold enough to freeze your eyelashes.",
+  "w": [
+   "Freezing, even in June at the top.",
+   "Pink, thanks to what it eats.",
+   "On a high rocky ledge."
+  ],
+  "d": "Uygun karşılık: Cold enough to freeze your eyelashes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is a lizard doing on the wall?”",
+  "c": "Warming itself in the sun.",
+  "w": [
+   "Never, I prefer something furry.",
+   "Rarely, they prefer the evening.",
+   "Some sting badly, so don’t."
+  ],
+  "d": "Uygun karşılık: Warming itself in the sun."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which animal carries its house?”",
+  "c": "The tortoise with its shell.",
+  "w": [
+   "Yes, in tunnels underneath it.",
+   "They rest half their brain at a time.",
+   "Not without a guide and a lamp."
+  ],
+  "d": "Uygun karşılık: The tortoise with its shell."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you name a nocturnal animal?”",
+  "c": "The badger comes out after dark.",
+  "w": [
+   "In hot, sandy deserts.",
+   "On a high rocky ledge.",
+   "Flapping them helps to cool down."
+  ],
+  "d": "Uygun karşılık: The badger comes out after dark."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do crabs hide at low tide?”",
+  "c": "In holes in the wet sand.",
+  "w": [
+   "Eight, all covered in tiny hairs.",
+   "Warm, with a long dry season.",
+   "The otter, because it looks so playful."
+  ],
+  "d": "Uygun karşılık: In holes in the wet sand."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do wolves hunt?”",
+  "c": "As a team, called a pack.",
+  "w": [
+   "The giraffe, by a long way.",
+   "Food is scarce and it is cold.",
+   "Three speckled eggs."
+  ],
+  "d": "Uygun karşılık: As a team, called a pack."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is special about an octopus?”",
+  "c": "It has three hearts.",
+  "w": [
+   "Surprisingly well, using the trunk like a snorkel.",
+   "Keep beaches dark and clean at night.",
+   "Slowly, on one slimy foot."
+  ],
+  "d": "Uygun karşılık: It has three hearts."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do camels like rain?”",
+  "c": "They rarely see much of it.",
+  "w": [
+   "The giraffe, by a long way.",
+   "A pouch for her joey.",
+   "On the frozen Arctic ice."
+  ],
+  "d": "Uygun karşılık: They rarely see much of it."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why mustn’t we pick rare flowers?”",
+  "c": "They may disappear for good.",
+  "w": [
+   "They climb cliffs with ease.",
+   "The oak goes bare in winter.",
+   "Over dark fields at night."
+  ],
+  "d": "Uygun karşılık: They may disappear for good."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is louder, the rooster or the hen?”",
+  "c": "The rooster wins every morning.",
+  "w": [
+   "As a team, called a pack.",
+   "The badger comes out after dark.",
+   "Three speckled eggs."
+  ],
+  "d": "Uygun karşılık: The rooster wins every morning."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the cave safe to enter?”",
+  "c": "Not without a guide and a lamp.",
+  "w": [
+   "Many times its own height.",
+   "The sheep on our hillside.",
+   "A fox, judging by the narrow shape."
+  ],
+  "d": "Uygun karşılık: Not without a guide and a lamp."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do storks eat?”",
+  "c": "Frogs, worms and small fish.",
+  "w": [
+   "Perhaps to confuse biting flies.",
+   "Flapping them helps to cool down.",
+   "A keeper in green boots."
+  ],
+  "d": "Uygun karşılık: Frogs, worms and small fish."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How high can a flea jump?”",
+  "c": "Many times its own height.",
+  "w": [
+   "They bury them under the soil.",
+   "A family of busy beavers.",
+   "Countless creatures depend on it."
+  ],
+  "d": "Uygun karşılık: Many times its own height."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did the ranger tell us?”",
+  "c": "To stay on the marked path.",
+  "w": [
+   "On the frozen Arctic ice.",
+   "No, some in Australia are black.",
+   "Keep beaches dark and clean at night."
+  ],
+  "d": "Uygun karşılık: To stay on the marked path."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are whales bigger than sharks?”",
+  "c": "The biggest ones certainly are.",
+  "w": [
+   "Cold enough to freeze your eyelashes.",
+   "Leave a fire burning.",
+   "Seals, fish and dark cold water."
+  ],
+  "d": "Uygun karşılık: The biggest ones certainly are."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can I watch turtles hatch?”",
+  "c": "On a few protected beaches.",
+  "w": [
+   "The oak goes bare in winter.",
+   "By listening to echoes.",
+   "Its coat grows thicker."
+  ],
+  "d": "Uygun karşılık: On a few protected beaches."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How does a skunk defend itself?”",
+  "c": "With a terrible smell.",
+  "w": [
+   "Long trousers and strong boots.",
+   "To impress a partner.",
+   "They are usually very quiet."
+  ],
+  "d": "Uygun karşılık: With a terrible smell."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is under the ice?”",
+  "c": "Seals, fish and dark cold water.",
+  "w": [
+   "Eight, all covered in tiny hairs.",
+   "Only in a documentary on television.",
+   "To find warmth and food."
+  ],
+  "d": "Uygun karşılık: Seals, fish and dark cold water."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do peacocks spread their tails?”",
+  "c": "To impress a partner.",
+  "w": [
+   "Very far, almost right round.",
+   "Some sting badly, so don’t.",
+   "A whole choir of birds."
+  ],
+  "d": "Uygun karşılık: To impress a partner."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which tree loses its leaves?”",
+  "c": "The oak goes bare in winter.",
+  "w": [
+   "On warm summer evenings.",
+   "Grass is hard to digest.",
+   "Only in a documentary on television."
+  ],
+  "d": "Uygun karşılık: The oak goes bare in winter."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do rabbits make much noise?”",
+  "c": "They are usually very quiet.",
+  "w": [
+   "Warm, with a long dry season.",
+   "Put out fires and take litter home.",
+   "Leave it, the parents are probably near."
+  ],
+  "d": "Uygun karşılık: They are usually very quiet."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your dog’s best trick?”",
+  "c": "Fetching my slippers.",
+  "w": [
+   "On warm summer evenings.",
+   "To impress a partner.",
+   "Spring has arrived."
+  ],
+  "d": "Uygun karşılık: Fetching my slippers."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can we save water for wildlife?”",
+  "c": "By not wasting it at home.",
+  "w": [
+   "Just wasps, ladybirds are fine.",
+   "People destroy the places where they live.",
+   "The tortoise with its shell."
+  ],
+  "d": "Uygun karşılık: By not wasting it at home."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do flamingos stand?”",
+  "c": "In shallow salty lakes.",
+  "w": [
+   "Fetching my slippers.",
+   "Oil on their feathers keeps water off.",
+   "The grasshopper."
+  ],
+  "d": "Uygun karşılık: In shallow salty lakes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can a kangaroo walk backwards?”",
+  "c": "Not easily, its tail gets in the way.",
+  "w": [
+   "Lavender and other bright blossoms.",
+   "A long howl under the moon.",
+   "Call a vet or a wildlife centre."
+  ],
+  "d": "Uygun karşılık: Not easily, its tail gets in the way."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which animal is famous for memory?”",
+  "c": "The elephant, so people say.",
+  "w": [
+   "No, it belongs to the fungi.",
+   "Some pass one hundred years.",
+   "No, but they are brilliant swimmers."
+  ],
+  "d": "Uygun karşılık: The elephant, so people say."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What does a mole do all day?”",
+  "c": "Digs tunnels in the dark.",
+  "w": [
+   "Flapping them helps to cool down.",
+   "They work together in a long line.",
+   "They rarely see much of it."
+  ],
+  "d": "Uygun karşılık: Digs tunnels in the dark."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the sky full of swallows?”",
+  "c": "Spring has arrived.",
+  "w": [
+   "In old hollow trees.",
+   "Very far, almost right round.",
+   "On warm summer evenings."
+  ],
+  "d": "Uygun karşılık: Spring has arrived."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many humps has a Bactrian camel?”",
+  "c": "Two, unlike its Arabian cousin.",
+  "w": [
+   "The rooster wins every morning.",
+   "With a terrible smell.",
+   "No, it belongs to the fungi."
+  ],
+  "d": "Uygun karşılık: Two, unlike its Arabian cousin."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should we do with a broken bird’s wing?”",
+  "c": "Call a vet or a wildlife centre.",
+  "w": [
+   "As a team, called a pack.",
+   "By not wasting it at home.",
+   "Surprisingly well, using the trunk like a snorkel."
+  ],
+  "d": "Uygun karşılık: Call a vet or a wildlife centre."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are jellyfish safe to touch?”",
+  "c": "Some sting badly, so don’t.",
+  "w": [
+   "Its coat grows thicker.",
+   "Heavier than twenty elephants.",
+   "Perhaps to confuse biting flies."
+  ],
+  "d": "Uygun karşılık: Some sting badly, so don’t."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where does the bear find honey?”",
+  "c": "In old hollow trees.",
+  "w": [
+   "A fox, judging by the narrow shape.",
+   "Some sting badly, so don’t.",
+   "Call a vet or a wildlife centre."
+  ],
+  "d": "Uygun karşılık: In old hollow trees."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who warns the meerkats of danger?”",
+  "c": "One stands guard and barks.",
+  "w": [
+   "Digs tunnels in the dark.",
+   "Fetching my slippers.",
+   "As a team, called a pack."
+  ],
+  "d": "Uygun karşılık: One stands guard and barks."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can a gecko do on glass?”",
+  "c": "Walk up it with sticky toes.",
+  "w": [
+   "Keep beaches dark and clean at night.",
+   "One stands guard and barks.",
+   "Slowly, on one slimy foot."
+  ],
+  "d": "Uygun karşılık: Walk up it with sticky toes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How does winter change the fox?”",
+  "c": "Its coat grows thicker.",
+  "w": [
+   "Frogs, worms and small fish.",
+   "Countless creatures depend on it.",
+   "Seals, fish and dark cold water."
+  ],
+  "d": "Uygun karşılık: Its coat grows thicker."
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In hot, sandy deserts.”",
+  "c": "Where do camels live?",
+  "w": [
+   "How many humps has a Bactrian camel?",
+   "What do you wear on a jungle walk?",
+   "When do fireflies glow?"
+  ],
+  "d": "“Where do camels live?” → “In hot, sandy deserts.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It can copy human words.”",
+  "c": "What can a parrot do?",
+  "w": [
+   "Why do bears sleep in winter?",
+   "Where can I watch turtles hatch?",
+   "How can we protect sea turtles?"
+  ],
+  "d": "“What can a parrot do?” → “It can copy human words.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The giraffe, by a long way.”",
+  "c": "Which animal is the tallest?",
+  "w": [
+   "How do bats find their way?",
+   "Where are the lions now?",
+   "Where do flamingos stand?"
+  ],
+  "d": "“Which animal is the tallest?” → “The giraffe, by a long way.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No, but they are brilliant swimmers.”",
+  "c": "Can penguins fly?",
+  "w": [
+   "When do fireflies glow?",
+   "Why are elephants’ ears so big?",
+   "What do you wear on a jungle walk?"
+  ],
+  "d": "“Can penguins fly?” → “No, but they are brilliant swimmers.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Mostly bamboo shoots.”",
+  "c": "What do pandas eat?",
+  "w": [
+   "Where do owls hunt?",
+   "How do wolves hunt?",
+   "Where do squirrels keep nuts?"
+  ],
+  "d": "“What do pandas eat?” → “Mostly bamboo shoots.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Faster than a car in town.”",
+  "c": "How fast can a cheetah run?",
+  "w": [
+   "Can penguins fly?",
+   "Who is the fastest swimmer here?",
+   "Which is bigger, a lion or a tiger?"
+  ],
+  "d": "“How fast can a cheetah run?” → “Faster than a car in town.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In still water such as ponds.”",
+  "c": "Where do frogs lay their eggs?",
+  "w": [
+   "What is under the ice?",
+   "Why is the sky full of swallows?",
+   "Are whales bigger than sharks?"
+  ],
+  "d": "“Where do frogs lay their eggs?” → “In still water such as ponds.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Food is scarce and it is cold.”",
+  "c": "Why do bears sleep in winter?",
+  "w": [
+   "Would you keep a snake as a pet?",
+   "How heavy is a blue whale?",
+   "What did the ranger tell us?"
+  ],
+  "d": "“Why do bears sleep in winter?” → “Food is scarce and it is cold.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Fat, not water.”",
+  "c": "What does a camel store in its hump?",
+  "w": [
+   "Have you ever seen a whale?",
+   "How do fish breathe?",
+   "Can a goldfish recognise you?"
+  ],
+  "d": "“What does a camel store in its hump?” → “Fat, not water.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A keeper in green boots.”",
+  "c": "Who looks after animals at the zoo?",
+  "w": [
+   "Which bird cannot fly but runs fast?",
+   "Where do owls hunt?",
+   "What must we do in a forest?"
+  ],
+  "d": "“Who looks after animals at the zoo?” → “A keeper in green boots.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only in a documentary on television.”",
+  "c": "Have you ever seen a whale?",
+  "w": [
+   "How does a snail move?",
+   "How do bats find their way?",
+   "What is your favourite animal?"
+  ],
+  "d": "“Have you ever seen a whale?” → “Only in a documentary on television.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The otter, because it looks so playful.”",
+  "c": "What is your favourite animal?",
+  "w": [
+   "Where do seals rest?",
+   "How does a skunk defend itself?",
+   "Are jellyfish safe to touch?"
+  ],
+  "d": "“What is your favourite animal?” → “The otter, because it looks so playful.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They are fish with gills.”",
+  "c": "Are sharks fish or mammals?",
+  "w": [
+   "Who looks after animals at the zoo?",
+   "Where can you find a scorpion?",
+   "Where do frogs lay their eggs?"
+  ],
+  "d": "“Are sharks fish or mammals?” → “They are fish with gills.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Eight, all covered in tiny hairs.”",
+  "c": "How many legs has a spider got?",
+  "w": [
+   "Who built that dam in the stream?",
+   "How heavy is a blue whale?",
+   "How do ducks stay dry?"
+  ],
+  "d": "“How many legs has a spider got?” → “Eight, all covered in tiny hairs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Golden honey in wax combs.”",
+  "c": "What do bees make?",
+  "w": [
+   "How can we save water for wildlife?",
+   "Where can I watch turtles hatch?",
+   "Is a mushroom a plant?"
+  ],
+  "d": "“What do bees make?” → “Golden honey in wax combs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Over dark fields at night.”",
+  "c": "Where do owls hunt?",
+  "w": [
+   "Are sharks fish or mammals?",
+   "Could a mouse live in the snow?",
+   "How does a snail move?"
+  ],
+  "d": "“Where do owls hunt?” → “Over dark fields at night.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Some are, so keep your distance.”",
+  "c": "Is a snake dangerous?",
+  "w": [
+   "What is your favourite animal?",
+   "What can you hear at dawn?",
+   "What grows in the desert?"
+  ],
+  "d": "“Is a snake dangerous?” → “Some are, so keep your distance.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They take oxygen through their gills.”",
+  "c": "How do fish breathe?",
+  "w": [
+   "Are whales bigger than sharks?",
+   "Which animal sleeps standing up?",
+   "Can a kangaroo walk backwards?"
+  ],
+  "d": "“How do fish breathe?” → “They take oxygen through their gills.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Flapping them helps to cool down.”",
+  "c": "Why are elephants’ ears so big?",
+  "w": [
+   "How does a chameleon hide?",
+   "What must we do in a forest?",
+   "Which tree loses its leaves?"
+  ],
+  "d": "“Why are elephants’ ears so big?” → “Flapping them helps to cool down.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A long howl under the moon.”",
+  "c": "What sound does a wolf make?",
+  "w": [
+   "Can a crocodile climb trees?",
+   "Would you keep a snake as a pet?",
+   "Where do frogs lay their eggs?"
+  ],
+  "d": "“What sound does a wolf make?” → “A long howl under the moon.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The ostrich.”",
+  "c": "Which bird cannot fly but runs fast?",
+  "w": [
+   "Have you ever seen a whale?",
+   "Why mustn’t we pick rare flowers?",
+   "Are you afraid of insects?"
+  ],
+  "d": "“Which bird cannot fly but runs fast?” → “The ostrich.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Small ones sometimes can.”",
+  "c": "Can a crocodile climb trees?",
+  "w": [
+   "Which animal gives us wool?",
+   "How do wolves hunt?",
+   "Where can I watch turtles hatch?"
+  ],
+  "d": "“Can a crocodile climb trees?” → “Small ones sometimes can.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Colourful fish, crabs and turtles.”",
+  "c": "What lives in the coral reef?",
+  "w": [
+   "Where do camels live?",
+   "Why do zebras have stripes?",
+   "Who is louder, the rooster or the hen?"
+  ],
+  "d": "“What lives in the coral reef?” → “Colourful fish, crabs and turtles.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It changes its skin colour.”",
+  "c": "How does a chameleon hide?",
+  "w": [
+   "What is a lizard doing on the wall?",
+   "Where are the lions now?",
+   "Are you afraid of insects?"
+  ],
+  "d": "“How does a chameleon hide?” → “It changes its skin colour.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On the frozen Arctic ice.”",
+  "c": "Where is the polar bear’s home?",
+  "w": [
+   "What do storks eat?",
+   "Who looks after animals at the zoo?",
+   "Which is bigger, a lion or a tiger?"
+  ],
+  "d": "“Where is the polar bear’s home?” → “On the frozen Arctic ice.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Put out fires and take litter home.”",
+  "c": "What must we do in a forest?",
+  "w": [
+   "Can a kangaroo walk backwards?",
+   "Can you name a nocturnal animal?",
+   "When do fireflies glow?"
+  ],
+  "d": "“What must we do in a forest?” → “Put out fires and take litter home.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No, human snacks can make them ill.”",
+  "c": "Can we feed the deer?",
+  "w": [
+   "What can a parrot do?",
+   "Why are some animals endangered?",
+   "What should we plant for butterflies?"
+  ],
+  "d": "“Can we feed the deer?” → “No, human snacks can make them ill.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To find warmth and food.”",
+  "c": "Why do birds fly south?",
+  "w": [
+   "Can a kangaroo walk backwards?",
+   "Are sharks fish or mammals?",
+   "Do all swans have white feathers?"
+  ],
+  "d": "“Why do birds fly south?” → “To find warmth and food.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Some pass one hundred years.”",
+  "c": "How long can a tortoise live?",
+  "w": [
+   "What does a camel store in its hump?",
+   "Where can you find a scorpion?",
+   "What must campers never do?"
+  ],
+  "d": "“How long can a tortoise live?” → “Some pass one hundred years.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A pouch for her joey.”",
+  "c": "What has a kangaroo got in front?",
+  "w": [
+   "Where are the lions now?",
+   "How many humps has a Bactrian camel?",
+   "Do dolphins sleep?"
+  ],
+  "d": "“What has a kangaroo got in front?” → “A pouch for her joey.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The sheep on our hillside.”",
+  "c": "Which animal gives us wool?",
+  "w": [
+   "Why is the rainforest important?",
+   "Do rabbits make much noise?",
+   "How can we save water for wildlife?"
+  ],
+  "d": "“Which animal gives us wool?” → “The sheep on our hillside.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They rest half their brain at a time.”",
+  "c": "Do dolphins sleep?",
+  "w": [
+   "What can a gecko do on glass?",
+   "Why is that stag shaking his head?",
+   "How do wolves hunt?"
+  ],
+  "d": "“Do dolphins sleep?” → “They rest half their brain at a time.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A tadpole.”",
+  "c": "What is a baby frog called?",
+  "w": [
+   "Where do monkeys like to play?",
+   "When do fireflies glow?",
+   "How high can a flea jump?"
+  ],
+  "d": "“What is a baby frog called?” → “A tadpole.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Countless creatures depend on it.”",
+  "c": "Why is the rainforest important?",
+  "w": [
+   "What do storks eat?",
+   "Which animal sleeps standing up?",
+   "How does a snail move?"
+  ],
+  "d": "“Why is the rainforest important?” → “Countless creatures depend on it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Leave clean water and some food.”",
+  "c": "What can we do for street cats?",
+  "w": [
+   "Where do camels live?",
+   "Where is the polar bear’s home?",
+   "Can elephants swim?"
+  ],
+  "d": "“What can we do for street cats?” → “Leave clean water and some food.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They bury them under the soil.”",
+  "c": "Where do squirrels keep nuts?",
+  "w": [
+   "What does a camel store in its hump?",
+   "Could a mouse live in the snow?",
+   "What is special about an octopus?"
+  ],
+  "d": "“Where do squirrels keep nuts?” → “They bury them under the soil.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The tiger is usually heavier.”",
+  "c": "Which is bigger, a lion or a tiger?",
+  "w": [
+   "Why is that stag shaking his head?",
+   "How long can a tortoise live?",
+   "How do ants carry big crumbs?"
+  ],
+  "d": "“Which is bigger, a lion or a tiger?” → “The tiger is usually heavier.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“By listening to echoes.”",
+  "c": "How do bats find their way?",
+  "w": [
+   "Which is bigger, a lion or a tiger?",
+   "Is a mushroom a plant?",
+   "Can a kangaroo walk backwards?"
+  ],
+  "d": "“How do bats find their way?” → “By listening to echoes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A herd of zebras at the river.”",
+  "c": "What did you see on the safari?",
+  "w": [
+   "Why are elephants’ ears so big?",
+   "Is a mushroom a plant?",
+   "Why do bears sleep in winter?"
+  ],
+  "d": "“What did you see on the safari?” → “A herd of zebras at the river.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Just wasps, ladybirds are fine.”",
+  "c": "Are you afraid of insects?",
+  "w": [
+   "What can a gecko do on glass?",
+   "Which insect jumps very far?",
+   "Which creature spins silk?"
+  ],
+  "d": "“Are you afraid of insects?” → “Just wasps, ladybirds are fine.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Very far, almost right round.”",
+  "c": "Can owls turn their heads far?",
+  "w": [
+   "Where do flamingos stand?",
+   "How does a snail move?",
+   "Why do birds fly south?"
+  ],
+  "d": "“Can owls turn their heads far?” → “Very far, almost right round.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A butterfly or a moth.”",
+  "c": "What does a caterpillar become?",
+  "w": [
+   "Are hedgehogs awake at noon?",
+   "How does a chameleon hide?",
+   "How do fish breathe?"
+  ],
+  "d": "“What does a caterpillar become?” → “A butterfly or a moth.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On rocks beside the sea.”",
+  "c": "Where do seals rest?",
+  "w": [
+   "What colour is a flamingo?",
+   "How many humps has a Bactrian camel?",
+   "What does a camel store in its hump?"
+  ],
+  "d": "“Where do seals rest?” → “On rocks beside the sea.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Perhaps to confuse biting flies.”",
+  "c": "Why do zebras have stripes?",
+  "w": [
+   "What is in a bird’s nest?",
+   "What do bees make?",
+   "Can a kangaroo walk backwards?"
+  ],
+  "d": "“Why do zebras have stripes?” → “Perhaps to confuse biting flies.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Freezing, even in June at the top.”",
+  "c": "Is it cold in the mountains?",
+  "w": [
+   "How fast can a cheetah run?",
+   "How do wolves hunt?",
+   "Where is the polar bear’s home?"
+  ],
+  "d": "“Is it cold in the mountains?” → “Freezing, even in June at the top.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cactus and a few tough shrubs.”",
+  "c": "What grows in the desert?",
+  "w": [
+   "Who warns the meerkats of danger?",
+   "Are jellyfish safe to touch?",
+   "Can you name a nocturnal animal?"
+  ],
+  "d": "“What grows in the desert?” → “Cactus and a few tough shrubs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They work together in a long line.”",
+  "c": "How do ants carry big crumbs?",
+  "w": [
+   "What do bees make?",
+   "Why is the sky full of swallows?",
+   "Where does the bear find honey?"
+  ],
+  "d": "“How do ants carry big crumbs?” → “They work together in a long line.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A family of busy beavers.”",
+  "c": "Who built that dam in the stream?",
+  "w": [
+   "Where can you find a scorpion?",
+   "Can penguins fly?",
+   "When do fireflies glow?"
+  ],
+  "d": "“Who built that dam in the stream?” → “A family of busy beavers.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Leave a fire burning.”",
+  "c": "What must campers never do?",
+  "w": [
+   "How heavy is a blue whale?",
+   "How high can a flea jump?",
+   "Can we feed the deer?"
+  ],
+  "d": "“What must campers never do?” → “Leave a fire burning.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Horses often doze that way.”",
+  "c": "Which animal sleeps standing up?",
+  "w": [
+   "Do all swans have white feathers?",
+   "How heavy is a blue whale?",
+   "Are whales bigger than sharks?"
+  ],
+  "d": "“Which animal sleeps standing up?” → “Horses often doze that way.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No, some in Australia are black.”",
+  "c": "Do all swans have white feathers?",
+  "w": [
+   "Which is bigger, a lion or a tiger?",
+   "Who is the fastest swimmer here?",
+   "Why do zebras have stripes?"
+  ],
+  "d": "“Do all swans have white feathers?” → “No, some in Australia are black.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Keep beaches dark and clean at night.”",
+  "c": "How can we protect sea turtles?",
+  "w": [
+   "What should we plant for butterflies?",
+   "What do pandas eat?",
+   "Why do cows chew for so long?"
+  ],
+  "d": "“How can we protect sea turtles?” → “Keep beaches dark and clean at night.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Three speckled eggs.”",
+  "c": "What is in a bird’s nest?",
+  "w": [
+   "Why does a dog pant?",
+   "Can owls turn their heads far?",
+   "Where do seals rest?"
+  ],
+  "d": "“What is in a bird’s nest?” → “Three speckled eggs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Under dry stones in warm places.”",
+  "c": "Where can you find a scorpion?",
+  "w": [
+   "Which tree loses its leaves?",
+   "Are hedgehogs awake at noon?",
+   "How many legs has a spider got?"
+  ],
+  "d": "“Where can you find a scorpion?” → “Under dry stones in warm places.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It is trying to cool itself.”",
+  "c": "Why does a dog pant?",
+  "w": [
+   "Where does an eagle build its home?",
+   "Are jellyfish safe to touch?",
+   "What is the weather in the savanna?"
+  ],
+  "d": "“Why does a dog pant?” → “It is trying to cool itself.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It may learn who brings the flakes.”",
+  "c": "Can a goldfish recognise you?",
+  "w": [
+   "What can a gecko do on glass?",
+   "How fast can a cheetah run?",
+   "How cold is the Antarctic?"
+  ],
+  "d": "“Can a goldfish recognise you?” → “It may learn who brings the flakes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Pink, thanks to what it eats.”",
+  "c": "What colour is a flamingo?",
+  "w": [
+   "Is a mushroom a plant?",
+   "Is it cold in the mountains?",
+   "Can a goldfish recognise you?"
+  ],
+  "d": "“What colour is a flamingo?” → “Pink, thanks to what it eats.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Heavier than twenty elephants.”",
+  "c": "How heavy is a blue whale?",
+  "w": [
+   "How many legs has a spider got?",
+   "What can you hear at dawn?",
+   "What does a mole do all day?"
+  ],
+  "d": "“How heavy is a blue whale?” → “Heavier than twenty elephants.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“High among the branches.”",
+  "c": "Where do monkeys like to play?",
+  "w": [
+   "Why is the rainforest important?",
+   "What is in a bird’s nest?",
+   "Why do zebras have stripes?"
+  ],
+  "d": "“Where do monkeys like to play?” → “High among the branches.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Long trousers and strong boots.”",
+  "c": "What do you wear on a jungle walk?",
+  "w": [
+   "Why do peacocks spread their tails?",
+   "Are sharks fish or mammals?",
+   "How do bats find their way?"
+  ],
+  "d": "“What do you wear on a jungle walk?” → “Long trousers and strong boots.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Rarely, they prefer the evening.”",
+  "c": "Are hedgehogs awake at noon?",
+  "w": [
+   "What does a mole do all day?",
+   "Which animal is the tallest?",
+   "What is the river like here?"
+  ],
+  "d": "“Are hedgehogs awake at noon?” → “Rarely, they prefer the evening.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The silkworm, inside its cocoon.”",
+  "c": "Which creature spins silk?",
+  "w": [
+   "Is the cave safe to enter?",
+   "Who is the fastest swimmer here?",
+   "Can a goldfish recognise you?"
+  ],
+  "d": "“Which creature spins silk?” → “The silkworm, inside its cocoon.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Deep, fast and very cold.”",
+  "c": "What is the river like here?",
+  "w": [
+   "Where do frogs lay their eggs?",
+   "Where does an eagle build its home?",
+   "Can owls turn their heads far?"
+  ],
+  "d": "“What is the river like here?” → “Deep, fast and very cold.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, in tunnels underneath it.”",
+  "c": "Could a mouse live in the snow?",
+  "w": [
+   "How do bats find their way?",
+   "Where do owls hunt?",
+   "Who warns the meerkats of danger?"
+  ],
+  "d": "“Could a mouse live in the snow?” → “Yes, in tunnels underneath it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“His antlers are itching.”",
+  "c": "Why is that stag shaking his head?",
+  "w": [
+   "Where do seals rest?",
+   "What should I do if I find a chick?",
+   "Who built that dam in the stream?"
+  ],
+  "d": "“Why is that stag shaking his head?” → “His antlers are itching.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Oil on their feathers keeps water off.”",
+  "c": "How do ducks stay dry?",
+  "w": [
+   "Do dolphins sleep?",
+   "Can owls turn their heads far?",
+   "What can we do for street cats?"
+  ],
+  "d": "“How do ducks stay dry?” → “Oil on their feathers keeps water off.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Leave it, the parents are probably near.”",
+  "c": "What should I do if I find a chick?",
+  "w": [
+   "Can elephants swim?",
+   "Why mustn’t we pick rare flowers?",
+   "How do wolves hunt?"
+  ],
+  "d": "“What should I do if I find a chick?” → “Leave it, the parents are probably near.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Dozing in the shade of an acacia.”",
+  "c": "Where are the lions now?",
+  "w": [
+   "What do you call a group of fish?",
+   "How heavy is a blue whale?",
+   "What is your dog’s best trick?"
+  ],
+  "d": "“Where are the lions now?” → “Dozing in the shade of an acacia.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No, it belongs to the fungi.”",
+  "c": "Is a mushroom a plant?",
+  "w": [
+   "What colour is a flamingo?",
+   "Where do frogs lay their eggs?",
+   "What can you hear at dawn?"
+  ],
+  "d": "“Is a mushroom a plant?” → “No, it belongs to the fungi.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A shoal.”",
+  "c": "What do you call a group of fish?",
+  "w": [
+   "How many humps has a Bactrian camel?",
+   "Are you afraid of insects?",
+   "Why do cows chew for so long?"
+  ],
+  "d": "“What do you call a group of fish?” → “A shoal.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On warm summer evenings.”",
+  "c": "When do fireflies glow?",
+  "w": [
+   "What is under the ice?",
+   "Are jellyfish safe to touch?",
+   "What do bees make?"
+  ],
+  "d": "“When do fireflies glow?” → “On warm summer evenings.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Surprisingly well, using the trunk like a snorkel.”",
+  "c": "Can elephants swim?",
+  "w": [
+   "How does a snail move?",
+   "Why does a dog pant?",
+   "Where do owls hunt?"
+  ],
+  "d": "“Can elephants swim?” → “Surprisingly well, using the trunk like a snorkel.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A fox, judging by the narrow shape.”",
+  "c": "What made these footprints?",
+  "w": [
+   "Who is louder, the rooster or the hen?",
+   "Where are the lions now?",
+   "Who built that dam in the stream?"
+  ],
+  "d": "“What made these footprints?” → “A fox, judging by the narrow shape.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“People destroy the places where they live.”",
+  "c": "Why are some animals endangered?",
+  "w": [
+   "Which is bigger, a lion or a tiger?",
+   "Where do monkeys like to play?",
+   "Are you afraid of insects?"
+  ],
+  "d": "“Why are some animals endangered?” → “People destroy the places where they live.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The grasshopper.”",
+  "c": "Which insect jumps very far?",
+  "w": [
+   "Why do zebras have stripes?",
+   "Why is the rainforest important?",
+   "How do fish breathe?"
+  ],
+  "d": "“Which insect jumps very far?” → “The grasshopper.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They climb cliffs with ease.”",
+  "c": "Do goats like mountains?",
+  "w": [
+   "Where do camels live?",
+   "Which creature spins silk?",
+   "How can we protect sea turtles?"
+  ],
+  "d": "“Do goats like mountains?” → “They climb cliffs with ease.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Warm, with a long dry season.”",
+  "c": "What is the weather in the savanna?",
+  "w": [
+   "Where are the lions now?",
+   "How does a chameleon hide?",
+   "Would you keep a snake as a pet?"
+  ],
+  "d": "“What is the weather in the savanna?” → “Warm, with a long dry season.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Slowly, on one slimy foot.”",
+  "c": "How does a snail move?",
+  "w": [
+   "What does a mole do all day?",
+   "Can owls turn their heads far?",
+   "What do you wear on a jungle walk?"
+  ],
+  "d": "“How does a snail move?” → “Slowly, on one slimy foot.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On a high rocky ledge.”",
+  "c": "Where does an eagle build its home?",
+  "w": [
+   "Who warns the meerkats of danger?",
+   "What can we do for street cats?",
+   "Are whales bigger than sharks?"
+  ],
+  "d": "“Where does an eagle build its home?” → “On a high rocky ledge.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A whole choir of birds.”",
+  "c": "What can you hear at dawn?",
+  "w": [
+   "Where is the polar bear’s home?",
+   "How can we protect sea turtles?",
+   "How do ducks stay dry?"
+  ],
+  "d": "“What can you hear at dawn?” → “A whole choir of birds.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The dolphin leaves us all behind.”",
+  "c": "Who is the fastest swimmer here?",
+  "w": [
+   "Do camels like rain?",
+   "What sound does a wolf make?",
+   "Where does an eagle build its home?"
+  ],
+  "d": "“Who is the fastest swimmer here?” → “The dolphin leaves us all behind.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Never, I prefer something furry.”",
+  "c": "Would you keep a snake as a pet?",
+  "w": [
+   "What do bees make?",
+   "How many humps has a Bactrian camel?",
+   "Who warns the meerkats of danger?"
+  ],
+  "d": "“Would you keep a snake as a pet?” → “Never, I prefer something furry.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Grass is hard to digest.”",
+  "c": "Why do cows chew for so long?",
+  "w": [
+   "When do fireflies glow?",
+   "What did you see on the safari?",
+   "How do ants carry big crumbs?"
+  ],
+  "d": "“Why do cows chew for so long?” → “Grass is hard to digest.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Lavender and other bright blossoms.”",
+  "c": "What should we plant for butterflies?",
+  "w": [
+   "How do bats find their way?",
+   "Can you name a nocturnal animal?",
+   "Where do flamingos stand?"
+  ],
+  "d": "“What should we plant for butterflies?” → “Lavender and other bright blossoms.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cold enough to freeze your eyelashes.”",
+  "c": "How cold is the Antarctic?",
+  "w": [
+   "What grows in the desert?",
+   "What does a caterpillar become?",
+   "What is a baby frog called?"
+  ],
+  "d": "“How cold is the Antarctic?” → “Cold enough to freeze your eyelashes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Warming itself in the sun.”",
+  "c": "What is a lizard doing on the wall?",
+  "w": [
+   "Are hedgehogs awake at noon?",
+   "How fast can a cheetah run?",
+   "Could a mouse live in the snow?"
+  ],
+  "d": "“What is a lizard doing on the wall?” → “Warming itself in the sun.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The tortoise with its shell.”",
+  "c": "Which animal carries its house?",
+  "w": [
+   "How can we protect sea turtles?",
+   "How can we save water for wildlife?",
+   "Do goats like mountains?"
+  ],
+  "d": "“Which animal carries its house?” → “The tortoise with its shell.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The badger comes out after dark.”",
+  "c": "Can you name a nocturnal animal?",
+  "w": [
+   "How do fish breathe?",
+   "Which tree loses its leaves?",
+   "What should we plant for butterflies?"
+  ],
+  "d": "“Can you name a nocturnal animal?” → “The badger comes out after dark.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In holes in the wet sand.”",
+  "c": "Where do crabs hide at low tide?",
+  "w": [
+   "Can we feed the deer?",
+   "How does a skunk defend itself?",
+   "What is in a bird’s nest?"
+  ],
+  "d": "“Where do crabs hide at low tide?” → “In holes in the wet sand.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“As a team, called a pack.”",
+  "c": "How do wolves hunt?",
+  "w": [
+   "Why do cows chew for so long?",
+   "Are you afraid of insects?",
+   "Which is bigger, a lion or a tiger?"
+  ],
+  "d": "“How do wolves hunt?” → “As a team, called a pack.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It has three hearts.”",
+  "c": "What is special about an octopus?",
+  "w": [
+   "How does winter change the fox?",
+   "Who warns the meerkats of danger?",
+   "Where are the lions now?"
+  ],
+  "d": "“What is special about an octopus?” → “It has three hearts.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They rarely see much of it.”",
+  "c": "Do camels like rain?",
+  "w": [
+   "Where do flamingos stand?",
+   "What is your dog’s best trick?",
+   "Where do camels live?"
+  ],
+  "d": "“Do camels like rain?” → “They rarely see much of it.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They may disappear for good.”",
+  "c": "Why mustn’t we pick rare flowers?",
+  "w": [
+   "How heavy is a blue whale?",
+   "Where do flamingos stand?",
+   "What do bees make?"
+  ],
+  "d": "“Why mustn’t we pick rare flowers?” → “They may disappear for good.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The rooster wins every morning.”",
+  "c": "Who is louder, the rooster or the hen?",
+  "w": [
+   "How many humps has a Bactrian camel?",
+   "Have you ever seen a whale?",
+   "How cold is the Antarctic?"
+  ],
+  "d": "“Who is louder, the rooster or the hen?” → “The rooster wins every morning.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not without a guide and a lamp.”",
+  "c": "Is the cave safe to enter?",
+  "w": [
+   "Which is bigger, a lion or a tiger?",
+   "How does a skunk defend itself?",
+   "What do storks eat?"
+  ],
+  "d": "“Is the cave safe to enter?” → “Not without a guide and a lamp.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Frogs, worms and small fish.”",
+  "c": "What do storks eat?",
+  "w": [
+   "Are you afraid of insects?",
+   "Why do bears sleep in winter?",
+   "Where can I watch turtles hatch?"
+  ],
+  "d": "“What do storks eat?” → “Frogs, worms and small fish.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Many times its own height.”",
+  "c": "How high can a flea jump?",
+  "w": [
+   "Which insect jumps very far?",
+   "Why do cows chew for so long?",
+   "Would you keep a snake as a pet?"
+  ],
+  "d": "“How high can a flea jump?” → “Many times its own height.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To stay on the marked path.”",
+  "c": "What did the ranger tell us?",
+  "w": [
+   "How many humps has a Bactrian camel?",
+   "Are hedgehogs awake at noon?",
+   "Do all swans have white feathers?"
+  ],
+  "d": "“What did the ranger tell us?” → “To stay on the marked path.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The biggest ones certainly are.”",
+  "c": "Are whales bigger than sharks?",
+  "w": [
+   "Where do owls hunt?",
+   "How many legs has a spider got?",
+   "What do you call a group of fish?"
+  ],
+  "d": "“Are whales bigger than sharks?” → “The biggest ones certainly are.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“On a few protected beaches.”",
+  "c": "Where can I watch turtles hatch?",
+  "w": [
+   "How does winter change the fox?",
+   "Why do birds fly south?",
+   "What is the river like here?"
+  ],
+  "d": "“Where can I watch turtles hatch?” → “On a few protected beaches.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“With a terrible smell.”",
+  "c": "How does a skunk defend itself?",
+  "w": [
+   "Where can I watch turtles hatch?",
+   "Is a snake dangerous?",
+   "Why is the rainforest important?"
+  ],
+  "d": "“How does a skunk defend itself?” → “With a terrible smell.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Seals, fish and dark cold water.”",
+  "c": "What is under the ice?",
+  "w": [
+   "Where does the bear find honey?",
+   "Where does an eagle build its home?",
+   "Can owls turn their heads far?"
+  ],
+  "d": "“What is under the ice?” → “Seals, fish and dark cold water.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To impress a partner.”",
+  "c": "Why do peacocks spread their tails?",
+  "w": [
+   "What can a parrot do?",
+   "Are whales bigger than sharks?",
+   "Is it cold in the mountains?"
+  ],
+  "d": "“Why do peacocks spread their tails?” → “To impress a partner.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The oak goes bare in winter.”",
+  "c": "Which tree loses its leaves?",
+  "w": [
+   "Can elephants swim?",
+   "How does a chameleon hide?",
+   "Why do peacocks spread their tails?"
+  ],
+  "d": "“Which tree loses its leaves?” → “The oak goes bare in winter.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They are usually very quiet.”",
+  "c": "Do rabbits make much noise?",
+  "w": [
+   "Why is the sky full of swallows?",
+   "What did the ranger tell us?",
+   "How many humps has a Bactrian camel?"
+  ],
+  "d": "“Do rabbits make much noise?” → “They are usually very quiet.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Fetching my slippers.”",
+  "c": "What is your dog’s best trick?",
+  "w": [
+   "How does a skunk defend itself?",
+   "Have you ever seen a whale?",
+   "When do fireflies glow?"
+  ],
+  "d": "“What is your dog’s best trick?” → “Fetching my slippers.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“By not wasting it at home.”",
+  "c": "How can we save water for wildlife?",
+  "w": [
+   "What does a mole do all day?",
+   "What is a lizard doing on the wall?",
+   "Is the cave safe to enter?"
+  ],
+  "d": "“How can we save water for wildlife?” → “By not wasting it at home.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In shallow salty lakes.”",
+  "c": "Where do flamingos stand?",
+  "w": [
+   "Are jellyfish safe to touch?",
+   "Which tree loses its leaves?",
+   "Do goats like mountains?"
+  ],
+  "d": "“Where do flamingos stand?” → “In shallow salty lakes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not easily, its tail gets in the way.”",
+  "c": "Can a kangaroo walk backwards?",
+  "w": [
+   "What is under the ice?",
+   "When do fireflies glow?",
+   "What does a camel store in its hump?"
+  ],
+  "d": "“Can a kangaroo walk backwards?” → “Not easily, its tail gets in the way.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The elephant, so people say.”",
+  "c": "Which animal is famous for memory?",
+  "w": [
+   "Can you name a nocturnal animal?",
+   "Is it cold in the mountains?",
+   "Is the cave safe to enter?"
+  ],
+  "d": "“Which animal is famous for memory?” → “The elephant, so people say.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Digs tunnels in the dark.”",
+  "c": "What does a mole do all day?",
+  "w": [
+   "How high can a flea jump?",
+   "Can owls turn their heads far?",
+   "Why do peacocks spread their tails?"
+  ],
+  "d": "“What does a mole do all day?” → “Digs tunnels in the dark.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Spring has arrived.”",
+  "c": "Why is the sky full of swallows?",
+  "w": [
+   "How does winter change the fox?",
+   "How does a skunk defend itself?",
+   "How can we protect sea turtles?"
+  ],
+  "d": "“Why is the sky full of swallows?” → “Spring has arrived.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Two, unlike its Arabian cousin.”",
+  "c": "How many humps has a Bactrian camel?",
+  "w": [
+   "What colour is a flamingo?",
+   "Where do crabs hide at low tide?",
+   "Are whales bigger than sharks?"
+  ],
+  "d": "“How many humps has a Bactrian camel?” → “Two, unlike its Arabian cousin.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Call a vet or a wildlife centre.”",
+  "c": "What should we do with a broken bird’s wing?",
+  "w": [
+   "When do fireflies glow?",
+   "Are hedgehogs awake at noon?",
+   "Where is the polar bear’s home?"
+  ],
+  "d": "“What should we do with a broken bird’s wing?” → “Call a vet or a wildlife centre.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Some sting badly, so don’t.”",
+  "c": "Are jellyfish safe to touch?",
+  "w": [
+   "Which creature spins silk?",
+   "What colour is a flamingo?",
+   "How long can a tortoise live?"
+  ],
+  "d": "“Are jellyfish safe to touch?” → “Some sting badly, so don’t.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In old hollow trees.”",
+  "c": "Where does the bear find honey?",
+  "w": [
+   "What do you wear on a jungle walk?",
+   "Can elephants swim?",
+   "Can a crocodile climb trees?"
+  ],
+  "d": "“Where does the bear find honey?” → “In old hollow trees.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“One stands guard and barks.”",
+  "c": "Who warns the meerkats of danger?",
+  "w": [
+   "Which insect jumps very far?",
+   "Would you keep a snake as a pet?",
+   "How many legs has a spider got?"
+  ],
+  "d": "“Who warns the meerkats of danger?” → “One stands guard and barks.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Walk up it with sticky toes.”",
+  "c": "What can a gecko do on glass?",
+  "w": [
+   "Why mustn’t we pick rare flowers?",
+   "Can owls turn their heads far?",
+   "Why does a dog pant?"
+  ],
+  "d": "“What can a gecko do on glass?” → “Walk up it with sticky toes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Its coat grows thicker.”",
+  "c": "How does winter change the fox?",
+  "w": [
+   "What does a caterpillar become?",
+   "What is a lizard doing on the wall?",
+   "Are sharks fish or mammals?"
+  ],
+  "d": "“How does winter change the fox?” → “Its coat grows thicker.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which animal changes colour in winter?”",
+  "c": "The Arctic hare turns snowy white.",
+  "w": [
+   "A keeper in green boots.",
+   "Keep beaches dark and clean at night.",
+   "Over dark fields at night."
+  ],
+  "d": "“Which animal changes colour in winter?” → “The Arctic hare turns snowy white.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The Arctic hare turns snowy white.”",
+  "c": "Which animal changes colour in winter?",
+  "w": [
+   "Who warns the meerkats of danger?",
+   "Why does a dog pant?",
+   "Where are the lions now?"
+  ],
+  "d": "“Which animal changes colour in winter?” → “The Arctic hare turns snowy white.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do plants drink?”",
+  "c": "Through their roots.",
+  "w": [
+   "A long howl under the moon.",
+   "To find warmth and food.",
+   "To impress a partner."
+  ],
+  "d": "“How do plants drink?” → “Through their roots.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Through their roots.”",
+  "c": "How do plants drink?",
+  "w": [
+   "Why is that stag shaking his head?",
+   "Are jellyfish safe to touch?",
+   "Do rabbits make much noise?"
+  ],
+  "d": "“How do plants drink?” → “Through their roots.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where does the otter rest?”",
+  "c": "In a burrow by the riverbank.",
+  "w": [
+   "Walk up it with sticky toes.",
+   "She has just laid an egg.",
+   "Our guide, years ago."
+  ],
+  "d": "“Where does the otter rest?” → “In a burrow by the riverbank.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In a burrow by the riverbank.”",
+  "c": "Where does the otter rest?",
+  "w": [
+   "What did you see on the safari?",
+   "What is in a bird’s nest?",
+   "Do all swans have white feathers?"
+  ],
+  "d": "“Where does the otter rest?” → “In a burrow by the riverbank.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can we take shells from every beach?”",
+  "c": "In some places it is forbidden.",
+  "w": [
+   "I counted thirty before I gave up.",
+   "On rocks beside the sea.",
+   "They bury them under the soil."
+  ],
+  "d": "“Can we take shells from every beach?” → “In some places it is forbidden.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In some places it is forbidden.”",
+  "c": "Can we take shells from every beach?",
+  "w": [
+   "How can we protect sea turtles?",
+   "What is the river like here?",
+   "Which animal gives us wool?"
+  ],
+  "d": "“Can we take shells from every beach?” → “In some places it is forbidden.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you call a young sheep?”",
+  "c": "A lamb.",
+  "w": [
+   "I counted thirty before I gave up.",
+   "Grass is hard to digest.",
+   "No, it belongs to the fungi."
+  ],
+  "d": "“What do you call a young sheep?” → “A lamb.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A lamb.”",
+  "c": "What do you call a young sheep?",
+  "w": [
+   "Why is the sky full of swallows?",
+   "How do wolves hunt?",
+   "Where do frogs lay their eggs?"
+  ],
+  "d": "“What do you call a young sheep?” → “A lamb.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is that hen so noisy?”",
+  "c": "She has just laid an egg.",
+  "w": [
+   "The grasshopper.",
+   "It may learn who brings the flakes.",
+   "Yes, in tunnels underneath it."
+  ],
+  "d": "“Why is that hen so noisy?” → “She has just laid an egg.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“She has just laid an egg.”",
+  "c": "Why is that hen so noisy?",
+  "w": [
+   "What should we plant for butterflies?",
+   "What do you wear on a jungle walk?",
+   "How do plants drink?"
+  ],
+  "d": "“Why is that hen so noisy?” → “She has just laid an egg.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many stripes does your toy tiger have?”",
+  "c": "I counted thirty before I gave up.",
+  "w": [
+   "Some sting badly, so don’t.",
+   "No, human snacks can make them ill.",
+   "They are usually very quiet."
+  ],
+  "d": "“How many stripes does your toy tiger have?” → “I counted thirty before I gave up.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I counted thirty before I gave up.”",
+  "c": "How many stripes does your toy tiger have?",
+  "w": [
+   "Is a snake dangerous?",
+   "What is a baby frog called?",
+   "Can owls turn their heads far?"
+  ],
+  "d": "“How many stripes does your toy tiger have?” → “I counted thirty before I gave up.”"
+ }
+]
