@@ -1,0 +1,2796 @@
+[
+ {
+  "q": "“universe” ne demektir?",
+  "c": "evren",
+  "w": [
+   "yakında",
+   "parlak",
+   "buluş"
+  ],
+  "d": "universe = evren",
+  "g": "tr"
+ },
+ {
+  "q": "“evren” İngilizcede nasıl söylenir?",
+  "c": "universe",
+  "w": [
+   "cheap",
+   "dark",
+   "passport"
+  ],
+  "d": "evren = universe",
+  "g": "en"
+ },
+ {
+  "q": "“space” ne demektir?",
+  "c": "uzay",
+  "w": [
+   "ülke",
+   "robot",
+   "çadır"
+  ],
+  "d": "space = uzay",
+  "g": "tr"
+ },
+ {
+  "q": "“uzay” İngilizcede nasıl söylenir?",
+  "c": "space",
+  "w": [
+   "sunglasses",
+   "hiking",
+   "next year"
+  ],
+  "d": "uzay = space",
+  "g": "en"
+ },
+ {
+  "q": "“sky” ne demektir?",
+  "c": "gökyüzü",
+  "w": [
+   "teleskop",
+   "güneşlenme",
+   "robot"
+  ],
+  "d": "sky = gökyüzü",
+  "g": "tr"
+ },
+ {
+  "q": "“gökyüzü” İngilizcede nasıl söylenir?",
+  "c": "sky",
+  "w": [
+   "explore",
+   "sunglasses",
+   "ship"
+  ],
+  "d": "gökyüzü = sky",
+  "g": "en"
+ },
+ {
+  "q": "“star” ne demektir?",
+  "c": "yıldız",
+  "w": [
+   "mühendis",
+   "uzaylı",
+   "varmak"
+  ],
+  "d": "star = yıldız",
+  "g": "tr"
+ },
+ {
+  "q": "“yıldız” İngilizcede nasıl söylenir?",
+  "c": "star",
+  "w": [
+   "countryside",
+   "sunglasses",
+   "soon"
+  ],
+  "d": "yıldız = star",
+  "g": "en"
+ },
+ {
+  "q": "“planet” ne demektir?",
+  "c": "gezegen",
+  "w": [
+   "fotoğraf makinesi",
+   "icat etmek",
+   "yolculuk"
+  ],
+  "d": "planet = gezegen",
+  "g": "tr"
+ },
+ {
+  "q": "“gezegen” İngilizcede nasıl söylenir?",
+  "c": "planet",
+  "w": [
+   "postcard",
+   "scientist",
+   "next year"
+  ],
+  "d": "gezegen = planet",
+  "g": "en"
+ },
+ {
+  "q": "“Earth” ne demektir?",
+  "c": "Dünya",
+  "w": [
+   "icat etmek",
+   "inşa etmek",
+   "huzurlu"
+  ],
+  "d": "Earth = Dünya",
+  "g": "tr"
+ },
+ {
+  "q": "“Dünya” İngilizcede nasıl söylenir?",
+  "c": "Earth",
+  "w": [
+   "wind turbine",
+   "map",
+   "country"
+  ],
+  "d": "Dünya = Earth",
+  "g": "en"
+ },
+ {
+  "q": "“Moon” ne demektir?",
+  "c": "Ay",
+  "w": [
+   "gelecek hafta",
+   "gezegen",
+   "pasaport"
+  ],
+  "d": "Moon = Ay",
+  "g": "tr"
+ },
+ {
+  "q": "“Ay” İngilizcede nasıl söylenir?",
+  "c": "Moon",
+  "w": [
+   "leave",
+   "solar panel",
+   "stay"
+  ],
+  "d": "Ay = Moon",
+  "g": "en"
+ },
+ {
+  "q": "“Sun” ne demektir?",
+  "c": "Güneş",
+  "w": [
+   "pilot",
+   "sıkıcı",
+   "feribot"
+  ],
+  "d": "Sun = Güneş",
+  "g": "tr"
+ },
+ {
+  "q": "“Güneş” İngilizcede nasıl söylenir?",
+  "c": "Sun",
+  "w": [
+   "mountain",
+   "torch",
+   "Venus"
+  ],
+  "d": "Güneş = Sun",
+  "g": "en"
+ },
+ {
+  "q": "“Mercury” ne demektir?",
+  "c": "Merkür",
+  "w": [
+   "heyecanlı",
+   "güneş kremi",
+   "güneş paneli"
+  ],
+  "d": "Mercury = Merkür",
+  "g": "tr"
+ },
+ {
+  "q": "“Merkür” İngilizcede nasıl söylenir?",
+  "c": "Mercury",
+  "w": [
+   "airport",
+   "meteor",
+   "tour"
+  ],
+  "d": "Merkür = Mercury",
+  "g": "en"
+ },
+ {
+  "q": "“Venus” ne demektir?",
+  "c": "Venüs",
+  "w": [
+   "kuyruklu yıldız",
+   "bagaj",
+   "ada"
+  ],
+  "d": "Venus = Venüs",
+  "g": "tr"
+ },
+ {
+  "q": "“Venüs” İngilizcede nasıl söylenir?",
+  "c": "Venus",
+  "w": [
+   "crowded",
+   "invention",
+   "luggage"
+  ],
+  "d": "Venüs = Venus",
+  "g": "en"
+ },
+ {
+  "q": "“Mars” ne demektir?",
+  "c": "Mars",
+  "w": [
+   "pilot",
+   "şaşırtıcı",
+   "parlak"
+  ],
+  "d": "Mars = Mars",
+  "g": "tr"
+ },
+ {
+  "q": "“Mars” İngilizcede nasıl söylenir?",
+  "c": "Mars",
+  "w": [
+   "ocean",
+   "dark",
+   "next week"
+  ],
+  "d": "Mars = Mars",
+  "g": "en"
+ },
+ {
+  "q": "“Jupiter” ne demektir?",
+  "c": "Jüpiter",
+  "w": [
+   "gökyüzü",
+   "keşfetmek",
+   "güneş gözlüğü"
+  ],
+  "d": "Jupiter = Jüpiter",
+  "g": "tr"
+ },
+ {
+  "q": "“Jüpiter” İngilizcede nasıl söylenir?",
+  "c": "Jupiter",
+  "w": [
+   "sunbathing",
+   "ocean",
+   "bright"
+  ],
+  "d": "Jüpiter = Jupiter",
+  "g": "en"
+ },
+ {
+  "q": "“Saturn” ne demektir?",
+  "c": "Satürn",
+  "w": [
+   "varmak",
+   "sıkıcı",
+   "parlak"
+  ],
+  "d": "Saturn = Satürn",
+  "g": "tr"
+ },
+ {
+  "q": "“Satürn” İngilizcede nasıl söylenir?",
+  "c": "Saturn",
+  "w": [
+   "visit",
+   "flight",
+   "save energy"
+  ],
+  "d": "Satürn = Saturn",
+  "g": "en"
+ },
+ {
+  "q": "“comet” ne demektir?",
+  "c": "kuyruklu yıldız",
+  "w": [
+   "ülke",
+   "başkent",
+   "umut etmek"
+  ],
+  "d": "comet = kuyruklu yıldız",
+  "g": "tr"
+ },
+ {
+  "q": "“kuyruklu yıldız” İngilizcede nasıl söylenir?",
+  "c": "comet",
+  "w": [
+   "continent",
+   "dark",
+   "wish"
+  ],
+  "d": "kuyruklu yıldız = comet",
+  "g": "en"
+ },
+ {
+  "q": "“meteor” ne demektir?",
+  "c": "göktaşı",
+  "w": [
+   "tren",
+   "kuyruklu yıldız",
+   "keşfetmek"
+  ],
+  "d": "meteor = göktaşı",
+  "g": "tr"
+ },
+ {
+  "q": "“göktaşı” İngilizcede nasıl söylenir?",
+  "c": "meteor",
+  "w": [
+   "stay",
+   "wind turbine",
+   "build"
+  ],
+  "d": "göktaşı = meteor",
+  "g": "en"
+ },
+ {
+  "q": "“galaxy” ne demektir?",
+  "c": "gökada",
+  "w": [
+   "yüzme",
+   "uzay gemisi",
+   "rüzgâr türbini"
+  ],
+  "d": "galaxy = gökada",
+  "g": "tr"
+ },
+ {
+  "q": "“gökada” İngilizcede nasıl söylenir?",
+  "c": "galaxy",
+  "w": [
+   "space",
+   "telescope",
+   "continent"
+  ],
+  "d": "gökada = galaxy",
+  "g": "en"
+ },
+ {
+  "q": "“orbit” ne demektir?",
+  "c": "yörünge",
+  "w": [
+   "eşyaları çıkarmak",
+   "güneş paneli",
+   "şaşırtıcı"
+  ],
+  "d": "orbit = yörünge",
+  "g": "tr"
+ },
+ {
+  "q": "“yörünge” İngilizcede nasıl söylenir?",
+  "c": "orbit",
+  "w": [
+   "island",
+   "plane",
+   "abroad"
+  ],
+  "d": "yörünge = orbit",
+  "g": "en"
+ },
+ {
+  "q": "“gravity” ne demektir?",
+  "c": "yer çekimi",
+  "w": [
+   "karanlık",
+   "gökyüzü",
+   "turist"
+  ],
+  "d": "gravity = yer çekimi",
+  "g": "tr"
+ },
+ {
+  "q": "“yer çekimi” İngilizcede nasıl söylenir?",
+  "c": "gravity",
+  "w": [
+   "visit",
+   "past",
+   "beach"
+  ],
+  "d": "yer çekimi = gravity",
+  "g": "en"
+ },
+ {
+  "q": "“astronaut” ne demektir?",
+  "c": "astronot",
+  "w": [
+   "ziyaret etmek",
+   "roket",
+   "huzurlu"
+  ],
+  "d": "astronaut = astronot",
+  "g": "tr"
+ },
+ {
+  "q": "“astronot” İngilizcede nasıl söylenir?",
+  "c": "astronaut",
+  "w": [
+   "dark",
+   "spaceship",
+   "abroad"
+  ],
+  "d": "astronot = astronaut",
+  "g": "en"
+ },
+ {
+  "q": "“rocket” ne demektir?",
+  "c": "roket",
+  "w": [
+   "güneş paneli",
+   "uçak",
+   "fotoğraf makinesi"
+  ],
+  "d": "rocket = roket",
+  "g": "tr"
+ },
+ {
+  "q": "“roket” İngilizcede nasıl söylenir?",
+  "c": "rocket",
+  "w": [
+   "sightseeing",
+   "stay",
+   "ferry"
+  ],
+  "d": "roket = rocket",
+  "g": "en"
+ },
+ {
+  "q": "“spaceship” ne demektir?",
+  "c": "uzay gemisi",
+  "w": [
+   "başkent",
+   "evren",
+   "parlak"
+  ],
+  "d": "spaceship = uzay gemisi",
+  "g": "tr"
+ },
+ {
+  "q": "“uzay gemisi” İngilizcede nasıl söylenir?",
+  "c": "spaceship",
+  "w": [
+   "dream",
+   "hot air balloon",
+   "camping"
+  ],
+  "d": "uzay gemisi = spaceship",
+  "g": "en"
+ },
+ {
+  "q": "“satellite” ne demektir?",
+  "c": "uydu",
+  "w": [
+   "ziyaret etmek",
+   "buluş",
+   "yörünge"
+  ],
+  "d": "satellite = uydu",
+  "g": "tr"
+ },
+ {
+  "q": "“uydu” İngilizcede nasıl söylenir?",
+  "c": "satellite",
+  "w": [
+   "solar panel",
+   "dark",
+   "wind turbine"
+  ],
+  "d": "uydu = satellite",
+  "g": "en"
+ },
+ {
+  "q": "“telescope” ne demektir?",
+  "c": "teleskop",
+  "w": [
+   "güneş paneli",
+   "sonra",
+   "astronot"
+  ],
+  "d": "telescope = teleskop",
+  "g": "tr"
+ },
+ {
+  "q": "“teleskop” İngilizcede nasıl söylenir?",
+  "c": "telescope",
+  "w": [
+   "plane",
+   "hot air balloon",
+   "visit"
+  ],
+  "d": "teleskop = telescope",
+  "g": "en"
+ },
+ {
+  "q": "“space station” ne demektir?",
+  "c": "uzay istasyonu",
+  "w": [
+   "tatil",
+   "hatıra eşya",
+   "Ay"
+  ],
+  "d": "space station = uzay istasyonu",
+  "g": "tr"
+ },
+ {
+  "q": "“uzay istasyonu” İngilizcede nasıl söylenir?",
+  "c": "space station",
+  "w": [
+   "mountain",
+   "Sun",
+   "excited"
+  ],
+  "d": "uzay istasyonu = space station",
+  "g": "en"
+ },
+ {
+  "q": "“alien” ne demektir?",
+  "c": "uzaylı",
+  "w": [
+   "turist",
+   "elektrik",
+   "heyecanlı"
+  ],
+  "d": "alien = uzaylı",
+  "g": "tr"
+ },
+ {
+  "q": "“uzaylı” İngilizcede nasıl söylenir?",
+  "c": "alien",
+  "w": [
+   "book a hotel",
+   "Venus",
+   "hope"
+  ],
+  "d": "uzaylı = alien",
+  "g": "en"
+ },
+ {
+  "q": "“robot” ne demektir?",
+  "c": "robot",
+  "w": [
+   "yurt dışı",
+   "gökada",
+   "heyecanlı"
+  ],
+  "d": "robot = robot",
+  "g": "tr"
+ },
+ {
+  "q": "“robot” İngilizcede nasıl söylenir?",
+  "c": "robot",
+  "w": [
+   "sunglasses",
+   "tourist",
+   "scientist"
+  ],
+  "d": "robot = robot",
+  "g": "en"
+ },
+ {
+  "q": "“future” ne demektir?",
+  "c": "gelecek",
+  "w": [
+   "icat etmek",
+   "robot",
+   "gezip görme"
+  ],
+  "d": "future = gelecek",
+  "g": "tr"
+ },
+ {
+  "q": "“gelecek” İngilizcede nasıl söylenir?",
+  "c": "future",
+  "w": [
+   "camping",
+   "solar panel",
+   "water"
+  ],
+  "d": "gelecek = future",
+  "g": "en"
+ },
+ {
+  "q": "“past” ne demektir?",
+  "c": "geçmiş",
+  "w": [
+   "başkent",
+   "kuyruklu yıldız",
+   "gar"
+  ],
+  "d": "past = geçmiş",
+  "g": "tr"
+ },
+ {
+  "q": "“geçmiş” İngilizcede nasıl söylenir?",
+  "c": "past",
+  "w": [
+   "sleeping bag",
+   "tent",
+   "invention"
+  ],
+  "d": "geçmiş = past",
+  "g": "en"
+ },
+ {
+  "q": "“invention” ne demektir?",
+  "c": "buluş",
+  "w": [
+   "eşya toplamak",
+   "gökada",
+   "uçuş"
+  ],
+  "d": "invention = buluş",
+  "g": "tr"
+ },
+ {
+  "q": "“buluş” İngilizcede nasıl söylenir?",
+  "c": "invention",
+  "w": [
+   "doctor",
+   "galaxy",
+   "sun cream"
+  ],
+  "d": "buluş = invention",
+  "g": "en"
+ },
+ {
+  "q": "“scientist” ne demektir?",
+  "c": "bilim insanı",
+  "w": [
+   "karanlık",
+   "yer çekimi",
+   "uzaylı"
+  ],
+  "d": "scientist = bilim insanı",
+  "g": "tr"
+ },
+ {
+  "q": "“bilim insanı” İngilizcede nasıl söylenir?",
+  "c": "scientist",
+  "w": [
+   "dream",
+   "Jupiter",
+   "wind turbine"
+  ],
+  "d": "bilim insanı = scientist",
+  "g": "en"
+ },
+ {
+  "q": "“engineer” ne demektir?",
+  "c": "mühendis",
+  "w": [
+   "başkent",
+   "köy",
+   "yolculuk"
+  ],
+  "d": "engineer = mühendis",
+  "g": "tr"
+ },
+ {
+  "q": "“mühendis” İngilizcede nasıl söylenir?",
+  "c": "engineer",
+  "w": [
+   "Moon",
+   "space",
+   "robot"
+  ],
+  "d": "mühendis = engineer",
+  "g": "en"
+ },
+ {
+  "q": "“pilot” ne demektir?",
+  "c": "pilot",
+  "w": [
+   "sıkıcı",
+   "yakın",
+   "bilim insanı"
+  ],
+  "d": "pilot = pilot",
+  "g": "tr"
+ },
+ {
+  "q": "“pilot” İngilizcede nasıl söylenir?",
+  "c": "pilot",
+  "w": [
+   "torch",
+   "pollution",
+   "water"
+  ],
+  "d": "pilot = pilot",
+  "g": "en"
+ },
+ {
+  "q": "“sailor” ne demektir?",
+  "c": "denizci",
+  "w": [
+   "kayak",
+   "gökada",
+   "Güneş"
+  ],
+  "d": "sailor = denizci",
+  "g": "tr"
+ },
+ {
+  "q": "“denizci” İngilizcede nasıl söylenir?",
+  "c": "sailor",
+  "w": [
+   "Moon",
+   "plane",
+   "tourist"
+  ],
+  "d": "denizci = sailor",
+  "g": "en"
+ },
+ {
+  "q": "“doctor” ne demektir?",
+  "c": "doktor",
+  "w": [
+   "tatil",
+   "harita",
+   "uzak"
+  ],
+  "d": "doctor = doktor",
+  "g": "tr"
+ },
+ {
+  "q": "“doktor” İngilizcede nasıl söylenir?",
+  "c": "doctor",
+  "w": [
+   "future",
+   "crowded",
+   "book a hotel"
+  ],
+  "d": "doktor = doctor",
+  "g": "en"
+ },
+ {
+  "q": "“artist” ne demektir?",
+  "c": "sanatçı",
+  "w": [
+   "plan",
+   "sıcak hava balonu",
+   "rüzgâr türbini"
+  ],
+  "d": "artist = sanatçı",
+  "g": "tr"
+ },
+ {
+  "q": "“sanatçı” İngilizcede nasıl söylenir?",
+  "c": "artist",
+  "w": [
+   "ship",
+   "holiday",
+   "passport"
+  ],
+  "d": "sanatçı = artist",
+  "g": "en"
+ },
+ {
+  "q": "“holiday” ne demektir?",
+  "c": "tatil",
+  "w": [
+   "teleskop",
+   "el feneri",
+   "turist"
+  ],
+  "d": "holiday = tatil",
+  "g": "tr"
+ },
+ {
+  "q": "“tatil” İngilizcede nasıl söylenir?",
+  "c": "holiday",
+  "w": [
+   "artist",
+   "swimming",
+   "coach"
+  ],
+  "d": "tatil = holiday",
+  "g": "en"
+ },
+ {
+  "q": "“journey” ne demektir?",
+  "c": "yolculuk",
+  "w": [
+   "teleskop",
+   "fotoğraf makinesi",
+   "havalimanı"
+  ],
+  "d": "journey = yolculuk",
+  "g": "tr"
+ },
+ {
+  "q": "“yolculuk” İngilizcede nasıl söylenir?",
+  "c": "journey",
+  "w": [
+   "unpack",
+   "ferry",
+   "suitcase"
+  ],
+  "d": "yolculuk = journey",
+  "g": "en"
+ },
+ {
+  "q": "“trip” ne demektir?",
+  "c": "gezi",
+  "w": [
+   "yakında",
+   "gezip görme",
+   "güneş kremi"
+  ],
+  "d": "trip = gezi",
+  "g": "tr"
+ },
+ {
+  "q": "“gezi” İngilizcede nasıl söylenir?",
+  "c": "trip",
+  "w": [
+   "Saturn",
+   "tent",
+   "later"
+  ],
+  "d": "gezi = trip",
+  "g": "en"
+ },
+ {
+  "q": "“tour” ne demektir?",
+  "c": "tur",
+  "w": [
+   "kirlilik",
+   "uçak",
+   "uzaylı"
+  ],
+  "d": "tour = tur",
+  "g": "tr"
+ },
+ {
+  "q": "“tur” İngilizcede nasıl söylenir?",
+  "c": "tour",
+  "w": [
+   "sightseeing",
+   "cheap",
+   "ship"
+  ],
+  "d": "tur = tour",
+  "g": "en"
+ },
+ {
+  "q": "“flight” ne demektir?",
+  "c": "uçuş",
+  "w": [
+   "bilet",
+   "göktaşı",
+   "seyahat etmek"
+  ],
+  "d": "flight = uçuş",
+  "g": "tr"
+ },
+ {
+  "q": "“uçuş” İngilizcede nasıl söylenir?",
+  "c": "flight",
+  "w": [
+   "amazing",
+   "next year",
+   "space"
+  ],
+  "d": "uçuş = flight",
+  "g": "en"
+ },
+ {
+  "q": "“ticket” ne demektir?",
+  "c": "bilet",
+  "w": [
+   "ortaya çıkarmak",
+   "uzaylı",
+   "liman"
+  ],
+  "d": "ticket = bilet",
+  "g": "tr"
+ },
+ {
+  "q": "“bilet” İngilizcede nasıl söylenir?",
+  "c": "ticket",
+  "w": [
+   "capital",
+   "stay",
+   "far"
+  ],
+  "d": "bilet = ticket",
+  "g": "en"
+ },
+ {
+  "q": "“passport” ne demektir?",
+  "c": "pasaport",
+  "w": [
+   "göktaşı",
+   "keşfetmek",
+   "pahalı"
+  ],
+  "d": "passport = pasaport",
+  "g": "tr"
+ },
+ {
+  "q": "“pasaport” İngilizcede nasıl söylenir?",
+  "c": "passport",
+  "w": [
+   "peaceful",
+   "ferry",
+   "luggage"
+  ],
+  "d": "pasaport = passport",
+  "g": "en"
+ },
+ {
+  "q": "“suitcase” ne demektir?",
+  "c": "valiz",
+  "w": [
+   "sanatçı",
+   "şehirlerarası otobüs",
+   "kayak"
+  ],
+  "d": "suitcase = valiz",
+  "g": "tr"
+ },
+ {
+  "q": "“valiz” İngilizcede nasıl söylenir?",
+  "c": "suitcase",
+  "w": [
+   "camping",
+   "scientist",
+   "plan"
+  ],
+  "d": "valiz = suitcase",
+  "g": "en"
+ },
+ {
+  "q": "“backpack” ne demektir?",
+  "c": "sırt çantası",
+  "w": [
+   "Jüpiter",
+   "elektrik",
+   "bagaj"
+  ],
+  "d": "backpack = sırt çantası",
+  "g": "tr"
+ },
+ {
+  "q": "“sırt çantası” İngilizcede nasıl söylenir?",
+  "c": "backpack",
+  "w": [
+   "crowded",
+   "Jupiter",
+   "later"
+  ],
+  "d": "sırt çantası = backpack",
+  "g": "en"
+ },
+ {
+  "q": "“luggage” ne demektir?",
+  "c": "bagaj",
+  "w": [
+   "evren",
+   "uçuş",
+   "teleskop"
+  ],
+  "d": "luggage = bagaj",
+  "g": "tr"
+ },
+ {
+  "q": "“bagaj” İngilizcede nasıl söylenir?",
+  "c": "luggage",
+  "w": [
+   "leave",
+   "hope",
+   "holiday"
+  ],
+  "d": "bagaj = luggage",
+  "g": "en"
+ },
+ {
+  "q": "“map” ne demektir?",
+  "c": "harita",
+  "w": [
+   "doğa yürüyüşü",
+   "havalimanı",
+   "kirlilik"
+  ],
+  "d": "map = harita",
+  "g": "tr"
+ },
+ {
+  "q": "“harita” İngilizcede nasıl söylenir?",
+  "c": "map",
+  "w": [
+   "meteor",
+   "hot air balloon",
+   "abroad"
+  ],
+  "d": "harita = map",
+  "g": "en"
+ },
+ {
+  "q": "“guide” ne demektir?",
+  "c": "rehber",
+  "w": [
+   "başkent",
+   "gezegen",
+   "sıkıcı"
+  ],
+  "d": "guide = rehber",
+  "g": "tr"
+ },
+ {
+  "q": "“rehber” İngilizcede nasıl söylenir?",
+  "c": "guide",
+  "w": [
+   "countryside",
+   "luggage",
+   "swimsuit"
+  ],
+  "d": "rehber = guide",
+  "g": "en"
+ },
+ {
+  "q": "“tourist” ne demektir?",
+  "c": "turist",
+  "w": [
+   "doktor",
+   "pasaport",
+   "gezi"
+  ],
+  "d": "tourist = turist",
+  "g": "tr"
+ },
+ {
+  "q": "“turist” İngilizcede nasıl söylenir?",
+  "c": "tourist",
+  "w": [
+   "ship",
+   "Venus",
+   "leave"
+  ],
+  "d": "turist = tourist",
+  "g": "en"
+ },
+ {
+  "q": "“souvenir” ne demektir?",
+  "c": "hatıra eşya",
+  "w": [
+   "gökyüzü",
+   "sanatçı",
+   "gar"
+  ],
+  "d": "souvenir = hatıra eşya",
+  "g": "tr"
+ },
+ {
+  "q": "“hatıra eşya” İngilizcede nasıl söylenir?",
+  "c": "souvenir",
+  "w": [
+   "book a hotel",
+   "space",
+   "robot"
+  ],
+  "d": "hatıra eşya = souvenir",
+  "g": "en"
+ },
+ {
+  "q": "“postcard” ne demektir?",
+  "c": "kartpostal",
+  "w": [
+   "otel ayırtmak",
+   "başkent",
+   "uçak"
+  ],
+  "d": "postcard = kartpostal",
+  "g": "tr"
+ },
+ {
+  "q": "“kartpostal” İngilizcede nasıl söylenir?",
+  "c": "postcard",
+  "w": [
+   "trip",
+   "electricity",
+   "hiking"
+  ],
+  "d": "kartpostal = postcard",
+  "g": "en"
+ },
+ {
+  "q": "“camera” ne demektir?",
+  "c": "fotoğraf makinesi",
+  "w": [
+   "mühendis",
+   "sanatçı",
+   "dağ"
+  ],
+  "d": "camera = fotoğraf makinesi",
+  "g": "tr"
+ },
+ {
+  "q": "“fotoğraf makinesi” İngilizcede nasıl söylenir?",
+  "c": "camera",
+  "w": [
+   "universe",
+   "pollution",
+   "orbit"
+  ],
+  "d": "fotoğraf makinesi = camera",
+  "g": "en"
+ },
+ {
+  "q": "“tent” ne demektir?",
+  "c": "çadır",
+  "w": [
+   "inşa etmek",
+   "okyanus",
+   "kalabalık"
+  ],
+  "d": "tent = çadır",
+  "g": "tr"
+ },
+ {
+  "q": "“çadır” İngilizcede nasıl söylenir?",
+  "c": "tent",
+  "w": [
+   "skiing",
+   "space",
+   "sleeping bag"
+  ],
+  "d": "çadır = tent",
+  "g": "en"
+ },
+ {
+  "q": "“sleeping bag” ne demektir?",
+  "c": "uyku tulumu",
+  "w": [
+   "kırsal",
+   "gelecek",
+   "uzaylı"
+  ],
+  "d": "sleeping bag = uyku tulumu",
+  "g": "tr"
+ },
+ {
+  "q": "“uyku tulumu” İngilizcede nasıl söylenir?",
+  "c": "sleeping bag",
+  "w": [
+   "explore",
+   "crowded",
+   "doctor"
+  ],
+  "d": "uyku tulumu = sleeping bag",
+  "g": "en"
+ },
+ {
+  "q": "“torch” ne demektir?",
+  "c": "el feneri",
+  "w": [
+   "pilot",
+   "mayo",
+   "gelecek hafta"
+  ],
+  "d": "torch = el feneri",
+  "g": "tr"
+ },
+ {
+  "q": "“el feneri” İngilizcede nasıl söylenir?",
+  "c": "torch",
+  "w": [
+   "port",
+   "station",
+   "unpack"
+  ],
+  "d": "el feneri = torch",
+  "g": "en"
+ },
+ {
+  "q": "“sunglasses” ne demektir?",
+  "c": "güneş gözlüğü",
+  "w": [
+   "rüzgâr türbini",
+   "yakın",
+   "yarın"
+  ],
+  "d": "sunglasses = güneş gözlüğü",
+  "g": "tr"
+ },
+ {
+  "q": "“güneş gözlüğü” İngilizcede nasıl söylenir?",
+  "c": "sunglasses",
+  "w": [
+   "tonight",
+   "hope",
+   "visit"
+  ],
+  "d": "güneş gözlüğü = sunglasses",
+  "g": "en"
+ },
+ {
+  "q": "“sun cream” ne demektir?",
+  "c": "güneş kremi",
+  "w": [
+   "sıkıcı",
+   "bilet",
+   "çadır"
+  ],
+  "d": "sun cream = güneş kremi",
+  "g": "tr"
+ },
+ {
+  "q": "“güneş kremi” İngilizcede nasıl söylenir?",
+  "c": "sun cream",
+  "w": [
+   "Sun",
+   "leave",
+   "plane"
+  ],
+  "d": "güneş kremi = sun cream",
+  "g": "en"
+ },
+ {
+  "q": "“swimsuit” ne demektir?",
+  "c": "mayo",
+  "w": [
+   "ucuz",
+   "kirlilik",
+   "gelecek hafta"
+  ],
+  "d": "swimsuit = mayo",
+  "g": "tr"
+ },
+ {
+  "q": "“mayo” İngilizcede nasıl söylenir?",
+  "c": "swimsuit",
+  "w": [
+   "sunglasses",
+   "beach",
+   "gravity"
+  ],
+  "d": "mayo = swimsuit",
+  "g": "en"
+ },
+ {
+  "q": "“beach” ne demektir?",
+  "c": "plaj",
+  "w": [
+   "sonra",
+   "okyanus",
+   "su"
+  ],
+  "d": "beach = plaj",
+  "g": "tr"
+ },
+ {
+  "q": "“plaj” İngilizcede nasıl söylenir?",
+  "c": "beach",
+  "w": [
+   "souvenir",
+   "swimsuit",
+   "countryside"
+  ],
+  "d": "plaj = beach",
+  "g": "en"
+ },
+ {
+  "q": "“mountain” ne demektir?",
+  "c": "dağ",
+  "w": [
+   "mayo",
+   "gelecek yıl",
+   "güneş kremi"
+  ],
+  "d": "mountain = dağ",
+  "g": "tr"
+ },
+ {
+  "q": "“dağ” İngilizcede nasıl söylenir?",
+  "c": "mountain",
+  "w": [
+   "stay",
+   "near",
+   "alien"
+  ],
+  "d": "dağ = mountain",
+  "g": "en"
+ },
+ {
+  "q": "“island” ne demektir?",
+  "c": "ada",
+  "w": [
+   "bilim insanı",
+   "geri dönüştürmek",
+   "ülke"
+  ],
+  "d": "island = ada",
+  "g": "tr"
+ },
+ {
+  "q": "“ada” İngilizcede nasıl söylenir?",
+  "c": "island",
+  "w": [
+   "gravity",
+   "swimsuit",
+   "sailor"
+  ],
+  "d": "ada = island",
+  "g": "en"
+ },
+ {
+  "q": "“countryside” ne demektir?",
+  "c": "kırsal",
+  "w": [
+   "kıta",
+   "enerji tasarrufu yapmak",
+   "tren"
+  ],
+  "d": "countryside = kırsal",
+  "g": "tr"
+ },
+ {
+  "q": "“kırsal” İngilizcede nasıl söylenir?",
+  "c": "countryside",
+  "w": [
+   "discover",
+   "past",
+   "flight"
+  ],
+  "d": "kırsal = countryside",
+  "g": "en"
+ },
+ {
+  "q": "“village” ne demektir?",
+  "c": "köy",
+  "w": [
+   "dilek",
+   "tur",
+   "gezi"
+  ],
+  "d": "village = köy",
+  "g": "tr"
+ },
+ {
+  "q": "“köy” İngilizcede nasıl söylenir?",
+  "c": "village",
+  "w": [
+   "ferry",
+   "doctor",
+   "solar panel"
+  ],
+  "d": "köy = village",
+  "g": "en"
+ },
+ {
+  "q": "“capital” ne demektir?",
+  "c": "başkent",
+  "w": [
+   "ayrılmak",
+   "kartpostal",
+   "güneşlenme"
+  ],
+  "d": "capital = başkent",
+  "g": "tr"
+ },
+ {
+  "q": "“başkent” İngilizcede nasıl söylenir?",
+  "c": "capital",
+  "w": [
+   "countryside",
+   "hope",
+   "sun cream"
+  ],
+  "d": "başkent = capital",
+  "g": "en"
+ },
+ {
+  "q": "“continent” ne demektir?",
+  "c": "kıta",
+  "w": [
+   "güneş paneli",
+   "sonra",
+   "sıcak hava balonu"
+  ],
+  "d": "continent = kıta",
+  "g": "tr"
+ },
+ {
+  "q": "“kıta” İngilizcede nasıl söylenir?",
+  "c": "continent",
+  "w": [
+   "peaceful",
+   "robot",
+   "sunbathing"
+  ],
+  "d": "kıta = continent",
+  "g": "en"
+ },
+ {
+  "q": "“country” ne demektir?",
+  "c": "ülke",
+  "w": [
+   "uzay istasyonu",
+   "denizci",
+   "roket"
+  ],
+  "d": "country = ülke",
+  "g": "tr"
+ },
+ {
+  "q": "“ülke” İngilizcede nasıl söylenir?",
+  "c": "country",
+  "w": [
+   "sunglasses",
+   "robot",
+   "torch"
+  ],
+  "d": "ülke = country",
+  "g": "en"
+ },
+ {
+  "q": "“ocean” ne demektir?",
+  "c": "okyanus",
+  "w": [
+   "bilim insanı",
+   "güneşlenme",
+   "bu gece"
+  ],
+  "d": "ocean = okyanus",
+  "g": "tr"
+ },
+ {
+  "q": "“okyanus” İngilizcede nasıl söylenir?",
+  "c": "ocean",
+  "w": [
+   "ticket",
+   "sunbathing",
+   "skiing"
+  ],
+  "d": "okyanus = ocean",
+  "g": "en"
+ },
+ {
+  "q": "“airport” ne demektir?",
+  "c": "havalimanı",
+  "w": [
+   "tur",
+   "liman",
+   "keşfetmek"
+  ],
+  "d": "airport = havalimanı",
+  "g": "tr"
+ },
+ {
+  "q": "“havalimanı” İngilizcede nasıl söylenir?",
+  "c": "airport",
+  "w": [
+   "train",
+   "pollution",
+   "universe"
+  ],
+  "d": "havalimanı = airport",
+  "g": "en"
+ },
+ {
+  "q": "“station” ne demektir?",
+  "c": "gar",
+  "w": [
+   "el feneri",
+   "elektrik",
+   "denizci"
+  ],
+  "d": "station = gar",
+  "g": "tr"
+ },
+ {
+  "q": "“gar” İngilizcede nasıl söylenir?",
+  "c": "station",
+  "w": [
+   "past",
+   "universe",
+   "solar panel"
+  ],
+  "d": "gar = station",
+  "g": "en"
+ },
+ {
+  "q": "“port” ne demektir?",
+  "c": "liman",
+  "w": [
+   "uzay",
+   "parlak",
+   "ziyaret etmek"
+  ],
+  "d": "port = liman",
+  "g": "tr"
+ },
+ {
+  "q": "“liman” İngilizcede nasıl söylenir?",
+  "c": "port",
+  "w": [
+   "Mercury",
+   "crowded",
+   "boring"
+  ],
+  "d": "liman = port",
+  "g": "en"
+ },
+ {
+  "q": "“plane” ne demektir?",
+  "c": "uçak",
+  "w": [
+   "varmak",
+   "göktaşı",
+   "gelecek"
+  ],
+  "d": "plane = uçak",
+  "g": "tr"
+ },
+ {
+  "q": "“uçak” İngilizcede nasıl söylenir?",
+  "c": "plane",
+  "w": [
+   "discover",
+   "planet",
+   "invention"
+  ],
+  "d": "uçak = plane",
+  "g": "en"
+ },
+ {
+  "q": "“train” ne demektir?",
+  "c": "tren",
+  "w": [
+   "plaj",
+   "yakında",
+   "Merkür"
+  ],
+  "d": "train = tren",
+  "g": "tr"
+ },
+ {
+  "q": "“tren” İngilizcede nasıl söylenir?",
+  "c": "train",
+  "w": [
+   "island",
+   "Venus",
+   "visit"
+  ],
+  "d": "tren = train",
+  "g": "en"
+ },
+ {
+  "q": "“coach” ne demektir?",
+  "c": "şehirlerarası otobüs",
+  "w": [
+   "güneşlenme",
+   "eşya toplamak",
+   "roket"
+  ],
+  "d": "coach = şehirlerarası otobüs",
+  "g": "tr"
+ },
+ {
+  "q": "“şehirlerarası otobüs” İngilizcede nasıl söylenir?",
+  "c": "coach",
+  "w": [
+   "capital",
+   "village",
+   "airport"
+  ],
+  "d": "şehirlerarası otobüs = coach",
+  "g": "en"
+ },
+ {
+  "q": "“ship” ne demektir?",
+  "c": "gemi",
+  "w": [
+   "plan",
+   "kamp",
+   "başkent"
+  ],
+  "d": "ship = gemi",
+  "g": "tr"
+ },
+ {
+  "q": "“gemi” İngilizcede nasıl söylenir?",
+  "c": "ship",
+  "w": [
+   "beach",
+   "postcard",
+   "planet"
+  ],
+  "d": "gemi = ship",
+  "g": "en"
+ },
+ {
+  "q": "“ferry” ne demektir?",
+  "c": "feribot",
+  "w": [
+   "okyanus",
+   "kalabalık",
+   "ucuz"
+  ],
+  "d": "ferry = feribot",
+  "g": "tr"
+ },
+ {
+  "q": "“feribot” İngilizcede nasıl söylenir?",
+  "c": "ferry",
+  "w": [
+   "crowded",
+   "space station",
+   "tomorrow"
+  ],
+  "d": "feribot = ferry",
+  "g": "en"
+ },
+ {
+  "q": "“hot air balloon” ne demektir?",
+  "c": "sıcak hava balonu",
+  "w": [
+   "icat etmek",
+   "tur",
+   "mühendis"
+  ],
+  "d": "hot air balloon = sıcak hava balonu",
+  "g": "tr"
+ },
+ {
+  "q": "“sıcak hava balonu” İngilizcede nasıl söylenir?",
+  "c": "hot air balloon",
+  "w": [
+   "air",
+   "hiking",
+   "souvenir"
+  ],
+  "d": "sıcak hava balonu = hot air balloon",
+  "g": "en"
+ },
+ {
+  "q": "“abroad” ne demektir?",
+  "c": "yurt dışı",
+  "w": [
+   "gezegen",
+   "ülke",
+   "Ay"
+  ],
+  "d": "abroad = yurt dışı",
+  "g": "tr"
+ },
+ {
+  "q": "“yurt dışı” İngilizcede nasıl söylenir?",
+  "c": "abroad",
+  "w": [
+   "future",
+   "Venus",
+   "invent"
+  ],
+  "d": "yurt dışı = abroad",
+  "g": "en"
+ },
+ {
+  "q": "“sightseeing” ne demektir?",
+  "c": "gezip görme",
+  "w": [
+   "güneş kremi",
+   "mühendis",
+   "ülke"
+  ],
+  "d": "sightseeing = gezip görme",
+  "g": "tr"
+ },
+ {
+  "q": "“gezip görme” İngilizcede nasıl söylenir?",
+  "c": "sightseeing",
+  "w": [
+   "build",
+   "arrive",
+   "flight"
+  ],
+  "d": "gezip görme = sightseeing",
+  "g": "en"
+ },
+ {
+  "q": "“camping” ne demektir?",
+  "c": "kamp",
+  "w": [
+   "Jüpiter",
+   "plan",
+   "bilim insanı"
+  ],
+  "d": "camping = kamp",
+  "g": "tr"
+ },
+ {
+  "q": "“kamp” İngilizcede nasıl söylenir?",
+  "c": "camping",
+  "w": [
+   "crowded",
+   "train",
+   "pollution"
+  ],
+  "d": "kamp = camping",
+  "g": "en"
+ },
+ {
+  "q": "“skiing” ne demektir?",
+  "c": "kayak",
+  "w": [
+   "plan",
+   "gelecek",
+   "kalmak"
+  ],
+  "d": "skiing = kayak",
+  "g": "tr"
+ },
+ {
+  "q": "“kayak” İngilizcede nasıl söylenir?",
+  "c": "skiing",
+  "w": [
+   "Mercury",
+   "Sun",
+   "mountain"
+  ],
+  "d": "kayak = skiing",
+  "g": "en"
+ },
+ {
+  "q": "“hiking” ne demektir?",
+  "c": "doğa yürüyüşü",
+  "w": [
+   "otel ayırtmak",
+   "sanatçı",
+   "geçmiş"
+  ],
+  "d": "hiking = doğa yürüyüşü",
+  "g": "tr"
+ },
+ {
+  "q": "“doğa yürüyüşü” İngilizcede nasıl söylenir?",
+  "c": "hiking",
+  "w": [
+   "sky",
+   "Earth",
+   "recycle"
+  ],
+  "d": "doğa yürüyüşü = hiking",
+  "g": "en"
+ },
+ {
+  "q": "“swimming” ne demektir?",
+  "c": "yüzme",
+  "w": [
+   "gökyüzü",
+   "sonra",
+   "başkent"
+  ],
+  "d": "swimming = yüzme",
+  "g": "tr"
+ },
+ {
+  "q": "“yüzme” İngilizcede nasıl söylenir?",
+  "c": "swimming",
+  "w": [
+   "plan",
+   "satellite",
+   "expensive"
+  ],
+  "d": "yüzme = swimming",
+  "g": "en"
+ },
+ {
+  "q": "“sunbathing” ne demektir?",
+  "c": "güneşlenme",
+  "w": [
+   "feribot",
+   "uyku tulumu",
+   "okyanus"
+  ],
+  "d": "sunbathing = güneşlenme",
+  "g": "tr"
+ },
+ {
+  "q": "“güneşlenme” İngilizcede nasıl söylenir?",
+  "c": "sunbathing",
+  "w": [
+   "sleeping bag",
+   "mountain",
+   "souvenir"
+  ],
+  "d": "güneşlenme = sunbathing",
+  "g": "en"
+ },
+ {
+  "q": "“book a hotel” ne demektir?",
+  "c": "otel ayırtmak",
+  "w": [
+   "teleskop",
+   "güneş paneli",
+   "denizci"
+  ],
+  "d": "book a hotel = otel ayırtmak",
+  "g": "tr"
+ },
+ {
+  "q": "“otel ayırtmak” İngilizcede nasıl söylenir?",
+  "c": "book a hotel",
+  "w": [
+   "journey",
+   "star",
+   "dark"
+  ],
+  "d": "otel ayırtmak = book a hotel",
+  "g": "en"
+ },
+ {
+  "q": "“pack” ne demektir?",
+  "c": "eşya toplamak",
+  "w": [
+   "doğa yürüyüşü",
+   "sıcak hava balonu",
+   "tur"
+  ],
+  "d": "pack = eşya toplamak",
+  "g": "tr"
+ },
+ {
+  "q": "“eşya toplamak” İngilizcede nasıl söylenir?",
+  "c": "pack",
+  "w": [
+   "plan",
+   "leave",
+   "hiking"
+  ],
+  "d": "eşya toplamak = pack",
+  "g": "en"
+ },
+ {
+  "q": "“unpack” ne demektir?",
+  "c": "eşyaları çıkarmak",
+  "w": [
+   "huzurlu",
+   "okyanus",
+   "tur"
+  ],
+  "d": "unpack = eşyaları çıkarmak",
+  "g": "tr"
+ },
+ {
+  "q": "“eşyaları çıkarmak” İngilizcede nasıl söylenir?",
+  "c": "unpack",
+  "w": [
+   "satellite",
+   "sailor",
+   "robot"
+  ],
+  "d": "eşyaları çıkarmak = unpack",
+  "g": "en"
+ },
+ {
+  "q": "“travel” ne demektir?",
+  "c": "seyahat etmek",
+  "w": [
+   "yurt dışı",
+   "Venüs",
+   "kırsal"
+  ],
+  "d": "travel = seyahat etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“seyahat etmek” İngilizcede nasıl söylenir?",
+  "c": "travel",
+  "w": [
+   "skiing",
+   "dream",
+   "past"
+  ],
+  "d": "seyahat etmek = travel",
+  "g": "en"
+ },
+ {
+  "q": "“arrive” ne demektir?",
+  "c": "varmak",
+  "w": [
+   "yolculuk",
+   "gökyüzü",
+   "bilim insanı"
+  ],
+  "d": "arrive = varmak",
+  "g": "tr"
+ },
+ {
+  "q": "“varmak” İngilizcede nasıl söylenir?",
+  "c": "arrive",
+  "w": [
+   "abroad",
+   "wish",
+   "travel"
+  ],
+  "d": "varmak = arrive",
+  "g": "en"
+ },
+ {
+  "q": "“leave” ne demektir?",
+  "c": "ayrılmak",
+  "w": [
+   "Mars",
+   "fotoğraf makinesi",
+   "pilot"
+  ],
+  "d": "leave = ayrılmak",
+  "g": "tr"
+ },
+ {
+  "q": "“ayrılmak” İngilizcede nasıl söylenir?",
+  "c": "leave",
+  "w": [
+   "recycle",
+   "boring",
+   "flight"
+  ],
+  "d": "ayrılmak = leave",
+  "g": "en"
+ },
+ {
+  "q": "“stay” ne demektir?",
+  "c": "kalmak",
+  "w": [
+   "keşfetmek",
+   "ayrılmak",
+   "su"
+  ],
+  "d": "stay = kalmak",
+  "g": "tr"
+ },
+ {
+  "q": "“kalmak” İngilizcede nasıl söylenir?",
+  "c": "stay",
+  "w": [
+   "peaceful",
+   "sailor",
+   "camera"
+  ],
+  "d": "kalmak = stay",
+  "g": "en"
+ },
+ {
+  "q": "“visit” ne demektir?",
+  "c": "ziyaret etmek",
+  "w": [
+   "Ay",
+   "şaşırtıcı",
+   "eşyaları çıkarmak"
+  ],
+  "d": "visit = ziyaret etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“ziyaret etmek” İngilizcede nasıl söylenir?",
+  "c": "visit",
+  "w": [
+   "trip",
+   "ferry",
+   "mountain"
+  ],
+  "d": "ziyaret etmek = visit",
+  "g": "en"
+ },
+ {
+  "q": "“explore” ne demektir?",
+  "c": "keşfetmek",
+  "w": [
+   "yurt dışı",
+   "uzay",
+   "Güneş"
+  ],
+  "d": "explore = keşfetmek",
+  "g": "tr"
+ },
+ {
+  "q": "“keşfetmek” İngilizcede nasıl söylenir?",
+  "c": "explore",
+  "w": [
+   "sleeping bag",
+   "hiking",
+   "solar panel"
+  ],
+  "d": "keşfetmek = explore",
+  "g": "en"
+ },
+ {
+  "q": "“discover” ne demektir?",
+  "c": "ortaya çıkarmak",
+  "w": [
+   "hayal",
+   "yakında",
+   "başkent"
+  ],
+  "d": "discover = ortaya çıkarmak",
+  "g": "tr"
+ },
+ {
+  "q": "“ortaya çıkarmak” İngilizcede nasıl söylenir?",
+  "c": "discover",
+  "w": [
+   "wind turbine",
+   "airport",
+   "Mercury"
+  ],
+  "d": "ortaya çıkarmak = discover",
+  "g": "en"
+ },
+ {
+  "q": "“invent” ne demektir?",
+  "c": "icat etmek",
+  "w": [
+   "uzay gemisi",
+   "gelecek yıl",
+   "hatıra eşya"
+  ],
+  "d": "invent = icat etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“icat etmek” İngilizcede nasıl söylenir?",
+  "c": "invent",
+  "w": [
+   "camping",
+   "past",
+   "Saturn"
+  ],
+  "d": "icat etmek = invent",
+  "g": "en"
+ },
+ {
+  "q": "“build” ne demektir?",
+  "c": "inşa etmek",
+  "w": [
+   "Venüs",
+   "ülke",
+   "robot"
+  ],
+  "d": "build = inşa etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“inşa etmek” İngilizcede nasıl söylenir?",
+  "c": "build",
+  "w": [
+   "holiday",
+   "spaceship",
+   "galaxy"
+  ],
+  "d": "inşa etmek = build",
+  "g": "en"
+ },
+ {
+  "q": "“recycle” ne demektir?",
+  "c": "geri dönüştürmek",
+  "w": [
+   "otel ayırtmak",
+   "sıcak hava balonu",
+   "Mars"
+  ],
+  "d": "recycle = geri dönüştürmek",
+  "g": "tr"
+ },
+ {
+  "q": "“geri dönüştürmek” İngilizcede nasıl söylenir?",
+  "c": "recycle",
+  "w": [
+   "alien",
+   "abroad",
+   "tonight"
+  ],
+  "d": "geri dönüştürmek = recycle",
+  "g": "en"
+ },
+ {
+  "q": "“save energy” ne demektir?",
+  "c": "enerji tasarrufu yapmak",
+  "w": [
+   "turist",
+   "gelecek",
+   "umut etmek"
+  ],
+  "d": "save energy = enerji tasarrufu yapmak",
+  "g": "tr"
+ },
+ {
+  "q": "“enerji tasarrufu yapmak” İngilizcede nasıl söylenir?",
+  "c": "save energy",
+  "w": [
+   "backpack",
+   "capital",
+   "trip"
+  ],
+  "d": "enerji tasarrufu yapmak = save energy",
+  "g": "en"
+ },
+ {
+  "q": "“pollution” ne demektir?",
+  "c": "kirlilik",
+  "w": [
+   "gökada",
+   "Dünya",
+   "ayrılmak"
+  ],
+  "d": "pollution = kirlilik",
+  "g": "tr"
+ },
+ {
+  "q": "“kirlilik” İngilizcede nasıl söylenir?",
+  "c": "pollution",
+  "w": [
+   "next year",
+   "water",
+   "sightseeing"
+  ],
+  "d": "kirlilik = pollution",
+  "g": "en"
+ },
+ {
+  "q": "“electricity” ne demektir?",
+  "c": "elektrik",
+  "w": [
+   "şaşırtıcı",
+   "kayak",
+   "teleskop"
+  ],
+  "d": "electricity = elektrik",
+  "g": "tr"
+ },
+ {
+  "q": "“elektrik” İngilizcede nasıl söylenir?",
+  "c": "electricity",
+  "w": [
+   "telescope",
+   "galaxy",
+   "Saturn"
+  ],
+  "d": "elektrik = electricity",
+  "g": "en"
+ },
+ {
+  "q": "“solar panel” ne demektir?",
+  "c": "güneş paneli",
+  "w": [
+   "gelecek hafta",
+   "kuyruklu yıldız",
+   "tur"
+  ],
+  "d": "solar panel = güneş paneli",
+  "g": "tr"
+ },
+ {
+  "q": "“güneş paneli” İngilizcede nasıl söylenir?",
+  "c": "solar panel",
+  "w": [
+   "boring",
+   "visit",
+   "tent"
+  ],
+  "d": "güneş paneli = solar panel",
+  "g": "en"
+ },
+ {
+  "q": "“wind turbine” ne demektir?",
+  "c": "rüzgâr türbini",
+  "w": [
+   "gemi",
+   "hayal",
+   "robot"
+  ],
+  "d": "wind turbine = rüzgâr türbini",
+  "g": "tr"
+ },
+ {
+  "q": "“rüzgâr türbini” İngilizcede nasıl söylenir?",
+  "c": "wind turbine",
+  "w": [
+   "camera",
+   "ocean",
+   "comet"
+  ],
+  "d": "rüzgâr türbini = wind turbine",
+  "g": "en"
+ },
+ {
+  "q": "“air” ne demektir?",
+  "c": "hava",
+  "w": [
+   "el feneri",
+   "dağ",
+   "yüzme"
+  ],
+  "d": "air = hava",
+  "g": "tr"
+ },
+ {
+  "q": "“hava” İngilizcede nasıl söylenir?",
+  "c": "air",
+  "w": [
+   "holiday",
+   "ocean",
+   "countryside"
+  ],
+  "d": "hava = air",
+  "g": "en"
+ },
+ {
+  "q": "“water” ne demektir?",
+  "c": "su",
+  "w": [
+   "karanlık",
+   "kuyruklu yıldız",
+   "yurt dışı"
+  ],
+  "d": "water = su",
+  "g": "tr"
+ },
+ {
+  "q": "“su” İngilizcede nasıl söylenir?",
+  "c": "water",
+  "w": [
+   "hiking",
+   "visit",
+   "discover"
+  ],
+  "d": "su = water",
+  "g": "en"
+ },
+ {
+  "q": "“tomorrow” ne demektir?",
+  "c": "yarın",
+  "w": [
+   "yolculuk",
+   "doğa yürüyüşü",
+   "sırt çantası"
+  ],
+  "d": "tomorrow = yarın",
+  "g": "tr"
+ },
+ {
+  "q": "“yarın” İngilizcede nasıl söylenir?",
+  "c": "tomorrow",
+  "w": [
+   "scientist",
+   "island",
+   "discover"
+  ],
+  "d": "yarın = tomorrow",
+  "g": "en"
+ },
+ {
+  "q": "“next week” ne demektir?",
+  "c": "gelecek hafta",
+  "w": [
+   "bilet",
+   "hava",
+   "evren"
+  ],
+  "d": "next week = gelecek hafta",
+  "g": "tr"
+ },
+ {
+  "q": "“gelecek hafta” İngilizcede nasıl söylenir?",
+  "c": "next week",
+  "w": [
+   "passport",
+   "far",
+   "tour"
+  ],
+  "d": "gelecek hafta = next week",
+  "g": "en"
+ },
+ {
+  "q": "“next year” ne demektir?",
+  "c": "gelecek yıl",
+  "w": [
+   "güneş kremi",
+   "ucuz",
+   "sıcak hava balonu"
+  ],
+  "d": "next year = gelecek yıl",
+  "g": "tr"
+ },
+ {
+  "q": "“gelecek yıl” İngilizcede nasıl söylenir?",
+  "c": "next year",
+  "w": [
+   "trip",
+   "next week",
+   "solar panel"
+  ],
+  "d": "gelecek yıl = next year",
+  "g": "en"
+ },
+ {
+  "q": "“tonight” ne demektir?",
+  "c": "bu gece",
+  "w": [
+   "ayrılmak",
+   "uzay",
+   "keşfetmek"
+  ],
+  "d": "tonight = bu gece",
+  "g": "tr"
+ },
+ {
+  "q": "“bu gece” İngilizcede nasıl söylenir?",
+  "c": "tonight",
+  "w": [
+   "journey",
+   "future",
+   "abroad"
+  ],
+  "d": "bu gece = tonight",
+  "g": "en"
+ },
+ {
+  "q": "“soon” ne demektir?",
+  "c": "yakında",
+  "w": [
+   "keşfetmek",
+   "yakın",
+   "gökada"
+  ],
+  "d": "soon = yakında",
+  "g": "tr"
+ },
+ {
+  "q": "“yakında” İngilizcede nasıl söylenir?",
+  "c": "soon",
+  "w": [
+   "book a hotel",
+   "hot air balloon",
+   "dream"
+  ],
+  "d": "yakında = soon",
+  "g": "en"
+ },
+ {
+  "q": "“later” ne demektir?",
+  "c": "sonra",
+  "w": [
+   "gelecek yıl",
+   "uzay istasyonu",
+   "hayal"
+  ],
+  "d": "later = sonra",
+  "g": "tr"
+ },
+ {
+  "q": "“sonra” İngilizcede nasıl söylenir?",
+  "c": "later",
+  "w": [
+   "sailor",
+   "electricity",
+   "flight"
+  ],
+  "d": "sonra = later",
+  "g": "en"
+ },
+ {
+  "q": "“dream” ne demektir?",
+  "c": "hayal",
+  "w": [
+   "geri dönüştürmek",
+   "kuyruklu yıldız",
+   "uzak"
+  ],
+  "d": "dream = hayal",
+  "g": "tr"
+ },
+ {
+  "q": "“hayal” İngilizcede nasıl söylenir?",
+  "c": "dream",
+  "w": [
+   "discover",
+   "air",
+   "swimming"
+  ],
+  "d": "hayal = dream",
+  "g": "en"
+ },
+ {
+  "q": "“plan” ne demektir?",
+  "c": "plan",
+  "w": [
+   "varmak",
+   "kalmak",
+   "gökyüzü"
+  ],
+  "d": "plan = plan",
+  "g": "tr"
+ },
+ {
+  "q": "“plan” İngilizcede nasıl söylenir?",
+  "c": "plan",
+  "w": [
+   "visit",
+   "recycle",
+   "stay"
+  ],
+  "d": "plan = plan",
+  "g": "en"
+ },
+ {
+  "q": "“wish” ne demektir?",
+  "c": "dilek",
+  "w": [
+   "inşa etmek",
+   "gezegen",
+   "Venüs"
+  ],
+  "d": "wish = dilek",
+  "g": "tr"
+ },
+ {
+  "q": "“dilek” İngilizcede nasıl söylenir?",
+  "c": "wish",
+  "w": [
+   "station",
+   "doctor",
+   "plane"
+  ],
+  "d": "dilek = wish",
+  "g": "en"
+ },
+ {
+  "q": "“hope” ne demektir?",
+  "c": "umut etmek",
+  "w": [
+   "pilot",
+   "bilim insanı",
+   "tren"
+  ],
+  "d": "hope = umut etmek",
+  "g": "tr"
+ },
+ {
+  "q": "“umut etmek” İngilizcede nasıl söylenir?",
+  "c": "hope",
+  "w": [
+   "pilot",
+   "flight",
+   "dream"
+  ],
+  "d": "umut etmek = hope",
+  "g": "en"
+ },
+ {
+  "q": "“excited” ne demektir?",
+  "c": "heyecanlı",
+  "w": [
+   "gezegen",
+   "Mars",
+   "teleskop"
+  ],
+  "d": "excited = heyecanlı",
+  "g": "tr"
+ },
+ {
+  "q": "“heyecanlı” İngilizcede nasıl söylenir?",
+  "c": "excited",
+  "w": [
+   "sky",
+   "boring",
+   "amazing"
+  ],
+  "d": "heyecanlı = excited",
+  "g": "en"
+ },
+ {
+  "q": "“amazing” ne demektir?",
+  "c": "şaşırtıcı",
+  "w": [
+   "gezip görme",
+   "sıkıcı",
+   "okyanus"
+  ],
+  "d": "amazing = şaşırtıcı",
+  "g": "tr"
+ },
+ {
+  "q": "“şaşırtıcı” İngilizcede nasıl söylenir?",
+  "c": "amazing",
+  "w": [
+   "sleeping bag",
+   "swimsuit",
+   "postcard"
+  ],
+  "d": "şaşırtıcı = amazing",
+  "g": "en"
+ },
+ {
+  "q": "“boring” ne demektir?",
+  "c": "sıkıcı",
+  "w": [
+   "kartpostal",
+   "gelecek hafta",
+   "fotoğraf makinesi"
+  ],
+  "d": "boring = sıkıcı",
+  "g": "tr"
+ },
+ {
+  "q": "“sıkıcı” İngilizcede nasıl söylenir?",
+  "c": "boring",
+  "w": [
+   "hiking",
+   "village",
+   "sun cream"
+  ],
+  "d": "sıkıcı = boring",
+  "g": "en"
+ },
+ {
+  "q": "“crowded” ne demektir?",
+  "c": "kalabalık",
+  "w": [
+   "turist",
+   "tren",
+   "doğa yürüyüşü"
+  ],
+  "d": "crowded = kalabalık",
+  "g": "tr"
+ },
+ {
+  "q": "“kalabalık” İngilizcede nasıl söylenir?",
+  "c": "crowded",
+  "w": [
+   "tomorrow",
+   "mountain",
+   "continent"
+  ],
+  "d": "kalabalık = crowded",
+  "g": "en"
+ },
+ {
+  "q": "“peaceful” ne demektir?",
+  "c": "huzurlu",
+  "w": [
+   "doktor",
+   "çadır",
+   "hayal"
+  ],
+  "d": "peaceful = huzurlu",
+  "g": "tr"
+ },
+ {
+  "q": "“huzurlu” İngilizcede nasıl söylenir?",
+  "c": "peaceful",
+  "w": [
+   "plane",
+   "pack",
+   "luggage"
+  ],
+  "d": "huzurlu = peaceful",
+  "g": "en"
+ },
+ {
+  "q": "“expensive” ne demektir?",
+  "c": "pahalı",
+  "w": [
+   "yörünge",
+   "keşfetmek",
+   "ayrılmak"
+  ],
+  "d": "expensive = pahalı",
+  "g": "tr"
+ },
+ {
+  "q": "“pahalı” İngilizcede nasıl söylenir?",
+  "c": "expensive",
+  "w": [
+   "alien",
+   "solar panel",
+   "scientist"
+  ],
+  "d": "pahalı = expensive",
+  "g": "en"
+ },
+ {
+  "q": "“cheap” ne demektir?",
+  "c": "ucuz",
+  "w": [
+   "kalabalık",
+   "köy",
+   "bagaj"
+  ],
+  "d": "cheap = ucuz",
+  "g": "tr"
+ },
+ {
+  "q": "“ucuz” İngilizcede nasıl söylenir?",
+  "c": "cheap",
+  "w": [
+   "planet",
+   "air",
+   "torch"
+  ],
+  "d": "ucuz = cheap",
+  "g": "en"
+ },
+ {
+  "q": "“far” ne demektir?",
+  "c": "uzak",
+  "w": [
+   "şehirlerarası otobüs",
+   "Mars",
+   "yolculuk"
+  ],
+  "d": "far = uzak",
+  "g": "tr"
+ },
+ {
+  "q": "“uzak” İngilizcede nasıl söylenir?",
+  "c": "far",
+  "w": [
+   "save energy",
+   "station",
+   "hot air balloon"
+  ],
+  "d": "uzak = far",
+  "g": "en"
+ },
+ {
+  "q": "“near” ne demektir?",
+  "c": "yakın",
+  "w": [
+   "Satürn",
+   "hayal",
+   "yüzme"
+  ],
+  "d": "near = yakın",
+  "g": "tr"
+ },
+ {
+  "q": "“yakın” İngilizcede nasıl söylenir?",
+  "c": "near",
+  "w": [
+   "rocket",
+   "Sun",
+   "gravity"
+  ],
+  "d": "yakın = near",
+  "g": "en"
+ },
+ {
+  "q": "“dark” ne demektir?",
+  "c": "karanlık",
+  "w": [
+   "yolculuk",
+   "yurt dışı",
+   "seyahat etmek"
+  ],
+  "d": "dark = karanlık",
+  "g": "tr"
+ },
+ {
+  "q": "“karanlık” İngilizcede nasıl söylenir?",
+  "c": "dark",
+  "w": [
+   "camping",
+   "guide",
+   "ticket"
+  ],
+  "d": "karanlık = dark",
+  "g": "en"
+ },
+ {
+  "q": "“bright” ne demektir?",
+  "c": "parlak",
+  "w": [
+   "gökada",
+   "Güneş",
+   "harita"
+  ],
+  "d": "bright = parlak",
+  "g": "tr"
+ },
+ {
+  "q": "“parlak” İngilizcede nasıl söylenir?",
+  "c": "bright",
+  "w": [
+   "capital",
+   "astronaut",
+   "Mars"
+  ],
+  "d": "parlak = bright",
+  "g": "en"
+ },
+ {
+  "q": "“lighthouse” ne demektir?",
+  "c": "deniz feneri",
+  "w": [
+   "köy",
+   "yakında",
+   "seyahat etmek"
+  ],
+  "d": "lighthouse = deniz feneri",
+  "g": "tr"
+ },
+ {
+  "q": "“deniz feneri” İngilizcede nasıl söylenir?",
+  "c": "lighthouse",
+  "w": [
+   "hot air balloon",
+   "hiking",
+   "tour"
+  ],
+  "d": "deniz feneri = lighthouse",
+  "g": "en"
+ },
+ {
+  "q": "“volcano” ne demektir?",
+  "c": "yanardağ",
+  "w": [
+   "ziyaret etmek",
+   "ada",
+   "kalabalık"
+  ],
+  "d": "volcano = yanardağ",
+  "g": "tr"
+ },
+ {
+  "q": "“yanardağ” İngilizcede nasıl söylenir?",
+  "c": "volcano",
+  "w": [
+   "torch",
+   "pollution",
+   "unpack"
+  ],
+  "d": "yanardağ = volcano",
+  "g": "en"
+ },
+ {
+  "q": "“museum” ne demektir?",
+  "c": "müze",
+  "w": [
+   "uzay gemisi",
+   "rehber",
+   "buluş"
+  ],
+  "d": "museum = müze",
+  "g": "tr"
+ },
+ {
+  "q": "“müze” İngilizcede nasıl söylenir?",
+  "c": "museum",
+  "w": [
+   "station",
+   "mountain",
+   "star"
+  ],
+  "d": "müze = museum",
+  "g": "en"
+ },
+ {
+  "q": "“castle” ne demektir?",
+  "c": "kale",
+  "w": [
+   "kartpostal",
+   "gezip görme",
+   "mühendis"
+  ],
+  "d": "castle = kale",
+  "g": "tr"
+ },
+ {
+  "q": "“kale” İngilizcede nasıl söylenir?",
+  "c": "castle",
+  "w": [
+   "build",
+   "mountain",
+   "island"
+  ],
+  "d": "kale = castle",
+  "g": "en"
+ }
+]

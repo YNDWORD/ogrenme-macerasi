@@ -1,0 +1,2609 @@
+[
+ {
+  "q": "Uygun cevabı seç:\n“What are you going to do this summer?”",
+  "c": "I’m going to visit my cousins by the sea.",
+  "w": [
+   "Send a message in the evening.",
+   "Without a second thought!",
+   "Maybe, though I get dizzy on swings."
+  ],
+  "d": "Uygun karşılık: I’m going to visit my cousins by the sea."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is your family going for the holiday?”",
+  "c": "We are heading to the Black Sea highlands.",
+  "w": [
+   "Cheese pastries and sliced apples.",
+   "Great, the dome show starts at two.",
+   "Our nearest star, the Sun."
+  ],
+  "d": "Uygun karşılık: We are heading to the Black Sea highlands."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How are you going to travel there?”",
+  "c": "By overnight train with sleeping beds.",
+  "w": [
+   "Our kind neighbour has offered.",
+   "My aunt and her old brass telescope.",
+   "Only if I read in the car."
+  ],
+  "d": "Uygun karşılık: By overnight train with sleeping beds."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When are you leaving?”",
+  "c": "Early on the first Saturday of July.",
+  "w": [
+   "My sketchbook and coloured pens.",
+   "It arrived in the post last week.",
+   "Probably, it’s the festival week."
+  ],
+  "d": "Uygun karşılık: Early on the first Saturday of July."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is going to look after your cat?”",
+  "c": "Our kind neighbour has offered.",
+  "w": [
+   "To see the northern lights in Norway.",
+   "Perhaps with screens instead of walls.",
+   "Rusty iron dust covers the ground."
+  ],
+  "d": "Uygun karşılık: Our kind neighbour has offered."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What will you pack first?”",
+  "c": "My sketchbook and coloured pens.",
+  "w": [
+   "A little over eight minutes.",
+   "I’ve set up a bottle that drips slowly.",
+   "Some kitchens may have them soon."
+  ],
+  "d": "Uygun karşılık: My sketchbook and coloured pens."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why do you want to visit the museum?”",
+  "c": "I’d love to see the space rocket models.",
+  "w": [
+   "Sun cream, hats and plenty of water.",
+   "Jupiter is larger than all the others.",
+   "Plant trees and waste less."
+  ],
+  "d": "Uygun karşılık: I’d love to see the space rocket models."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long will you stay at the camp?”",
+  "c": "Ten days, unless it pours.",
+  "w": [
+   "An engineer who builds clean cars.",
+   "I’d love to see the space rocket models.",
+   "To watch for shooting stars from the roof."
+  ],
+  "d": "Uygun karşılık: Ten days, unless it pours."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which planet would you like to explore?”",
+  "c": "Saturn, to see those rings up close.",
+  "w": [
+   "In the capital of France.",
+   "Only a few, there are too many lamps.",
+   "They send maps and weather pictures."
+  ],
+  "d": "Uygun karşılık: Saturn, to see those rings up close."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you want to be an astronaut?”",
+  "c": "Maybe, though I get dizzy on swings.",
+  "w": [
+   "Perhaps with screens instead of walls.",
+   "Air, water and strong domes.",
+   "A little painted bowl for Grandma."
+  ],
+  "d": "Uygun karşılık: Maybe, though I get dizzy on swings."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the biggest planet?”",
+  "c": "Jupiter is larger than all the others.",
+  "w": [
+   "By overnight train with sleeping beds.",
+   "Only if I read in the car.",
+   "Rusty iron dust covers the ground."
+  ],
+  "d": "Uygun karşılık: Jupiter is larger than all the others."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How far is the Moon?”",
+  "c": "Roughly three hundred and eighty thousand kilometres.",
+  "w": [
+   "Not out of season, it’s quite reasonable.",
+   "The Earth spinning on its axis.",
+   "Great, the dome show starts at two."
+  ],
+  "d": "Uygun karşılık: Roughly three hundred and eighty thousand kilometres."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can people live on Mars?”",
+  "c": "Not yet, the air there is unbreathable.",
+  "w": [
+   "The Earth spinning on its axis.",
+   "Saturn, to see those rings up close.",
+   "Cloudy at first, then bright."
+  ],
+  "d": "Uygun karşılık: Not yet, the air there is unbreathable."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What gives the Earth light and heat?”",
+  "c": "Our nearest star, the Sun.",
+  "w": [
+   "Not yet, the air there is unbreathable.",
+   "To see the northern lights in Norway.",
+   "By overnight train with sleeping beds."
+  ],
+  "d": "Uygun karşılık: Our nearest star, the Sun."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What would you like to invent?”",
+  "c": "A robot that sorts my socks.",
+  "w": [
+   "At a small guesthouse near the old harbour.",
+   "Superb, the drone display was stunning.",
+   "Yes, with a model of a volcano."
+  ],
+  "d": "Uygun karşılık: A robot that sorts my socks."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How will schools look in the future?”",
+  "c": "Perhaps with screens instead of walls.",
+  "w": [
+   "I’d love to see the space rocket models.",
+   "Mercury, by a wide margin.",
+   "I’m going to meet my pen friend in Madrid."
+  ],
+  "d": "Uygun karşılık: Perhaps with screens instead of walls."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you going to join the science fair?”",
+  "c": "Yes, with a model of a volcano.",
+  "w": [
+   "At the tourist information desk.",
+   "About as long as a football pitch.",
+   "Mercury, by a wide margin."
+  ],
+  "d": "Uygun karşılık: Yes, with a model of a volcano."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are your plans for tonight?”",
+  "c": "To watch for shooting stars from the roof.",
+  "w": [
+   "A little over eight minutes.",
+   "Camping, I like cooking outdoors.",
+   "Superb, the drone display was stunning."
+  ],
+  "d": "Uygun karşılık: To watch for shooting stars from the roof."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is coming stargazing with you?”",
+  "c": "My aunt and her old brass telescope.",
+  "w": [
+   "My toothbrush, so we bought one there.",
+   "A bridge that opens for tall ships.",
+   "At quarter to nine from pier three."
+  ],
+  "d": "Uygun karşılık: My aunt and her old brass telescope."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should we take on the trip?”",
+  "c": "Sun cream, hats and plenty of water.",
+  "w": [
+   "Perhaps with screens instead of walls.",
+   "Three hundred and sixty-six.",
+   "Send a message in the evening."
+  ],
+  "d": "Uygun karşılık: Sun cream, hats and plenty of water."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Have you booked the tickets?”",
+  "c": "Mum did it online yesterday evening.",
+  "w": [
+   "With more parks and fewer cars.",
+   "A little over eight minutes.",
+   "I’ve set up a bottle that drips slowly."
+  ],
+  "d": "Uygun karşılık: Mum did it online yesterday evening."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where shall we stay?”",
+  "c": "At a small guesthouse near the old harbour.",
+  "w": [
+   "A photo, a coin and a letter.",
+   "Cheese pastries and sliced apples.",
+   "Sleep most of the way, we hope."
+  ],
+  "d": "Uygun karşılık: At a small guesthouse near the old harbour."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the hotel expensive?”",
+  "c": "Not out of season, it’s quite reasonable.",
+  "w": [
+   "At a small guesthouse near the old harbour.",
+   "A little over eight minutes.",
+   "A thick white suit with its own air."
+  ],
+  "d": "Uygun karşılık: Not out of season, it’s quite reasonable."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is the first thing you’ll see in Rome?”",
+  "c": "The huge ancient arena, I hope.",
+  "w": [
+   "My aunt and her old brass telescope.",
+   "A little over eight minutes.",
+   "No more than twenty kilos."
+  ],
+  "d": "Uygun karşılık: The huge ancient arena, I hope."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you rather go camping or sightseeing?”",
+  "c": "Camping, I like cooking outdoors.",
+  "w": [
+   "Sleep most of the way, we hope.",
+   "Ten days, unless it pours.",
+   "Headphones, a snack and a puzzle book."
+  ],
+  "d": "Uygun karşılık: Camping, I like cooking outdoors."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What will the weather be like tomorrow?”",
+  "c": "Cloudy at first, then bright.",
+  "w": [
+   "A bit, especially my own pillow.",
+   "Without a second thought!",
+   "Superb, the drone display was stunning."
+  ],
+  "d": "Uygun karşılık: Cloudy at first, then bright."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can we help the planet?”",
+  "c": "Plant trees and waste less.",
+  "w": [
+   "My aunt and her old brass telescope.",
+   "Water covers most of its surface.",
+   "Ten days, unless it pours."
+  ],
+  "d": "Uygun karşılık: Plant trees and waste less."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do astronauts wear outside?”",
+  "c": "A thick white suit with its own air.",
+  "w": [
+   "They send maps and weather pictures.",
+   "I’d love to see the space rocket models.",
+   "Water covers most of its surface."
+  ],
+  "d": "Uygun karşılık: A thick white suit with its own air."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the Earth called the blue planet?”",
+  "c": "Water covers most of its surface.",
+  "w": [
+   "A bridge that opens for tall ships.",
+   "No more than twenty kilos.",
+   "It arrived in the post last week."
+  ],
+  "d": "Uygun karşılık: Water covers most of its surface."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are we going to send a postcard?”",
+  "c": "Let’s choose one with a lighthouse.",
+  "w": [
+   "A little over eight minutes.",
+   "My sketchbook and coloured pens.",
+   "At the tourist information desk."
+  ],
+  "d": "Uygun karşılık: Let’s choose one with a lighthouse."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What souvenir are you going to buy?”",
+  "c": "A little painted bowl for Grandma.",
+  "w": [
+   "With more parks and fewer cars.",
+   "Dad, and Mum will read the signs.",
+   "Water covers most of its surface."
+  ],
+  "d": "Uygun karşılık: A little painted bowl for Grandma."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can I come with you to the airport?”",
+  "c": "Of course, we could use an extra hand.",
+  "w": [
+   "Cloudy at first, then bright.",
+   "I’m going to meet my pen friend in Madrid.",
+   "Water covers most of its surface."
+  ],
+  "d": "Uygun karşılık: Of course, we could use an extra hand."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What do you want to be when you grow up?”",
+  "c": "An engineer who builds clean cars.",
+  "w": [
+   "Yes, with a model of a volcano.",
+   "Of course, we could use an extra hand.",
+   "At a small guesthouse near the old harbour."
+  ],
+  "d": "Uygun karşılık: An engineer who builds clean cars."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How will people travel one day?”",
+  "c": "Some think in flying taxis.",
+  "w": [
+   "In the capital of France.",
+   "Early on the first Saturday of July.",
+   "Only a few, there are too many lamps."
+  ],
+  "d": "Uygun karşılık: Some think in flying taxis."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did you know Venus is very hot?”",
+  "c": "Hotter than an oven, my book says.",
+  "w": [
+   "Black holes, and they puzzle me.",
+   "The Earth spinning on its axis.",
+   "Air, water and strong domes."
+  ],
+  "d": "Uygun karşılık: Hotter than an oven, my book says."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who was the first person on the Moon?”",
+  "c": "Neil Armstrong, in nineteen sixty-nine.",
+  "w": [
+   "We are heading to the Black Sea highlands.",
+   "Probably, it’s the festival week.",
+   "Roughly three hundred and eighty thousand kilometres."
+  ],
+  "d": "Uygun karşılık: Neil Armstrong, in nineteen sixty-nine."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is a comet made of?”",
+  "c": "Mostly ice, dust and rock.",
+  "w": [
+   "From Cairo, by a short road trip.",
+   "Neil Armstrong, in nineteen sixty-nine.",
+   "We are heading to the Black Sea highlands."
+  ],
+  "d": "Uygun karşılık: Mostly ice, dust and rock."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shall we visit the planetarium?”",
+  "c": "Great, the dome show starts at two.",
+  "w": [
+   "An engineer who builds clean cars.",
+   "I’ve set up a bottle that drips slowly.",
+   "Early on the first Saturday of July."
+  ],
+  "d": "Uygun karşılık: Great, the dome show starts at two."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is there anything special in that city?”",
+  "c": "A bridge that opens for tall ships.",
+  "w": [
+   "I’m going to visit my cousins by the sea.",
+   "Rusty iron dust covers the ground.",
+   "Headphones, a snack and a puzzle book."
+  ],
+  "d": "Uygun karşılık: A bridge that opens for tall ships."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many days are in a leap year?”",
+  "c": "Three hundred and sixty-six.",
+  "w": [
+   "A quiet week of fishing.",
+   "Sleep most of the way, we hope.",
+   "Water covers most of its surface."
+  ],
+  "d": "Uygun karşılık: Three hundred and sixty-six."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are you going to learn next term?”",
+  "c": "How to write simple computer programs.",
+  "w": [
+   "At the tourist information desk.",
+   "I certainly hope so.",
+   "A little over eight minutes."
+  ],
+  "d": "Uygun karşılık: How to write simple computer programs."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where do you dream of going?”",
+  "c": "To see the northern lights in Norway.",
+  "w": [
+   "Our nearest star, the Sun.",
+   "My toothbrush, so we bought one there.",
+   "Rusty iron dust covers the ground."
+  ],
+  "d": "Uygun karşılık: To see the northern lights in Norway."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which is closer to the Sun, Mars or Mercury?”",
+  "c": "Mercury, by a wide margin.",
+  "w": [
+   "They send maps and weather pictures.",
+   "About as long as a football pitch.",
+   "I’m not sure, space is enormous."
+  ],
+  "d": "Uygun karşılık: Mercury, by a wide margin."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Will you miss home?”",
+  "c": "A bit, especially my own pillow.",
+  "w": [
+   "Jupiter is larger than all the others.",
+   "Saturn, to see those rings up close.",
+   "Three hundred and sixty-six."
+  ],
+  "d": "Uygun karşılık: A bit, especially my own pillow."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do satellites help us?”",
+  "c": "They send maps and weather pictures.",
+  "w": [
+   "My aunt and her old brass telescope.",
+   "Not yet, the air there is unbreathable.",
+   "It arrived in the post last week."
+  ],
+  "d": "Uygun karşılık: They send maps and weather pictures."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s the plan if it rains?”",
+  "c": "We’ll play cards inside the cabin.",
+  "w": [
+   "Of course, we could use an extra hand.",
+   "I’m going to meet my pen friend in Madrid.",
+   "Dad, and Mum will read the signs."
+  ],
+  "d": "Uygun karşılık: We’ll play cards inside the cabin."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you believe in aliens?”",
+  "c": "I’m not sure, space is enormous.",
+  "w": [
+   "That it took forty years to build.",
+   "Our kind neighbour has offered.",
+   "I’ve set up a bottle that drips slowly."
+  ],
+  "d": "Uygun karşılık: I’m not sure, space is enormous."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who is going to drive?”",
+  "c": "Dad, and Mum will read the signs.",
+  "w": [
+   "Not yet, the air there is unbreathable.",
+   "Without a second thought!",
+   "Great, the dome show starts at two."
+  ],
+  "d": "Uygun karşılık: Dad, and Mum will read the signs."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How heavy can your suitcase be?”",
+  "c": "No more than twenty kilos.",
+  "w": [
+   "Mum did it online yesterday evening.",
+   "I’m going to visit my cousins by the sea.",
+   "Three hundred and sixty-six."
+  ],
+  "d": "Uygun karşılık: No more than twenty kilos."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you forget on your last holiday?”",
+  "c": "My toothbrush, so we bought one there.",
+  "w": [
+   "No more than twenty kilos.",
+   "I’ve set up a bottle that drips slowly.",
+   "Let’s choose one with a lighthouse."
+  ],
+  "d": "Uygun karşılık: My toothbrush, so we bought one there."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When does the ferry depart?”",
+  "c": "At quarter to nine from pier three.",
+  "w": [
+   "My sketchbook and coloured pens.",
+   "In the capital of France.",
+   "At a small guesthouse near the old harbour."
+  ],
+  "d": "Uygun karşılık: At quarter to nine from pier three."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are you learning Spanish?”",
+  "c": "I’m going to meet my pen friend in Madrid.",
+  "w": [
+   "Early on the first Saturday of July.",
+   "No more than twenty kilos.",
+   "Three hundred and sixty-six."
+  ],
+  "d": "Uygun karşılık: I’m going to meet my pen friend in Madrid."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can you see the stars in the city?”",
+  "c": "Only a few, there are too many lamps.",
+  "w": [
+   "A photo, a coin and a letter.",
+   "Water covers most of its surface.",
+   "Take it to a recycling point."
+  ],
+  "d": "Uygun karşılık: Only a few, there are too many lamps."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What would a city on the Moon need?”",
+  "c": "Air, water and strong domes.",
+  "w": [
+   "A little over eight minutes.",
+   "Only as far as the first cabin.",
+   "A bit, especially my own pillow."
+  ],
+  "d": "Uygun karşılık: Air, water and strong domes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How long does sunlight take to reach us?”",
+  "c": "A little over eight minutes.",
+  "w": [
+   "I’m going to meet my pen friend in Madrid.",
+   "By overnight train with sleeping beds.",
+   "Without a second thought!"
+  ],
+  "d": "Uygun karşılık: A little over eight minutes."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are you excited about the flight?”",
+  "c": "Yes, I’ve never been above the clouds.",
+  "w": [
+   "No alarm clock in the morning.",
+   "I’ve set up a bottle that drips slowly.",
+   "Forests, sand gets everywhere."
+  ],
+  "d": "Uygun karşılık: Yes, I’ve never been above the clouds."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your grandpa’s holiday wish?”",
+  "c": "A quiet week of fishing.",
+  "w": [
+   "At the tourist information desk.",
+   "Send a message in the evening.",
+   "Only if I read in the car."
+  ],
+  "d": "Uygun karşılık: A quiet week of fishing."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Will robots cook our meals?”",
+  "c": "Some kitchens may have them soon.",
+  "w": [
+   "At quarter to nine from pier three.",
+   "I’m going to visit my cousins by the sea.",
+   "We are heading to the Black Sea highlands."
+  ],
+  "d": "Uygun karşılık: Some kitchens may have them soon."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What makes day and night?”",
+  "c": "The Earth spinning on its axis.",
+  "w": [
+   "Send a message in the evening.",
+   "About as long as a football pitch.",
+   "Let’s choose one with a lighthouse."
+  ],
+  "d": "Uygun karşılık: The Earth spinning on its axis."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is your passport ready?”",
+  "c": "It arrived in the post last week.",
+  "w": [
+   "A photo, a coin and a letter.",
+   "To watch for shooting stars from the roof.",
+   "An engineer who builds clean cars."
+  ],
+  "d": "Uygun karşılık: It arrived in the post last week."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s in your travel bag?”",
+  "c": "Headphones, a snack and a puzzle book.",
+  "w": [
+   "Camping, I like cooking outdoors.",
+   "At a small guesthouse near the old harbour.",
+   "No more than twenty kilos."
+  ],
+  "d": "Uygun karşılık: Headphones, a snack and a puzzle book."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we get a city map?”",
+  "c": "At the tourist information desk.",
+  "w": [
+   "Black holes, and they puzzle me.",
+   "I’m not sure, space is enormous.",
+   "Our nearest star, the Sun."
+  ],
+  "d": "Uygun karşılık: At the tourist information desk."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How did your visit to the fair go?”",
+  "c": "Superb, the drone display was stunning.",
+  "w": [
+   "I’m going to meet my pen friend in Madrid.",
+   "Let’s choose one with a lighthouse.",
+   "If the sea is calm, certainly."
+  ],
+  "d": "Uygun karşılık: Superb, the drone display was stunning."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What causes the seasons?”",
+  "c": "The tilt of our planet as it circles.",
+  "w": [
+   "Of course, we could use an extra hand.",
+   "No more than twenty kilos.",
+   "Only if I read in the car."
+  ],
+  "d": "Uygun karşılık: The tilt of our planet as it circles."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would you fly to space for a day?”",
+  "c": "Without a second thought!",
+  "w": [
+   "Send a message in the evening.",
+   "Sun cream, hats and plenty of water.",
+   "Cheese pastries and sliced apples."
+  ],
+  "d": "Uygun karşılık: Without a second thought!"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who will water your plants?”",
+  "c": "I’ve set up a bottle that drips slowly.",
+  "w": [
+   "Our nearest star, the Sun.",
+   "The huge ancient arena, I hope.",
+   "A little over eight minutes."
+  ],
+  "d": "Uygun karşılık: I’ve set up a bottle that drips slowly."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What time should we wake up?”",
+  "c": "At five, to beat the traffic.",
+  "w": [
+   "My sketchbook and coloured pens.",
+   "Probably, it’s the festival week.",
+   "To watch for shooting stars from the roof."
+  ],
+  "d": "Uygun karşılık: At five, to beat the traffic."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can we go on a boat tour?”",
+  "c": "If the sea is calm, certainly.",
+  "w": [
+   "Superb, the drone display was stunning.",
+   "To watch for shooting stars from the roof.",
+   "Send a message in the evening."
+  ],
+  "d": "Uygun karşılık: If the sea is calm, certainly."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What will you do with your old phone?”",
+  "c": "Take it to a recycling point.",
+  "w": [
+   "Roughly three hundred and eighty thousand kilometres.",
+   "I’m not sure, space is enormous.",
+   "Let’s choose one with a lighthouse."
+  ],
+  "d": "Uygun karşılık: Take it to a recycling point."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can cities become greener?”",
+  "c": "With more parks and fewer cars.",
+  "w": [
+   "Air, water and strong domes.",
+   "Forests, sand gets everywhere.",
+   "An engineer who builds clean cars."
+  ],
+  "d": "Uygun karşılık: With more parks and fewer cars."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are you reading about?”",
+  "c": "Black holes, and they puzzle me.",
+  "w": [
+   "Some think in flying taxis.",
+   "Our kind neighbour has offered.",
+   "A bit, especially my own pillow."
+  ],
+  "d": "Uygun karşılık: Black holes, and they puzzle me."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are they going to climb the mountain?”",
+  "c": "Only as far as the first cabin.",
+  "w": [
+   "At the tourist information desk.",
+   "Busy, we are painting the fence.",
+   "No alarm clock in the morning."
+  ],
+  "d": "Uygun karşılık: Only as far as the first cabin."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which do you prefer, beaches or forests?”",
+  "c": "Forests, sand gets everywhere.",
+  "w": [
+   "If the sea is calm, certainly.",
+   "Yes, with a model of a volcano.",
+   "Send a message in the evening."
+  ],
+  "d": "Uygun karşılık: Forests, sand gets everywhere."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s the best thing about holidays?”",
+  "c": "No alarm clock in the morning.",
+  "w": [
+   "A bit, especially my own pillow.",
+   "By overnight train with sleeping beds.",
+   "Only if I read in the car."
+  ],
+  "d": "Uygun karşılık: No alarm clock in the morning."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is it going to be crowded there?”",
+  "c": "Probably, it’s the festival week.",
+  "w": [
+   "Saturn, to see those rings up close.",
+   "From Cairo, by a short road trip.",
+   "An engineer who builds clean cars."
+  ],
+  "d": "Uygun karşılık: Probably, it’s the festival week."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did the guide say about the castle?”",
+  "c": "That it took forty years to build.",
+  "w": [
+   "My aunt and her old brass telescope.",
+   "Not yet, the air there is unbreathable.",
+   "Plant trees and waste less."
+  ],
+  "d": "Uygun karşılık: That it took forty years to build."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can I contact you while you’re away?”",
+  "c": "Send a message in the evening.",
+  "w": [
+   "It arrived in the post last week.",
+   "Our nearest star, the Sun.",
+   "Headphones, a snack and a puzzle book."
+  ],
+  "d": "Uygun karşılık: Send a message in the evening."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is Mars red?”",
+  "c": "Rusty iron dust covers the ground.",
+  "w": [
+   "About as long as a football pitch.",
+   "Busy, we are painting the fence.",
+   "That it took forty years to build."
+  ],
+  "d": "Uygun karşılık: Rusty iron dust covers the ground."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What will the baby do on the trip?”",
+  "c": "Sleep most of the way, we hope.",
+  "w": [
+   "Not out of season, it’s quite reasonable.",
+   "Yes, with a model of a volcano.",
+   "Some kitchens may have them soon."
+  ],
+  "d": "Uygun karşılık: Sleep most of the way, we hope."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you get sick on long journeys?”",
+  "c": "Only if I read in the car.",
+  "w": [
+   "With more parks and fewer cars.",
+   "Jupiter is larger than all the others.",
+   "Busy, we are painting the fence."
+  ],
+  "d": "Uygun karşılık: Only if I read in the car."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What are we going to eat on the road?”",
+  "c": "Cheese pastries and sliced apples.",
+  "w": [
+   "Only a few, there are too many lamps.",
+   "Some think in flying taxis.",
+   "Three hundred and sixty-six."
+  ],
+  "d": "Uygun karşılık: Cheese pastries and sliced apples."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How big is the space station?”",
+  "c": "About as long as a football pitch.",
+  "w": [
+   "How to write simple computer programs.",
+   "A little over eight minutes.",
+   "Maybe, though I get dizzy on swings."
+  ],
+  "d": "Uygun karşılık: About as long as a football pitch."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where is the Eiffel Tower?”",
+  "c": "In the capital of France.",
+  "w": [
+   "From Cairo, by a short road trip.",
+   "Dad, and Mum will read the signs.",
+   "At five, to beat the traffic."
+  ],
+  "d": "Uygun karşılık: In the capital of France."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What would you put in a time capsule?”",
+  "c": "A photo, a coin and a letter.",
+  "w": [
+   "Probably, it’s the festival week.",
+   "My aunt and her old brass telescope.",
+   "I’m not sure, space is enormous."
+  ],
+  "d": "Uygun karşılık: A photo, a coin and a letter."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Will there be books in a hundred years?”",
+  "c": "I certainly hope so.",
+  "w": [
+   "Headphones, a snack and a puzzle book.",
+   "Cheese pastries and sliced apples.",
+   "From Cairo, by a short road trip."
+  ],
+  "d": "Uygun karşılık: I certainly hope so."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How are the pyramids reached?”",
+  "c": "From Cairo, by a short road trip.",
+  "w": [
+   "Rusty iron dust covers the ground.",
+   "Mercury, by a wide margin.",
+   "A little painted bowl for Grandma."
+  ],
+  "d": "Uygun karşılık: From Cairo, by a short road trip."
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s your weekend going to be like?”",
+  "c": "Busy, we are painting the fence.",
+  "w": [
+   "Water covers most of its surface.",
+   "Not yet, the air there is unbreathable.",
+   "They send maps and weather pictures."
+  ],
+  "d": "Uygun karşılık: Busy, we are painting the fence."
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’m going to visit my cousins by the sea.”",
+  "c": "What are you going to do this summer?",
+  "w": [
+   "Do you want to be an astronaut?",
+   "How far is the Moon?",
+   "What time should we wake up?"
+  ],
+  "d": "“What are you going to do this summer?” → “I’m going to visit my cousins by the sea.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We are heading to the Black Sea highlands.”",
+  "c": "Where is your family going for the holiday?",
+  "w": [
+   "Do you want to be an astronaut?",
+   "Are they going to climb the mountain?",
+   "Can I come with you to the airport?"
+  ],
+  "d": "“Where is your family going for the holiday?” → “We are heading to the Black Sea highlands.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“By overnight train with sleeping beds.”",
+  "c": "How are you going to travel there?",
+  "w": [
+   "What did you forget on your last holiday?",
+   "What is a comet made of?",
+   "What are you going to do this summer?"
+  ],
+  "d": "“How are you going to travel there?” → “By overnight train with sleeping beds.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Early on the first Saturday of July.”",
+  "c": "When are you leaving?",
+  "w": [
+   "Who is going to drive?",
+   "What gives the Earth light and heat?",
+   "Will there be books in a hundred years?"
+  ],
+  "d": "“When are you leaving?” → “Early on the first Saturday of July.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Our kind neighbour has offered.”",
+  "c": "Who is going to look after your cat?",
+  "w": [
+   "Why is the Earth called the blue planet?",
+   "Which do you prefer, beaches or forests?",
+   "Do you want to be an astronaut?"
+  ],
+  "d": "“Who is going to look after your cat?” → “Our kind neighbour has offered.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My sketchbook and coloured pens.”",
+  "c": "What will you pack first?",
+  "w": [
+   "Why is the Earth called the blue planet?",
+   "Are they going to climb the mountain?",
+   "Who is going to look after your cat?"
+  ],
+  "d": "“What will you pack first?” → “My sketchbook and coloured pens.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’d love to see the space rocket models.”",
+  "c": "Why do you want to visit the museum?",
+  "w": [
+   "Can I come with you to the airport?",
+   "When are you leaving?",
+   "Is it going to be crowded there?"
+  ],
+  "d": "“Why do you want to visit the museum?” → “I’d love to see the space rocket models.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Ten days, unless it pours.”",
+  "c": "How long will you stay at the camp?",
+  "w": [
+   "Where is the Eiffel Tower?",
+   "Why are you learning Spanish?",
+   "Will robots cook our meals?"
+  ],
+  "d": "“How long will you stay at the camp?” → “Ten days, unless it pours.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Saturn, to see those rings up close.”",
+  "c": "Which planet would you like to explore?",
+  "w": [
+   "How big is the space station?",
+   "How did your visit to the fair go?",
+   "Where do you dream of going?"
+  ],
+  "d": "“Which planet would you like to explore?” → “Saturn, to see those rings up close.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Maybe, though I get dizzy on swings.”",
+  "c": "Do you want to be an astronaut?",
+  "w": [
+   "When does the ferry depart?",
+   "What would you like to invent?",
+   "What are we going to eat on the road?"
+  ],
+  "d": "“Do you want to be an astronaut?” → “Maybe, though I get dizzy on swings.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Jupiter is larger than all the others.”",
+  "c": "What is the biggest planet?",
+  "w": [
+   "How long will you stay at the camp?",
+   "Who will water your plants?",
+   "Why is the Earth called the blue planet?"
+  ],
+  "d": "“What is the biggest planet?” → “Jupiter is larger than all the others.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Roughly three hundred and eighty thousand kilometres.”",
+  "c": "How far is the Moon?",
+  "w": [
+   "How did your visit to the fair go?",
+   "How can cities become greener?",
+   "What’s the plan if it rains?"
+  ],
+  "d": "“How far is the Moon?” → “Roughly three hundred and eighty thousand kilometres.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not yet, the air there is unbreathable.”",
+  "c": "Can people live on Mars?",
+  "w": [
+   "What causes the seasons?",
+   "What do you want to be when you grow up?",
+   "How far is the Moon?"
+  ],
+  "d": "“Can people live on Mars?” → “Not yet, the air there is unbreathable.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Our nearest star, the Sun.”",
+  "c": "What gives the Earth light and heat?",
+  "w": [
+   "How big is the space station?",
+   "How did your visit to the fair go?",
+   "Who was the first person on the Moon?"
+  ],
+  "d": "“What gives the Earth light and heat?” → “Our nearest star, the Sun.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A robot that sorts my socks.”",
+  "c": "What would you like to invent?",
+  "w": [
+   "Would you fly to space for a day?",
+   "Are you going to join the science fair?",
+   "Where is your family going for the holiday?"
+  ],
+  "d": "“What would you like to invent?” → “A robot that sorts my socks.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Perhaps with screens instead of walls.”",
+  "c": "How will schools look in the future?",
+  "w": [
+   "Will you miss home?",
+   "Who is going to drive?",
+   "How far is the Moon?"
+  ],
+  "d": "“How will schools look in the future?” → “Perhaps with screens instead of walls.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, with a model of a volcano.”",
+  "c": "Are you going to join the science fair?",
+  "w": [
+   "Why is Mars red?",
+   "Who is going to look after your cat?",
+   "What will you do with your old phone?"
+  ],
+  "d": "“Are you going to join the science fair?” → “Yes, with a model of a volcano.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To watch for shooting stars from the roof.”",
+  "c": "What are your plans for tonight?",
+  "w": [
+   "Where can we get a city map?",
+   "Who was the first person on the Moon?",
+   "Who is coming stargazing with you?"
+  ],
+  "d": "“What are your plans for tonight?” → “To watch for shooting stars from the roof.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My aunt and her old brass telescope.”",
+  "c": "Who is coming stargazing with you?",
+  "w": [
+   "How many days are in a leap year?",
+   "What is a comet made of?",
+   "Why do you want to visit the museum?"
+  ],
+  "d": "“Who is coming stargazing with you?” → “My aunt and her old brass telescope.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Sun cream, hats and plenty of water.”",
+  "c": "What should we take on the trip?",
+  "w": [
+   "Will you miss home?",
+   "Are you excited about the flight?",
+   "Where is the Eiffel Tower?"
+  ],
+  "d": "“What should we take on the trip?” → “Sun cream, hats and plenty of water.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Mum did it online yesterday evening.”",
+  "c": "Have you booked the tickets?",
+  "w": [
+   "What are you going to learn next term?",
+   "How can we help the planet?",
+   "Where is your family going for the holiday?"
+  ],
+  "d": "“Have you booked the tickets?” → “Mum did it online yesterday evening.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At a small guesthouse near the old harbour.”",
+  "c": "Where shall we stay?",
+  "w": [
+   "Have you booked the tickets?",
+   "How heavy can your suitcase be?",
+   "What do you want to be when you grow up?"
+  ],
+  "d": "“Where shall we stay?” → “At a small guesthouse near the old harbour.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Not out of season, it’s quite reasonable.”",
+  "c": "Is the hotel expensive?",
+  "w": [
+   "What is the first thing you’ll see in Rome?",
+   "How do satellites help us?",
+   "What would a city on the Moon need?"
+  ],
+  "d": "“Is the hotel expensive?” → “Not out of season, it’s quite reasonable.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The huge ancient arena, I hope.”",
+  "c": "What is the first thing you’ll see in Rome?",
+  "w": [
+   "Why do you want to visit the museum?",
+   "What time should we wake up?",
+   "How far is the Moon?"
+  ],
+  "d": "“What is the first thing you’ll see in Rome?” → “The huge ancient arena, I hope.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Camping, I like cooking outdoors.”",
+  "c": "Would you rather go camping or sightseeing?",
+  "w": [
+   "What would you like to invent?",
+   "How do satellites help us?",
+   "Where do you dream of going?"
+  ],
+  "d": "“Would you rather go camping or sightseeing?” → “Camping, I like cooking outdoors.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cloudy at first, then bright.”",
+  "c": "What will the weather be like tomorrow?",
+  "w": [
+   "Where is the Eiffel Tower?",
+   "Can I come with you to the airport?",
+   "How will people travel one day?"
+  ],
+  "d": "“What will the weather be like tomorrow?” → “Cloudy at first, then bright.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Plant trees and waste less.”",
+  "c": "How can we help the planet?",
+  "w": [
+   "What will you pack first?",
+   "What time should we wake up?",
+   "What’s the plan if it rains?"
+  ],
+  "d": "“How can we help the planet?” → “Plant trees and waste less.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A thick white suit with its own air.”",
+  "c": "What do astronauts wear outside?",
+  "w": [
+   "How do satellites help us?",
+   "Can people live on Mars?",
+   "How did your visit to the fair go?"
+  ],
+  "d": "“What do astronauts wear outside?” → “A thick white suit with its own air.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Water covers most of its surface.”",
+  "c": "Why is the Earth called the blue planet?",
+  "w": [
+   "What will you do with your old phone?",
+   "Do you believe in aliens?",
+   "How many days are in a leap year?"
+  ],
+  "d": "“Why is the Earth called the blue planet?” → “Water covers most of its surface.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Let’s choose one with a lighthouse.”",
+  "c": "Are we going to send a postcard?",
+  "w": [
+   "What did the guide say about the castle?",
+   "What’s the plan if it rains?",
+   "What’s in your travel bag?"
+  ],
+  "d": "“Are we going to send a postcard?” → “Let’s choose one with a lighthouse.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A little painted bowl for Grandma.”",
+  "c": "What souvenir are you going to buy?",
+  "w": [
+   "What time should we wake up?",
+   "Where is your family going for the holiday?",
+   "Did you know Venus is very hot?"
+  ],
+  "d": "“What souvenir are you going to buy?” → “A little painted bowl for Grandma.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Of course, we could use an extra hand.”",
+  "c": "Can I come with you to the airport?",
+  "w": [
+   "How did your visit to the fair go?",
+   "What’s in your travel bag?",
+   "What’s the best thing about holidays?"
+  ],
+  "d": "“Can I come with you to the airport?” → “Of course, we could use an extra hand.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“An engineer who builds clean cars.”",
+  "c": "What do you want to be when you grow up?",
+  "w": [
+   "Why do you want to visit the museum?",
+   "Is it going to be crowded there?",
+   "Is there anything special in that city?"
+  ],
+  "d": "“What do you want to be when you grow up?” → “An engineer who builds clean cars.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Some think in flying taxis.”",
+  "c": "How will people travel one day?",
+  "w": [
+   "What will the weather be like tomorrow?",
+   "What would you like to invent?",
+   "Do you want to be an astronaut?"
+  ],
+  "d": "“How will people travel one day?” → “Some think in flying taxis.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Hotter than an oven, my book says.”",
+  "c": "Did you know Venus is very hot?",
+  "w": [
+   "What do you want to be when you grow up?",
+   "How many days are in a leap year?",
+   "Who is going to look after your cat?"
+  ],
+  "d": "“Did you know Venus is very hot?” → “Hotter than an oven, my book says.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Neil Armstrong, in nineteen sixty-nine.”",
+  "c": "Who was the first person on the Moon?",
+  "w": [
+   "What causes the seasons?",
+   "Are we going to send a postcard?",
+   "How long does sunlight take to reach us?"
+  ],
+  "d": "“Who was the first person on the Moon?” → “Neil Armstrong, in nineteen sixty-nine.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Mostly ice, dust and rock.”",
+  "c": "What is a comet made of?",
+  "w": [
+   "Are you excited about the flight?",
+   "How long will you stay at the camp?",
+   "Will there be books in a hundred years?"
+  ],
+  "d": "“What is a comet made of?” → “Mostly ice, dust and rock.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Great, the dome show starts at two.”",
+  "c": "Shall we visit the planetarium?",
+  "w": [
+   "How will schools look in the future?",
+   "What will you do with your old phone?",
+   "Who was the first person on the Moon?"
+  ],
+  "d": "“Shall we visit the planetarium?” → “Great, the dome show starts at two.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A bridge that opens for tall ships.”",
+  "c": "Is there anything special in that city?",
+  "w": [
+   "Who will water your plants?",
+   "How long does sunlight take to reach us?",
+   "What time should we wake up?"
+  ],
+  "d": "“Is there anything special in that city?” → “A bridge that opens for tall ships.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Three hundred and sixty-six.”",
+  "c": "How many days are in a leap year?",
+  "w": [
+   "Are you going to join the science fair?",
+   "How are the pyramids reached?",
+   "What are we going to eat on the road?"
+  ],
+  "d": "“How many days are in a leap year?” → “Three hundred and sixty-six.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“How to write simple computer programs.”",
+  "c": "What are you going to learn next term?",
+  "w": [
+   "How big is the space station?",
+   "Is your passport ready?",
+   "How far is the Moon?"
+  ],
+  "d": "“What are you going to learn next term?” → “How to write simple computer programs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“To see the northern lights in Norway.”",
+  "c": "Where do you dream of going?",
+  "w": [
+   "Why is the Earth called the blue planet?",
+   "Who will water your plants?",
+   "What will you do with your old phone?"
+  ],
+  "d": "“Where do you dream of going?” → “To see the northern lights in Norway.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Mercury, by a wide margin.”",
+  "c": "Which is closer to the Sun, Mars or Mercury?",
+  "w": [
+   "Have you booked the tickets?",
+   "Can people live on Mars?",
+   "Would you rather go camping or sightseeing?"
+  ],
+  "d": "“Which is closer to the Sun, Mars or Mercury?” → “Mercury, by a wide margin.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A bit, especially my own pillow.”",
+  "c": "Will you miss home?",
+  "w": [
+   "What is your grandpa’s holiday wish?",
+   "How are you going to travel there?",
+   "How are the pyramids reached?"
+  ],
+  "d": "“Will you miss home?” → “A bit, especially my own pillow.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They send maps and weather pictures.”",
+  "c": "How do satellites help us?",
+  "w": [
+   "What would a city on the Moon need?",
+   "What would you put in a time capsule?",
+   "What are you reading about?"
+  ],
+  "d": "“How do satellites help us?” → “They send maps and weather pictures.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“We’ll play cards inside the cabin.”",
+  "c": "What’s the plan if it rains?",
+  "w": [
+   "Who was the first person on the Moon?",
+   "Where is the Eiffel Tower?",
+   "Are you going to join the science fair?"
+  ],
+  "d": "“What’s the plan if it rains?” → “We’ll play cards inside the cabin.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’m not sure, space is enormous.”",
+  "c": "Do you believe in aliens?",
+  "w": [
+   "What should we take on the trip?",
+   "What are you going to do this summer?",
+   "What would you like to invent?"
+  ],
+  "d": "“Do you believe in aliens?” → “I’m not sure, space is enormous.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Dad, and Mum will read the signs.”",
+  "c": "Who is going to drive?",
+  "w": [
+   "What would you put in a time capsule?",
+   "How will schools look in the future?",
+   "Would you fly to space for a day?"
+  ],
+  "d": "“Who is going to drive?” → “Dad, and Mum will read the signs.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No more than twenty kilos.”",
+  "c": "How heavy can your suitcase be?",
+  "w": [
+   "How many days are in a leap year?",
+   "What souvenir are you going to buy?",
+   "Is your passport ready?"
+  ],
+  "d": "“How heavy can your suitcase be?” → “No more than twenty kilos.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My toothbrush, so we bought one there.”",
+  "c": "What did you forget on your last holiday?",
+  "w": [
+   "Would you rather go camping or sightseeing?",
+   "When are you leaving?",
+   "How are the pyramids reached?"
+  ],
+  "d": "“What did you forget on your last holiday?” → “My toothbrush, so we bought one there.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At quarter to nine from pier three.”",
+  "c": "When does the ferry depart?",
+  "w": [
+   "Do you believe in aliens?",
+   "Will robots cook our meals?",
+   "Will there be books in a hundred years?"
+  ],
+  "d": "“When does the ferry depart?” → “At quarter to nine from pier three.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’m going to meet my pen friend in Madrid.”",
+  "c": "Why are you learning Spanish?",
+  "w": [
+   "What should we take on the trip?",
+   "How can I contact you while you’re away?",
+   "Would you rather go camping or sightseeing?"
+  ],
+  "d": "“Why are you learning Spanish?” → “I’m going to meet my pen friend in Madrid.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only a few, there are too many lamps.”",
+  "c": "Can you see the stars in the city?",
+  "w": [
+   "How far is the Moon?",
+   "Who will water your plants?",
+   "What’s in your travel bag?"
+  ],
+  "d": "“Can you see the stars in the city?” → “Only a few, there are too many lamps.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Air, water and strong domes.”",
+  "c": "What would a city on the Moon need?",
+  "w": [
+   "How long will you stay at the camp?",
+   "Are you excited about the flight?",
+   "Shall we visit the planetarium?"
+  ],
+  "d": "“What would a city on the Moon need?” → “Air, water and strong domes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A little over eight minutes.”",
+  "c": "How long does sunlight take to reach us?",
+  "w": [
+   "Why do you want to visit the museum?",
+   "What will the baby do on the trip?",
+   "Why is Mars red?"
+  ],
+  "d": "“How long does sunlight take to reach us?” → “A little over eight minutes.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, I’ve never been above the clouds.”",
+  "c": "Are you excited about the flight?",
+  "w": [
+   "Which planet would you like to explore?",
+   "How far is the Moon?",
+   "What would a city on the Moon need?"
+  ],
+  "d": "“Are you excited about the flight?” → “Yes, I’ve never been above the clouds.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A quiet week of fishing.”",
+  "c": "What is your grandpa’s holiday wish?",
+  "w": [
+   "How can I contact you while you’re away?",
+   "Why is Mars red?",
+   "Would you fly to space for a day?"
+  ],
+  "d": "“What is your grandpa’s holiday wish?” → “A quiet week of fishing.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Some kitchens may have them soon.”",
+  "c": "Will robots cook our meals?",
+  "w": [
+   "How did your visit to the fair go?",
+   "Where can we get a city map?",
+   "What’s your weekend going to be like?"
+  ],
+  "d": "“Will robots cook our meals?” → “Some kitchens may have them soon.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The Earth spinning on its axis.”",
+  "c": "What makes day and night?",
+  "w": [
+   "Why is the Earth called the blue planet?",
+   "Can you see the stars in the city?",
+   "Shall we visit the planetarium?"
+  ],
+  "d": "“What makes day and night?” → “The Earth spinning on its axis.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It arrived in the post last week.”",
+  "c": "Is your passport ready?",
+  "w": [
+   "Where is your family going for the holiday?",
+   "How big is the space station?",
+   "What are we going to eat on the road?"
+  ],
+  "d": "“Is your passport ready?” → “It arrived in the post last week.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Headphones, a snack and a puzzle book.”",
+  "c": "What’s in your travel bag?",
+  "w": [
+   "Do you want to be an astronaut?",
+   "Why is the Earth called the blue planet?",
+   "Why is Mars red?"
+  ],
+  "d": "“What’s in your travel bag?” → “Headphones, a snack and a puzzle book.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At the tourist information desk.”",
+  "c": "Where can we get a city map?",
+  "w": [
+   "When does the ferry depart?",
+   "Will there be books in a hundred years?",
+   "Would you fly to space for a day?"
+  ],
+  "d": "“Where can we get a city map?” → “At the tourist information desk.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Superb, the drone display was stunning.”",
+  "c": "How did your visit to the fair go?",
+  "w": [
+   "What are your plans for tonight?",
+   "Can you see the stars in the city?",
+   "Would you rather go camping or sightseeing?"
+  ],
+  "d": "“How did your visit to the fair go?” → “Superb, the drone display was stunning.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The tilt of our planet as it circles.”",
+  "c": "What causes the seasons?",
+  "w": [
+   "Who is going to drive?",
+   "Would you rather go camping or sightseeing?",
+   "Do you believe in aliens?"
+  ],
+  "d": "“What causes the seasons?” → “The tilt of our planet as it circles.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Without a second thought!”",
+  "c": "Would you fly to space for a day?",
+  "w": [
+   "How will people travel one day?",
+   "What did the guide say about the castle?",
+   "When are you leaving?"
+  ],
+  "d": "“Would you fly to space for a day?” → “Without a second thought!”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’ve set up a bottle that drips slowly.”",
+  "c": "Who will water your plants?",
+  "w": [
+   "How will people travel one day?",
+   "What is your grandpa’s holiday wish?",
+   "What do you want to be when you grow up?"
+  ],
+  "d": "“Who will water your plants?” → “I’ve set up a bottle that drips slowly.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At five, to beat the traffic.”",
+  "c": "What time should we wake up?",
+  "w": [
+   "What is the first thing you’ll see in Rome?",
+   "What is your grandpa’s holiday wish?",
+   "What will the baby do on the trip?"
+  ],
+  "d": "“What time should we wake up?” → “At five, to beat the traffic.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“If the sea is calm, certainly.”",
+  "c": "Can we go on a boat tour?",
+  "w": [
+   "Why is the Earth called the blue planet?",
+   "How long will you stay at the camp?",
+   "What will you pack first?"
+  ],
+  "d": "“Can we go on a boat tour?” → “If the sea is calm, certainly.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Take it to a recycling point.”",
+  "c": "What will you do with your old phone?",
+  "w": [
+   "Where is your family going for the holiday?",
+   "Why do you want to visit the museum?",
+   "How do satellites help us?"
+  ],
+  "d": "“What will you do with your old phone?” → “Take it to a recycling point.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“With more parks and fewer cars.”",
+  "c": "How can cities become greener?",
+  "w": [
+   "What do you want to be when you grow up?",
+   "What will you do with your old phone?",
+   "Why is the Earth called the blue planet?"
+  ],
+  "d": "“How can cities become greener?” → “With more parks and fewer cars.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Black holes, and they puzzle me.”",
+  "c": "What are you reading about?",
+  "w": [
+   "How many days are in a leap year?",
+   "How heavy can your suitcase be?",
+   "Who is going to drive?"
+  ],
+  "d": "“What are you reading about?” → “Black holes, and they puzzle me.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only as far as the first cabin.”",
+  "c": "Are they going to climb the mountain?",
+  "w": [
+   "What will the weather be like tomorrow?",
+   "How will people travel one day?",
+   "How will schools look in the future?"
+  ],
+  "d": "“Are they going to climb the mountain?” → “Only as far as the first cabin.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Forests, sand gets everywhere.”",
+  "c": "Which do you prefer, beaches or forests?",
+  "w": [
+   "When are you leaving?",
+   "Where shall we stay?",
+   "Are you going to join the science fair?"
+  ],
+  "d": "“Which do you prefer, beaches or forests?” → “Forests, sand gets everywhere.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“No alarm clock in the morning.”",
+  "c": "What’s the best thing about holidays?",
+  "w": [
+   "Would you rather go camping or sightseeing?",
+   "How long does sunlight take to reach us?",
+   "How can I contact you while you’re away?"
+  ],
+  "d": "“What’s the best thing about holidays?” → “No alarm clock in the morning.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Probably, it’s the festival week.”",
+  "c": "Is it going to be crowded there?",
+  "w": [
+   "Who will water your plants?",
+   "How will people travel one day?",
+   "How can I contact you while you’re away?"
+  ],
+  "d": "“Is it going to be crowded there?” → “Probably, it’s the festival week.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“That it took forty years to build.”",
+  "c": "What did the guide say about the castle?",
+  "w": [
+   "Who is going to look after your cat?",
+   "How can we help the planet?",
+   "Where do you dream of going?"
+  ],
+  "d": "“What did the guide say about the castle?” → “That it took forty years to build.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Send a message in the evening.”",
+  "c": "How can I contact you while you’re away?",
+  "w": [
+   "What will you do with your old phone?",
+   "Are you excited about the flight?",
+   "How can we help the planet?"
+  ],
+  "d": "“How can I contact you while you’re away?” → “Send a message in the evening.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Rusty iron dust covers the ground.”",
+  "c": "Why is Mars red?",
+  "w": [
+   "What are we going to eat on the road?",
+   "What will the baby do on the trip?",
+   "Is there anything special in that city?"
+  ],
+  "d": "“Why is Mars red?” → “Rusty iron dust covers the ground.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Sleep most of the way, we hope.”",
+  "c": "What will the baby do on the trip?",
+  "w": [
+   "Is it going to be crowded there?",
+   "Have you booked the tickets?",
+   "Would you rather go camping or sightseeing?"
+  ],
+  "d": "“What will the baby do on the trip?” → “Sleep most of the way, we hope.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only if I read in the car.”",
+  "c": "Do you get sick on long journeys?",
+  "w": [
+   "How will schools look in the future?",
+   "What will you pack first?",
+   "What’s the plan if it rains?"
+  ],
+  "d": "“Do you get sick on long journeys?” → “Only if I read in the car.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Cheese pastries and sliced apples.”",
+  "c": "What are we going to eat on the road?",
+  "w": [
+   "How are you going to travel there?",
+   "Who is going to look after your cat?",
+   "Are you going to join the science fair?"
+  ],
+  "d": "“What are we going to eat on the road?” → “Cheese pastries and sliced apples.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“About as long as a football pitch.”",
+  "c": "How big is the space station?",
+  "w": [
+   "Will robots cook our meals?",
+   "Where is your family going for the holiday?",
+   "When are you leaving?"
+  ],
+  "d": "“How big is the space station?” → “About as long as a football pitch.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the capital of France.”",
+  "c": "Where is the Eiffel Tower?",
+  "w": [
+   "What would a city on the Moon need?",
+   "What will the baby do on the trip?",
+   "Are you going to join the science fair?"
+  ],
+  "d": "“Where is the Eiffel Tower?” → “In the capital of France.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A photo, a coin and a letter.”",
+  "c": "What would you put in a time capsule?",
+  "w": [
+   "Who is going to look after your cat?",
+   "Are we going to send a postcard?",
+   "How many days are in a leap year?"
+  ],
+  "d": "“What would you put in a time capsule?” → “A photo, a coin and a letter.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I certainly hope so.”",
+  "c": "Will there be books in a hundred years?",
+  "w": [
+   "Where is your family going for the holiday?",
+   "What did the guide say about the castle?",
+   "What is your grandpa’s holiday wish?"
+  ],
+  "d": "“Will there be books in a hundred years?” → “I certainly hope so.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“From Cairo, by a short road trip.”",
+  "c": "How are the pyramids reached?",
+  "w": [
+   "What are we going to eat on the road?",
+   "Where shall we stay?",
+   "Why do you want to visit the museum?"
+  ],
+  "d": "“How are the pyramids reached?” → “From Cairo, by a short road trip.”",
+  "g": "rev"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Busy, we are painting the fence.”",
+  "c": "What’s your weekend going to be like?",
+  "w": [
+   "Are you excited about the flight?",
+   "Why is the Earth called the blue planet?",
+   "How far is the Moon?"
+  ],
+  "d": "“What’s your weekend going to be like?” → “Busy, we are painting the fence.”",
+  "g": "rev"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How can I protect my skin?”",
+  "c": "Stay in the shade at midday.",
+  "w": [
+   "Neil Armstrong, in nineteen sixty-nine.",
+   "Dad, and Mum will read the signs.",
+   "Plant trees and waste less."
+  ],
+  "d": "“How can I protect my skin?” → “Stay in the shade at midday.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Stay in the shade at midday.”",
+  "c": "How can I protect my skin?",
+  "w": [
+   "Can I come with you to the airport?",
+   "Can we swim in the lake there?",
+   "What would you put in a time capsule?"
+  ],
+  "d": "“How can I protect my skin?” → “Stay in the shade at midday.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When is the eclipse going to happen?”",
+  "c": "The newspaper says early spring.",
+  "w": [
+   "Craters and grey plains on the Moon.",
+   "A calm blue bay.",
+   "Phone home and wait for the next one."
+  ],
+  "d": "“When is the eclipse going to happen?” → “The newspaper says early spring.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The newspaper says early spring.”",
+  "c": "When is the eclipse going to happen?",
+  "w": [
+   "What is the first thing you’ll see in Rome?",
+   "How many continents are there?",
+   "Where can we get a city map?"
+  ],
+  "d": "“When is the eclipse going to happen?” → “The newspaper says early spring.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What will your dream house float on?”",
+  "c": "A calm blue bay.",
+  "w": [
+   "Yes, with the mosque behind me.",
+   "If the sea is calm, certainly.",
+   "In the capital of France."
+  ],
+  "d": "“What will your dream house float on?” → “A calm blue bay.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A calm blue bay.”",
+  "c": "What will your dream house float on?",
+  "w": [
+   "Who showed you the constellations?",
+   "How big is the space station?",
+   "When does the ferry depart?"
+  ],
+  "d": "“What will your dream house float on?” → “A calm blue bay.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is it better to travel light?”",
+  "c": "Definitely, my arms agree.",
+  "w": [
+   "By overnight train with sleeping beds.",
+   "Saturn, to see those rings up close.",
+   "Marine biology at university."
+  ],
+  "d": "“Is it better to travel light?” → “Definitely, my arms agree.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Definitely, my arms agree.”",
+  "c": "Is it better to travel light?",
+  "w": [
+   "How many days are in a leap year?",
+   "What would a city on the Moon need?",
+   "How can cities become greener?"
+  ],
+  "d": "“Is it better to travel light?” → “Definitely, my arms agree.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who showed you the constellations?”",
+  "c": "My scout leader pointed them out.",
+  "w": [
+   "A city floating among the clouds.",
+   "It is a star, not a planet.",
+   "The newspaper says early spring."
+  ],
+  "d": "“Who showed you the constellations?” → “My scout leader pointed them out.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My scout leader pointed them out.”",
+  "c": "Who showed you the constellations?",
+  "w": [
+   "Can people live on Mars?",
+   "Do you get sick on long journeys?",
+   "When is the eclipse going to happen?"
+  ],
+  "d": "“Who showed you the constellations?” → “My scout leader pointed them out.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s on the departure board?”",
+  "c": "Our flight is delayed by an hour.",
+  "w": [
+   "By overnight train with sleeping beds.",
+   "Not yet, the air there is unbreathable.",
+   "No more than twenty kilos."
+  ],
+  "d": "“What’s on the departure board?” → “Our flight is delayed by an hour.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Our flight is delayed by an hour.”",
+  "c": "What’s on the departure board?",
+  "w": [
+   "When does the ferry depart?",
+   "How cold is it on Pluto?",
+   "Why is the night sky dark?"
+  ],
+  "d": "“What’s on the departure board?” → “Our flight is delayed by an hour.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Did you enjoy the camel ride?”",
+  "c": "It was bumpy but unforgettable.",
+  "w": [
+   "I’m going to visit my cousins by the sea.",
+   "We’ll play cards inside the cabin.",
+   "Huge panels that catch sunlight."
+  ],
+  "d": "“Did you enjoy the camel ride?” → “It was bumpy but unforgettable.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It was bumpy but unforgettable.”",
+  "c": "Did you enjoy the camel ride?",
+  "w": [
+   "How can I contact you while you’re away?",
+   "When did humans invent the wheel?",
+   "What do astronauts wear outside?"
+  ],
+  "d": "“Did you enjoy the camel ride?” → “It was bumpy but unforgettable.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Could robots explore caves for us?”",
+  "c": "They already help in dangerous places.",
+  "w": [
+   "At quarter to nine from pier three.",
+   "That question puzzled scientists for ages.",
+   "Send a message in the evening."
+  ],
+  "d": "“Could robots explore caves for us?” → “They already help in dangerous places.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“They already help in dangerous places.”",
+  "c": "Could robots explore caves for us?",
+  "w": [
+   "What is the first thing you’ll see in Rome?",
+   "What can you see through binoculars?",
+   "Where will the children sleep?"
+  ],
+  "d": "“Could robots explore caves for us?” → “They already help in dangerous places.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your brother going to study?”",
+  "c": "Marine biology at university.",
+  "w": [
+   "Definitely, my arms agree.",
+   "Mum did it online yesterday evening.",
+   "A bit, especially my own pillow."
+  ],
+  "d": "“What is your brother going to study?” → “Marine biology at university.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Marine biology at university.”",
+  "c": "What is your brother going to study?",
+  "w": [
+   "Is it better to travel light?",
+   "Why are you learning Spanish?",
+   "Who is going to drive?"
+  ],
+  "d": "“What is your brother going to study?” → “Marine biology at university.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How do you say goodbye in Italy?”",
+  "c": "People often say “ciao”.",
+  "w": [
+   "In the capital of France.",
+   "Only where the flags are green.",
+   "The newspaper says early spring."
+  ],
+  "d": "“How do you say goodbye in Italy?” → “People often say “ciao”.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“People often say “ciao”.”",
+  "c": "How do you say goodbye in Italy?",
+  "w": [
+   "Will there be books in a hundred years?",
+   "What is the first thing you’ll see in Rome?",
+   "Where can we get a city map?"
+  ],
+  "d": "“How do you say goodbye in Italy?” → “People often say “ciao”.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where will the children sleep?”",
+  "c": "In the bunk beds upstairs.",
+  "w": [
+   "Air, water and strong domes.",
+   "Of course, we could use an extra hand.",
+   "A photo, a coin and a letter."
+  ],
+  "d": "“Where will the children sleep?” → “In the bunk beds upstairs.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“In the bunk beds upstairs.”",
+  "c": "Where will the children sleep?",
+  "w": [
+   "Are there any castles on the tour?",
+   "What is the first thing you’ll see in Rome?",
+   "How many continents are there?"
+  ],
+  "d": "“Where will the children sleep?” → “In the bunk beds upstairs.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What powers the space station?”",
+  "c": "Huge panels that catch sunlight.",
+  "w": [
+   "Not yet, the air there is unbreathable.",
+   "Superb, the drone display was stunning.",
+   "Definitely, my arms agree."
+  ],
+  "d": "“What powers the space station?” → “Huge panels that catch sunlight.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Huge panels that catch sunlight.”",
+  "c": "What powers the space station?",
+  "w": [
+   "Who is coming stargazing with you?",
+   "Where will the children sleep?",
+   "Have you booked the tickets?"
+  ],
+  "d": "“What powers the space station?” → “Huge panels that catch sunlight.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are we nearly there?”",
+  "c": "Just two more villages to pass.",
+  "w": [
+   "Phone home and wait for the next one.",
+   "A little over eight minutes.",
+   "Perhaps with screens instead of walls."
+  ],
+  "d": "“Are we nearly there?” → “Just two more villages to pass.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Just two more villages to pass.”",
+  "c": "Are we nearly there?",
+  "w": [
+   "What would you put in a time capsule?",
+   "What would you like to invent?",
+   "How are the pyramids reached?"
+  ],
+  "d": "“Are we nearly there?” → “Just two more villages to pass.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What should I wear for hiking?”",
+  "c": "Strong shoes and layers of clothes.",
+  "w": [
+   "At the exchange office by the gate.",
+   "Seven, if we count Antarctica.",
+   "Some think in flying taxis."
+  ],
+  "d": "“What should I wear for hiking?” → “Strong shoes and layers of clothes.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Strong shoes and layers of clothes.”",
+  "c": "What should I wear for hiking?",
+  "w": [
+   "Why are you learning Spanish?",
+   "Can people live on Mars?",
+   "Where is your family going for the holiday?"
+  ],
+  "d": "“What should I wear for hiking?” → “Strong shoes and layers of clothes.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Will the trip be tiring?”",
+  "c": "A little, so bring a pillow.",
+  "w": [
+   "Thousands of years before cars.",
+   "A calm blue bay.",
+   "I’m going to visit my cousins by the sea."
+  ],
+  "d": "“Will the trip be tiring?” → “A little, so bring a pillow.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“A little, so bring a pillow.”",
+  "c": "Will the trip be tiring?",
+  "w": [
+   "How do you say goodbye in Italy?",
+   "What makes day and night?",
+   "Who will water your plants?"
+  ],
+  "d": "“Will the trip be tiring?” → “A little, so bring a pillow.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How cold is it on Pluto?”",
+  "c": "Far colder than any freezer.",
+  "w": [
+   "Three hundred and sixty-six.",
+   "A quiet week of fishing.",
+   "If the sea is calm, certainly."
+  ],
+  "d": "“How cold is it on Pluto?” → “Far colder than any freezer.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Far colder than any freezer.”",
+  "c": "How cold is it on Pluto?",
+  "w": [
+   "Who is going to drive?",
+   "Where will the children sleep?",
+   "Which do you prefer, beaches or forests?"
+  ],
+  "d": "“How cold is it on Pluto?” → “Far colder than any freezer.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s that bright dot in the west?”",
+  "c": "Probably Venus, it appears early.",
+  "w": [
+   "To see the northern lights in Norway.",
+   "At the tourist information desk.",
+   "Yes, with a model of a volcano."
+  ],
+  "d": "“What’s that bright dot in the west?” → “Probably Venus, it appears early.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Probably Venus, it appears early.”",
+  "c": "What’s that bright dot in the west?",
+  "w": [
+   "Who is coming stargazing with you?",
+   "Are we nearly there?",
+   "Why is the Earth called the blue planet?"
+  ],
+  "d": "“What’s that bright dot in the west?” → “Probably Venus, it appears early.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why are you counting your coins?”",
+  "c": "I’m saving for a small telescope.",
+  "w": [
+   "The metro beats every taxi.",
+   "My scout leader pointed them out.",
+   "Clean seas for every fish."
+  ],
+  "d": "“Why are you counting your coins?” → “I’m saving for a small telescope.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I’m saving for a small telescope.”",
+  "c": "Why are you counting your coins?",
+  "w": [
+   "Are you excited about the flight?",
+   "What makes day and night?",
+   "Where can we change money?"
+  ],
+  "d": "“Why are you counting your coins?” → “I’m saving for a small telescope.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who will feed the fish while we’re gone?”",
+  "c": "The caretaker promised he would.",
+  "w": [
+   "Jupiter is larger than all the others.",
+   "Sun cream, hats and plenty of water.",
+   "They send maps and weather pictures."
+  ],
+  "d": "“Who will feed the fish while we’re gone?” → “The caretaker promised he would.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The caretaker promised he would.”",
+  "c": "Who will feed the fish while we’re gone?",
+  "w": [
+   "Are you excited about the flight?",
+   "How big is the space station?",
+   "What did the guide say about the castle?"
+  ],
+  "d": "“Who will feed the fish while we’re gone?” → “The caretaker promised he would.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What did you learn about the Sun?”",
+  "c": "It is a star, not a planet.",
+  "w": [
+   "A bit, especially my own pillow.",
+   "In the capital of France.",
+   "Without a second thought!"
+  ],
+  "d": "“What did you learn about the Sun?” → “It is a star, not a planet.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“It is a star, not a planet.”",
+  "c": "What did you learn about the Sun?",
+  "w": [
+   "Do you get sick on long journeys?",
+   "Is it going to be crowded there?",
+   "Can I come with you to the airport?"
+  ],
+  "d": "“What did you learn about the Sun?” → “It is a star, not a planet.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is the museum free on Sundays?”",
+  "c": "Children pay nothing that day.",
+  "w": [
+   "I’d love to see the space rocket models.",
+   "Send a message in the evening.",
+   "Long but smooth, I slept a lot."
+  ],
+  "d": "“Is the museum free on Sundays?” → “Children pay nothing that day.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Children pay nothing that day.”",
+  "c": "Is the museum free on Sundays?",
+  "w": [
+   "How did your visit to the fair go?",
+   "Why is Mars red?",
+   "What will you pack first?"
+  ],
+  "d": "“Is the museum free on Sundays?” → “Children pay nothing that day.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Do you want the window seat?”",
+  "c": "Please, I love watching the wings.",
+  "w": [
+   "Phone home and wait for the next one.",
+   "No more than twenty kilos.",
+   "Air, water and strong domes."
+  ],
+  "d": "“Do you want the window seat?” → “Please, I love watching the wings.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Please, I love watching the wings.”",
+  "c": "Do you want the window seat?",
+  "w": [
+   "How are you going to travel there?",
+   "Which language do they speak in Brazil?",
+   "Why is Mars red?"
+  ],
+  "d": "“Do you want the window seat?” → “Please, I love watching the wings.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Shall I take your photo here?”",
+  "c": "Yes, with the mosque behind me.",
+  "w": [
+   "From Cairo, by a short road trip.",
+   "No more than twenty kilos.",
+   "People often say “ciao”."
+  ],
+  "d": "“Shall I take your photo here?” → “Yes, with the mosque behind me.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Yes, with the mosque behind me.”",
+  "c": "Shall I take your photo here?",
+  "w": [
+   "What is your grandpa’s holiday wish?",
+   "Who is going to look after your cat?",
+   "Where will the children sleep?"
+  ],
+  "d": "“Shall I take your photo here?” → “Yes, with the mosque behind me.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What’s the fastest way downtown?”",
+  "c": "The metro beats every taxi.",
+  "w": [
+   "It arrived in the post last week.",
+   "Neil Armstrong, in nineteen sixty-nine.",
+   "At the tourist information desk."
+  ],
+  "d": "“What’s the fastest way downtown?” → “The metro beats every taxi.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“The metro beats every taxi.”",
+  "c": "What’s the fastest way downtown?",
+  "w": [
+   "When did humans invent the wheel?",
+   "Would your mum like a cruise?",
+   "Did you enjoy the camel ride?"
+  ],
+  "d": "“What’s the fastest way downtown?” → “The metro beats every taxi.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Where can we change money?”",
+  "c": "At the exchange office by the gate.",
+  "w": [
+   "A quiet week of fishing.",
+   "Seven, if we count Antarctica.",
+   "Superb, the drone display was stunning."
+  ],
+  "d": "“Where can we change money?” → “At the exchange office by the gate.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“At the exchange office by the gate.”",
+  "c": "Where can we change money?",
+  "w": [
+   "Is your passport ready?",
+   "Did you enjoy the camel ride?",
+   "What are your plans for tonight?"
+  ],
+  "d": "“Where can we change money?” → “At the exchange office by the gate.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How many continents are there?”",
+  "c": "Seven, if we count Antarctica.",
+  "w": [
+   "Only a few, there are too many lamps.",
+   "I’m saving for a small telescope.",
+   "A little painted bowl for Grandma."
+  ],
+  "d": "“How many continents are there?” → “Seven, if we count Antarctica.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Seven, if we count Antarctica.”",
+  "c": "How many continents are there?",
+  "w": [
+   "What are you reading about?",
+   "How can I contact you while you’re away?",
+   "What’s in your travel bag?"
+  ],
+  "d": "“How many continents are there?” → “Seven, if we count Antarctica.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What is your wish for the future?”",
+  "c": "Clean seas for every fish.",
+  "w": [
+   "Of course, we could use an extra hand.",
+   "Children pay nothing that day.",
+   "Yes, I’ve never been above the clouds."
+  ],
+  "d": "“What is your wish for the future?” → “Clean seas for every fish.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Clean seas for every fish.”",
+  "c": "What is your wish for the future?",
+  "w": [
+   "Will robots cook our meals?",
+   "Are you excited about the flight?",
+   "How heavy can your suitcase be?"
+  ],
+  "d": "“What is your wish for the future?” → “Clean seas for every fish.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Can we swim in the lake there?”",
+  "c": "Only where the flags are green.",
+  "w": [
+   "Neil Armstrong, in nineteen sixty-nine.",
+   "Probably Venus, it appears early.",
+   "A thick white suit with its own air."
+  ],
+  "d": "“Can we swim in the lake there?” → “Only where the flags are green.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Only where the flags are green.”",
+  "c": "Can we swim in the lake there?",
+  "w": [
+   "How are the pyramids reached?",
+   "Where do you dream of going?",
+   "How long does sunlight take to reach us?"
+  ],
+  "d": "“Can we swim in the lake there?” → “Only where the flags are green.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Which language do they speak in Brazil?”",
+  "c": "Mainly Portuguese.",
+  "w": [
+   "With more parks and fewer cars.",
+   "Yes, with a model of a volcano.",
+   "A little, so bring a pillow."
+  ],
+  "d": "“Which language do they speak in Brazil?” → “Mainly Portuguese.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Mainly Portuguese.”",
+  "c": "Which language do they speak in Brazil?",
+  "w": [
+   "When did humans invent the wheel?",
+   "Where do you dream of going?",
+   "Where is the Eiffel Tower?"
+  ],
+  "d": "“Which language do they speak in Brazil?” → “Mainly Portuguese.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who packed the first-aid kit?”",
+  "c": "My big sister, she thinks of everything.",
+  "w": [
+   "Mercury, by a wide margin.",
+   "That it took forty years to build.",
+   "Ten days, unless it pours."
+  ],
+  "d": "“Who packed the first-aid kit?” → “My big sister, she thinks of everything.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My big sister, she thinks of everything.”",
+  "c": "Who packed the first-aid kit?",
+  "w": [
+   "What are you going to draw?",
+   "Are there any castles on the tour?",
+   "Is there anything special in that city?"
+  ],
+  "d": "“Who packed the first-aid kit?” → “My big sister, she thinks of everything.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Why is the night sky dark?”",
+  "c": "That question puzzled scientists for ages.",
+  "w": [
+   "I’m going to visit my cousins by the sea.",
+   "Maybe, though I get dizzy on swings.",
+   "An engineer who builds clean cars."
+  ],
+  "d": "“Why is the night sky dark?” → “That question puzzled scientists for ages.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“That question puzzled scientists for ages.”",
+  "c": "Why is the night sky dark?",
+  "w": [
+   "Which planet would you like to explore?",
+   "Do you want the window seat?",
+   "What’s the best thing about holidays?"
+  ],
+  "d": "“Why is the night sky dark?” → “That question puzzled scientists for ages.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Are there any castles on the tour?”",
+  "c": "Two, both on steep cliffs.",
+  "w": [
+   "Mercury, by a wide margin.",
+   "A quiet week of fishing.",
+   "The caretaker promised he would."
+  ],
+  "d": "“Are there any castles on the tour?” → “Two, both on steep cliffs.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Two, both on steep cliffs.”",
+  "c": "Are there any castles on the tour?",
+  "w": [
+   "What will the weather be like tomorrow?",
+   "How cold is it on Pluto?",
+   "Who was the first person on the Moon?"
+  ],
+  "d": "“Are there any castles on the tour?” → “Two, both on steep cliffs.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What will you do if you miss the bus?”",
+  "c": "Phone home and wait for the next one.",
+  "w": [
+   "Send a message in the evening.",
+   "In the capital of France.",
+   "Definitely, my arms agree."
+  ],
+  "d": "“What will you do if you miss the bus?” → “Phone home and wait for the next one.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Phone home and wait for the next one.”",
+  "c": "What will you do if you miss the bus?",
+  "w": [
+   "Will there be books in a hundred years?",
+   "Are you going to join the science fair?",
+   "Would your mum like a cruise?"
+  ],
+  "d": "“What will you do if you miss the bus?” → “Phone home and wait for the next one.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“How was the journey here?”",
+  "c": "Long but smooth, I slept a lot.",
+  "w": [
+   "A thick white suit with its own air.",
+   "I certainly hope so.",
+   "At five, to beat the traffic."
+  ],
+  "d": "“How was the journey here?” → “Long but smooth, I slept a lot.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Long but smooth, I slept a lot.”",
+  "c": "How was the journey here?",
+  "w": [
+   "What will you do if you miss the bus?",
+   "Who is coming stargazing with you?",
+   "Do you get sick on long journeys?"
+  ],
+  "d": "“How was the journey here?” → “Long but smooth, I slept a lot.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“What can you see through binoculars?”",
+  "c": "Craters and grey plains on the Moon.",
+  "w": [
+   "I’m saving for a small telescope.",
+   "Yes, with a model of a volcano.",
+   "At the tourist information desk."
+  ],
+  "d": "“What can you see through binoculars?” → “Craters and grey plains on the Moon.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Craters and grey plains on the Moon.”",
+  "c": "What can you see through binoculars?",
+  "w": [
+   "Do you want to be an astronaut?",
+   "Do you believe in aliens?",
+   "How big is the space station?"
+  ],
+  "d": "“What can you see through binoculars?” → “Craters and grey plains on the Moon.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Would your mum like a cruise?”",
+  "c": "She says the waves would upset her.",
+  "w": [
+   "In the bunk beds upstairs.",
+   "A robot that sorts my socks.",
+   "The metro beats every taxi."
+  ],
+  "d": "“Would your mum like a cruise?” → “She says the waves would upset her.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“She says the waves would upset her.”",
+  "c": "Would your mum like a cruise?",
+  "w": [
+   "Which planet would you like to explore?",
+   "What do you want to be when you grow up?",
+   "How will schools look in the future?"
+  ],
+  "d": "“Would your mum like a cruise?” → “She says the waves would upset her.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Is your tent waterproof?”",
+  "c": "I tested it with the garden hose.",
+  "w": [
+   "Our flight is delayed by an hour.",
+   "The tilt of our planet as it circles.",
+   "I’d love to see the space rocket models."
+  ],
+  "d": "“Is your tent waterproof?” → “I tested it with the garden hose.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“I tested it with the garden hose.”",
+  "c": "Is your tent waterproof?",
+  "w": [
+   "What did the guide say about the castle?",
+   "What should we take on the trip?",
+   "How do you say goodbye in Italy?"
+  ],
+  "d": "“Is your tent waterproof?” → “I tested it with the garden hose.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“When did humans invent the wheel?”",
+  "c": "Thousands of years before cars.",
+  "w": [
+   "With more parks and fewer cars.",
+   "Stay in the shade at midday.",
+   "A bit, especially my own pillow."
+  ],
+  "d": "“When did humans invent the wheel?” → “Thousands of years before cars.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“Thousands of years before cars.”",
+  "c": "When did humans invent the wheel?",
+  "w": [
+   "What would you like to invent?",
+   "Why is the night sky dark?",
+   "Which is closer to the Sun, Mars or Mercury?"
+  ],
+  "d": "“When did humans invent the wheel?” → “Thousands of years before cars.”"
+ },
+ {
+  "q": "Uygun cevabı seç:\n“Who will you write to from the camp?”",
+  "c": "My best friend, a long letter.",
+  "w": [
+   "The tilt of our planet as it circles.",
+   "Let’s choose one with a lighthouse.",
+   "I’m saving for a small telescope."
+  ],
+  "d": "“Who will you write to from the camp?” → “My best friend, a long letter.”"
+ },
+ {
+  "q": "Bu cevap hangi soruya verilmiştir?\n“My best friend, a long letter.”",
+  "c": "Who will you write to from the camp?",
+  "w": [
+   "How do satellites help us?",
+   "How will schools look in the future?",
+   "Do you want to be an astronaut?"
+  ],
+  "d": "“Who will you write to from the camp?” → “My best friend, a long letter.”"
+ }
+]

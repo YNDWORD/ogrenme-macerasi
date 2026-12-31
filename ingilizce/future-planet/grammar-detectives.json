@@ -1,1 +1,2807 @@
-
+[
+ {
+  "q": "Boşluğu doldur: I ___ going to visit Ankara next week.",
+  "c": "am",
+  "w": [
+   "is",
+   "are",
+   "be"
+  ],
+  "d": "I am going to visit Ankara next week.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ going to learn to swim.",
+  "c": "is",
+  "w": [
+   "am",
+   "are",
+   "be"
+  ],
+  "d": "She is going to learn to swim.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: They ___ going to camp by the lake.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "They are going to camp by the lake.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We are going ___ a sandcastle.",
+  "c": "to build",
+  "w": [
+   "build",
+   "building",
+   "builds"
+  ],
+  "d": "We are going to build a sandcastle.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: He is going to ___ his uncle.",
+  "c": "visit",
+  "w": [
+   "visits",
+   "visiting",
+   "visited"
+  ],
+  "d": "He is going to visit his uncle.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you going to pack tonight?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Am",
+   "Do"
+  ],
+  "d": "Are you going to pack tonight?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your dad going to drive?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Does",
+   "Am"
+  ],
+  "d": "Is your dad going to drive?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: I’m not ___ to take the plane.",
+  "c": "going",
+  "w": [
+   "go",
+   "goes",
+   "gone"
+  ],
+  "d": "I’m not going to take the plane.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: She ___ going to come; she is ill.",
+  "c": "isn’t",
+  "w": [
+   "aren’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "She isn’t going to come; she is ill.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ you going to wear?",
+  "c": "are",
+  "w": [
+   "is",
+   "do",
+   "am"
+  ],
+  "d": "What are you going to wear?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Where ___ they going to stay?",
+  "c": "are",
+  "w": [
+   "is",
+   "do",
+   "am"
+  ],
+  "d": "Where are they going to stay?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: When ___ the train going to leave?",
+  "c": "is",
+  "w": [
+   "are",
+   "does",
+   "am"
+  ],
+  "d": "When is the train going to leave?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ is going to cook at the camp?",
+  "c": "Who",
+  "w": [
+   "Where",
+   "When",
+   "Whose"
+  ],
+  "d": "Who is going to cook at the camp?",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: Look at those clouds! It ___ to rain.",
+  "c": "is going",
+  "w": [
+   "are going",
+   "go",
+   "going is"
+  ],
+  "d": "Look at those clouds! It is going to rain.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: The rocket is going to ___ at noon.",
+  "c": "take off",
+  "w": [
+   "takes off",
+   "taking off",
+   "took off"
+  ],
+  "d": "The rocket is going to take off at noon.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: We will ___ on Mars one day, some people think.",
+  "c": "live",
+  "w": [
+   "lives",
+   "living",
+   "to live"
+  ],
+  "d": "We will live on Mars one day, some people think.",
+  "g": "m0"
+ },
+ {
+  "q": "Boşluğu doldur: In the future, cars ___ fly.",
+  "c": "might",
+  "w": [
+   "are",
+   "has",
+   "does"
+  ],
+  "d": "In the future, cars might fly.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I think robots ___ help us at home.",
+  "c": "will",
+  "w": [
+   "are",
+   "is",
+   "do"
+  ],
+  "d": "I think robots will help us at home.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ be ten forever.",
+  "c": "won’t",
+  "w": [
+   "don’t",
+   "aren’t",
+   "am not"
+  ],
+  "d": "I won’t be ten forever.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you help me with my suitcase?",
+  "c": "Will",
+  "w": [
+   "Are",
+   "Is",
+   "Have"
+  ],
+  "d": "Will you help me with my suitcase?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: If it is sunny, we ___ to the beach.",
+  "c": "will go",
+  "w": [
+   "went",
+   "gone",
+   "going"
+  ],
+  "d": "If it is sunny, we will go to the beach.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We will stay indoors if it ___.",
+  "c": "rains",
+  "w": [
+   "will rain to",
+   "raining",
+   "rain"
+  ],
+  "d": "We will stay indoors if it rains.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The Earth ___ around the Sun.",
+  "c": "goes",
+  "w": [
+   "is go",
+   "go",
+   "going"
+  ],
+  "d": "The Earth goes around the Sun.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: The Moon ___ not have its own light.",
+  "c": "does",
+  "w": [
+   "is",
+   "do",
+   "are"
+  ],
+  "d": "The Moon does not have its own light.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Right now the astronaut ___ outside the station.",
+  "c": "is working",
+  "w": [
+   "works to",
+   "work",
+   "worked"
+  ],
+  "d": "Right now the astronaut is working outside the station.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ to Antalya every August.",
+  "c": "go",
+  "w": [
+   "goes",
+   "going",
+   "are go"
+  ],
+  "d": "We go to Antalya every August.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ my passport at the moment.",
+  "c": "am looking for",
+  "w": [
+   "look for",
+   "looks for",
+   "looking for"
+  ],
+  "d": "I am looking for my passport at the moment.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: Would you like ___ on the Moon?",
+  "c": "to walk",
+  "w": [
+   "walk",
+   "walking to",
+   "walks"
+  ],
+  "d": "Would you like to walk on the Moon?",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I’d love ___ the pyramids.",
+  "c": "to see",
+  "w": [
+   "see",
+   "seeing to",
+   "saw"
+  ],
+  "d": "I’d love to see the pyramids.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: We are planning ___ a tent.",
+  "c": "to take",
+  "w": [
+   "take",
+   "takes",
+   "took"
+  ],
+  "d": "We are planning to take a tent.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: She hopes ___ a pilot.",
+  "c": "to become",
+  "w": [
+   "become",
+   "becoming",
+   "becomes"
+  ],
+  "d": "She hopes to become a pilot.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: I want ___ in a lighthouse for a night.",
+  "c": "to sleep",
+  "w": [
+   "sleep",
+   "sleeps",
+   "slept"
+  ],
+  "d": "I want to sleep in a lighthouse for a night.",
+  "g": "m1"
+ },
+ {
+  "q": "Boşluğu doldur: They enjoy ___ new places.",
+  "c": "exploring",
+  "w": [
+   "explore",
+   "explores",
+   "explored"
+  ],
+  "d": "They enjoy exploring new places.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Are you looking forward to ___ your aunt?",
+  "c": "seeing",
+  "w": [
+   "see",
+   "sees",
+   "saw"
+  ],
+  "d": "Are you looking forward to seeing your aunt?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Jupiter is ___ than Mars.",
+  "c": "bigger",
+  "w": [
+   "big",
+   "biggest",
+   "more big"
+  ],
+  "d": "Jupiter is bigger than Mars.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Mercury is the ___ planet to the Sun.",
+  "c": "closest",
+  "w": [
+   "closer",
+   "close",
+   "most close"
+  ],
+  "d": "Mercury is the closest planet to the Sun.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Neptune is ___ away than Uranus.",
+  "c": "farther",
+  "w": [
+   "far",
+   "farthest",
+   "more far"
+  ],
+  "d": "Neptune is farther away than Uranus.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Venus is the ___ planet of all.",
+  "c": "hottest",
+  "w": [
+   "hotter",
+   "hot",
+   "most hot"
+  ],
+  "d": "Venus is the hottest planet of all.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: Travelling by train is ___ relaxing than by car.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "Travelling by train is more relaxing than by car.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: This is the ___ holiday I have ever had.",
+  "c": "best",
+  "w": [
+   "better",
+   "good",
+   "most good"
+  ],
+  "d": "This is the best holiday I have ever had.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ eight planets in our solar system.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "There are eight planets in our solar system.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: There ___ one Sun in our sky.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "There is one Sun in our sky.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ there life on other planets? Nobody knows.",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Do",
+   "Does"
+  ],
+  "d": "Is there life on other planets? Nobody knows.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ moons does Mars have?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many moons does Mars have?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ money do we need for the trip?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "far"
+  ],
+  "d": "How much money do we need for the trip?",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: There isn’t ___ air in space.",
+  "c": "any",
+  "w": [
+   "a",
+   "many",
+   "an"
+  ],
+  "d": "There isn’t any air in space.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: We saw ___ amazing comet.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "We saw an amazing comet.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: She is going to buy ___ new backpack.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "She is going to buy a new backpack.",
+  "g": "m2"
+ },
+ {
+  "q": "Boşluğu doldur: It is ___ exciting journey.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "It is an exciting journey.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The museum is ___ the city centre.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "The museum is in the city centre.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The satellite travels ___ the Earth.",
+  "c": "around",
+  "w": [
+   "between",
+   "into",
+   "under of"
+  ],
+  "d": "The satellite travels around the Earth.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We will arrive ___ the airport at six.",
+  "c": "at",
+  "w": [
+   "to",
+   "on",
+   "of"
+  ],
+  "d": "We will arrive at the airport at six.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The holiday starts ___ June.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "The holiday starts in June.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We are leaving ___ Monday morning.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "We are leaving on Monday morning.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The flight is ___ midnight.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "The flight is at midnight.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We will be there ___ two weeks.",
+  "c": "for",
+  "w": [
+   "since",
+   "from",
+   "ago"
+  ],
+  "d": "We will be there for two weeks.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We will travel ___ ship.",
+  "c": "by",
+  "w": [
+   "with",
+   "on the",
+   "in the"
+  ],
+  "d": "We will travel by ship.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: The plane is flying ___ the clouds.",
+  "c": "above",
+  "w": [
+   "between",
+   "into",
+   "onto"
+  ],
+  "d": "The plane is flying above the clouds.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: I am packing ___ I want to leave early.",
+  "c": "because",
+  "w": [
+   "so",
+   "but",
+   "or"
+  ],
+  "d": "I am packing because I want to leave early.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: It was late, ___ we slept in the car.",
+  "c": "so",
+  "w": [
+   "because",
+   "but",
+   "or"
+  ],
+  "d": "It was late, so we slept in the car.",
+  "g": "m3"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ going to plant trees this spring.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "We are going to plant trees this spring.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: My brother ___ going to sell his old bike.",
+  "c": "is",
+  "w": [
+   "am",
+   "are",
+   "be"
+  ],
+  "d": "My brother is going to sell his old bike.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ going to be late tonight.",
+  "c": "am",
+  "w": [
+   "is",
+   "are",
+   "be"
+  ],
+  "d": "I am going to be late tonight.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Ece and Ali ___ going to join the space club.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "Ece and Ali are going to join the space club.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: The museum ___ going to open a new hall.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "The museum is going to open a new hall.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ your parents going to paint the house?",
+  "c": "Are",
+  "w": [
+   "Is",
+   "Am",
+   "Do"
+  ],
+  "d": "Are your parents going to paint the house?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ Grandma going to fly for the first time?",
+  "c": "Is",
+  "w": [
+   "Are",
+   "Does",
+   "Am"
+  ],
+  "d": "Is Grandma going to fly for the first time?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I going to share a room?",
+  "c": "Am",
+  "w": [
+   "Is",
+   "Are",
+   "Do"
+  ],
+  "d": "Am I going to share a room?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: We are not ___ to stay at a hotel.",
+  "c": "going",
+  "w": [
+   "go",
+   "goes",
+   "gone"
+  ],
+  "d": "We are not going to stay at a hotel.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: It ___ going to be easy, but we will try.",
+  "c": "isn’t",
+  "w": [
+   "aren’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "It isn’t going to be easy, but we will try.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: They ___ going to watch the launch; they are busy.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "doesn’t",
+   "am not"
+  ],
+  "d": "They aren’t going to watch the launch; they are busy.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Who ___ going to carry the tent?",
+  "c": "is",
+  "w": [
+   "am",
+   "do",
+   "does"
+  ],
+  "d": "Who is going to carry the tent?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: What ___ she going to study?",
+  "c": "is",
+  "w": [
+   "are",
+   "does",
+   "am"
+  ],
+  "d": "What is she going to study?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ we going to get there?",
+  "c": "are",
+  "w": [
+   "is",
+   "do",
+   "am"
+  ],
+  "d": "How are we going to get there?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Why ___ you going to sell your telescope?",
+  "c": "are",
+  "w": [
+   "is",
+   "do",
+   "am"
+  ],
+  "d": "Why are you going to sell your telescope?",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: The sky is black. There ___ going to be a storm.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "The sky is black. There is going to be a storm.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: He is going to ___ a postcard from Paris.",
+  "c": "send",
+  "w": [
+   "sends",
+   "sending",
+   "sent"
+  ],
+  "d": "He is going to send a postcard from Paris.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: She is going to ___ photos of the stars.",
+  "c": "take",
+  "w": [
+   "takes",
+   "taking",
+   "took"
+  ],
+  "d": "She is going to take photos of the stars.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: We are going to ___ our suitcases tonight.",
+  "c": "pack",
+  "w": [
+   "packs",
+   "packing",
+   "packed"
+  ],
+  "d": "We are going to pack our suitcases tonight.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: I am going to ___ Grandpa on his farm.",
+  "c": "help",
+  "w": [
+   "helps",
+   "helping",
+   "helped"
+  ],
+  "d": "I am going to help Grandpa on his farm.",
+  "g": "n0"
+ },
+ {
+  "q": "Boşluğu doldur: Are you going to ___ a souvenir?",
+  "c": "buy",
+  "w": [
+   "buys",
+   "buying",
+   "bought"
+  ],
+  "d": "Are you going to buy a souvenir?",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: The pilot is going to ___ the plane soon.",
+  "c": "land",
+  "w": [
+   "lands",
+   "landing",
+   "landed"
+  ],
+  "d": "The pilot is going to land the plane soon.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: One day people ___ travel to Mars.",
+  "c": "might",
+  "w": [
+   "are",
+   "has",
+   "do"
+  ],
+  "d": "One day people might travel to Mars.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: In a hundred years, schools ___ look very different.",
+  "c": "may",
+  "w": [
+   "are",
+   "has",
+   "does"
+  ],
+  "d": "In a hundred years, schools may look very different.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ forget this holiday, I promise.",
+  "c": "won’t",
+  "w": [
+   "don’t",
+   "aren’t",
+   "haven’t"
+  ],
+  "d": "I won’t forget this holiday, I promise.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: ___ the robot clean my room? Maybe one day.",
+  "c": "Will",
+  "w": [
+   "Is",
+   "Does",
+   "Has"
+  ],
+  "d": "Will the robot clean my room? Maybe one day.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: I think it ___ be sunny tomorrow.",
+  "c": "will",
+  "w": [
+   "is",
+   "does",
+   "has"
+  ],
+  "d": "I think it will be sunny tomorrow.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: We will not ___ any litter on the beach.",
+  "c": "leave",
+  "w": [
+   "leaves",
+   "leaving",
+   "left"
+  ],
+  "d": "We will not leave any litter on the beach.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: She will ___ eleven next month.",
+  "c": "be",
+  "w": [
+   "is",
+   "being",
+   "been"
+  ],
+  "d": "She will be eleven next month.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: If we miss the ferry, we ___ the next one.",
+  "c": "will take",
+  "w": [
+   "took",
+   "taken",
+   "taking"
+  ],
+  "d": "If we miss the ferry, we will take the next one.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: If you look up tonight, you ___ a bright planet.",
+  "c": "will see",
+  "w": [
+   "seen",
+   "seeing",
+   "saw it was"
+  ],
+  "d": "If you look up tonight, you will see a bright planet.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: If they ___ tickets, they will visit the tower.",
+  "c": "get",
+  "w": [
+   "will get to",
+   "getting",
+   "gets"
+  ],
+  "d": "If they get tickets, they will visit the tower.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: When we arrive, I ___ you.",
+  "c": "will call",
+  "w": [
+   "called to",
+   "calling",
+   "call to"
+  ],
+  "d": "When we arrive, I will call you.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Pack a coat in case it ___ cold.",
+  "c": "gets",
+  "w": [
+   "will to get",
+   "getting",
+   "get to"
+  ],
+  "d": "Pack a coat in case it gets cold.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: The planets ___ around the Sun.",
+  "c": "travel",
+  "w": [
+   "travels",
+   "travelling",
+   "is travel"
+  ],
+  "d": "The planets travel around the Sun.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Light ___ very fast.",
+  "c": "moves",
+  "w": [
+   "move",
+   "moving",
+   "is move"
+  ],
+  "d": "Light moves very fast.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Stars ___ only at night for our eyes.",
+  "c": "appear",
+  "w": [
+   "appears",
+   "appearing",
+   "to appear"
+  ],
+  "d": "Stars appear only at night for our eyes.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: The Sun ___ in the west.",
+  "c": "sets",
+  "w": [
+   "is set",
+   "set",
+   "setting"
+  ],
+  "d": "The Sun sets in the west.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Our guide ___ five languages.",
+  "c": "speaks",
+  "w": [
+   "is speak",
+   "speak",
+   "speaking"
+  ],
+  "d": "Our guide speaks five languages.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: Listen! The announcer ___ our flight.",
+  "c": "is calling",
+  "w": [
+   "calls",
+   "call",
+   "called to"
+  ],
+  "d": "Listen! The announcer is calling our flight.",
+  "g": "n1"
+ },
+ {
+  "q": "Boşluğu doldur: The tourists ___ for the gates to open right now.",
+  "c": "are waiting",
+  "w": [
+   "waits",
+   "wait",
+   "is waiting"
+  ],
+  "d": "The tourists are waiting for the gates to open right now.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: My uncle ___ in a planetarium; that is his job.",
+  "c": "works",
+  "w": [
+   "work",
+   "working",
+   "to work"
+  ],
+  "d": "My uncle works in a planetarium; that is his job.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We usually ___ our holiday in July.",
+  "c": "take",
+  "w": [
+   "are take",
+   "takes",
+   "taking"
+  ],
+  "d": "We usually take our holiday in July.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: I ___ dreaming of space since I was five.",
+  "c": "have been",
+  "w": [
+   "am being",
+   "was be",
+   "has been"
+  ],
+  "d": "I have been dreaming of space since I was five.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you ever been on a ship?",
+  "c": "Have",
+  "w": [
+   "Has",
+   "Are",
+   "Did you have"
+  ],
+  "d": "Have you ever been on a ship?",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: She has ___ visited the capital twice.",
+  "c": "already",
+  "w": [
+   "yet",
+   "ago",
+   "tomorrow"
+  ],
+  "d": "She has already visited the capital twice.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We haven’t unpacked ___.",
+  "c": "yet",
+  "w": [
+   "already",
+   "ago",
+   "soon to"
+  ],
+  "d": "We haven’t unpacked yet.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Astronauts first walked on the Moon ___ 1969.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "Astronauts first walked on the Moon in 1969.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We flew home ___ Sunday evening.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "We flew home on Sunday evening.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The ship sails ___ dawn.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "of"
+  ],
+  "d": "The ship sails at dawn.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The comet will return ___ many years.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "The comet will return in many years.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We drove ___ the tunnel and saw the sea.",
+  "c": "through",
+  "w": [
+   "between",
+   "above",
+   "at"
+  ],
+  "d": "We drove through the tunnel and saw the sea.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The astronauts looked ___ the window at Earth.",
+  "c": "out of",
+  "w": [
+   "onto",
+   "into",
+   "at of"
+  ],
+  "d": "The astronauts looked out of the window at Earth.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Put the passport ___ your bag.",
+  "c": "into",
+  "w": [
+   "onto",
+   "between",
+   "from"
+  ],
+  "d": "Put the passport into your bag.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The balloon rose ___ the trees.",
+  "c": "above",
+  "w": [
+   "between",
+   "into",
+   "onto"
+  ],
+  "d": "The balloon rose above the trees.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The island is ___ the coast, a mile out to sea.",
+  "c": "off",
+  "w": [
+   "into",
+   "onto",
+   "at of"
+  ],
+  "d": "The island is off the coast, a mile out to sea.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: Our bunk beds are one ___ the other.",
+  "c": "above",
+  "w": [
+   "between",
+   "into",
+   "through"
+  ],
+  "d": "Our bunk beds are one above the other.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The guesthouse is next ___ the lighthouse.",
+  "c": "to",
+  "w": [
+   "of",
+   "from",
+   "at"
+  ],
+  "d": "The guesthouse is next to the lighthouse.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: We are going ___ holiday tomorrow.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "We are going on holiday tomorrow.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: They went abroad ___ business.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "They went abroad on business.",
+  "g": "n2"
+ },
+ {
+  "q": "Boşluğu doldur: The children are excited ___ the trip.",
+  "c": "about",
+  "w": [
+   "of",
+   "to",
+   "at"
+  ],
+  "d": "The children are excited about the trip.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: I’m a bit nervous ___ flying.",
+  "c": "about",
+  "w": [
+   "to",
+   "from",
+   "in"
+  ],
+  "d": "I’m a bit nervous about flying.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: Space is full ___ surprises.",
+  "c": "of",
+  "w": [
+   "with of",
+   "from",
+   "at"
+  ],
+  "d": "Space is full of surprises.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: She is interested ___ rockets.",
+  "c": "in",
+  "w": [
+   "on",
+   "at",
+   "of"
+  ],
+  "d": "She is interested in rockets.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: We are waiting ___ the launch.",
+  "c": "for",
+  "w": [
+   "at",
+   "to",
+   "of"
+  ],
+  "d": "We are waiting for the launch.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: Thank you ___ inviting us.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "Thank you for inviting us.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: He is good ___ reading maps.",
+  "c": "at",
+  "w": [
+   "on",
+   "in",
+   "with"
+  ],
+  "d": "He is good at reading maps.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: It takes about three days to travel ___ the Moon.",
+  "c": "to",
+  "w": [
+   "at",
+   "in",
+   "of"
+  ],
+  "d": "It takes about three days to travel to the Moon.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: A robot is a machine ___ can do tasks.",
+  "c": "that",
+  "w": [
+   "who",
+   "where",
+   "whose"
+  ],
+  "d": "A robot is a machine that can do tasks.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: An astronaut is a person ___ travels into space.",
+  "c": "who",
+  "w": [
+   "which",
+   "where",
+   "whose"
+  ],
+  "d": "An astronaut is a person who travels into space.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: This is the hotel ___ we stayed last year.",
+  "c": "where",
+  "w": [
+   "who",
+   "which one",
+   "whose"
+  ],
+  "d": "This is the hotel where we stayed last year.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: I met a boy ___ father is a pilot.",
+  "c": "whose",
+  "w": [
+   "who",
+   "which",
+   "that’s"
+  ],
+  "d": "I met a boy whose father is a pilot.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ days are you going to stay?",
+  "c": "many",
+  "w": [
+   "much",
+   "old",
+   "long"
+  ],
+  "d": "How many days are you going to stay?",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ luggage can we take?",
+  "c": "much",
+  "w": [
+   "many",
+   "old",
+   "far"
+  ],
+  "d": "How much luggage can we take?",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ does it take to reach the island?",
+  "c": "long",
+  "w": [
+   "many",
+   "old",
+   "much of"
+  ],
+  "d": "How long does it take to reach the island?",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ do comets come back?",
+  "c": "often",
+  "w": [
+   "many",
+   "much",
+   "old"
+  ],
+  "d": "How often do comets come back?",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: There are only a ___ seats left.",
+  "c": "few",
+  "w": [
+   "little",
+   "much",
+   "any"
+  ],
+  "d": "There are only a few seats left.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: We have a ___ time before boarding.",
+  "c": "little",
+  "w": [
+   "few",
+   "many",
+   "couple"
+  ],
+  "d": "We have a little time before boarding.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: There is too ___ traffic on the road.",
+  "c": "much",
+  "w": [
+   "many",
+   "few",
+   "lot"
+  ],
+  "d": "There is too much traffic on the road.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: There are ___ of stars tonight.",
+  "c": "lots",
+  "w": [
+   "lot",
+   "much",
+   "many"
+  ],
+  "d": "There are lots of stars tonight.",
+  "g": "n3"
+ },
+ {
+  "q": "Boşluğu doldur: I need ___ sun cream.",
+  "c": "some",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "I need some sun cream.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Is there ___ water on the Moon?",
+  "c": "any",
+  "w": [
+   "a",
+   "an",
+   "many"
+  ],
+  "d": "Is there any water on the Moon?",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: There is ___ empty seat next to me.",
+  "c": "an",
+  "w": [
+   "a",
+   "two",
+   "many"
+  ],
+  "d": "There is an empty seat next to me.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: We stayed in ___ tiny cottage.",
+  "c": "a",
+  "w": [
+   "an",
+   "two",
+   "many"
+  ],
+  "d": "We stayed in a tiny cottage.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: It was ___ unforgettable night.",
+  "c": "an",
+  "w": [
+   "a",
+   "some",
+   "many"
+  ],
+  "d": "It was an unforgettable night.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: A planetarium has ___ round ceiling.",
+  "c": "a",
+  "w": [
+   "an",
+   "some",
+   "many"
+  ],
+  "d": "A planetarium has a round ceiling.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Mars is ___ than the Earth.",
+  "c": "smaller",
+  "w": [
+   "small",
+   "smallest",
+   "more small"
+  ],
+  "d": "Mars is smaller than the Earth.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The Sun is the ___ object in our solar system.",
+  "c": "largest",
+  "w": [
+   "larger",
+   "large",
+   "most large"
+  ],
+  "d": "The Sun is the largest object in our solar system.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Winter nights are ___ than summer nights.",
+  "c": "longer",
+  "w": [
+   "long",
+   "longest",
+   "more long"
+  ],
+  "d": "Winter nights are longer than summer nights.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Flying is ___ than going by coach.",
+  "c": "quicker",
+  "w": [
+   "quick",
+   "quickest",
+   "more quick"
+  ],
+  "d": "Flying is quicker than going by coach.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The coach is ___ than the plane.",
+  "c": "cheaper",
+  "w": [
+   "cheap",
+   "cheapest",
+   "more cheap"
+  ],
+  "d": "The coach is cheaper than the plane.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The view from the hill was ___ beautiful than the photos.",
+  "c": "more",
+  "w": [
+   "most",
+   "much",
+   "very"
+  ],
+  "d": "The view from the hill was more beautiful than the photos.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: It was the ___ interesting museum in town.",
+  "c": "most",
+  "w": [
+   "more",
+   "much",
+   "very"
+  ],
+  "d": "It was the most interesting museum in town.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Today’s journey was ___ tiring than yesterday’s.",
+  "c": "less",
+  "w": [
+   "little",
+   "fewer",
+   "least than"
+  ],
+  "d": "Today’s journey was less tiring than yesterday’s.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: My bag is as light ___ a feather.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "so that"
+  ],
+  "d": "My bag is as light as a feather.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: This year’s camp was ___ better than the last one.",
+  "c": "much",
+  "w": [
+   "very",
+   "many",
+   "more"
+  ],
+  "d": "This year’s camp was much better than the last one.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The suitcase is ___ heavy to lift.",
+  "c": "too",
+  "w": [
+   "enough",
+   "many",
+   "much of"
+  ],
+  "d": "The suitcase is too heavy to lift.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: Is your tent big ___ for three?",
+  "c": "enough",
+  "w": [
+   "too",
+   "very",
+   "much"
+  ],
+  "d": "Is your tent big enough for three?",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: The sunset was ___ lovely that we stopped the car.",
+  "c": "so",
+  "w": [
+   "such",
+   "too",
+   "very"
+  ],
+  "d": "The sunset was so lovely that we stopped the car.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: It was ___ a long flight that we all slept.",
+  "c": "such",
+  "w": [
+   "so",
+   "very",
+   "too"
+  ],
+  "d": "It was such a long flight that we all slept.",
+  "g": "n4"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ wear a seat belt on the plane.",
+  "c": "must",
+  "w": [
+   "are",
+   "have",
+   "can to"
+  ],
+  "d": "You must wear a seat belt on the plane.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Passengers ___ smoke on board.",
+  "c": "mustn’t",
+  "w": [
+   "don’t must",
+   "haven’t",
+   "aren’t"
+  ],
+  "d": "Passengers mustn’t smoke on board.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ bring food; it is included.",
+  "c": "don’t have to",
+  "w": [
+   "mustn’t to",
+   "haven’t to",
+   "aren’t"
+  ],
+  "d": "You don’t have to bring food; it is included.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ to show our passports.",
+  "c": "have",
+  "w": [
+   "must",
+   "can",
+   "should"
+  ],
+  "d": "We have to show our passports.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: ___ I borrow your binoculars?",
+  "c": "Could",
+  "w": [
+   "Am",
+   "Does",
+   "Have"
+  ],
+  "d": "Could I borrow your binoculars?",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: You ___ visit the old town; it is lovely.",
+  "c": "should",
+  "w": [
+   "are",
+   "has",
+   "can to"
+  ],
+  "d": "You should visit the old town; it is lovely.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: ___ we go to the beach tomorrow?",
+  "c": "Shall",
+  "w": [
+   "Are",
+   "Do will",
+   "Have"
+  ],
+  "d": "Shall we go to the beach tomorrow?",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: ___ you like to see the rocket?",
+  "c": "Would",
+  "w": [
+   "Are",
+   "Do",
+   "Have"
+  ],
+  "d": "Would you like to see the rocket?",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: I would rather ___ at home than queue.",
+  "c": "stay",
+  "w": [
+   "to stay",
+   "staying",
+   "stayed"
+  ],
+  "d": "I would rather stay at home than queue.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Let’s ___ a plan for Saturday.",
+  "c": "make",
+  "w": [
+   "makes",
+   "making",
+   "to make"
+  ],
+  "d": "Let’s make a plan for Saturday.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: We decided ___ by train.",
+  "c": "to travel",
+  "w": [
+   "travel",
+   "travelling to",
+   "travels"
+  ],
+  "d": "We decided to travel by train.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: They promised ___ from Italy.",
+  "c": "to write",
+  "w": [
+   "write",
+   "writing to",
+   "writes"
+  ],
+  "d": "They promised to write from Italy.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Keep ___ straight until you see the port.",
+  "c": "walking",
+  "w": [
+   "walk",
+   "to walking",
+   "walked"
+  ],
+  "d": "Keep walking straight until you see the port.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t forget ___ your camera.",
+  "c": "to bring",
+  "w": [
+   "bringing to",
+   "bring",
+   "brought"
+  ],
+  "d": "Don’t forget to bring your camera.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: I can’t wait ___ the ocean.",
+  "c": "to see",
+  "w": [
+   "seeing to",
+   "see",
+   "saw"
+  ],
+  "d": "I can’t wait to see the ocean.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: We went to the desk ___ about the delay.",
+  "c": "to ask",
+  "w": [
+   "for ask",
+   "ask",
+   "asking to"
+  ],
+  "d": "We went to the desk to ask about the delay.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: She bought a torch ___ reading in the tent.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "She bought a torch for reading in the tent.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: Take a map ___ you don’t get lost.",
+  "c": "so that",
+  "w": [
+   "because of",
+   "despite",
+   "than"
+  ],
+  "d": "Take a map so that you don’t get lost.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: We stayed indoors ___ the heat.",
+  "c": "because of",
+  "w": [
+   "because",
+   "although",
+   "so"
+  ],
+  "d": "We stayed indoors because of the heat.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: ___ it was late, we watched the meteor shower.",
+  "c": "Although",
+  "w": [
+   "Despite",
+   "Because of",
+   "During"
+  ],
+  "d": "Although it was late, we watched the meteor shower.",
+  "g": "n5"
+ },
+ {
+  "q": "Boşluğu doldur: The chef ___ going to cook fish on the beach.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "The chef is going to cook fish on the beach.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The twins ___ going to share a sleeping bag.",
+  "c": "aren’t",
+  "w": [
+   "isn’t",
+   "don’t",
+   "am not"
+  ],
+  "d": "The twins aren’t going to share a sleeping bag.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: When ___ you going to unpack?",
+  "c": "are",
+  "w": [
+   "is",
+   "do",
+   "am"
+  ],
+  "d": "When are you going to unpack?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Is she going to call? Yes, she ___.",
+  "c": "is",
+  "w": [
+   "does",
+   "will be going",
+   "has"
+  ],
+  "d": "Is she going to call? Yes, she is.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Are they going to come? No, they ___.",
+  "c": "aren’t",
+  "w": [
+   "don’t",
+   "isn’t",
+   "won’t be to"
+  ],
+  "d": "Are they going to come? No, they aren’t.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Will you write to me? Yes, I ___.",
+  "c": "will",
+  "w": [
+   "am",
+   "do",
+   "have"
+  ],
+  "d": "Will you write to me? Yes, I will.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: I’m tired, so I ___ going to bed early.",
+  "c": "am",
+  "w": [
+   "is",
+   "will",
+   "do"
+  ],
+  "d": "I’m tired, so I am going to bed early.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Perhaps we ___ see a shooting star.",
+  "c": "will",
+  "w": [
+   "are",
+   "have",
+   "does"
+  ],
+  "d": "Perhaps we will see a shooting star.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: Scientists ___ find new planets next year.",
+  "c": "may",
+  "w": [
+   "are",
+   "has",
+   "does"
+  ],
+  "d": "Scientists may find new planets next year.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: You’ll enjoy Izmir, ___ you?",
+  "c": "won’t",
+  "w": [
+   "don’t",
+   "aren’t",
+   "haven’t"
+  ],
+  "d": "You’ll enjoy Izmir, won’t you?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: She is going to fly, ___ she?",
+  "c": "isn’t",
+  "w": [
+   "doesn’t",
+   "won’t",
+   "aren’t"
+  ],
+  "d": "She is going to fly, isn’t she?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: We can’t see Pluto with our eyes, ___ we?",
+  "c": "can",
+  "w": [
+   "can’t",
+   "do",
+   "are"
+  ],
+  "d": "We can’t see Pluto with our eyes, can we?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: You have packed, ___ you?",
+  "c": "haven’t",
+  "w": [
+   "don’t",
+   "aren’t",
+   "hasn’t"
+  ],
+  "d": "You have packed, haven’t you?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The ferry leaves at ten, ___ it?",
+  "c": "doesn’t",
+  "w": [
+   "isn’t",
+   "won’t",
+   "don’t"
+  ],
+  "d": "The ferry leaves at ten, doesn’t it?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: It was a great trip, ___ it?",
+  "c": "wasn’t",
+  "w": [
+   "isn’t",
+   "didn’t",
+   "doesn’t"
+  ],
+  "d": "It was a great trip, wasn’t it?",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: I visited my cousins ___ summer.",
+  "c": "last",
+  "w": [
+   "next",
+   "in the next",
+   "after"
+  ],
+  "d": "I visited my cousins last summer.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: We are going to Bursa ___ week.",
+  "c": "next",
+  "w": [
+   "last",
+   "ago",
+   "yet"
+  ],
+  "d": "We are going to Bursa next week.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: They arrived two hours ___.",
+  "c": "ago",
+  "w": [
+   "before of",
+   "since",
+   "later than"
+  ],
+  "d": "They arrived two hours ago.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: I haven’t seen the sea ___ April.",
+  "c": "since",
+  "w": [
+   "for",
+   "from",
+   "ago"
+  ],
+  "d": "I haven’t seen the sea since April.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: We have been on this coach ___ five hours.",
+  "c": "for",
+  "w": [
+   "since",
+   "from",
+   "ago"
+  ],
+  "d": "We have been on this coach for five hours.",
+  "g": "r0"
+ },
+ {
+  "q": "Boşluğu doldur: The shop won’t open ___ Monday.",
+  "c": "until",
+  "w": [
+   "during",
+   "while",
+   "at of"
+  ],
+  "d": "The shop won’t open until Monday.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Please finish packing ___ eight o’clock.",
+  "c": "by",
+  "w": [
+   "until of",
+   "since",
+   "during"
+  ],
+  "d": "Please finish packing by eight o’clock.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: We played chess ___ the flight.",
+  "c": "during",
+  "w": [
+   "while",
+   "when of",
+   "for to"
+  ],
+  "d": "We played chess during the flight.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: I read a book ___ we were waiting.",
+  "c": "while",
+  "w": [
+   "during",
+   "than",
+   "despite"
+  ],
+  "d": "I read a book while we were waiting.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Fasten your belt ___ the plane takes off.",
+  "c": "before",
+  "w": [
+   "during",
+   "despite",
+   "than"
+  ],
+  "d": "Fasten your belt before the plane takes off.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Call me ___ you land.",
+  "c": "as soon as",
+  "w": [
+   "so that",
+   "despite",
+   "than"
+  ],
+  "d": "Call me as soon as you land.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: I will take an umbrella ___ it rains.",
+  "c": "in case",
+  "w": [
+   "despite",
+   "during",
+   "than"
+  ],
+  "d": "I will take an umbrella in case it rains.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: She can’t decide ___ to go by train or bus.",
+  "c": "whether",
+  "w": [
+   "that",
+   "which",
+   "who"
+  ],
+  "d": "She can’t decide whether to go by train or bus.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Do you know where the station ___?",
+  "c": "is",
+  "w": [
+   "are",
+   "does",
+   "be"
+  ],
+  "d": "Do you know where the station is?",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Can you tell me when the bus ___?",
+  "c": "leaves",
+  "w": [
+   "does leave",
+   "leave",
+   "leaving"
+  ],
+  "d": "Can you tell me when the bus leaves?",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The captain asked us ___ calm.",
+  "c": "to stay",
+  "w": [
+   "stay",
+   "staying",
+   "stayed"
+  ],
+  "d": "The captain asked us to stay calm.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The guide let us ___ inside the old ship.",
+  "c": "climb",
+  "w": [
+   "to climb",
+   "climbing",
+   "climbs"
+  ],
+  "d": "The guide let us climb inside the old ship.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Dad made us ___ early for the flight.",
+  "c": "leave",
+  "w": [
+   "to leave",
+   "leaving",
+   "left"
+  ],
+  "d": "Dad made us leave early for the flight.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: I saw a plane ___ over the hills.",
+  "c": "flying",
+  "w": [
+   "to flying",
+   "flies",
+   "flown"
+  ],
+  "d": "I saw a plane flying over the hills.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: The news made everyone ___ happy.",
+  "c": "feel",
+  "w": [
+   "to feel",
+   "feeling",
+   "feels"
+  ],
+  "d": "The news made everyone feel happy.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: Would you mind ___ my seat for a minute?",
+  "c": "saving",
+  "w": [
+   "save",
+   "to save",
+   "saved"
+  ],
+  "d": "Would you mind saving my seat for a minute?",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: It’s time ___ home.",
+  "c": "to go",
+  "w": [
+   "going",
+   "go",
+   "gone"
+  ],
+  "d": "It’s time to go home.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: There is nothing ___ in this village at night.",
+  "c": "to do",
+  "w": [
+   "doing to",
+   "do",
+   "done"
+  ],
+  "d": "There is nothing to do in this village at night.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: She was the first woman in our family ___ abroad.",
+  "c": "to study",
+  "w": [
+   "study",
+   "studies",
+   "studying to"
+  ],
+  "d": "She was the first woman in our family to study abroad.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: I have something ___ you about the plan.",
+  "c": "to tell",
+  "w": [
+   "telling",
+   "tell",
+   "told"
+  ],
+  "d": "I have something to tell you about the plan.",
+  "g": "r1"
+ },
+ {
+  "q": "Boşluğu doldur: This map is easy ___.",
+  "c": "to read",
+  "w": [
+   "reading",
+   "read",
+   "for read"
+  ],
+  "d": "This map is easy to read.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: The water is too rough ___ in.",
+  "c": "to swim",
+  "w": [
+   "swimming",
+   "swim",
+   "for swim"
+  ],
+  "d": "The water is too rough to swim in.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: He studies hard ___ become a pilot.",
+  "c": "to",
+  "w": [
+   "for",
+   "at",
+   "of"
+  ],
+  "d": "He studies hard to become a pilot.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: This is a special box ___ keeping souvenirs.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "This is a special box for keeping souvenirs.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: We paid fifty liras ___ the tickets.",
+  "c": "for",
+  "w": [
+   "to",
+   "at",
+   "of"
+  ],
+  "d": "We paid fifty liras for the tickets.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: The hotel is famous ___ its breakfast.",
+  "c": "for",
+  "w": [
+   "with",
+   "at",
+   "of"
+  ],
+  "d": "The hotel is famous for its breakfast.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: I’m looking forward ___ the holiday.",
+  "c": "to",
+  "w": [
+   "for",
+   "at",
+   "of"
+  ],
+  "d": "I’m looking forward to the holiday.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Don’t worry ___ the luggage.",
+  "c": "about",
+  "w": [
+   "of",
+   "to",
+   "at"
+  ],
+  "d": "Don’t worry about the luggage.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Who does this backpack belong ___?",
+  "c": "to",
+  "w": [
+   "for",
+   "at",
+   "of"
+  ],
+  "d": "Who does this backpack belong to?",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: The weather depends ___ the season.",
+  "c": "on",
+  "w": [
+   "at",
+   "of",
+   "in"
+  ],
+  "d": "The weather depends on the season.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: We arrived ___ Istanbul at dawn.",
+  "c": "in",
+  "w": [
+   "to",
+   "on",
+   "of"
+  ],
+  "d": "We arrived in Istanbul at dawn.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: They are flying ___ Japan next month.",
+  "c": "to",
+  "w": [
+   "at",
+   "in",
+   "of"
+  ],
+  "d": "They are flying to Japan next month.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: The bus stops ___ front of the museum.",
+  "c": "in",
+  "w": [
+   "at",
+   "on",
+   "by"
+  ],
+  "d": "The bus stops in front of the museum.",
+  "g": "r2"
+ },
+ {
+  "q": "Boşluğu doldur: Rockets ___ a lot of fuel.",
+  "c": "use",
+  "w": [
+   "uses",
+   "using",
+   "to use"
+  ],
+  "d": "Rockets use a lot of fuel.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The telescope ___ the craters clearly.",
+  "c": "shows",
+  "w": [
+   "show",
+   "showing",
+   "to show"
+  ],
+  "d": "The telescope shows the craters clearly.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: We ___ going to sail round the island.",
+  "c": "are",
+  "w": [
+   "is",
+   "am",
+   "be"
+  ],
+  "d": "We are going to sail round the island.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Her suitcase ___ going to burst!",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Her suitcase is going to burst!",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: I will send you a message when I ___ there.",
+  "c": "get",
+  "w": [
+   "will get to",
+   "getting",
+   "gets"
+  ],
+  "d": "I will send you a message when I get there.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The next coach ___ at noon.",
+  "c": "comes",
+  "w": [
+   "come",
+   "coming",
+   "is come"
+  ],
+  "d": "The next coach comes at noon.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Astronauts ___ in space for months.",
+  "c": "can live",
+  "w": [
+   "can lives",
+   "can living",
+   "can to live"
+  ],
+  "d": "Astronauts can live in space for months.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: You can’t go to space without training, ___ you?",
+  "c": "can",
+  "w": [
+   "can’t",
+   "do",
+   "are"
+  ],
+  "d": "You can’t go to space without training, can you?",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: We flew ___ the ocean for hours.",
+  "c": "over",
+  "w": [
+   "into",
+   "onto",
+   "between"
+  ],
+  "d": "We flew over the ocean for hours.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The path leads ___ the lighthouse.",
+  "c": "to",
+  "w": [
+   "at",
+   "in",
+   "of"
+  ],
+  "d": "The path leads to the lighthouse.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: She keeps her tickets ___ her pocket.",
+  "c": "in",
+  "w": [
+   "at",
+   "of",
+   "to"
+  ],
+  "d": "She keeps her tickets in her pocket.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The poster ___ the wall shows Saturn.",
+  "c": "on",
+  "w": [
+   "in",
+   "at",
+   "of"
+  ],
+  "d": "The poster on the wall shows Saturn.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: This journey is as exciting ___ the last one.",
+  "c": "as",
+  "w": [
+   "than",
+   "like",
+   "so that"
+  ],
+  "d": "This journey is as exciting as the last one.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: That is the ___ tower I have ever climbed.",
+  "c": "tallest",
+  "w": [
+   "taller",
+   "tall",
+   "most tall"
+  ],
+  "d": "That is the tallest tower I have ever climbed.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: The nights in the desert are ___ than you expect.",
+  "c": "colder",
+  "w": [
+   "cold",
+   "coldest",
+   "more cold"
+  ],
+  "d": "The nights in the desert are colder than you expect.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ is it from here to the port?",
+  "c": "far",
+  "w": [
+   "many",
+   "much",
+   "long of"
+  ],
+  "d": "How far is it from here to the port?",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: How ___ will the flight be?",
+  "c": "long",
+  "w": [
+   "many",
+   "far",
+   "often"
+  ],
+  "d": "How long will the flight be?",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Which ___ do you like better, the sea or the hills?",
+  "c": "one",
+  "w": [
+   "ones of",
+   "thing of",
+   "other one of"
+  ],
+  "d": "Which one do you like better, the sea or the hills?",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: I have two tickets; one is for me and the ___ is for you.",
+  "c": "other",
+  "w": [
+   "another",
+   "others",
+   "else"
+  ],
+  "d": "I have two tickets; one is for me and the other is for you.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Can I have ___ map, please? This one is torn.",
+  "c": "another",
+  "w": [
+   "other",
+   "others",
+   "else one"
+  ],
+  "d": "Can I have another map, please? This one is torn.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Everyone ___ excited about the launch.",
+  "c": "is",
+  "w": [
+   "are",
+   "am",
+   "be"
+  ],
+  "d": "Everyone is excited about the launch.",
+  "g": "z"
+ },
+ {
+  "q": "Boşluğu doldur: Nobody ___ to leave the beach.",
+  "c": "wants",
+  "w": [
+   "want",
+   "wanting",
+   "to want"
+  ],
+  "d": "Nobody wants to leave the beach.",
+  "g": "z"
+ }
+]

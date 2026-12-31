@@ -1,0 +1,2562 @@
+[
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nWhat is Ela going to do?",
+  "c": "Sleep in a tent",
+  "w": [
+   "Fly a plane",
+   "Swim across a lake",
+   "Bake a cake"
+  ],
+  "d": "Doğru cevap: Sleep in a tent"
+ },
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nIs it her first time?",
+  "c": "Yes",
+  "w": [
+   "No, the tenth",
+   "She does it daily.",
+   "She has never packed."
+  ],
+  "d": "Doğru cevap: Yes"
+ },
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nWhat light does she pack?",
+  "c": "A torch",
+  "w": [
+   "A candle",
+   "A street lamp",
+   "A mirror"
+  ],
+  "d": "Doğru cevap: A torch"
+ },
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nWhich toy does she take?",
+  "c": "A rabbit",
+  "w": [
+   "A car",
+   "A drum",
+   "A kite"
+  ],
+  "d": "Doğru cevap: A rabbit"
+ },
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nWhat does the rain sound like?",
+  "c": "Tiny drums",
+  "w": [
+   "A lion",
+   "A bell tower",
+   "A train"
+  ],
+  "d": "Doğru cevap: Tiny drums"
+ },
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nHow does she feel about the sound?",
+  "c": "She likes it.",
+  "w": [
+   "She hates it.",
+   "She is terrified.",
+   "She does not hear it."
+  ],
+  "d": "Doğru cevap: She likes it."
+ },
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nWhat keeps her warm?",
+  "c": "A blanket",
+  "w": [
+   "A raincoat of paper",
+   "The torch",
+   "The rabbit’s ears"
+  ],
+  "d": "Doğru cevap: A blanket"
+ },
+ {
+  "q": "Ela is going to sleep in a tent for the first time. She packs a torch, a blanket and her toy rabbit. At night the rain sounds like tiny drums, and she likes it.\n\nWhen does she hear the rain?",
+  "c": "At night",
+  "w": [
+   "At breakfast",
+   "At noon",
+   "The week before"
+  ],
+  "d": "Doğru cevap: At night"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWhat is Grandpa going to show?",
+  "c": "Saturn",
+  "w": [
+   "The sea",
+   "A comet of paper",
+   "His passport"
+  ],
+  "d": "Doğru cevap: Saturn"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWhat will he use?",
+  "c": "A telescope",
+  "w": [
+   "A camera phone only",
+   "A kite",
+   "A magnet"
+  ],
+  "d": "Doğru cevap: A telescope"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWhat is the problem?",
+  "c": "Clouds",
+  "w": [
+   "A broken chair",
+   "A barking dog",
+   "No paper"
+  ],
+  "d": "Doğru cevap: Clouds"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWhat do they do instead?",
+  "c": "Draw the planet",
+  "w": [
+   "Go to sleep angrily",
+   "Sell the telescope",
+   "Watch a match"
+  ],
+  "d": "Doğru cevap: Draw the planet"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWhen do they try again?",
+  "c": "The next night",
+  "w": [
+   "In ten years",
+   "At noon",
+   "Never"
+  ],
+  "d": "Doğru cevap: The next night"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWho are doing it together?",
+  "c": "Grandpa and Onur",
+  "w": [
+   "Onur and a pilot",
+   "Two teachers",
+   "Grandpa and a robot"
+  ],
+  "d": "Doğru cevap: Grandpa and Onur"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWhat is Saturn famous for?",
+  "c": "Its rings",
+  "w": [
+   "Its oceans of milk",
+   "Its forests",
+   "Its square shape"
+  ],
+  "d": "Doğru cevap: Its rings"
+ },
+ {
+  "q": "Grandpa is going to show Onur Saturn through a telescope. Clouds cover the sky, so they draw the planet together and try again the next night.\n\nWhat does the story show?",
+  "c": "Patience",
+  "w": [
+   "Greed",
+   "Carelessness",
+   "Jealousy"
+  ],
+  "d": "Doğru cevap: Patience"
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nWhat do the pupils write letters for?",
+  "c": "A time capsule",
+  "w": [
+   "A newspaper",
+   "A football match",
+   "A shop"
+  ],
+  "d": "Doğru cevap: A time capsule"
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nWhat does Mina hope?",
+  "c": "The sea will be clean.",
+  "w": [
+   "School will close.",
+   "Fish can drive.",
+   "Letters will vanish."
+  ],
+  "d": "Doğru cevap: The sea will be clean."
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nHow many years ahead?",
+  "c": "Twenty-five",
+  "w": [
+   "Five",
+   "One hundred",
+   "Two"
+  ],
+  "d": "Doğru cevap: Twenty-five"
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nWhat does she draw?",
+  "c": "A smiling fish",
+  "w": [
+   "A rocket",
+   "A sad tree",
+   "A robot"
+  ],
+  "d": "Doğru cevap: A smiling fish"
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nWhen will the letters be read?",
+  "c": "In the future",
+  "w": [
+   "Tonight",
+   "Last year",
+   "Never"
+  ],
+  "d": "Doğru cevap: In the future"
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nWho writes them?",
+  "c": "The class",
+  "w": [
+   "Only the teacher",
+   "Parents only",
+   "A scientist"
+  ],
+  "d": "Doğru cevap: The class"
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nWhat does her wish show?",
+  "c": "She cares about nature.",
+  "w": [
+   "She dislikes the sea.",
+   "She wants a boat.",
+   "She hates fish."
+  ],
+  "d": "Doğru cevap: She cares about nature."
+ },
+ {
+  "q": "The class writes letters for a time capsule. Mina writes that she hopes the sea is clean in twenty-five years, and draws a fish with a smile.\n\nWhere might the capsule wait?",
+  "c": "In a safe place",
+  "w": [
+   "In a soup pot",
+   "On a plane for ever",
+   "In her shoe"
+  ],
+  "d": "Doğru cevap: In a safe place"
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nWhat does Yusuf build?",
+  "c": "A robot",
+  "w": [
+   "A boat",
+   "A bird house",
+   "A drum"
+  ],
+  "d": "Doğru cevap: A robot"
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nFrom what?",
+  "c": "A shoe box",
+  "w": [
+   "A barrel",
+   "A tin roof",
+   "A snow block"
+  ],
+  "d": "Doğru cevap: A shoe box"
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nWhat can’t it do?",
+  "c": "Move or speak",
+  "w": [
+   "Stand on a shelf",
+   "Be seen",
+   "Have a shape"
+  ],
+  "d": "Doğru cevap: Move or speak"
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nWho talks to it?",
+  "c": "His little sister",
+  "w": [
+   "His teacher",
+   "A neighbour",
+   "Yusuf only"
+  ],
+  "d": "Doğru cevap: His little sister"
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nWhat does she tell it?",
+  "c": "Her secrets",
+  "w": [
+   "The news",
+   "Maths answers",
+   "Bus times"
+  ],
+  "d": "Doğru cevap: Her secrets"
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nWhy might she like it?",
+  "c": "It cannot repeat anything.",
+  "w": [
+   "It cooks for her.",
+   "It drives her to school.",
+   "It is made of gold."
+  ],
+  "d": "Doğru cevap: It cannot repeat anything."
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nWhat kind of toy is it?",
+  "c": "Home-made",
+  "w": [
+   "From a space shop",
+   "Electric and huge",
+   "Made of glass"
+  ],
+  "d": "Doğru cevap: Home-made"
+ },
+ {
+  "q": "Yusuf builds a robot from a shoe box. It cannot move or speak, but his little sister tells it all her secrets.\n\nWho made it for her to enjoy?",
+  "c": "Her brother",
+  "w": [
+   "A company",
+   "Her grandma’s friend",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: Her brother"
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nHow is Ada travelling?",
+  "c": "By coach",
+  "w": [
+   "By plane",
+   "On foot",
+   "By ferry"
+  ],
+  "d": "Doğru cevap: By coach"
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nWhat does she count?",
+  "c": "Wind turbines",
+  "w": [
+   "Sheep in a dream only",
+   "Cars of one colour",
+   "Clouds"
+  ],
+  "d": "Doğru cevap: Wind turbines"
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nWhat number does she reach?",
+  "c": "Forty",
+  "w": [
+   "Four",
+   "Fourteen",
+   "Four hundred"
+  ],
+  "d": "Doğru cevap: Forty"
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nWhat happens then?",
+  "c": "She falls asleep.",
+  "w": [
+   "The coach stops for ever.",
+   "She gets off.",
+   "She starts singing."
+  ],
+  "d": "Doğru cevap: She falls asleep."
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nWhen?",
+  "c": "Before the next hill",
+  "w": [
+   "After arriving",
+   "At home",
+   "Next week"
+  ],
+  "d": "Doğru cevap: Before the next hill"
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nWhat do wind turbines make?",
+  "c": "Electricity",
+  "w": [
+   "Milk",
+   "Paper",
+   "Sand"
+  ],
+  "d": "Doğru cevap: Electricity"
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nHow is the ride?",
+  "c": "Long",
+  "w": [
+   "Very short",
+   "Under water",
+   "In space"
+  ],
+  "d": "Doğru cevap: Long"
+ },
+ {
+  "q": "On the long coach ride, Ada counts wind turbines. She reaches forty and falls asleep before the next hill.\n\nWhy might counting help?",
+  "c": "It passes the time.",
+  "w": [
+   "It drives the coach.",
+   "It makes wind.",
+   "It pays the ticket."
+  ],
+  "d": "Doğru cevap: It passes the time."
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nWhy do they stay at home?",
+  "c": "A trip costs too much.",
+  "w": [
+   "The car is flying.",
+   "It is snowing all summer.",
+   "Kaan is a pilot."
+  ],
+  "d": "Doğru cevap: A trip costs too much."
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nWhat do they have?",
+  "c": "A holiday at home",
+  "w": [
+   "A wedding",
+   "An exam week",
+   "A new house"
+  ],
+  "d": "Doğru cevap: A holiday at home"
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nWhat is the living room on Monday?",
+  "c": "Japan",
+  "w": [
+   "A beach",
+   "A farm",
+   "The Moon"
+  ],
+  "d": "Doğru cevap: Japan"
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nWhat is the balcony on Tuesday?",
+  "c": "A beach",
+  "w": [
+   "A castle",
+   "An airport",
+   "A forest"
+  ],
+  "d": "Doğru cevap: A beach"
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nWhat do they need for this?",
+  "c": "Imagination",
+  "w": [
+   "A passport",
+   "A rocket",
+   "A big ship"
+  ],
+  "d": "Doğru cevap: Imagination"
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nHow many rooms or places are mentioned?",
+  "c": "Two",
+  "w": [
+   "Six",
+   "None",
+   "Ten"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nHow might Kaan feel?",
+  "c": "He has fun after all.",
+  "w": [
+   "He must be crying every day.",
+   "He is lost abroad.",
+   "He is seasick."
+  ],
+  "d": "Doğru cevap: He has fun after all."
+ },
+ {
+  "q": "Kaan’s family cannot afford a trip this year, so they have a holiday at home. On Monday the living room is “Japan”, and on Tuesday the balcony is a beach.\n\nWhat does the story show?",
+  "c": "A good time need not cost much.",
+  "w": [
+   "Travel is impossible.",
+   "Balconies are seas.",
+   "Japan is small."
+  ],
+  "d": "Doğru cevap: A good time need not cost much."
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nWhat does Sude send?",
+  "c": "A photo of the Moon",
+  "w": [
+   "A letter of complaint",
+   "A parcel of nuts",
+   "A drawing of a bus"
+  ],
+  "d": "Doğru cevap: A photo of the Moon"
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nTo whom?",
+  "c": "Her grandfather",
+  "w": [
+   "Her teacher",
+   "A pilot",
+   "Her cousin’s friend"
+  ],
+  "d": "Doğru cevap: Her grandfather"
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nWhat does he send back?",
+  "c": "A photo",
+  "w": [
+   "Money",
+   "A bicycle",
+   "A map"
+  ],
+  "d": "Doğru cevap: A photo"
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nWhere is he?",
+  "c": "In his village",
+  "w": [
+   "On the Moon",
+   "At the airport",
+   "In her house"
+  ],
+  "d": "Doğru cevap: In his village"
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nWhat tree appears?",
+  "c": "A walnut",
+  "w": [
+   "A palm",
+   "A pine",
+   "A lemon"
+  ],
+  "d": "Doğru cevap: A walnut"
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nWhat is the same in both pictures?",
+  "c": "The Moon",
+  "w": [
+   "The tree",
+   "The house",
+   "The people"
+  ],
+  "d": "Doğru cevap: The Moon"
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nHow might they feel?",
+  "c": "Close, though far apart",
+  "w": [
+   "Annoyed",
+   "Frightened",
+   "Bored"
+  ],
+  "d": "Doğru cevap: Close, though far apart"
+ },
+ {
+  "q": "Sude sends her grandfather a photo of the full Moon. He sends one back from his village: the same Moon, over his walnut tree.\n\nWhat connects them?",
+  "c": "The sky they share",
+  "w": [
+   "A long rope",
+   "A television show",
+   "A taxi"
+  ],
+  "d": "Doğru cevap: The sky they share"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nWhat is written on the jar?",
+  "c": "Telescope",
+  "w": [
+   "Sweets",
+   "Holiday",
+   "Bicycle"
+  ],
+  "d": "Doğru cevap: Telescope"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nWhat does Nil save?",
+  "c": "Coins",
+  "w": [
+   "Stamps",
+   "Shells",
+   "Buttons"
+  ],
+  "d": "Doğru cevap: Coins"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nHow long has she saved?",
+  "c": "Eight months",
+  "w": [
+   "Eight days",
+   "Two years",
+   "One week"
+  ],
+  "d": "Doğru cevap: Eight months"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nHow full is the jar?",
+  "c": "Half",
+  "w": [
+   "Completely",
+   "Empty",
+   "Almost overflowing"
+  ],
+  "d": "Doğru cevap: Half"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nWho offers help?",
+  "c": "Her aunt",
+  "w": [
+   "Her teacher",
+   "A shop owner",
+   "Her baby brother"
+  ],
+  "d": "Doğru cevap: Her aunt"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nWhat does the aunt lend?",
+  "c": "An old telescope",
+  "w": [
+   "Money for a car",
+   "A camera",
+   "A tent"
+  ],
+  "d": "Doğru cevap: An old telescope"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nUntil when?",
+  "c": "Until Nil can buy her own",
+  "w": [
+   "For one minute",
+   "Until the jar breaks",
+   "Until the aunt moves to space"
+  ],
+  "d": "Doğru cevap: Until Nil can buy her own"
+ },
+ {
+  "q": "Nil saves coins in a jar marked “Telescope”. After eight months it is half full. Her aunt offers to lend her an old one until then.\n\nWhat is Nil like?",
+  "c": "Patient",
+  "w": [
+   "Wasteful",
+   "Careless",
+   "Rude"
+  ],
+  "d": "Doğru cevap: Patient"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nWhat is delayed?",
+  "c": "The flight",
+  "w": [
+   "The school bus",
+   "A film",
+   "Dinner"
+  ],
+  "d": "Doğru cevap: The flight"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nBy how long?",
+  "c": "Three hours",
+  "w": [
+   "Three days",
+   "Thirty minutes",
+   "A week"
+  ],
+  "d": "Doğru cevap: Three hours"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nWhat does the family make?",
+  "c": "Paper planes",
+  "w": [
+   "Sandcastles",
+   "Soup",
+   "A kite of silk"
+  ],
+  "d": "Doğru cevap: Paper planes"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nWhat do they hold?",
+  "c": "A contest",
+  "w": [
+   "A meeting with pilots",
+   "A wedding",
+   "A sale"
+  ],
+  "d": "Doğru cevap: A contest"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nWhere?",
+  "c": "By an empty gate",
+  "w": [
+   "On the runway",
+   "In the car park of a zoo",
+   "In bed"
+  ],
+  "d": "Doğru cevap: By an empty gate"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nWhat do they not do?",
+  "c": "Complain",
+  "w": [
+   "Play",
+   "Wait",
+   "Fold paper"
+  ],
+  "d": "Doğru cevap: Complain"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nHow might time pass?",
+  "c": "Quickly and happily",
+  "w": [
+   "Very sadly",
+   "It stops completely.",
+   "They do not notice the airport."
+  ],
+  "d": "Doğru cevap: Quickly and happily"
+ },
+ {
+  "q": "The flight is delayed by three hours. Instead of complaining, Efe’s family makes paper planes and holds a contest by the empty gate.\n\nWhat is their attitude like?",
+  "c": "Positive",
+  "w": [
+   "Angry",
+   "Hopeless",
+   "Selfish"
+  ],
+  "d": "Doğru cevap: Positive"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nWho is the letter to?",
+  "c": "Her future self",
+  "w": [
+   "Her teacher",
+   "A singer",
+   "Her grandmother"
+  ],
+  "d": "Doğru cevap: Her future self"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nAt what age?",
+  "c": "Twenty",
+  "w": [
+   "Twelve",
+   "Seven",
+   "Fifty"
+  ],
+  "d": "Doğru cevap: Twenty"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nWhat does she ask about first?",
+  "c": "Drawing",
+  "w": [
+   "Football",
+   "Cooking",
+   "Maths"
+  ],
+  "d": "Doğru cevap: Drawing"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nWhat else does she ask about?",
+  "c": "Seeing the sea",
+  "w": [
+   "Buying a house",
+   "Having a dog",
+   "Driving a lorry"
+  ],
+  "d": "Doğru cevap: Seeing the sea"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nWhere does she hide it?",
+  "c": "In her atlas",
+  "w": [
+   "Under a stone",
+   "In the oven",
+   "In her shoe"
+  ],
+  "d": "Doğru cevap: In her atlas"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nWhat is an atlas?",
+  "c": "A book of maps",
+  "w": [
+   "A cooking pot",
+   "A musical instrument",
+   "A kind of boat"
+  ],
+  "d": "Doğru cevap: A book of maps"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nWhen may she read it?",
+  "c": "Years later",
+  "w": [
+   "Tonight only",
+   "Yesterday",
+   "Never, it is eaten."
+  ],
+  "d": "Doğru cevap: Years later"
+ },
+ {
+  "q": "Asya writes to the girl she will be at twenty: “Do you still love drawing? Did you see the sea?” She hides the letter in her atlas.\n\nWhat is Asya thinking about?",
+  "c": "Her future",
+  "w": [
+   "Her breakfast",
+   "A lost toy",
+   "Last week’s test"
+  ],
+  "d": "Doğru cevap: Her future"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nWhat can they see from the room?",
+  "c": "A wall",
+  "w": [
+   "The sea",
+   "A forest",
+   "Mountains"
+  ],
+  "d": "Doğru cevap: A wall"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nWho fixes this?",
+  "c": "Dad",
+  "w": [
+   "The hotel owner",
+   "A painter from town",
+   "Mum’s boss"
+  ],
+  "d": "Doğru cevap: Dad"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nWhat does he put on the window?",
+  "c": "A drawing of waves",
+  "w": [
+   "A photo of a car",
+   "A curtain of iron",
+   "A newspaper about money"
+  ],
+  "d": "Doğru cevap: A drawing of waves"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nHow is it fixed to the glass?",
+  "c": "With tape",
+  "w": [
+   "With nails",
+   "With soup",
+   "With rope from a ship"
+  ],
+  "d": "Doğru cevap: With tape"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nWho claps?",
+  "c": "The little one",
+  "w": [
+   "The manager",
+   "A neighbour",
+   "The dog"
+  ],
+  "d": "Doğru cevap: The little one"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nWhat is Dad like?",
+  "c": "Cheerful and creative",
+  "w": [
+   "Grumpy",
+   "Lazy",
+   "Forgetful of his family"
+  ],
+  "d": "Doğru cevap: Cheerful and creative"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nDid they get a real sea view?",
+  "c": "No",
+  "w": [
+   "Yes",
+   "Only at night",
+   "Through a second window"
+  ],
+  "d": "Doğru cevap: No"
+ },
+ {
+  "q": "The hotel room has no sea view, only a wall. Dad tapes a drawing of waves to the window, and the little one claps.\n\nHow does the child feel?",
+  "c": "Delighted",
+  "w": [
+   "Frightened",
+   "Angry",
+   "Sleepy"
+  ],
+  "d": "Doğru cevap: Delighted"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nWhat flies?",
+  "c": "A model rocket",
+  "w": [
+   "A real pigeon",
+   "A frisbee of glass",
+   "A kite with a tail"
+  ],
+  "d": "Doğru cevap: A model rocket"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nHow high does it go?",
+  "c": "To the first floor",
+  "w": [
+   "To the Moon",
+   "Above the clouds",
+   "Over the mountain"
+  ],
+  "d": "Doğru cevap: To the first floor"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nWhere does it land?",
+  "c": "On a neighbour’s balcony",
+  "w": [
+   "In the sea",
+   "On a bus",
+   "In his own bed"
+  ],
+  "d": "Doğru cevap: On a neighbour’s balcony"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nWhat does Mert do?",
+  "c": "Rings the bell",
+  "w": [
+   "Climbs the wall",
+   "Runs away",
+   "Buys a new one at once"
+  ],
+  "d": "Doğru cevap: Rings the bell"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nHow does he feel?",
+  "c": "Embarrassed",
+  "w": [
+   "Proud as a king",
+   "Bored",
+   "Frightened of space"
+  ],
+  "d": "Doğru cevap: Embarrassed"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nWho built it, probably?",
+  "c": "Mert himself",
+  "w": [
+   "A space agency",
+   "The neighbour",
+   "His pet"
+  ],
+  "d": "Doğru cevap: Mert himself"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nWas the launch a great success?",
+  "c": "Not really",
+  "w": [
+   "Yes, it reached space.",
+   "It never moved at all.",
+   "It flew for a week."
+  ],
+  "d": "Doğru cevap: Not really"
+ },
+ {
+  "q": "Mert’s model rocket flies only as high as the first floor and lands on a neighbour’s balcony. He rings the bell, a little red-faced.\n\nWhat might he do next?",
+  "c": "Improve his model",
+  "w": [
+   "Move to Mars",
+   "Stop going outside",
+   "Sell the balcony"
+  ],
+  "d": "Doğru cevap: Improve his model"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nWhat has Grandma never seen?",
+  "c": "Snow falling",
+  "w": [
+   "Rain",
+   "The sun",
+   "A tree"
+  ],
+  "d": "Doğru cevap: Snow falling"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nWhich birthday is it?",
+  "c": "Her seventieth",
+  "w": [
+   "Her seventh",
+   "Her hundredth",
+   "Her twentieth"
+  ],
+  "d": "Doğru cevap: Her seventieth"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nWhere does the family take her?",
+  "c": "To the mountains",
+  "w": [
+   "To a desert",
+   "To a factory",
+   "To a cinema"
+  ],
+  "d": "Doğru cevap: To the mountains"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nWhat does she hold out?",
+  "c": "Her tongue",
+  "w": [
+   "An umbrella of gold",
+   "A ticket",
+   "A spoon"
+  ],
+  "d": "Doğru cevap: Her tongue"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nLike whom?",
+  "c": "A child",
+  "w": [
+   "A soldier",
+   "A teacher",
+   "A cook"
+  ],
+  "d": "Doğru cevap: A child"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nWho organises the trip?",
+  "c": "The family",
+  "w": [
+   "A stranger",
+   "Her doctor",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: The family"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nHow does she feel?",
+  "c": "Joyful",
+  "w": [
+   "Upset",
+   "Bored",
+   "Suspicious"
+  ],
+  "d": "Doğru cevap: Joyful"
+ },
+ {
+  "q": "Grandma has never seen snow falling. For her seventieth birthday the family takes her to the mountains, and she holds out her tongue like a child.\n\nWhat is the trip?",
+  "c": "A gift",
+  "w": [
+   "A punishment",
+   "A school duty",
+   "A business meeting"
+  ],
+  "d": "Doğru cevap: A gift"
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nWhat do they design?",
+  "c": "A future town",
+  "w": [
+   "A new cake",
+   "A school uniform",
+   "A board game about cats"
+  ],
+  "d": "Doğru cevap: A future town"
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nFor which year?",
+  "c": "2100",
+  "w": [
+   "1900",
+   "2001",
+   "The year before"
+  ],
+  "d": "Doğru cevap: 2100"
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nWhat does Ali want?",
+  "c": "Flying buses",
+  "w": [
+   "More homework",
+   "A zoo of robots",
+   "Underwater beds"
+  ],
+  "d": "Doğru cevap: Flying buses"
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nWhat does Ece want first?",
+  "c": "Benches and trees",
+  "w": [
+   "Rocket parks",
+   "Ten cinemas",
+   "Higher walls"
+  ],
+  "d": "Doğru cevap: Benches and trees"
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nWho disagrees?",
+  "c": "Ali and Ece",
+  "w": [
+   "Two teachers",
+   "The parents",
+   "A mayor and a baker"
+  ],
+  "d": "Doğru cevap: Ali and Ece"
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nWhy might trees matter in 2100?",
+  "c": "They give shade and clean air.",
+  "w": [
+   "They make buses fly.",
+   "They print money.",
+   "They stop time."
+  ],
+  "d": "Doğru cevap: They give shade and clean air."
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nWhat could they do?",
+  "c": "Include both ideas",
+  "w": [
+   "Stop the project",
+   "Draw nothing",
+   "Ask a fish to choose"
+  ],
+  "d": "Doğru cevap: Include both ideas"
+ },
+ {
+  "q": "The class designs a town for the year 2100. Ali wants flying buses, but Ece insists on benches and trees first.\n\nWhat kind of task is it?",
+  "c": "Imagining and planning",
+  "w": [
+   "Cooking",
+   "Running",
+   "Cleaning"
+  ],
+  "d": "Doğru cevap: Imagining and planning"
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nWhere is Deniz?",
+  "c": "On a ferry",
+  "w": [
+   "In a lift",
+   "On a horse",
+   "In a cave"
+  ],
+  "d": "Doğru cevap: On a ferry"
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nWhat is wrong?",
+  "c": "He feels seasick.",
+  "w": [
+   "He has lost his hat.",
+   "He cannot read.",
+   "He is too cold to speak."
+  ],
+  "d": "Doğru cevap: He feels seasick."
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nWho gives advice?",
+  "c": "The captain",
+  "w": [
+   "A cook",
+   "His pen friend",
+   "A gull"
+  ],
+  "d": "Doğru cevap: The captain"
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nWhere should he look?",
+  "c": "At the far shore",
+  "w": [
+   "At the floor",
+   "Into his bag",
+   "At his shoes"
+  ],
+  "d": "Doğru cevap: At the far shore"
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nHow does he feel later?",
+  "c": "Better",
+  "w": [
+   "Much worse",
+   "The same",
+   "He falls asleep for a day."
+  ],
+  "d": "Doğru cevap: Better"
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nWhat does he do then?",
+  "c": "Waves at gulls",
+  "w": [
+   "Steers the ship",
+   "Jumps in",
+   "Cries loudly"
+  ],
+  "d": "Doğru cevap: Waves at gulls"
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nWhat are gulls?",
+  "c": "Sea birds",
+  "w": [
+   "Small fish",
+   "Boats",
+   "Sweets"
+  ],
+  "d": "Doğru cevap: Sea birds"
+ },
+ {
+  "q": "Deniz gets seasick on the ferry. The captain tells him to look at the far shore, not at the floor, and soon he feels well enough to wave at gulls.\n\nWhat can this advice help with?",
+  "c": "Travel sickness",
+  "w": [
+   "Homework",
+   "Toothache",
+   "Lost luggage"
+  ],
+  "d": "Doğru cevap: Travel sickness"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nWhat does Lina collect?",
+  "c": "Pebbles",
+  "w": [
+   "Tickets",
+   "Coins",
+   "Dolls"
+  ],
+  "d": "Doğru cevap: Pebbles"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nFrom where?",
+  "c": "Every place she visits",
+  "w": [
+   "Only her garden",
+   "A single shop",
+   "Her school desk"
+  ],
+  "d": "Doğru cevap: Every place she visits"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nWhat does she write?",
+  "c": "The name of the place",
+  "w": [
+   "The price",
+   "A poem about soup",
+   "Her phone number"
+  ],
+  "d": "Doğru cevap: The name of the place"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nWhere does she write it?",
+  "c": "Underneath",
+  "w": [
+   "On the wall",
+   "On her hand",
+   "In the sand"
+  ],
+  "d": "Doğru cevap: Underneath"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nWhere are they kept?",
+  "c": "On a shelf",
+  "w": [
+   "In the fridge",
+   "In a river",
+   "Under the carpet"
+  ],
+  "d": "Doğru cevap: On a shelf"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nWhat is the shelf like?",
+  "c": "A small map of her life",
+  "w": [
+   "A bookshop",
+   "A kitchen",
+   "A museum of cars"
+  ],
+  "d": "Doğru cevap: A small map of her life"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nWhy collect them?",
+  "c": "To remember places",
+  "w": [
+   "To build a road",
+   "To sell them by weight",
+   "To throw at windows"
+  ],
+  "d": "Doğru cevap: To remember places"
+ },
+ {
+  "q": "Lina collects a pebble from every place she visits and writes the name underneath. Her shelf is now a small map of her life.\n\nWhat kind of souvenir is it?",
+  "c": "Simple and free",
+  "w": [
+   "Expensive",
+   "Electric",
+   "Edible"
+  ],
+  "d": "Doğru cevap: Simple and free"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nWhat disappears?",
+  "c": "The phone signal",
+  "w": [
+   "The sun",
+   "Their luggage",
+   "The holiday house"
+  ],
+  "d": "Doğru cevap: The phone signal"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nWhen does it happen?",
+  "c": "On holiday",
+  "w": [
+   "At school",
+   "In an exam",
+   "At the dentist"
+  ],
+  "d": "Doğru cevap: On holiday"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nHow long do they grumble?",
+  "c": "An hour",
+  "w": [
+   "A week",
+   "A second",
+   "All year"
+  ],
+  "d": "Doğru cevap: An hour"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nWhat do they discover?",
+  "c": "A rope swing",
+  "w": [
+   "A television",
+   "A treasure of gold",
+   "A new phone shop"
+  ],
+  "d": "Doğru cevap: A rope swing"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nWhat do they forget?",
+  "c": "To check the phone",
+  "w": [
+   "To eat",
+   "Their own names",
+   "To wear shoes forever"
+  ],
+  "d": "Doğru cevap: To check the phone"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nWho grumbles?",
+  "c": "The children",
+  "w": [
+   "The parents’ boss",
+   "Goats",
+   "The postman"
+  ],
+  "d": "Doğru cevap: The children"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nHow does their mood change?",
+  "c": "From annoyed to happy",
+  "w": [
+   "From happy to angry",
+   "From calm to afraid",
+   "It does not change."
+  ],
+  "d": "Doğru cevap: From annoyed to happy"
+ },
+ {
+  "q": "On holiday the phone signal disappears. The children grumble for an hour, then discover a rope swing and forget to check again.\n\nWhat does this suggest?",
+  "c": "Fun is possible without phones.",
+  "w": [
+   "Swings need signals.",
+   "Holidays are boring.",
+   "Phones grow on ropes."
+  ],
+  "d": "Doğru cevap: Fun is possible without phones."
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nWhat does Kerem watch?",
+  "c": "A satellite launch",
+  "w": [
+   "A cooking show",
+   "A cartoon about fish",
+   "A football final"
+  ],
+  "d": "Doğru cevap: A satellite launch"
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nHow does he watch it?",
+  "c": "On television",
+  "w": [
+   "Through a window",
+   "On the launch pad",
+   "In a newspaper photo"
+  ],
+  "d": "Doğru cevap: On television"
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nWhat does he do with the voice?",
+  "c": "Counts down",
+  "w": [
+   "Sings an opera",
+   "Argues",
+   "Reads a recipe"
+  ],
+  "d": "Doğru cevap: Counts down"
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nWhich animal jumps?",
+  "c": "His cat",
+  "w": [
+   "His goat",
+   "A frog",
+   "A parrot next door"
+  ],
+  "d": "Doğru cevap: His cat"
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nWhen?",
+  "c": "At zero",
+  "w": [
+   "At ten",
+   "The next day",
+   "Before the show"
+  ],
+  "d": "Doğru cevap: At zero"
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nWhat goes up?",
+  "c": "A satellite",
+  "w": [
+   "A submarine",
+   "A lift full of cows",
+   "A balloon of soup"
+  ],
+  "d": "Doğru cevap: A satellite"
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nWhat can satellites do?",
+  "c": "Send pictures and signals",
+  "w": [
+   "Bake bread",
+   "Grow flowers",
+   "Drive buses"
+  ],
+  "d": "Doğru cevap: Send pictures and signals"
+ },
+ {
+  "q": "Kerem watches the launch of a satellite on television. He counts down with the voice, and his cat jumps at “zero”.\n\nHow is Kerem feeling, likely?",
+  "c": "Excited",
+  "w": [
+   "Bored",
+   "Ill",
+   "Ashamed"
+  ],
+  "d": "Doğru cevap: Excited"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nWhat do they plan?",
+  "c": "A picnic",
+  "w": [
+   "A swim",
+   "A wedding",
+   "A shopping trip"
+  ],
+  "d": "Doğru cevap: A picnic"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nWhere was it going to be?",
+  "c": "On the hill",
+  "w": [
+   "At the harbour",
+   "In a museum",
+   "On a train"
+  ],
+  "d": "Doğru cevap: On the hill"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nOn which day?",
+  "c": "Saturday",
+  "w": [
+   "Monday",
+   "Friday night",
+   "Next year"
+  ],
+  "d": "Doğru cevap: Saturday"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nWhat is the weather like?",
+  "c": "Very rainy",
+  "w": [
+   "Burning hot",
+   "Snowy",
+   "Windless and sunny"
+  ],
+  "d": "Doğru cevap: Very rainy"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nWhere do they have it instead?",
+  "c": "Under the kitchen table",
+  "w": [
+   "In the bath",
+   "On the roof",
+   "In the car boot"
+  ],
+  "d": "Doğru cevap: Under the kitchen table"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nWhat do they spread?",
+  "c": "A blanket",
+  "w": [
+   "A carpet of leaves",
+   "Butter only",
+   "A sail"
+  ],
+  "d": "Doğru cevap: A blanket"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nDo they give up?",
+  "c": "No",
+  "w": [
+   "Yes, at once",
+   "They sleep all day.",
+   "They cry until Sunday."
+  ],
+  "d": "Doğru cevap: No"
+ },
+ {
+  "q": "Elif and her cousin plan a picnic on the hill for Saturday. It pours all day, so they spread the blanket under the kitchen table and go on with it.\n\nWhat are they good at?",
+  "c": "Changing plans",
+  "w": [
+   "Predicting weather",
+   "Driving",
+   "Fishing"
+  ],
+  "d": "Doğru cevap: Changing plans"
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWhat is the aunt’s job?",
+  "c": "Baker",
+  "w": [
+   "Astronaut",
+   "Pilot",
+   "Nurse"
+  ],
+  "d": "Doğru cevap: Baker"
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWhen does she work?",
+  "c": "At night",
+  "w": [
+   "Only at noon",
+   "Every summer afternoon",
+   "Never"
+  ],
+  "d": "Doğru cevap: At night"
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWhat is the street’s theme?",
+  "c": "Space",
+  "w": [
+   "The sea",
+   "Farm animals",
+   "Winter sports"
+  ],
+  "d": "Doğru cevap: Space"
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWhat shapes are the rolls?",
+  "c": "Planets",
+  "w": [
+   "Fish",
+   "Letters",
+   "Shoes"
+  ],
+  "d": "Doğru cevap: Planets"
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWhich sells first?",
+  "c": "The one with a ring",
+  "w": [
+   "The flat one",
+   "The burnt one",
+   "The square one"
+  ],
+  "d": "Doğru cevap: The one with a ring"
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWhich planet does that roll look like?",
+  "c": "Saturn",
+  "w": [
+   "Mars",
+   "Mercury",
+   "Venus"
+  ],
+  "d": "Doğru cevap: Saturn"
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWhat is clever about her idea?",
+  "c": "It makes bread fun.",
+  "w": [
+   "It makes bread free.",
+   "It stops people eating.",
+   "It sends rolls into orbit."
+  ],
+  "d": "Doğru cevap: It makes bread fun."
+ },
+ {
+  "q": "Tolga’s aunt is a night-time baker on a space-themed street. She shapes rolls like planets, and the one with a ring always sells first.\n\nWho is Tolga to her?",
+  "c": "Her nephew",
+  "w": [
+   "Her son",
+   "Her teacher",
+   "Her customer’s dog"
+  ],
+  "d": "Doğru cevap: Her nephew"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nWhat was Ece’s grandfather?",
+  "c": "A sailor",
+  "w": [
+   "A miner",
+   "A dentist",
+   "A painter"
+  ],
+  "d": "Doğru cevap: A sailor"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nWhat does he teach her?",
+  "c": "To find north",
+  "w": [
+   "To tie a tie",
+   "To bake bread",
+   "To ride a camel"
+  ],
+  "d": "Doğru cevap: To find north"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nWhat does he use?",
+  "c": "A stick’s shadow",
+  "w": [
+   "A radio",
+   "A mirror of fish",
+   "A candle"
+  ],
+  "d": "Doğru cevap: A stick’s shadow"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nWhy might this be useful?",
+  "c": "If her phone fails",
+  "w": [
+   "If she is hungry",
+   "If the oven breaks",
+   "If school ends early"
+  ],
+  "d": "Doğru cevap: If her phone fails"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nWhat gives the shadow?",
+  "c": "The sun",
+  "w": [
+   "The moon of cheese",
+   "A torch in a bag",
+   "The television"
+  ],
+  "d": "Doğru cevap: The sun"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nWho is learning?",
+  "c": "Ece",
+  "w": [
+   "Grandfather",
+   "Her teacher",
+   "A captain"
+  ],
+  "d": "Doğru cevap: Ece"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nWhat kind of knowledge is it?",
+  "c": "Old and practical",
+  "w": [
+   "Brand new and useless",
+   "Secret and dangerous",
+   "From a video game"
+  ],
+  "d": "Doğru cevap: Old and practical"
+ },
+ {
+  "q": "Ece’s grandfather was once a sailor. He teaches her to find north with a stick’s shadow, just in case her phone ever fails.\n\nHow does he prepare her?",
+  "c": "For the unexpected",
+  "w": [
+   "For a dance",
+   "For a maths test",
+   "For cooking fish"
+  ],
+  "d": "Doğru cevap: For the unexpected"
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nWhen is this?",
+  "c": "The night before the trip",
+  "w": [
+   "After the holiday",
+   "At school lunch",
+   "A year later"
+  ],
+  "d": "Doğru cevap: The night before the trip"
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nWhat is Baran’s problem?",
+  "c": "He cannot sleep.",
+  "w": [
+   "He cannot walk.",
+   "He has lost his family.",
+   "He is allergic to bags."
+  ],
+  "d": "Doğru cevap: He cannot sleep."
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nHow many times does he check his bag?",
+  "c": "Three",
+  "w": [
+   "Once",
+   "Ten",
+   "Never"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nWhere does he put his shoes?",
+  "c": "Beside the bed",
+  "w": [
+   "In the fridge",
+   "On the roof",
+   "Inside the bag with soup"
+  ],
+  "d": "Doğru cevap: Beside the bed"
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nHow does he feel?",
+  "c": "Excited and a bit nervous",
+  "w": [
+   "Completely bored",
+   "Furious",
+   "Very sad to travel for ever"
+  ],
+  "d": "Doğru cevap: Excited and a bit nervous"
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nWhat is he getting ready for?",
+  "c": "A journey",
+  "w": [
+   "A bath",
+   "An operation",
+   "A bake sale"
+  ],
+  "d": "Doğru cevap: A journey"
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nWhy check again and again?",
+  "c": "To be sure nothing is missing",
+  "w": [
+   "To make the bag grow",
+   "To annoy the shoes",
+   "To count the zips for fun only"
+  ],
+  "d": "Doğru cevap: To be sure nothing is missing"
+ },
+ {
+  "q": "The night before the trip, Baran cannot sleep. He checks his bag three times and finally puts his shoes beside the bed.\n\nWhat might help him rest?",
+  "c": "Knowing all is ready",
+  "w": [
+   "Running all night",
+   "Emptying the bag on the floor",
+   "Shouting"
+  ],
+  "d": "Doğru cevap: Knowing all is ready"
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nWhat does Sinem show?",
+  "c": "A lemon-powered lamp",
+  "w": [
+   "A flying car",
+   "A talking dog",
+   "A chocolate volcano of real lava"
+  ],
+  "d": "Doğru cevap: A lemon-powered lamp"
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nWhere?",
+  "c": "At the science fair",
+  "w": [
+   "At a wedding",
+   "In a bank",
+   "On a farm"
+  ],
+  "d": "Doğru cevap: At the science fair"
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nWhat gives the power?",
+  "c": "A lemon",
+  "w": [
+   "A battery car",
+   "The wind",
+   "A wheel of cheese"
+  ],
+  "d": "Doğru cevap: A lemon"
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nHow bright is it?",
+  "c": "Very weak",
+  "w": [
+   "Blinding",
+   "Brighter than the sun",
+   "It never glows."
+  ],
+  "d": "Doğru cevap: Very weak"
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nHow do visitors react?",
+  "c": "They queue to see it.",
+  "w": [
+   "They laugh and leave at once.",
+   "They break it.",
+   "They ignore it."
+  ],
+  "d": "Doğru cevap: They queue to see it."
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nWhat might they be?",
+  "c": "Curious",
+  "w": [
+   "Angry",
+   "Frightened",
+   "Asleep"
+  ],
+  "d": "Doğru cevap: Curious"
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nWhat subject is this?",
+  "c": "Science",
+  "w": [
+   "History of kings",
+   "Cooking soup",
+   "Sport"
+  ],
+  "d": "Doğru cevap: Science"
+ },
+ {
+  "q": "At the science fair Sinem shows a lamp powered by a lemon. It glows very weakly, but visitors queue to see it.\n\nWhat does the project show?",
+  "c": "Simple things can teach us.",
+  "w": [
+   "Lemons run cities.",
+   "Lamps are fruit.",
+   "Fairs are boring."
+  ],
+  "d": "Doğru cevap: Simple things can teach us."
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nWho does Umut send a card to?",
+  "c": "Himself",
+  "w": [
+   "His dentist",
+   "A singer",
+   "His pet"
+  ],
+  "d": "Doğru cevap: Himself"
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nWhen does he send it?",
+  "c": "On the last day of the holiday",
+  "w": [
+   "Before leaving home",
+   "In the middle of an exam",
+   "A year ahead"
+  ],
+  "d": "Doğru cevap: On the last day of the holiday"
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nHow long before it arrives?",
+  "c": "Two weeks",
+  "w": [
+   "Two minutes",
+   "Two years",
+   "It never arrives."
+  ],
+  "d": "Doğru cevap: Two weeks"
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nWhat does he remember?",
+  "c": "The sea",
+  "w": [
+   "A traffic jam only",
+   "His maths book",
+   "A snowstorm at school"
+  ],
+  "d": "Doğru cevap: The sea"
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nWhy send it to himself?",
+  "c": "To relive the memory later",
+  "w": [
+   "To test the postman’s teeth",
+   "To get money back",
+   "To sell it"
+  ],
+  "d": "Doğru cevap: To relive the memory later"
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nWhat arrives?",
+  "c": "A postcard",
+  "w": [
+   "A parcel of sand",
+   "A live crab",
+   "A bill"
+  ],
+  "d": "Doğru cevap: A postcard"
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nWhere does he probably read it?",
+  "c": "At home",
+  "w": [
+   "Still on the beach",
+   "On the Moon",
+   "In the post van"
+  ],
+  "d": "Doğru cevap: At home"
+ },
+ {
+  "q": "Umut posts himself a card on the last day of his holiday. It arrives two weeks later, and he smells the sea in his memory.\n\nWhich sense does the story mention?",
+  "c": "Smell",
+  "w": [
+   "Taste of metal",
+   "Touch of ice",
+   "Hearing thunder"
+  ],
+  "d": "Doğru cevap: Smell"
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nWhat does Ada ask?",
+  "c": "Why stars twinkle",
+  "w": [
+   "Why fish swim",
+   "Why bread rises",
+   "Why dogs bark"
+  ],
+  "d": "Doğru cevap: Why stars twinkle"
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nDoes her mother know at first?",
+  "c": "No",
+  "w": [
+   "Yes, at once",
+   "She invented the stars.",
+   "She refuses to hear."
+  ],
+  "d": "Doğru cevap: No"
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nWhat do they do?",
+  "c": "Look it up together",
+  "w": [
+   "Guess and stop",
+   "Ask the cat",
+   "Go to bed angry"
+  ],
+  "d": "Doğru cevap: Look it up together"
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nWhat bends the light?",
+  "c": "Moving air",
+  "w": [
+   "Glass shoes",
+   "Tall trees",
+   "The sea floor"
+  ],
+  "d": "Doğru cevap: Moving air"
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nWho learns something?",
+  "c": "Both of them",
+  "w": [
+   "Only the father",
+   "Nobody",
+   "The neighbours only"
+  ],
+  "d": "Doğru cevap: Both of them"
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nWhat is good about the mother’s answer?",
+  "c": "She is honest and helps find out.",
+  "w": [
+   "She makes up a story.",
+   "She laughs at Ada.",
+   "She changes the subject for ever."
+  ],
+  "d": "Doğru cevap: She is honest and helps find out."
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nWhen would they see twinkling?",
+  "c": "At night",
+  "w": [
+   "At noon",
+   "During lunch indoors",
+   "Only in a cave"
+  ],
+  "d": "Doğru cevap: At night"
+ },
+ {
+  "q": "Ada asks why stars twinkle. Her mother does not know, so they look it up together and learn that moving air bends the light.\n\nWhat is Ada like?",
+  "c": "Curious",
+  "w": [
+   "Uninterested",
+   "Rude",
+   "Sleepy in all lessons"
+  ],
+  "d": "Doğru cevap: Curious"
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nWhat does one twin want?",
+  "c": "Museums",
+  "w": [
+   "Deserts",
+   "Ski slopes",
+   "Shopping only"
+  ],
+  "d": "Doğru cevap: Museums"
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nWhat does the other want?",
+  "c": "Rivers",
+  "w": [
+   "Volcanoes",
+   "Zoos on the Moon",
+   "Computer shops"
+  ],
+  "d": "Doğru cevap: Rivers"
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nWho chooses?",
+  "c": "Their parents",
+  "w": [
+   "The pilot",
+   "A coin",
+   "Their teacher"
+  ],
+  "d": "Doğru cevap: Their parents"
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nWhat kind of city do they choose?",
+  "c": "One with a museum by a river",
+  "w": [
+   "One with no water",
+   "A village on a volcano",
+   "A city under snow all year"
+  ],
+  "d": "Doğru cevap: One with a museum by a river"
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nIs each twin satisfied, probably?",
+  "c": "Yes, both get something.",
+  "w": [
+   "No, neither does.",
+   "Only the parents",
+   "Only one, for sure"
+  ],
+  "d": "Doğru cevap: Yes, both get something."
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nWhat did the parents find?",
+  "c": "A compromise",
+  "w": [
+   "A quarrel",
+   "A new job",
+   "A lost passport"
+  ],
+  "d": "Doğru cevap: A compromise"
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nWhere is the museum?",
+  "c": "On a riverbank",
+  "w": [
+   "On a mountain top",
+   "In an airport toilet",
+   "In the middle of the sea"
+  ],
+  "d": "Doğru cevap: On a riverbank"
+ },
+ {
+  "q": "The twins want different trips: one wants museums, the other rivers. Their parents choose a city with a museum on a riverbank.\n\nHow many wishes are combined?",
+  "c": "Two",
+  "w": [
+   "Five",
+   "None",
+   "Ten"
+  ],
+  "d": "Doğru cevap: Two"
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nWhat is the problem?",
+  "c": "The suitcase will not close.",
+  "w": [
+   "The bus is late.",
+   "The house key is gone.",
+   "The shoes are wet."
+  ],
+  "d": "Doğru cevap: The suitcase will not close."
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nHow many books does he take out first?",
+  "c": "Three",
+  "w": [
+   "One",
+   "Ten",
+   "None"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nHow many books return?",
+  "c": "One",
+  "w": [
+   "Three",
+   "Five",
+   "Two dozen"
+  ],
+  "d": "Doğru cevap: One"
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nWhat does he wear instead of packing?",
+  "c": "Two jumpers",
+  "w": [
+   "Three hats of iron",
+   "His pyjama shoes",
+   "A sleeping bag"
+  ],
+  "d": "Doğru cevap: Two jumpers"
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nWhy wear them?",
+  "c": "To save space",
+  "w": [
+   "To go swimming",
+   "To feel dirty",
+   "To scare people"
+  ],
+  "d": "Doğru cevap: To save space"
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nWhat might be a problem later?",
+  "c": "He may feel hot.",
+  "w": [
+   "The books may bark.",
+   "The jumpers may fly the plane.",
+   "The case may grow."
+  ],
+  "d": "Doğru cevap: He may feel hot."
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nWhat kind of solution is it?",
+  "c": "Clever",
+  "w": [
+   "Dangerous to everyone",
+   "Magical",
+   "Impossible"
+  ],
+  "d": "Doğru cevap: Clever"
+ },
+ {
+  "q": "Onur’s suitcase will not close. He takes out three books, then puts one back and wears two jumpers instead.\n\nWhat is Onur doing?",
+  "c": "Packing",
+  "w": [
+   "Unpacking after a year",
+   "Painting",
+   "Cooking"
+  ],
+  "d": "Doğru cevap: Packing"
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nWhen does Zehra make wishes?",
+  "c": "Every evening",
+  "w": [
+   "Every dawn",
+   "On birthdays only",
+   "Never"
+  ],
+  "d": "Doğru cevap: Every evening"
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nOn what?",
+  "c": "The first star",
+  "w": [
+   "A coin in a well",
+   "A candle",
+   "A leaf"
+  ],
+  "d": "Doğru cevap: The first star"
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nWhom is tonight’s wish for?",
+  "c": "Grandpa",
+  "w": [
+   "Herself",
+   "Her teacher",
+   "A film star"
+  ],
+  "d": "Doğru cevap: Grandpa"
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nWhat hurts him?",
+  "c": "His knee",
+  "w": [
+   "His tooth",
+   "His ear",
+   "His back"
+  ],
+  "d": "Doğru cevap: His knee"
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nWhat is planned for Sunday?",
+  "c": "A walk together",
+  "w": [
+   "A flight",
+   "A swimming race",
+   "A concert"
+  ],
+  "d": "Doğru cevap: A walk together"
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nHow is the wish described?",
+  "c": "Small",
+  "w": [
+   "Enormous and greedy",
+   "Secretly angry",
+   "About money"
+  ],
+  "d": "Doğru cevap: Small"
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nWhat does it show?",
+  "c": "She cares about him.",
+  "w": [
+   "She wants toys.",
+   "She dislikes walking.",
+   "She fears stars."
+  ],
+  "d": "Doğru cevap: She cares about him."
+ },
+ {
+  "q": "Zehra wishes on the first star every evening. Tonight her wish is small: that Grandpa’s knee stops hurting before their walk on Sunday.\n\nWhat might also help his knee?",
+  "c": "Seeing a doctor",
+  "w": [
+   "Running very fast",
+   "Carrying heavy bags",
+   "Jumping from walls"
+  ],
+  "d": "Doğru cevap: Seeing a doctor"
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nWhere is the robot?",
+  "c": "At the museum",
+  "w": [
+   "In a kitchen",
+   "On a farm",
+   "In a bus"
+  ],
+  "d": "Doğru cevap: At the museum"
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nWhat is its job?",
+  "c": "Guide",
+  "w": [
+   "Cook",
+   "Gardener",
+   "Driver"
+  ],
+  "d": "Doğru cevap: Guide"
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nWhat does it keep saying?",
+  "c": "Turn left",
+  "w": [
+   "Good night",
+   "Buy now",
+   "Sit down"
+  ],
+  "d": "Doğru cevap: Turn left"
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nWhat is in front of it?",
+  "c": "A wall",
+  "w": [
+   "A river",
+   "An open door",
+   "A queue of cows"
+  ],
+  "d": "Doğru cevap: A wall"
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nHow do children react?",
+  "c": "They giggle.",
+  "w": [
+   "They cry.",
+   "They call the police.",
+   "They hide for hours."
+  ],
+  "d": "Doğru cevap: They giggle."
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nWho solves the problem?",
+  "c": "A staff member",
+  "w": [
+   "A small child with a hammer",
+   "The wall",
+   "Nobody"
+  ],
+  "d": "Doğru cevap: A staff member"
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nHow is it solved?",
+  "c": "By restarting the robot",
+  "w": [
+   "By painting a door",
+   "By moving the museum",
+   "By feeding it"
+  ],
+  "d": "Doğru cevap: By restarting the robot"
+ },
+ {
+  "q": "A robot guide at the museum keeps saying “Turn left” in front of a wall. Children giggle until a staff member restarts it.\n\nWhat can we learn?",
+  "c": "Machines can make mistakes.",
+  "w": [
+   "Robots are always right.",
+   "Walls can talk.",
+   "Museums are dangerous."
+  ],
+  "d": "Doğru cevap: Machines can make mistakes."
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nWhat does Yiğit plant?",
+  "c": "A tree",
+  "w": [
+   "A carrot",
+   "A flag",
+   "A lamp post"
+  ],
+  "d": "Doğru cevap: A tree"
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nOn which day?",
+  "c": "The day his sister is born",
+  "w": [
+   "His own birthday party",
+   "The first day of school",
+   "New Year only"
+  ],
+  "d": "Doğru cevap: The day his sister is born"
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nIn how many years does he imagine her reading there?",
+  "c": "Ten",
+  "w": [
+   "Two",
+   "Fifty",
+   "One hundred"
+  ],
+  "d": "Doğru cevap: Ten"
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nWhat will give shade?",
+  "c": "The tree",
+  "w": [
+   "A tent",
+   "A tall building",
+   "An umbrella"
+  ],
+  "d": "Doğru cevap: The tree"
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nWhat will she do there?",
+  "c": "Read",
+  "w": [
+   "Drive",
+   "Cook",
+   "Sleep all year"
+  ],
+  "d": "Doğru cevap: Read"
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nWhat is he thinking about?",
+  "c": "The future",
+  "w": [
+   "A football score",
+   "Yesterday’s lunch",
+   "His lost pencil"
+  ],
+  "d": "Doğru cevap: The future"
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nWhat kind of gift is it?",
+  "c": "One that grows",
+  "w": [
+   "One that breaks quickly",
+   "One you can eat today",
+   "One for a single hour"
+  ],
+  "d": "Doğru cevap: One that grows"
+ },
+ {
+  "q": "Yiğit plants a tree on the day his sister is born. He says that in ten years she can read in its shade.\n\nHow does he feel about his sister?",
+  "c": "Loving",
+  "w": [
+   "Jealous",
+   "Indifferent",
+   "Afraid"
+  ],
+  "d": "Doğru cevap: Loving"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nWhen do they set off?",
+  "c": "At dawn",
+  "w": [
+   "At midnight",
+   "After dinner",
+   "At noon next week"
+  ],
+  "d": "Doğru cevap: At dawn"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nWhat do they forget?",
+  "c": "The map",
+  "w": [
+   "The car",
+   "The baby",
+   "Their shoes"
+  ],
+  "d": "Doğru cevap: The map"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nWhom do they ask?",
+  "c": "An old shepherd",
+  "w": [
+   "A pilot",
+   "A bank clerk",
+   "A robot"
+  ],
+  "d": "Doğru cevap: An old shepherd"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nHow does he show the way?",
+  "c": "Drawing in the dust",
+  "w": [
+   "Sending an email",
+   "Singing only",
+   "Painting a wall"
+  ],
+  "d": "Doğru cevap: Drawing in the dust"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nWhat does he use?",
+  "c": "His stick",
+  "w": [
+   "A laser",
+   "A spoon",
+   "His hat"
+  ],
+  "d": "Doğru cevap: His stick"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nWhat kind of person is he?",
+  "c": "Helpful",
+  "w": [
+   "Unkind",
+   "Dishonest",
+   "Very busy and rude"
+  ],
+  "d": "Doğru cevap: Helpful"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nWhere are they probably?",
+  "c": "In the countryside",
+  "w": [
+   "In a lift",
+   "Under the sea",
+   "In a space station"
+  ],
+  "d": "Doğru cevap: In the countryside"
+ },
+ {
+  "q": "The family sets off at dawn but forgets the map. They ask an old shepherd, who draws the road in the dust with his stick.\n\nWhat could they do to remember the road?",
+  "c": "Take a photo of the drawing",
+  "w": [
+   "Sweep it away",
+   "Forget it on purpose",
+   "Sleep at once"
+  ],
+  "d": "Doğru cevap: Take a photo of the drawing"
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nWhat is the first job Lale names?",
+  "c": "Pilot",
+  "w": [
+   "Poet",
+   "Vet",
+   "Farmer"
+  ],
+  "d": "Doğru cevap: Pilot"
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nWhat is the last?",
+  "c": "Poet",
+  "w": [
+   "Pilot",
+   "Cook",
+   "Nurse"
+  ],
+  "d": "Doğru cevap: Poet"
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nHow many jobs does she name?",
+  "c": "Three",
+  "w": [
+   "One",
+   "Six",
+   "None"
+  ],
+  "d": "Doğru cevap: Three"
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nWho smiles?",
+  "c": "Her mother",
+  "w": [
+   "Her teacher",
+   "A pilot",
+   "Her brother’s friend"
+  ],
+  "d": "Doğru cevap: Her mother"
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nWhat does her mother mean?",
+  "c": "There is no hurry to choose.",
+  "w": [
+   "Lale must choose today.",
+   "Jobs are bad.",
+   "Poets cannot work."
+  ],
+  "d": "Doğru cevap: There is no hurry to choose."
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nWhich job helps animals?",
+  "c": "Vet",
+  "w": [
+   "Pilot",
+   "Poet",
+   "None of the three, she says"
+  ],
+  "d": "Doğru cevap: Vet"
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nWhich job uses words?",
+  "c": "Poet",
+  "w": [
+   "Vet",
+   "Pilot",
+   "Driver"
+  ],
+  "d": "Doğru cevap: Poet"
+ },
+ {
+  "q": "Lale says she will be a pilot, then a vet, then a poet. Her mother smiles: “You have time to try all three.”\n\nHow is the mother being?",
+  "c": "Encouraging",
+  "w": [
+   "Critical",
+   "Cold",
+   "Worried and strict"
+  ],
+  "d": "Doğru cevap: Encouraging"
+ }
+]
